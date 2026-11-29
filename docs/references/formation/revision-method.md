@@ -406,9 +406,17 @@ Retain relations that change interpretation, response, or revision: what an
 expression answers, its applicability conditions, who reported experience and
 who proposed an explanation, and a material counterexample or alternative.
 Write these relationships as coherent prose. Where a source supports a judgment,
-link the author, work, or relevant phrase within that judgment. Omit redundant
-references at the end of the paragraph. Carry original words into a working account
-when their wording bears meaning; complete originals remain with their source.
+prefer linking the author, work, or relevant phrase within that judgment.
+Carry original words into a working account when their wording bears meaning.
+Complete originals remain with their source.
+
+In all reader-facing prose, including private materials, public webpages, and
+repository READMEs, prefer linking existing words that carry the relevant
+meaning. When a useful link has no natural place in the prose, introduce it
+with an explicit cue such as “详细可见” (see for details) or “参考” (see).
+Do not append an unintroduced Chinese citation link directly at the end of a
+sentence. Omit redundant links and wording added only to restate a point so
+it can carry a link.
 
 Develop accounts from reported experience, observable interaction, and actual
 results while keeping model interpretations recognizable. Repeated citation of

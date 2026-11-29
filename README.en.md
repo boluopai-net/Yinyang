@@ -63,7 +63,7 @@ codex plugin marketplace add boluopai-net/Yinyang
 codex plugin add yinyang-empty@boluopai
 ```
 
-Start a new chat after installation. Substitute another package name in the second command to install it. For local teaching, install both **local-teacher** and **web-teacher**. Device access, external services, and credentials are configured separately. Keep personal material outside the plugin cache. [Installation and updates](docs/codex.md)
+Start a new chat after installation. To [install another package](docs/codex.md), substitute its name in the second command. For local teaching, install both **local-teacher** and **web-teacher**. Device access, external services, and credentials are configured separately. Keep personal material outside the plugin cache.
 <!-- repository-only:end -->
 
 ### Develop personal methods

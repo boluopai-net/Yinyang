@@ -65,7 +65,7 @@ codex plugin marketplace add boluopai-net/Yinyang
 codex plugin add yinyang-empty@boluopai
 ```
 
-安装后开启新对话。安装其他包时，把第二条命令的包名换掉即可。本地带练需要同时安装 **local-teacher** 和 **web-teacher**；设备、外部服务和账号按各包说明配置。个人版材料保存在插件缓存之外。[安装与更新说明](docs/codex.zh-CN.md)
+安装后开启新对话。[安装其他包](docs/codex.zh-CN.md)时，把第二条命令的包名换掉即可。本地带练需要同时安装 **local-teacher** 和 **web-teacher**；设备、外部服务和账号按各包说明配置。个人版材料保存在插件缓存之外。
 <!-- repository-only:end -->
 
 ### 形成自己的方法
