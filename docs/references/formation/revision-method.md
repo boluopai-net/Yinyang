@@ -153,6 +153,15 @@ premise can reach practical guides, introductions, examples, diagrams, or
 captions. Revise and verify the affected reading surfaces through their
 usual owners.
 
+Maintain the collection’s article table of contents, the appendix table of
+contents, and each page’s internal table of contents at their own levels.
+When an article or appendix is added, removed, renamed, reordered, or moved,
+update the list that indexes it. When a page’s section headings or order
+change, refresh its internal contents where present. The revising model
+carries these updates through the current source or generator in the same
+revision and verifies the affected titles, order, and link destinations in
+the actual reading edition.
+
 Tools change quickly: inspect the actual capabilities, available routes and
 current use relevant to the revision, then correct obsolete advice and examples.
 Research and Learning and Psychology usually change more slowly, but still check
