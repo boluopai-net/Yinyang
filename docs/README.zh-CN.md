@@ -23,12 +23,13 @@
 | 问题 | 阅读 |
 | --- | --- |
 | 发展的目的是什么？ | [借火与创造能力的培养](references/docs/stealing-fire.zh-CN.md)连接可用能力、个人培养与相互理解。 |
-| 已采纳的论证怎样相连？ | [YY-00](references/docs/core-views.zh-CN.md#yy-00)以作者的 P-AR 读法引入四条相连主线：[容纳不一致语义](references/docs/inconsistency-tolerant-semantics.zh-CN.md)、阴阳辩证法、圣状与三位一体、个人递归自改进；其余核心观点分别展开这些主张。 |
+| 已采纳的论证怎样相连？ | [YY-00](references/docs/core-views.zh-CN.md#yy-00)以作者的 P-AR 读法连接[容纳不一致语义](references/docs/inconsistency-tolerant-semantics.zh-CN.md)、阴阳辩证法、圣状与三位一体、[持续学习](references/docs/continual-learning.zh-CN.md)和个人递归自改进。其余核心观点展开这五条主线。 |
 | 意义怎样取得工作形式？ | [实践指南](references/docs/creation-method.zh-CN.md)连接表达、关系、实现与证据。 |
 | 各项贡献怎样相接？ | [哲学、心理与工程的三位一体](references/docs/local-source-and-website.zh-CN.md)连接哲学、心理、工程及其实践载体。 |
 | 核心意象表达什么？ | [阴阳与太极中的共同生成](references/docs/yinyang-and-taiji.zh-CN.md)展开互为根、转化与日月地。 |
 | 具体论证和原典在哪里？ | [按任务问题阅读](references/reading-map.zh-CN.md)通向文章、图示及哲学、心理和工程来源。 |
 | 这些推理选择背后的形式语义是什么？ | [容纳不一致语义](references/docs/inconsistency-tolerant-semantics.zh-CN.md)说明修复、优先关系与答案条件。 |
+| 经验怎样成为以后还能使用和改变的能力？ | [生活轨迹的形成](references/docs/flow-and-time.zh-CN.md#持续学习怎样发生)说明持续学习怎样发生，以及个人环境为什么要保留可返回的历史。[YY-08](references/docs/core-views.zh-CN.md#yy-08)凝练实践结论。[持续学习附录](references/docs/continual-learning.zh-CN.md)展开机制和研究来源。 |
 | 有限的培养应该投到哪里？ | [经济现实中的个人递归自改进](references/docs/economic-personal-rsi.zh-CN.md)比较亲自练习、模型支持与维持条件。 |
 | 哪些值得理解并练习，哪些需要时检索，哪些交给模型？ | [个人递归自改进中的认知分工与负反馈](references/docs/cognitive-complexity.zh-CN.md)区分任务复杂性、情境负荷与学习，再让后来的参与返回分配方法。 |
 

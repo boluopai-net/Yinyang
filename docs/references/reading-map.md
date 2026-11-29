@@ -1,7 +1,7 @@
 # Read by the work being done
 
 Start with your question. [YY-00](docs/core-views.md#yy-00) introduces how the
-author's four adopted through-lines hold together under P-AR; it is the connected
+author's five adopted through-lines hold together under P-AR; it is the connected
 entrance, not a required route through every essay. Readers outside literature,
 history, or philosophy can
 select relevant [Core views](docs/core-views.md), examine their grounds and conditions,
@@ -52,13 +52,14 @@ contribution currently missing.
 
 | Current question | Core view and focused route |
 | --- | --- |
-| How do inconsistency-tolerant semantics, Yinyang dialectics, the sinthome and the Trinity, and personal recursive self-improvement form one account? | [YY-00](docs/core-views.md#yy-00) states the shared judgment and tests it across the readings retained along all four selected through-lines. The rows below lead to each developed argument. |
-| Why does generation need different grounds, and how does feedback support Yinyang dialectics? | [YY-03](docs/core-views.md#yy-03) and [Turning and corrective feedback](docs/yinyang-and-taiji.md#turning-and-corrective-feedback) connect amplification, correction, independent counterpart and world, and role return changing the next generation. |
-| What should I practise, and what can the model carry? | Begin with [Yinyang and Taiji](docs/yinyang-and-taiji.md) and [YY-03](docs/core-views.md#yy-03) for the relation between human embodied and natural-language reasoning and the model’s responsibility for formal reasoning and implementation. Then read [YY-07](docs/core-views.md#yy-07) for how that exchange works in listening, speaking, reading, and writing. [Cognitive complexity and expressive scope](docs/cognitive-complexity.md#cognitive-complexity-and-expressive-scope) compares the costs of expression, supervision, and resumption. |
-| How can people and models move among design, understanding, and construction? | [YY-14](docs/core-views.md#yy-14) and [movement among three positions](docs/local-source-and-website.md#person-and-model-move-among-the-three-positions) connect interaction design, cognition and behavior, and AI/computing with philosophy, psychology, and engineering. |
-| How does improving a work improve the method that makes the next work? | [YY-17](docs/core-views.md#yy-17) and [the RSI chapter](docs/literary-recursive-improvement.md) develop description, interpreter, body, self-modeling, evaluation, and a successor able to continue revision. |
-| Where should finite time, attention, bodily energy, and money go? | [YY-18](docs/core-views.md#yy-18) and [economic reality](docs/economic-personal-rsi.md) compare cultivation, model assistance, support and recovery, then return outcomes to the allocation method. Neuroeconomic, psychological, and socioeconomic perspectives explain different relations within that choice. |
-| Which complexity should I understand and practise, retrieve, or delegate? | [YY-19](docs/core-views.md#yy-19) and [The Division of Cognitive Labor and Negative Feedback in Personal Recursive Self-Improvement](docs/cognitive-complexity.md) distinguish task complexity, situated cognitive load, and learning. They compare the attention required by different arrangements and use later participation to revise the method. |
+| How do inconsistency-tolerant semantics, Yinyang dialectics, the sinthome and the Trinity, continual learning, and personal recursive self-improvement form one account? | [YY-00](docs/core-views.md#yy-00) states the shared judgment and tests it across the readings retained along all five selected through-lines. The rows below lead to each developed argument. |
+| Why does generation need different grounds, and how does feedback support Yinyang dialectics? | [YY-02](docs/core-views.md#yy-02) and [Turning and corrective feedback](docs/yinyang-and-taiji.md#turning-and-corrective-feedback) connect amplification, correction, independent counterpart and world, and role return changing the next generation. |
+| What should I practise, and what can the model carry? | Begin with [Yinyang and Taiji](docs/yinyang-and-taiji.md) and [YY-02](docs/core-views.md#yy-02) for the relation between human embodied and natural-language reasoning and the model’s responsibility for formal reasoning and implementation. Then read [YY-04](docs/core-views.md#yy-04) for how that exchange works in listening, speaking, reading, and writing. [Cognitive complexity and expressive scope](docs/cognitive-complexity.md#cognitive-complexity-and-expressive-scope) compares the costs of expression, supervision, and resumption. |
+| How can people and models move among design, understanding, and construction? | [YY-07](docs/core-views.md#yy-07) and [movement among three positions](docs/local-source-and-website.md#person-and-model-move-among-the-three-positions) connect interaction design, cognition and behavior, and AI/computing with philosophy, psychology, and engineering. |
+| How can experience yield transferable understanding while preserving the capacity to change? | [Forming a life trajectory](docs/flow-and-time.md#how-continual-learning-happens) explains continual learning and why a personal environment keeps a history people can revisit. [YY-08](docs/core-views.md#yy-08) condenses the practical argument. The [continual learning appendix](docs/continual-learning.md) develops the mechanisms and research sources. |
+| How does improving a work improve the method that makes the next work? | [YY-09](docs/core-views.md#yy-09) and [the RSI chapter](docs/literary-recursive-improvement.md) develop description, interpreter, body, self-modeling, evaluation, and a successor able to continue revision. |
+| Where should finite time, attention, bodily energy, and money go? | [YY-10](docs/core-views.md#yy-10) and [economic reality](docs/economic-personal-rsi.md) compare cultivation, model assistance, support and recovery, then return outcomes to the allocation method. Neuroeconomic, psychological, and socioeconomic perspectives explain different relations within that choice. |
+| Which complexity should I understand and practise, retrieve, or delegate? | [YY-11](docs/core-views.md#yy-11) and [The Division of Cognitive Labor and Negative Feedback in Personal Recursive Self-Improvement](docs/cognitive-complexity.md) distinguish task complexity, situated cognitive load, and learning. They compare the attention required by different arrangements and use later participation to revise the method. |
 
 For a connected refresh of philosophy, personal material, accounts, and working
 Skills, use [Revising a Situated Practice](formation/revision-method.md) to develop the actual revision method.
@@ -100,7 +101,7 @@ problem before changing the person, the description, or the software.
 | Remembering an unfinished action, completing it, feeling relief, and developing a capacity | [Shared reflection and continued cultivation](docs/participation-and-support.md#continuation-records-and-relief) explains how these results can connect without being interchangeable. Use it to determine whether the remaining need is a retrievable account, carried action, a change in experienced burden, or later participation showing growth. |
 | A conflict about the same thing and descriptions of different times or conditions | [Forming a life trajectory](docs/flow-and-time.md) distinguishes occurrence, reference, experience, and update rates. It helps reconstruct what each statement concerns; a temporal distinction can clarify disagreement without automatically dissolving a genuine contradiction. |
 | What exists, what is warranted, what is wanted, and how to proceed | [Personal-First Humanism](docs/personal-first-humanism.md) develops the author's value orientation alongside ontology, epistemology, and plural methods. It helps show where a purpose selects a direction and where a factual claim still needs independent warrant, including whose costs enter a proposed improvement. |
-| A successful output, a better collaboration, and human development | [Yinyang: core views](docs/core-views.md), especially [YY-01](docs/core-views.md#yy-01), [YY-08](docs/core-views.md#yy-08), and [YY-15](docs/core-views.md#yy-15), connect the claims to their developed arguments. Use the stable IDs to identify the claim at issue, then follow the essay when its reasons or conditions matter. |
+| A successful output, a better collaboration, and human development | [Yinyang: core views](docs/core-views.md), especially [YY-01](docs/core-views.md#yy-01) and [YY-05](docs/core-views.md#yy-05), connect the claims to their developed arguments. Use the view numbers to identify the claim at issue, then follow the essay when its reasons or conditions matter. |
 
 ## Investigate a disputed interpretation or inference
 
@@ -110,7 +111,7 @@ they do not all call for more data or stronger confidence.
 
 | Question arising in inquiry | Reading and its contribution |
 | --- | --- |
-| Which possibilities are supported, what holds across readings, and when does preference shape them? | The [inconsistency-tolerant semantics appendix](docs/inconsistency-tolerant-semantics.md) owns the formal repair families and answer conditions. [YY-11](docs/core-views.md#yy-11) and [selection and inference](docs/preference-harness.md#selection-and-inference) develop their use as natural-language judgments: Brave retains a supported possibility, AR checks the same conclusion across relevant readings, and IAR proceeds from common grounds. An applicable preference can select readings before the answer test; separately supported claims need joint support before being asserted together. |
+| Which possibilities are supported, what holds across readings, and when does preference shape them? | The [inconsistency-tolerant semantics appendix](docs/inconsistency-tolerant-semantics.md) owns the formal repair families and answer conditions. [YY-00](docs/core-views.md#yy-00) and [selection and inference](docs/preference-harness.md#selection-and-inference) develop their use as natural-language judgments: Brave retains a supported possibility, AR checks the same conclusion across relevant readings, and IAR proceeds from common grounds. An applicable preference can select readings before the answer test; separately supported claims need joint support before being asserted together. |
 | How does shared work leave a life trajectory open to exploration and reflection? | [Forming a life trajectory](docs/flow-and-time.md) uses a jointly improved reading environment to gather histories through two main entrances, Git/GitHub version history and ChatGPT’s Computer History. It distinguishes event sources from current accounts and develops how retention, time, and revision support continuation. |
 | How does a question emerge, and what would distinguish competing explanations? | [Reasoning within an unfinished stream](docs/reasoning.md) develops event streams, question-relative views, abduction, prediction, retained sources, candidates, and nested feedback. It helps generate a candidate and derive a consequence that further interaction can actually discriminate. |
 | How can conflicting materials remain available while a coherent view supports action? | [How preference participates in choice and reasoning](docs/preference-harness.md) distinguishes retaining sources, selecting views, and inferring within them. It helps keep a rejected current candidate available for reconsideration without treating incompatible assertions as jointly accepted. Its psychological and formal sources have different roles. |
@@ -121,7 +122,9 @@ they do not all call for more data or stronger confidence.
 
 ## Understand the author's connected philosophy
 
-[Writing recursive self-improvement through literature](docs/literary-recursive-improvement.md) is a separate technical chapter: it connects body, generative description, and interpreter through RSI research, explaining the practical benefit of condensation and how improvement methods themselves enter revision.
+[Forming a life trajectory](docs/flow-and-time.md#how-continual-learning-happens) introduces continual learning in the main text and uses it to explain external memory and a history people can revisit. Follow the [continual learning appendix](docs/continual-learning.md) for deeper technical detail and research sources.
+
+[Writing recursive self-improvement through literature](docs/literary-recursive-improvement.md) is a chapter in stage 05, Practice: it connects body, generative description, and interpreter through RSI research, explaining the practical benefit of condensation and how improvement methods themselves enter revision.
 
 [Personal recursive self-improvement in economic reality](docs/economic-personal-rsi.md) then considers finite learning investment and comparative advantage: cultivate embodied, multimodal, situated judgment, use model capabilities as tools, and revise work allocation with economic and social conditions.
 
@@ -135,11 +138,11 @@ conditions for learning, and the person being cultivated.
 philosophy; [Machines and becoming](docs/deleuze-and-becoming.md) explores a
 focused comparison with Deleuze and Guattari from an established practice.
 
-These essays explain why the author organizes the practice as Yinyang. They
-can be read for their arguments and literary form, whether or not the reader
-intends to use the Skill. A reader already working on a concrete problem can
-enter the relevant argument directly; the Sun–Moon–Earth image is not a
-theoretical prerequisite for using the methods above.
+The website's five main stages develop the philosophy through literary
+programming for people and models to read together. The related essays and
+sources here let the reader follow a particular argument in more detail.
+Someone already working on a concrete problem can enter the relevant argument
+directly.
 
 | Question about the example | Reading and the understanding it develops |
 | --- | --- |

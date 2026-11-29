@@ -1,6 +1,6 @@
 # 偏好如何参与选择与推理
 
-[首页](../../README.zh-CN.md) · [核心观点](core-views.zh-CN.md#yy-11) · [English](preference-harness.md)
+[首页](../../README.zh-CN.md) · [核心观点](core-views.zh-CN.md#yy-00) · [English](preference-harness.md)
 
 人遇到的说法、印象与可能性，常常多于当下能够判明的部分。有些相互冲突，有些尚不确定。为了继续，他会判断暂时采用哪些依据、发展哪些可能；偏好已经参与这种判断，却未必已经成为他能够明确说出的自我认识。
 

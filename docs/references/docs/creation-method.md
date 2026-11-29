@@ -1,6 +1,6 @@
 # Practice guide
 
-A global prompt carries two layers across projects. **The technical layer** tells the model how to use current tools, save files, and verify results. Update the relevant instructions when these arrangements change. **The literary layer for personal RSI** expresses what matters to you and how you want to work with the model. Yinyang starts with this layer. Choose views you want to adopt and draw on your experience and language to write six accounts that give the collaboration direction across projects. Revisit them when practice changes your understanding.
+A global prompt can give the model continuity across projects. Operating instructions explain how to use current tools, save files, and verify results. Selected views and working accounts explain what matters to you and how you want to collaborate. Update the operating instructions when the arrangements change, and revise the views and accounts when experience changes your understanding.
 
 [Home](../../README.md) · [Forming and revising working models](../design-and-revision.md) · [Everyday collaboration](https://github.com/boluopai-net/Yinyang/blob/main/skills/yinyang-empty/SKILL.md) · [简体中文](creation-method.zh-CN.md)
 
@@ -30,6 +30,10 @@ The practice connects **what you create, the model as your creative partner, and
 The six combinations describe starting conditions. Writing that starts from literature, logic, aesthetics, or engineering philosophy can all develop this practice, in an order guided by the material already available. Prepare the files, retrieval, tools, or ways of checking results that the next contribution needs. A model can help frame a question, compare possible interpretations, carry out a change, and inspect its effects. You can begin useful work while your interpretation is still provisional.
 
 ## Form views and working models from your material
+
+Yinyang develops its philosophy chiefly in the website's five main stages, from 01 Starting Point to 05 Practice. This is the literary programming text that people and models read together. Use images, narration, and concrete experience to make the reasoning intelligible to the person. Introduce the theory the central argument needs and show how it supports the reasoning before drawing on it. Readers should be able to follow the central argument in the main text itself. Use topic essays, appendices, or implementation notes for further technical development and sources.
+
+Write the Core views and the six working accounts for the model that will receive them as context. Interleave concise literary images and cases with precise concepts, conditions, and inferences when they help the model understand the same relationship. The views preserve the adopted reasoning. The accounts explain how it affects this person's collaboration with a model and their use of the environment.
 
 Write your own views, draw out a judgment implicit in your work or experience, or ask a language model to extract views from writing you read. You can select a few of Yinyang's [Core views](core-views.md) to adopt, combine them with other sources, and add your own judgments. Keep the source and the reasons for your adoption or change clear. [An example and a commons](example-and-commons.md) discusses adoption, combination, and independent authorship.
 

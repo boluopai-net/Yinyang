@@ -1,6 +1,6 @@
 # How preference participates in choice and reasoning
 
-[Home](../../README.md) · [Core views](core-views.md#yy-11) · [简体中文](preference-harness.zh-CN.md)
+[Home](../../README.md) · [Core views](core-views.md#yy-00) · [简体中文](preference-harness.zh-CN.md)
 
 A person encounters more accounts, impressions, and possibilities than they can settle at once. Some conflict; others remain uncertain. To continue, they judge which grounds to work with and which possibilities to develop. Preference participates in that judgment before it necessarily becomes an explicit account of what they prefer.
 

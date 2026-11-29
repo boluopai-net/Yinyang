@@ -127,12 +127,12 @@ clearer relations and adequate grounds. Writing order supplies the history
 of this development; the quality of the accounts supplies the reasons for
 retaining or changing them.
 
-When a chapter table carries a Core view's central comparison, include the headings and rows needed to understand it. Draw on the surrounding argument to explain what is being compared and what follows from the differences between rows. In YY-18, the four questions connect the division of work to a later choice about where to invest effort. Let that connection determine how much prose the view needs.
+When a chapter table carries a Core view's central comparison, include the headings and rows needed to understand it. Draw on the surrounding argument to explain what is being compared and what follows from the differences between rows. In YY-10, the four questions connect the division of work to a later choice about where to invest effort. Let that connection determine how much prose the view needs.
 
 | Part of the whole | What revision must carry through |
 | --- | --- |
 | Philosophical chapters and branches | Develop the changed argument and reconcile other passages that depend on its concepts, premises, or conclusions. |
-| Core views and their important tables | Maintain the corresponding claim, relationships, and tabular comparisons in the same revision as the developed philosophy. Preserve stable YY locators and repair their connections. |
+| Core views and their important tables | Maintain the corresponding claims, relationships, and tabular comparisons in the same revision as the developed philosophy. When a view moves or merges, update the YY references and model selection to follow its argument. |
 | Diagram collection and article figures | Update meaning, labels, captions, bilingual counterparts, article placement, gallery entries and displayed counts together. |
 | Philosophical models, use and writing guides | Carry changed operative meaning into the relevant formation, collaboration, environment, and revision methods. |
 | Viewpoints and reading entrances | Reconcile task-based routes, philosophical/psychological/engineering sources, section descriptions and cross-links with the arguments now present. |
@@ -377,7 +377,7 @@ and what limits their use. Several summaries of one source add no independent
 support.
 
 Rewrite current accounts through the [relative weight of correspondence, coherence, and current
-interpretation](../core-views.md#yy-10), keeping original words and context at their source.
+interpretation](../core-views.md#yy-06), keeping original words and context at their source.
 Later clarification usually helps interpret the present; factual grounds and coherence of the whole
 determine the account adopted. Completing a useful arrangement and establishing an explanation of
 it each require their appropriate checks.
@@ -418,14 +418,22 @@ not turn inference into fact. Recurring words can provide retrieval entrances;
 frequency alone does not determine their relational meaning. Newer expression
 does not override all older material merely by being later.
 
-Condense adopted philosophy by preserving its conclusions and the relations
-that make them intelligible. A table is model-readable text: retain consequential
-comparisons and correspondences with the explanation needed to use them. Core
-views should form a concentrated, clear account; the six practical accounts
-then carry its substance according to their questions. Their organization and
-voice can differ while shared concepts, premises, and consequences agree. Check
-the philosophical source, core account, and practical whole together; remove
-genuine repetition while restoring relations lost through compression.
+The website's 01–05 main text develops the philosophy through literary
+programming that people and models read together. Introduce the necessary
+theory and explain how it supports the reasoning before drawing on it. Make
+the central argument intelligible from the main text itself. Develop deeper
+technical details and document sources in the relevant essays or appendices.
+Write Core views and the six practical accounts for the model that will receive
+them as context. Interleave concise literary
+images or examples with precise concepts and technical reasoning where they
+clarify the same relation. Preserve the conclusions, distinctions, conditions,
+dependencies, and inferences needed in use, with consequential tables and the
+explanation needed to interpret them. Compare the philosophical
+sources, the Core views, and the six practical accounts together. Merge
+overlapping short views where their distinct contributions can remain clear
+in one argument. Length and injection selection can guide review. A view's
+role in the argument determines what to retain. The six accounts carry the
+adopted arguments into their respective questions.
 
 At useful maintenance points, examine whether the next counterpart can still
 recover applicability, actual purpose, material open questions, and a path to

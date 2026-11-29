@@ -44,7 +44,7 @@ For a fictional reading practice, write: “I want to become better at judging a
 Keep commitments and their earlier formulations traceable. When a later
 explanation changes the direction, say whether it corrects an earlier
 interpretation or expresses a new choice in changed circumstances.
-[Yinyang's account of grounds and selection](../docs/core-views.md#yy-10)
+[Yinyang's account of grounds and selection](../docs/core-views.md#yy-06)
 offers one way to weigh correspondence, coherence, and clarification.
 
 The [person](person.md), [counterpart](counterpart.md), and
