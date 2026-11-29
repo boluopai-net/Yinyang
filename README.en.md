@@ -19,7 +19,7 @@ When the aim is practical use, the selected philosophies and views can be brough
 <thead><tr><th width="480" align="left">Purpose</th><th width="480" align="left">Start here</th></tr></thead>
 <tbody>
 <tr><td>Read online</td><td><a href="https://boluopai.net/yinyang/en/">Essays</a> · <a href="https://boluopai.net/repositories/prometheus/en/">Appendices</a> · <a href="https://boluopai.net/yinyang/resources/en/">Resources &amp; Advice</a></td></tr>
-<tr><td>Download the illustrated book</td><td><a href="docs/yinyang.zh-CN.pdf?raw=1">Chinese PDF</a> · <a href="docs/yinyang.en.pdf?raw=1">English PDF</a></td></tr>
+<tr><td>Download the illustrated book</td><td><a href="https://boluopai.net/reading/yinyang.zh-CN.pdf">Chinese PDF</a> · <a href="https://boluopai.net/reading/yinyang.en.pdf">English PDF</a></td></tr>
 <tr><td>Repository</td><td><a href="#skills-in-the-collection">Skill catalog</a> · <a href="README.md">简体中文</a></td></tr>
 </tbody>
 </table>
@@ -32,6 +32,7 @@ When the aim is practical use, the selected philosophies and views can be brough
 <tr><td>Which conclusions hold when the evidence conflicts?</td><td><a href="docs/references/docs/inconsistency-tolerant-semantics.md">Inconsistency-tolerant semantics</a></td></tr>
 <tr><td>How can a model help me test an intuition?</td><td><a href="docs/references/docs/yinyang-and-taiji.md">Yinyang and Taiji</a></td></tr>
 <tr><td>How do a work, a counterpart, and tools sustain an activity?</td><td><a href="docs/references/docs/writing-a-sinthome.md">From personal models to a sinthome</a></td></tr>
+<tr><td>How does prior experience shape later learning?</td><td><a href="docs/references/docs/continual-learning.md">Continual learning</a></td></tr>
 <tr><td>How can one revision improve the next?</td><td><a href="docs/references/docs/literary-recursive-improvement.md">Writing recursive improvement through literature</a></td></tr>
 <tr><td>Which abilities are worth practising, and which work can I delegate?</td><td><a href="docs/references/docs/economic-personal-rsi.md">Economic reality</a> · <a href="docs/references/docs/cognitive-complexity.md">Division of cognitive labor and negative feedback</a></td></tr>
 </tbody>
@@ -63,7 +64,7 @@ codex plugin marketplace add boluopai-net/Yinyang
 codex plugin add yinyang-empty@boluopai
 ```
 
-Start a new chat after installation. To [install another package](docs/codex.md), substitute its name in the second command. For local teaching, install both **local-teacher** and **web-teacher**. Device access, external services, and credentials are configured separately. Keep personal material outside the plugin cache.
+After [installing in Codex](docs/codex.md), start a new chat. To install another package, substitute its name in the second command. For local teaching, install both **local-teacher** and **web-teacher**. Device access, external services, and credentials are configured separately. Keep personal material outside the plugin cache.
 <!-- repository-only:end -->
 
 ### Develop personal methods

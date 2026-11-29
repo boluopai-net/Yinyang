@@ -21,7 +21,7 @@
 <thead><tr><th width="480" align="left">想做什么</th><th width="480" align="left">从这里开始</th></tr></thead>
 <tbody>
 <tr><td>在网站阅读</td><td><a href="https://boluopai.net/yinyang/">文集</a> · <a href="https://boluopai.net/repositories/prometheus/">附录</a> · <a href="https://boluopai.net/yinyang/resources/">资料与建议</a></td></tr>
-<tr><td>下载带图电子书</td><td><a href="docs/yinyang.zh-CN.pdf?raw=1">中文 PDF</a> · <a href="docs/yinyang.en.pdf?raw=1">English PDF</a></td></tr>
+<tr><td>下载带图电子书</td><td><a href="https://boluopai.net/reading/yinyang.zh-CN.pdf">中文 PDF</a> · <a href="https://boluopai.net/reading/yinyang.en.pdf">English PDF</a></td></tr>
 <tr><td>GitHub 仓库说明</td><td><a href="#集合里的-skill">Skills 目录</a> · <a href="README.en.md">English README</a></td></tr>
 </tbody>
 </table>
@@ -34,6 +34,7 @@
 <tr><td>材料相互矛盾时，哪些结论还有根据？</td><td><a href="docs/references/docs/inconsistency-tolerant-semantics.zh-CN.md">容纳不一致语义</a></td></tr>
 <tr><td>我先提出一个直觉，模型可以怎样帮我检验它？</td><td><a href="docs/references/docs/yinyang-and-taiji.zh-CN.md">阴阳与太极</a></td></tr>
 <tr><td>一篇作品、一个伙伴、一套工具怎样支持我持续做一件事？</td><td><a href="docs/references/docs/writing-a-sinthome.zh-CN.md">从个人模型到圣状</a></td></tr>
+<tr><td>过去的经验怎样改变后续学习？</td><td><a href="docs/references/docs/continual-learning.zh-CN.md">持续学习</a></td></tr>
 <tr><td>一次修改怎样让下一次修改做得更好？</td><td><a href="docs/references/docs/literary-recursive-improvement.zh-CN.md">用文学写出自己的递归改进</a></td></tr>
 <tr><td>哪些能力值得亲自练习，哪些工作可以交给模型？</td><td><a href="docs/references/docs/economic-personal-rsi.zh-CN.md">经济现实中的个人递归自改进</a> · <a href="docs/references/docs/cognitive-complexity.zh-CN.md">认知分工与负反馈</a></td></tr>
 </tbody>
@@ -65,7 +66,7 @@ codex plugin marketplace add boluopai-net/Yinyang
 codex plugin add yinyang-empty@boluopai
 ```
 
-安装后开启新对话。[安装其他包](docs/codex.zh-CN.md)时，把第二条命令的包名换掉即可。本地带练需要同时安装 **local-teacher** 和 **web-teacher**；设备、外部服务和账号按各包说明配置。个人版材料保存在插件缓存之外。
+[在 Codex 中安装](docs/codex.zh-CN.md)后开启新对话。安装其他包时，把第二条命令的包名换掉即可。本地带练需要同时安装 **local-teacher** 和 **web-teacher**；设备、外部服务和账号按各包说明配置。个人版材料保存在插件缓存之外。
 <!-- repository-only:end -->
 
 ### 形成自己的方法
