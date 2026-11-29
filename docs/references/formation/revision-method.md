@@ -418,6 +418,8 @@ Do not append an unintroduced Chinese citation link directly at the end of a
 sentence. Omit redundant links and wording added only to restate a point so
 it can carry a link.
 
+During revision, actively collect the materials actually cited, checking work, edition, and cited scope against the existing library before acquiring missing originals. File them by topic in the owner's citation collection and update its existing index with citation locations, editions, file locations, and acquisition status. Follow the library's ownership rules: retain one canonical copy and repair existing reading links and page locators when promoting an original from reserve to the cited collection. Record an unavailable original and the next acquisition route accurately; a link, abstract, or different edition does not establish possession of the cited original.
+
 Develop accounts from reported experience, observable interaction, and actual
 results while keeping model interpretations recognizable. Repeated citation of
 a summary adds no independent evidence. Distinguish a narrated pattern, a
