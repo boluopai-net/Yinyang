@@ -119,7 +119,7 @@ Shared source makes the reusable parts available for others to obtain, inspect, 
 
 The website organizes this content for reading and discussion. It can bring arguments, diagrams, and examples together, helping readers understand why an arrangement was designed as it was. On rereading, the author may also discover a previously unnoticed gap. Through this understanding and exchange, the website participates in practice: readers' questions can change an essay's explanation or prompt the author to reconsider the actual arrangement.
 
-The same work can thus have different expressions: an essay develops reasons, a working model condenses the personal understanding currently relevant, and instructions and tools support action. They need not say the same things, but they need to concern actually connected objects. If an essay advocates letting the model undertake investigation while the actual instructions make it wait for the user to supply every detail, the resulting conflict affects use.
+The Trinity describes three contributions to one practice. [The practice guide's three layers](creation-method.md#three-layers) describe what different expressions do: an essay develops philosophical reasons, Core views and working models articulate a philosophy of the personal environment for use, and technical instructions govern concrete operations. The three layers remain connected in practice. If an essay advocates letting the model undertake investigation while the actual instructions make it wait for the user to supply every detail, the resulting conflict affects use.
 
 ## How experience changes understanding and arrangements
 

@@ -88,13 +88,11 @@ Drive, Gmail, and the notebook tool already offer free functionality; the subscr
 
 #### 2.2.1 Global prompts
 
-Global prompts apply across projects and have two layers.
+Global prompts give the model continuity across projects. In Yinyang's [three layers from philosophy to practice](creation-method.md#three-layers), the website develops the philosophical arguments in full, adopted views and working models carry the philosophy of the personal environment into daily collaboration, and technical global prompts explain how the tools and arrangements work.
 
 **Technical instructions** describe how to work in the current environment. Where should the model save a finished file? How can it check what the reader will actually see? These instructions apply across projects, so they belong in the global prompt. A change of client, tool, or storage location can call for an immediate revision.
 
-**The literary layer for personal RSI** describes what you care about and how you and the model work together, in language that fits your life and writing. Yinyang offers a way to write this layer: select views that speak to you, bring them together with your own work and experience, and let the model distill six accounts of your direction, yourself, the model, your relationship, your environment, and revision. Personal style and circumstances give the accounts their form. Revisit them when experience changes your understanding. Write the technical layer separately for the tools you actually use. See the [practice guide](creation-method.md).
-
-Adopted [views](core-views.md) can explain the reasons for an arrangement. Use your own material to show how it applies to your circumstances. Keep the six accounts in private `references/situated/` and supporting material in `references/personal/`. Have the model apply the accounts to the tools, then test and revise them in use. Essays can develop the reader’s understanding through philosophy and literature. The corresponding working accounts give the model what it needs to act. Experience can revise both. See [methods and resources](https://boluopai.net/repositories/prometheus/) for the background.
+To give the model your philosophical context for everyday work, select [views](core-views.md) that speak to you. Bring them together with your own work and experience and ask the model to distill the six working accounts in language that fits your life and writing. Keep the accounts in private `references/situated/` and supporting material in `references/personal/`. Have the model apply the accounts to your tools and arrangements. Revisit them when experience changes your understanding. See [methods and resources](https://boluopai.net/repositories/prometheus/) for the background.
 
 <a id="project-prompts"></a>
 

@@ -1,12 +1,28 @@
 # Practice guide
 
-A global prompt can give the model continuity across projects. Operating instructions explain how to use current tools, save files, and verify results. Selected views and working accounts explain what matters to you and how you want to collaborate. Update the operating instructions when the arrangements change, and revise the views and accounts when experience changes your understanding.
+Yinyang develops philosophy in works that people and models read together and in accounts that guide everyday collaboration. The tools and operating instructions of a personal environment put that understanding to work.
 
 [Home](../../README.md) · [Forming and revising working models](../design-and-revision.md) · [Everyday collaboration](https://github.com/boluopai-net/Yinyang/blob/main/skills/yinyang-empty/SKILL.md) · [简体中文](creation-method.zh-CN.md)
 
 You can use Yinyang for personal recursive self-improvement (RSI) starting with something you already do or something you want to understand. An essay, a conversation, an impression from daily life, or a tool you use can all provide a starting point. The philosophical essays are optional reading.
 
 From the same material, you and a language model can develop two independent things. A **view** articulates a judgment or commitment and the reasons for it. A **working model** describes the person, the counterpart, their cooperation, and the conditions under which it works and changes. Develop each for its own use. Where a working account draws on a view, cite the view and explain with your own material how it applies in your situation.
+
+<a id="three-layers"></a>
+
+## Three layers from philosophy to practice
+
+Yinyang supplies two forms of philosophy for a personal environment. The website gives philosophy its fullest development. The adopted views and working models bring that understanding into the circumstances of everyday collaboration. Technical instructions realize those relationships through the tools and arrangements people actually use.
+
+| Layer | What it contributes |
+| --- | --- |
+| **1. Website philosophy** | The website's main text develops the full arguments and their literary expression for people and models to read together. Images, narratives, and experiences give the reasons and consequences a form the reader can follow. |
+| **2. Views and working models** | Adopted [Core views](core-views.md) retain the reasoning the model needs. The six working accounts ground it in personal and psychological material and articulate the philosophy of this personal environment through orientation, person, counterpart, relationship, environment, and revision. The views and accounts serve as readable context for everyday collaboration. |
+| **3. Purely technical global prompts and operating instructions** | The parts of host-wide prompts, project instructions, and specialist Skills that govern operations specify how to use actual tools, interfaces, workflows, storage, permissions, and publication routes. For example, they specify where to save a file and how to verify the version the reader can open. Update these instructions as the arrangements change. |
+
+The layers distinguish a passage's primary contribution in practice; one passage can explain both reasons and how they are realized. A tool configuration guide on the website can serve the third layer, and a locally supplied working account can carry philosophy in the second. The first layer develops the reasoning in full; the second selects and grounds what matters for this person's collaboration. The two can inform each other as new experience changes what there is to explain. The third makes the arrangement usable and provides results that can lead the partners back to revise either form of philosophy.
+
+When preparing routine model context, you can give the selected Core views and the six working accounts separate space ceilings. For example, a 20,000-token ceiling for each group allocates space to two kinds of second-layer material. Within each ceiling, keep the reasoning and conditions needed in practice. Technical instructions remain with their respective owners. Selected memory and context framing also sit outside these two bodies and are measured separately with the actual injected context.
 
 <a id="philosophy-and-models-develop-together"></a>
 

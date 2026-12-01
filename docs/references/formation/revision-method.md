@@ -442,8 +442,13 @@ programming that people and models read together. Introduce the necessary
 theory and explain how it supports the reasoning before drawing on it. Make
 the central argument intelligible from the main text itself. Develop deeper
 technical details and document sources in the relevant essays or appendices.
-Write Core views and the six practical accounts for the model that will receive
-them as context. Interleave concise literary
+
+Core views and the six working models articulate the philosophy of the personal
+environment for the model that will receive them as context. Concrete operations
+such as tool access, file storage, and publication have technical instructions
+with their own maintainers. Use the [three layers in the practice guide](../docs/creation-method.md#three-layers)
+to locate what needs revision, and follow what changes in meaning or practice.
+In the Core views and working models, interleave concise literary
 images or examples with precise concepts and technical reasoning where they
 clarify the same relation. Preserve the conclusions, distinctions, conditions,
 dependencies, and inferences needed in use, with consequential tables and the
