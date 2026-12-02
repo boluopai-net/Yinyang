@@ -437,16 +437,18 @@ not turn inference into fact. Recurring words can provide retrieval entrances;
 frequency alone does not determine their relational meaning. Newer expression
 does not override all older material merely by being later.
 
-The website's 01–05 main text develops the philosophy through literary
+The website's 01–05 main text gives the most room to philosophy through literary
 programming that people and models read together. Introduce the necessary
 theory and explain how it supports the reasoning before drawing on it. Make
 the central argument intelligible from the main text itself. Develop deeper
 technical details and document sources in the relevant essays or appendices.
 
-Core views and the six working models articulate the philosophy of the personal
-environment for the model that will receive them as context. Concrete operations
-such as tool access, file storage, and publication have technical instructions
-with their own maintainers. Use the [three layers in the practice guide](../docs/creation-method.md#three-layers)
+The injected Core views and six working models condense the philosophy of the
+personal environment, with more technical detail about the descriptions,
+conditions, and methods the model uses. The remaining local global prompts are
+wholly technical. Maintain their concrete operating instructions, including tool
+access, file storage, and publication, with the owners of those operations.
+Use the [continuous balance described in the practice guide](../docs/creation-method.md#three-layers)
 to locate what needs revision, and follow what changes in meaning or practice.
 In the Core views and working models, interleave concise literary
 images or examples with precise concepts and technical reasoning where they

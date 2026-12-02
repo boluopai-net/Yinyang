@@ -10,19 +10,26 @@ From the same material, you and a language model can develop two independent thi
 
 <a id="three-layers"></a>
 
-## Three layers from philosophy to practice
+## Three positions on the continuum from philosophy to technology
 
-Yinyang supplies two forms of philosophy for a personal environment. The website gives philosophy its fullest development. The adopted views and working models bring that understanding into the circumstances of everyday collaboration. Technical instructions realize those relationships through the tools and arrangements people actually use.
+The mix of philosophy and technical detail varies along a continuum. In the local setup, the website collection, the Yinyang context injected into the local model, and the other local global prompts mark three typical positions. Yinyang develops philosophy in the first two, with a different mix at each.
 
-| Layer | What it contributes |
+| Typical position | Philosophy | Technical detail |
+| --- | --- | --- |
+| **1. Website collection** | The most philosophical. The main text develops the full arguments through images, narratives, and experiences for people and models to read together. | The least technical. Technical detail supports the argument where the exposition calls for it. |
+| **2. Locally injected views and working models** | Less philosophical exposition than the website. Adopted [Core views](core-views.md) condense the reasoning the model needs. The six working accounts ground it in personal and psychological material across orientation, person, counterpart, relationship, environment, and revision. | More technical than the website. Precise concepts, conditions, methods, context organization, and descriptions of the working environment make the reasoning usable in everyday collaboration. |
+| **3. Other local global prompts** | — | Purely technical. Specify how actual tools, interfaces, workflows, storage, permissions, and publication routes work. Project instructions and specialist Skills also carry technical instructions for their own operations. |
+
+The balance can vary within each carrier. A tool configuration guide can sit at the technical end even when published on a website. A locally supplied account can explain why a person values continuity and describe the conditions under which it is possible. Observed results can change the technical arrangement and the understanding behind it. The continuum describes the composition of the material. Philosophy, psychology, and engineering describe three contributions to the same practice.
+
+| Prompt environment | How it carries the material |
 | --- | --- |
-| **1. Website philosophy** | The website's main text develops the full arguments and their literary expression for people and models to read together. Images, narratives, and experiences give the reasons and consequences a form the reader can follow. |
-| **2. Views and working models** | Adopted [Core views](core-views.md) retain the reasoning the model needs. The six working accounts ground it in personal and psychological material and articulate the philosophy of this personal environment through orientation, person, counterpart, relationship, environment, and revision. The views and accounts serve as readable context for everyday collaboration. |
-| **3. Purely technical global prompts and operating instructions** | The parts of host-wide prompts, project instructions, and specialist Skills that govern operations specify how to use actual tools, interfaces, workflows, storage, permissions, and publication routes. For example, they specify where to save a file and how to verify the version the reader can open. Update these instructions as the arrangements change. |
+| **Local** | The model's global context combines injected Yinyang views and accounts with the other, purely technical global prompts. |
+| **Dot** | The saved prompt can contain a philosophical part for working understanding and a technical part for Dot's operations. |
+| **Cloud** | Saved prompts carry technical operating instructions. |
+| **Web** | The balance of philosophical and technical content varies with each project's purpose. |
 
-The layers distinguish a passage's primary contribution in practice; one passage can explain both reasons and how they are realized. A tool configuration guide on the website can serve the third layer, and a locally supplied working account can carry philosophy in the second. The first layer develops the reasoning in full; the second selects and grounds what matters for this person's collaboration. The two can inform each other as new experience changes what there is to explain. The third makes the arrangement usable and provides results that can lead the partners back to revise either form of philosophy.
-
-When preparing routine model context, you can give the selected Core views and the six working accounts separate space ceilings. For example, a 20,000-token ceiling for each group allocates space to two kinds of second-layer material. Within each ceiling, keep the reasoning and conditions needed in practice. Technical instructions remain with their respective owners. Selected memory and context framing also sit outside these two bodies and are measured separately with the actual injected context.
+For local model context, one possible size limit is 20,000 tokens for the selected Core views and 20,000 for the six working accounts. Both groups sit at the same mixed middle position and can combine philosophical reasoning with technical detail. Local global operating instructions remain with their own maintainers. Selected memory and context framing are measured separately when checking the actual injected context.
 
 <a id="philosophy-and-models-develop-together"></a>
 

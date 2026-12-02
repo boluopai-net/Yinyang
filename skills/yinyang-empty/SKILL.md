@@ -23,6 +23,18 @@ philosophy, personal evidence, actual working accounts, and environment to be
 formed with that person. It contains no `docs/` or `diagrams/` trees and no personal portrait. Its Personal folders and private binding/revision files are unfilled starters. “Empty” names the space for
 personal substance, not an absence of method or direction.
 
+## Three positions on the continuum from philosophy to technology
+
+Philosophy and technical detail vary continuously. The local setup illustrates three typical positions.
+
+| Position | Mix |
+| --- | --- |
+| **1. Website collection** | The most philosophical and least technical. The website develops full arguments and their literary expression for people and models to read together. |
+| **2. Locally injected adopted views and six working accounts** | Less philosophical exposition and more technical detail than the website. In daily context, the local model receives adopted reasoning grounded in the person's experience, alongside precise concepts, methods, and descriptions of the working environment. |
+| **3. Other local global prompts** | Purely technical. They put the understanding to work through the actual tools, interfaces, and workflows. |
+
+Yinyang develops philosophy at the first two positions. Dot can carry philosophical and technical parts in one saved prompt. Cloud prompts give technical operating instructions. In Web projects, the balance of philosophical and technical content varies with each project's purpose. The [practice guide](references/creation-method.md#three-layers) explains these arrangements.
+
 ## Select the work
 
 - In an established personal version, use the complete context already supplied
