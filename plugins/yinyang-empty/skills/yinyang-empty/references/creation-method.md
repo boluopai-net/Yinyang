@@ -1,12 +1,22 @@
 # Practice guide
 
-A global prompt can give the model continuity across projects. Operating instructions explain how to use current tools, save files, and verify results. Selected views and working accounts explain what matters to you and how you want to collaborate. Update the operating instructions when the arrangements change, and revise the views and accounts when experience changes your understanding.
+Yinyang develops philosophy in works that people and models read together and in accounts that guide everyday collaboration. Tools and operating instructions put that understanding to work.
 
 [Home](../README.md) · [Forming and revising working models](design-and-revision.md) · [Everyday collaboration](https://github.com/boluopai-net/Yinyang/blob/main/skills/yinyang-empty/SKILL.md) · [简体中文](creation-method.zh-CN.md)
 
 You can use Yinyang for personal recursive self-improvement (RSI) starting with something you already do or something you want to understand. An essay, a conversation, an impression from daily life, or a tool you use can all provide a starting point. The philosophical essays are optional reading.
 
 From the same material, you and a language model can develop two independent things. A **view** articulates a judgment or commitment and the reasons for it. A **working model** describes the person, the counterpart, their cooperation, and the conditions under which it works and changes. Develop each for its own use. Where a working account draws on a view, cite the view and explain with your own material how it applies in your situation.
+
+<a id="three-layers"></a>
+
+## Three positions on the continuum from philosophy to technology
+
+The mix of philosophy and technical detail varies continuously. In the local setup, the website collection develops Yinyang's philosophical arguments and literary expression most fully and carries the least technical detail. Locally injected views and six working accounts carry philosophy into the personal environment in a more condensed form, with more precise concepts, methods, context organization, and technical descriptions to support everyday collaboration. The other local global prompts are purely technical and realize the chosen arrangements through specific tools, interfaces, and workflows. Use can change the arrangements and bring new grounds for revising the philosophy.
+
+Dot can carry philosophy and technical instructions in separate parts of its saved prompt. Cloud prompts carry technical operating instructions. In Web projects, the balance of philosophical and technical content varies with each project's purpose.
+
+The three positions describe the composition of the material. Philosophy, psychology, and engineering, discussed below, describe three contributions to the same practice.
 
 <a id="philosophy-and-models-develop-together"></a>
 
