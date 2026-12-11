@@ -21,7 +21,11 @@ Empty 没有 `docs/` 或 `diagrams/`。`references/formation/` 中是[八份写�
 | `references/situated/` | 实际绑定索引、生成模型正文与自己的修订方法。 |
 
 六份起始文件标为 `status: unfilled`，位于
-`references/situated/{orientation,person,counterpart,relationship,environment,revision}.md`。
+`references/situated/{orientation,person,counterpart,relationship,world,revision}.md`。
+
+如果较早的私人副本已经写过 `references/situated/environment.md`，以它作为
+`references/situated/world.md` 的材料。保留原有根据，补入人与模型在共同世界中实际遇到的内容，
+再把私人上下文的绑定改到新的描述。
 按[实践总览](creation-method.zh-CN.md#choose-2x2)中的共同方法形成内容，
 通过私人 Git/GitHub 保留版本。可选原生辅助将结果投影到这些文件，或由私人索引绑定六个完整正文；
 具体配置见 [Hindsight 指引](hindsight.zh-CN.md)。

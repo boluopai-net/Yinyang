@@ -24,7 +24,7 @@
    路线失败时明确说明原生集成缺口；简单路线仍是受支持的独立选择，不能据此声称原生操作成功。
 
 适合消费者时，优先投影到熟悉的
-`references/situated/{orientation,person,counterpart,relationship,environment,revision}.md` 六路径。
+`references/situated/{orientation,person,counterpart,relationship,world,revision}.md` 六路径。
 需要其他原生布局时，用 `references/situated/index.md` 明确绑定私人服务、bank、六问题 ID、来源范围与完整正文，
 保留六项阅读职责；实际处境中的修订方法放在 `revision.md` 或有明确完整绑定的位置。索引不能替代正文，也不保留
 两套竞争的权威模型。需要持久保存的私人源与导出内容通过实际私人 Git/GitHub 维护者保存；原生数据库备份与历史
@@ -62,18 +62,19 @@ reflect/refresh 的明确指令；仅有意加入实际采纳的要求，不把�
 
 ## 把模型问题写成细致的内容规格
 
-保留取向、人、伙伴、关系、环境和修订六个明确的原生模型问题。完整功能范围由
+保留取向、人、伙伴、关系、世界和修订六个明确的原生模型问题。世界篇理解共同活动的实际条件、系统及后果；
+Hindsight 原生 `world` 事实类型仍是六个问题共用的一类来源。完整功能范围由
 [六问题形成方法](design-and-revision.zh-CN.md#基于实际材料形成情境化版本)与六份完整指南展开。
 规定或实质修订每个 `source_query` 时，联系阅读全部指南，使问题范围既保留自己的对象，
 也保留与其他五者的联系。标题或缩短的职责清单不能替代指南全文。
 
 问题可以细致说明用途和消费者、对象范围、重要关系、关注重点的优先次序、组织方式、证据区分、
-不确定性、反例以及怎样指导工作。行文可以随材料组织，不把人、伙伴和关系缩并为一个不加区分的问题，
-也不把环境只写成清单。修订问题需要形成本人在实际处境中重新考虑目的、材料、解释、联动变化与
+不确定性、反例以及怎样指导工作。行文可以随材料组织；人、伙伴和关系各有其问题，
+世界篇写明系统、条件和效果怎样影响活动。修订问题需要形成本人在实际处境中重新考虑目的、材料、解释、联动变化与
 核验使用的方法；只有原生 API 步骤不能提供这份方法。六个哲学维度仍是理解问题，不是数据库结构。
 
 在有关问题中写明共同采纳的前提与跨问题联系，同时保留各自不同贡献。例如，若采纳自愿参与的目的，
-对人的理解、希望伙伴的贡献、共同分工、支持环境与纠正方法都需要使它保持可理解。
+对人的理解、希望伙伴的贡献、共同分工、活动发生的世界与纠正方法都需要使它保持可理解。
 这需要相连推理，不是把同一段复制六遍。
 
 ## 检查六个问题之间的融贯
@@ -115,7 +116,7 @@ created = client.create_mental_model(
     formation guides and relevant original grounds. Explain actual capabilities
     and conditions, wanted contribution, independent judgment and fallibility.
     Relate them coherently to adopted direction, the actual person, joint work,
-    environment and situated revision. Distinguish observed effects, intended
+    the situated world and revision. Distinguish observed effects, intended
     arrangements and hypotheses; preserve conditions and unknowns.""",
     max_tokens=6000,
     trigger={"mode": "full", "fact_types": ["world", "experience", "observation"],

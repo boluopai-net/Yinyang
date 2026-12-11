@@ -1,11 +1,17 @@
-# Writing the Environment Account
+# Writing the World Account
 
 <a id="how-to-describe-environmental-realization"></a>
 
-[简体中文](environment.zh-CN.md) · [Writing the six accounts](overview.md) · [Shared writing principles](shared.md)
+[简体中文](world.zh-CN.md) · [Writing the six accounts](overview.md) · [Shared writing principles](shared.md)
 
-Explain how this collaboration takes working form through material, social,
-informational, and computational arrangements. Connect the adopted
+Describe the world in which the person and model act together. [The three
+domains](../diagrams/triad-spirits.svg) are philosophy, psychology, and
+engineering. Either role can contribute across them. Follow the people,
+materials, works, and consequences that matter to the current practice.
+
+Give most of the account to the personal environment the participants help
+build so the person can face their world: understand what is happening,
+make judgments, and act where they need to. Connect the adopted
 [orientation](orientation.md), [person](person.md), [counterpart](counterpart.md),
 and [relationship](relationship.md) to actual possibilities and consequences.
 Write what an arrangement enables, for whom, and under which conditions. For
@@ -28,9 +34,9 @@ Start with activities the participants undertake and the points where a
 contribution depends on a resource, channel, or action route. A person may
 express an unfinished idea in speech; the counterpart receives a transcript,
 recovers a work, inspects sources, and writes or implements a result. Explain
-the passage among these contributions. The environment includes the person's
-attention, places, other people, and social evaluation where they affect the
-activity, as well as the computer through which contributions are realized.
+the passage among these contributions. Take account of the person's attention,
+places, other people, and social evaluation where they affect the activity,
+as well as the computer through which contributions are realized.
 
 Ground the account in current evidence. Identify maintained owners and usable
 locators. A human-visible file is not automatically model-readable; a named
@@ -75,7 +81,7 @@ events, states, conditions, and changes. What persists through revision? What
 changes when an operation succeeds? A “complete” state must correspond to the
 intended result under relevant conditions, rather than merely to a closing
 message. The account selects relations within activity; it does not exhaust
-the person or process represented. [World, process, and expression](https://boluopai.net/repositories/prometheus/source/skills/yinyang/references/docs/world-and-expression.html#physical-ground-and-computational-abstraction)
+the person or process represented. [World, process, and expression](../docs/world-and-expression.md#physical-ground-and-computational-abstraction)
 develops these distinctions.
 
 Clear natural language can give them usable computational form when a model
@@ -95,7 +101,7 @@ Explain what operates, why it is understood that way, and how the person can
 reshape it. A chosen direction does not by itself establish tool availability
 or the effectiveness of a particular realization.
 Keep working concepts coherent enough to guide action while retaining conflicting
-evidence and unresolved alternatives. The [Preference Harness essay](https://boluopai.net/repositories/prometheus/source/skills/yinyang/references/docs/preference-harness.html)
+evidence and unresolved alternatives. The [Preference Harness essay](../docs/preference-harness.md)
 develops this distinction between selecting a view and judging what follows from
 it. Ordinary cooperation needs no formal preference model or repair calculus.
 
@@ -146,7 +152,7 @@ Describe useful simulation resources already present, such as examples,
 sketches or prototypes, and the conditions they represent. Let actual use
 test the expected relation. Software can change immediately while bodily
 skill, habits and social relations develop through later participation;
-the environment account supplies these conditions to evaluation and revision.
+the World account supplies these conditions to evaluation and revision.
 
 Show what each form contributes. Natural language can express flexible judgment.
 A deterministic mechanism can carry a concrete operation when it needs reliable
@@ -156,9 +162,9 @@ it, or mark the candidate that remains to be tried.
 
 Give each consumer enough context and reason to perform its contribution
 independently. Different contracts or observed behavior can justify different
-instructions; model names alone do not. The environment account records which
+instructions; model names alone do not. The World account records which
 routes fit here, without introducing a registry or background rewrite service.
-
+Existing permissions, consent, safety, and publication authority retain their scope.
 
 <a id="carry-the-change-to-evidence-and-continuity"></a>
 
@@ -179,7 +185,7 @@ Keep planned and realized arrangements distinct. An unavailable route may need
 repair; persistent poor fit may challenge the person account, relationship,
 or orientation. A record preserves material, action changes work, relief concerns
 experience, and development concerns what the person can understand or do,
-including through dependable supports. The [participation essay](https://boluopai.net/repositories/prometheus/source/skills/yinyang/references/docs/participation-and-support.html#continuation-records-and-relief)
+including through dependable supports. The [participation essay](../docs/participation-and-support.md#continuation-records-and-relief)
 develops their different grounds. One successful task cannot establish them all.
 
 Keep the usable route, evidence, and open question recognizable in the

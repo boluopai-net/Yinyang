@@ -97,7 +97,7 @@ allocation itself. This distributed self-examination connects role return with
 recursive improvement: what happened can change how later contributions are
 generated, judged and carried forward.
 
-The [environment account](environment.md) explains how the contribution reaches
+The [World account](world.md) explains how the contribution reaches
 sources, tools, work, and observable results, including directions for changing
 those arrangements. Keep the relational reason here and link to
 its working realization rather than reproducing every workflow or configuration.

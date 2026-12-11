@@ -34,11 +34,14 @@ asks what needs to remain retrievable for this history to be usable under
 limited time and attention. Together they prepare material on which the
 participants can reflect and encounter one another more concretely.
 
-**Yinyang** names a contemporary framework for this continuing activity. Its
-working environment includes Skills, prompts, tools, interfaces, and operating
-conditions. The distinctions below connect that activity in the natural world to
-selected computational models and their consequences, so the trajectory can
-retain meaningful changes rather than merely accumulate representations.
+**Yinyang** names a contemporary framework for this continuing activity. The
+person and model work within the world as two roles. For the reader above,
+the interface and retrieval tools are part of the personal environment they
+build together. These arrangements help the reader get to the passage, read
+it, and test an interpretation against what the text says. What the two build
+can change how the person meets the world, and what the person encounters can
+guide the next change. The distinctions below connect that activity to selected
+computational models and their consequences.
 
 The subject of this movement is their **coupled activity**. The person and model
 can divide contributions throughout finding the question, selecting processes,

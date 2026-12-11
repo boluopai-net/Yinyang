@@ -8,6 +8,8 @@ How does someone understand the life they want to live, come to know their own e
 
 This essay uses “Trinity” to explain the relation among these contributions. **At the general level, they are all activities within the same natural world; at the individual level, they jointly participate in a particular person's life and practice.** Modest naturalism places them in one world; their influence on one another in actual work explains why they need to be discussed together.
 
+Philosophy, psychology, and engineering are three domains of activity within that world. The person and the model are two roles whose contributions can cross all three. Bodily conditions, other people's responses, and the behavior of works and systems can each change what the two can do. The personal environment is the main part they help build together. It helps the person face and act in their world, and those encounters inform what the two build next.
+
 The practical points of entry are the person's works, the model as a writing
 and creative partner, and the environment on electronic devices. Philosophy,
 psychology, and engineering explain their connections from different perspectives;

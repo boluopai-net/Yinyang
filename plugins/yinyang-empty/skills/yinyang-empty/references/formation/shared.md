@@ -5,7 +5,9 @@
 The six accounts are working descriptions for a person and a model. Write
 each to answer its particular question about a shared practice. Use adopted
 philosophy for concepts and reasons. Use situated material for the claims that
-depend on this person, counterpart, relationship, or environment.
+depend on this person, counterpart, relationship, or their actual world.
+Keep the world of their activity distinct from the personal environment
+they help build within it so the person can face that world.
 
 ## Write from attributable evidence
 

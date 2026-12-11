@@ -11,11 +11,12 @@
 阅读、选择性使用与完整采用，是可以选择的用途，不是必须依次完成的阶段。
 
 [工作模型的形成与修订](design-and-revision.zh-CN.md)展开解释证据、建立人、伙伴及关系模型的
-共同工作。`references/formation/` 的六份公开指南，分别说明怎样写出取向、人、伙伴、关系、环境与修订；
+共同工作。`references/formation/` 的六份公开指南，分别说明怎样写出取向、人、伙伴、关系、世界与修订；
 `references/situated/` 的私人描述赋予 Skill 情境化实质，`references/personal/` 的证据
 支持它们。公开分发不包含两个私人目录。完整采用时，[主入口](https://github.com/boluopai-net/Yinyang/blob/main/skills/yinyang-empty/SKILL.zh-CN.md)
-维护参与、完整工作上下文的使用及缺失正文的取得。[环境写作指南](formation/environment.zh-CN.md)
-把选定理解落实到指令、工具和环境，再从效果中学习。这些职责相连，不形成必经顺序。
+维护参与、完整工作上下文的使用及缺失正文的取得。[世界写作指南](formation/world.zh-CN.md)
+追踪人与模型在哲学、心理与工程中做什么、各自遇到什么，也说明怎样写出双方为帮助本人
+面对自己的世界而构建的个人环境。这些职责相连，不形成必经顺序。
 借用支持、贡献或探究的一项思路，不要求形成索引选定的完整模型，也不要求接受作者的培养项目。
 根据任务需要取用，同时理解所借论证的成立条件。
 
@@ -64,9 +65,9 @@
 | 追赶已经成为义务，却不清楚它在生活中的位置 | [从追逐到生活中的修习](docs/stealing-fire.zh-CN.md#从追逐到生活中的修习)考察组织追逐的进步与自我图景，把哲学治疗、筏喻与可修订的手段联系起来，再把问题带回选定的活动与周围生活。 |
 | 已有起点，却找不到学习路线 | [已有材料与起步条件](docs/creation-method.zh-CN.md#从已有材料与实践起步)区分已有哲学写作、心理或生活材料、可用环境及其两两组合，说明下一项与模型共同发展的贡献，不设置封闭阶段或三门学科的必修课程。 |
 | 请求被理解了，伙伴的贡献却仍然不合适 | [工作模型的形成与修订](design-and-revision.zh-CN.md)联系人的描述、实际伙伴与双方关系。它帮助判断这里需要什么贡献及其理由，而不从一种偏好直接推出永久角色；由此能够一起修订相关理解与分工。 |
-| 需要把理解写成情境化描述 | [工作模型的形成与修订](design-and-revision.zh-CN.md#基于实际材料形成情境化版本)把理解与凝练的方法接到按问题定义的模型：[取向](formation/orientation.zh-CN.md)、[人](formation/person.zh-CN.md)、[伙伴](formation/counterpart.zh-CN.md)、[关系](formation/relationship.zh-CN.md)、[环境](formation/environment.zh-CN.md)和[修订](formation/revision.zh-CN.md)。永久指引说明怎样写，实际描述有独立私人路径。[证据指引](formation/shared.zh-CN.md#从可归属的材料写起)支持按问题定义的模型。按受影响对象深入，不把指引当作个人内容。 |
+| 需要把理解写成情境化描述 | [工作模型的形成与修订](design-and-revision.zh-CN.md#基于实际材料形成情境化版本)把理解与凝练的方法接到按问题定义的模型：[取向](formation/orientation.zh-CN.md)、[人](formation/person.zh-CN.md)、[伙伴](formation/counterpart.zh-CN.md)、[关系](formation/relationship.zh-CN.md)、[世界](formation/world.zh-CN.md)和[修订](formation/revision.zh-CN.md)。永久指引说明怎样写，实际描述有独立私人路径。[证据指引](formation/shared.zh-CN.md#从可归属的材料写起)支持按问题定义的模型。按受影响对象深入，不把指引当作个人内容。 |
 | 思路或意象很有吸引力，却不清楚它应怎样影响实际工作 | [阴阳的实践指南](docs/creation-method.zh-CN.md)追踪表达、解释、实现与后果之间的关系。它帮助辨认工作中什么需要改变，这项思路才产生实质作用；返回的结果又能怎样改变原来的理解。 |
-| 文字中的安排说得通，实际环境却做着别的事 | [环境写作指南](formation/environment.zh-CN.md)把预期贡献接到当前指令、工具、能力与权限。它帮助找到改变的实际维护位置，实现改变，再把结果行为与目的比较。 |
+| 文字中的安排说得通，实际环境却做着别的事 | [世界写作指南](formation/world.zh-CN.md)从本人的目的出发，追踪两种角色如何活动、双方能够构建哪些条件、实际又遇到怎样的回应。用结果检验这些安排让本人能够面对什么、做什么。 |
 | 模型提供更多解释，人却仍然无法继续 | [共同反思与继续培育](docs/participation-and-support.zh-CN.md)区分理解、提取术语、开始、选择回应、中断与切换。它帮助把贡献对准缺少的连接，并考察安排支持的协调成本是否消耗了它的收益。 |
 | 多个模型、笔记与工具产生许多活动，却不清楚共同贡献是什么 | [从个人哲学到个人模型](docs/metaphor-and-self-revision.zh-CN.md)区分个人模型、外部表征、角色分配与实际耦合认知。它帮助追踪一份贡献怎样抵达下一项活动，并说明独立检查为何需要接触来源或结果，而不是反复复制同一摘要。 |
 
@@ -152,7 +153,7 @@
 十张图提供直观入口，与[网站图集](https://boluopai.net/repositories/prometheus/#diagrams)相接：
 
 - [Yinyang：相绕的 Shuang yu](docs/yinyang-and-taiji.zh-CN.md)展开文章顶部双鱼图所表达的实际参与者、角色与相互返回。
-- [两位精灵，三个论域](diagrams/triad-spirits.zh-CN.svg)呈现人与模型跨越哲学、心理和工程，也能兼具贡献。[English](diagrams/triad-spirits.svg)
+- [两位精灵，三个论域](diagrams/triad-spirits.zh-CN.svg)呈现同一个世界中活动的两种角色。人与模型都可以跨越哲学、心理与工程，也能共同贡献。[English](diagrams/triad-spirits.svg)
 - [有限投入，怎样分配？](diagrams/economic-allocation.zh-CN.svg)连接有限资源、组合投入、实际后果与分配方法的修订。[English](diagrams/economic-allocation.svg)
 - [为人与 AI 的耦合系统做负反馈](diagrams/coupled-feedback.zh-CN.svg)展示多轮纠正如何积累，以及怎样根据它们对人的发展的影响，调整负反馈本身。[English](diagrams/coupled-feedback.svg)
 

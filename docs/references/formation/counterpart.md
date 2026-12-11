@@ -92,7 +92,7 @@ owns its maintenance.
 
 Revise when the model, interface, context, modalities, or demonstrated behavior
 changes. Ask which desired contributions remain justified and which new ones
-become possible. Follow consequences into the relationship and
-[environment](environment.md) through their owners. A promise in this account
+become possible. Follow consequences for the relationship and for the
+[working arrangements](world.md) through their owners. A promise in this account
 does not establish changed behavior: actual work and attributable feedback
 supply evidence of fit, located through the [evidence guide](revision-method.md#sources-and-evidence).

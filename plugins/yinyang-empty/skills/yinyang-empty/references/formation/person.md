@@ -162,7 +162,7 @@ material, and access limits navigable; extended episodes stay with private owner
 
 Revise when the person corrects an interpretation, circumstances change, or
 use exposes poor fit. Determine whether the mismatch concerns the person
-account, the relationship, or its [environmental realization](environment.md)
+account, the relationship, or its [realization in the world](world.md)
 before rewriting the person to fit a tool. Improved task results support a
 practical arrangement; enduring development needs evidence at that larger scale.
 Neither a complete biography nor a clinical explanation is a prerequisite to

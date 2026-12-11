@@ -64,11 +64,11 @@ Personal 的四区与绑定与修订 Situated 文件已作为未填写的起始�
 [组织 Personal](references/personal-material.zh-CN.md)说明材料整理方法。
 
 简单路线可以独立使用：模型直接阅读、纠正和综合
-`references/situated/{orientation,person,counterpart,relationship,environment,revision}.md` 六份实际文件。
+`references/situated/{orientation,person,counterpart,relationship,world,revision}.md` 六份实际文件。
 把要持久保存的私人源放在 Git，并通过实际账号与发布维护者保存到私人 GitHub 仓库，核实私人目标、
 提交内容与取得，不要求安装 Hindsight。
 
-保留取向、人、伙伴、关系、环境与修订六个完整问题及阅读职责，完整范围从全部六份完整指南形成。
+保留取向、人、伙伴、关系、世界与修订六个完整问题及阅读职责，完整范围从全部六份完整指南形成。
 实际修订描述说明本人的目的、判断、来源、联动纠正与实现，不只列文件或后端步骤。
 分发的六份实际起始文件尚未填写，文件存在不等于形成完成。
 

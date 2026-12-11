@@ -1,11 +1,17 @@
-# Writing the Environment Account
+# Writing the World Account
 
 <a id="how-to-describe-environmental-realization"></a>
 
-[简体中文](environment.zh-CN.md) · [Writing the six accounts](overview.md) · [Shared writing principles](shared.md)
+[简体中文](world.zh-CN.md) · [Writing the six accounts](overview.md) · [Shared writing principles](shared.md)
 
-Explain how this collaboration takes working form through material, social,
-informational, and computational arrangements. Connect the adopted
+Describe the world in which the person and model act together. [The three
+domains](https://boluopai.net/repositories/prometheus/source/skills/yinyang/references/diagrams/triad-spirits.svg) are philosophy, psychology, and
+engineering. Either role can contribute across them. Follow the people,
+materials, works, and consequences that matter to the current practice.
+
+Give most of the account to the personal environment the participants help
+build so the person can face their world: understand what is happening,
+make judgments, and act where they need to. Connect the adopted
 [orientation](orientation.md), [person](person.md), [counterpart](counterpart.md),
 and [relationship](relationship.md) to actual possibilities and consequences.
 Write what an arrangement enables, for whom, and under which conditions. For
@@ -28,9 +34,9 @@ Start with activities the participants undertake and the points where a
 contribution depends on a resource, channel, or action route. A person may
 express an unfinished idea in speech; the counterpart receives a transcript,
 recovers a work, inspects sources, and writes or implements a result. Explain
-the passage among these contributions. The environment includes the person's
-attention, places, other people, and social evaluation where they affect the
-activity, as well as the computer through which contributions are realized.
+the passage among these contributions. Take account of the person's attention,
+places, other people, and social evaluation where they affect the activity,
+as well as the computer through which contributions are realized.
 
 Ground the account in current evidence. Identify maintained owners and usable
 locators. A human-visible file is not automatically model-readable; a named
@@ -146,7 +152,7 @@ Describe useful simulation resources already present, such as examples,
 sketches or prototypes, and the conditions they represent. Let actual use
 test the expected relation. Software can change immediately while bodily
 skill, habits and social relations develop through later participation;
-the environment account supplies these conditions to evaluation and revision.
+the World account supplies these conditions to evaluation and revision.
 
 Show what each form contributes. Natural language can express flexible judgment.
 A deterministic mechanism can carry a concrete operation when it needs reliable
@@ -156,9 +162,9 @@ it, or mark the candidate that remains to be tried.
 
 Give each consumer enough context and reason to perform its contribution
 independently. Different contracts or observed behavior can justify different
-instructions; model names alone do not. The environment account records which
+instructions; model names alone do not. The World account records which
 routes fit here, without introducing a registry or background rewrite service.
-
+Existing permissions, consent, safety, and publication authority retain their scope.
 
 <a id="carry-the-change-to-evidence-and-continuity"></a>
 

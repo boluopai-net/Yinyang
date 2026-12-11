@@ -521,11 +521,11 @@ what grounds would make a broad association intelligible? Establish the adopted
 reading approach before passages that rely on it, then use the fuller argument
 to reconsider the initial interpretation.
 
-Orientation, person, counterpart, relationship, environment, and revision answer
+Orientation, person, counterpart, relationship, world, and revision answer
 different questions about one practice. An individually coherent person answer
 may expect the counterpart to develop arguments and carry routine implementation
 independently, while a relationship answer requires the person to supply every
-inference and routine implementation choice, and an environment answer assumes
+inference and routine implementation choice, and a world answer assumes
 tools the counterpart cannot use. Each passage may read well alone; together
 they describe a cooperation that cannot occur as written. Coherence concerns
 the relations across all six as well as the reasoning within each.

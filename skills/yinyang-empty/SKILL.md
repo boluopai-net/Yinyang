@@ -87,13 +87,13 @@ relevant evidence and maintained understanding in `references/personal/`, with
 
 The simple route stands alone: the model directly reads, corrects and synthesizes
 the six actual files at
-`references/situated/{orientation,person,counterpart,relationship,environment,revision}.md`.
+`references/situated/{orientation,person,counterpart,relationship,world,revision}.md`.
 Persist intended private source in Git and a private GitHub repository through
 its actual account/publication owner; verify the private destination, committed
 content and retrieval. No Hindsight installation is required.
 
 Retain six complete questions and reading roles: orientation, person,
-counterpart, relationship, environment and revision. Their full scope derives
+counterpart, relationship, world and revision. Their full scope derives
 from all six full guides. The revision account describes this person's actual
 purposes, judgments, sources, connected correction and realization, not only
 file or backend procedures. The shipped six actual starters are unfilled;

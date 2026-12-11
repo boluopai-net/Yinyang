@@ -32,7 +32,7 @@ to learn can alter both the counterpart's expected contribution and the place
 where it appears in the working environment. Show what the participants can
 inspect once the change reaches use.
 
-The environment account describes the current route and its effects. The
+The World account describes the current route and its effects. The
 revision account explains how use can alter that route and the understanding
 that motivated it. A runbook may supply commands or routes for carrying out
 the change. Here, name the maintained route where readers need it and preserve

@@ -18,7 +18,10 @@ binding index locates complete actual accounts for context supply or retrieval; 
 count follows the questions. Original evidence stays with its owners, while
 derived Personal understanding can migrate to observations/pages. The
 [entrypoint](https://github.com/boluopai-net/Yinyang/blob/main/skills/yinyang-empty/SKILL.md) owns ordinary reading and the
-[environment guide](formation/environment.md) connects understanding to use.
+[world writing guide](formation/world.md) follows what the person and model do
+across philosophy, psychology, and engineering, and what their actions
+encounter. It shows how to write about the personal environment they build to
+help the person face that world.
 Selective borrowing need not configure the entire adopted arrangement.
 
 ## Practical materials and supplied context
@@ -76,9 +79,9 @@ arrangement, without making the person first design all of its implementation.
 | Keeping up has become an obligation, while its place in life is unclear | [From chasing to lived cultivation](docs/stealing-fire.md#from-chasing-to-lived-cultivation) examines the pictures of progress and selfhood that organize pursuit, relates philosophical therapy and the raft simile to revisable means, and returns the question to chosen activities and surrounding life. |
 | The starting point is clear but the learning route is missing | The [starting conditions](docs/creation-method.md#start-from-available-material-and-practice) distinguish existing philosophical writing, psychological or life materials, and usable environments, singly or in pairs. They explain what to develop next with the model without imposing closed stages or a three-discipline curriculum. |
 | A request is understood, but the partner's contribution is still wrong | [Forming and revising working models](design-and-revision.md) connects the person's account, the actual counterpart, and their relation. It helps determine what contribution is wanted and why, rather than deriving a permanent role from a preference alone. Use it to revise the relevant understanding and allocation together. |
-| The understanding needs to be written into situated accounts | The [Forming and revising working models](design-and-revision.md#form-a-situated-version-from-actual-material) connects the common condensation method to question-defined models: [orientation](formation/orientation.md), [person](formation/person.md), [counterpart](formation/counterpart.md), [relationship](formation/relationship.md), [environment](formation/environment.md), and [revision](formation/revision.md). These permanent guides teach writing; actual accounts have separate private paths. The [evidence guide](formation/shared.md#write-from-attributable-evidence) supports all question-defined models. Follow the affected object without treating guidance as personal content. |
+| The understanding needs to be written into situated accounts | The [Forming and revising working models](design-and-revision.md#form-a-situated-version-from-actual-material) connects the common condensation method to question-defined models: [orientation](formation/orientation.md), [person](formation/person.md), [counterpart](formation/counterpart.md), [relationship](formation/relationship.md), [world](formation/world.md), and [revision](formation/revision.md). These permanent guides teach writing; actual accounts have separate private paths. The [evidence guide](formation/shared.md#write-from-attributable-evidence) supports all question-defined models. Follow the affected object without treating guidance as personal content. |
 | An idea or image is appealing, but its practical consequence is unclear | [Yinyang practice overview](docs/creation-method.md) follows the relations among expression, interpretation, realization, and consequences. It helps identify what must change in the work for an idea to matter, and what a returned result can tell you about the original understanding. |
-| A sound arrangement exists in prose, but the actual environment does something else | [Environment writing guide](formation/environment.md) connects the intended contribution with current instructions, tools, capabilities, and permissions. It helps locate the change at its actual owner, realize it, and compare the resulting behavior with the purpose. |
+| A sound arrangement exists in prose, but the actual environment does something else | The [World writing guide](formation/world.md) follows the person's purpose through the two roles' activity, the arrangements they can shape, and the conditions and responses they meet. Use actual effects to check what the arrangement enables the person to face or do. |
 | The model offers more explanation, but the person still cannot proceed | [Participation, access, and support](docs/participation-and-support.md) distinguishes understanding, retrieving a term, starting, selecting a response, stopping, and switching. It helps choose a contribution aimed at the missing connection and examine whether support's coordination cost consumes its benefit. |
 | Several models, notes, and tools produce activity without a clear shared contribution | [From personal philosophy to personal models](docs/metaphor-and-self-revision.md) distinguishes a personal model, its external representation, role allocation, and actual coupled cognition. It helps trace how a contribution reaches the next activity, and why independent checking needs contact with sources or results rather than repeated copies of a summary. |
 
@@ -181,9 +184,9 @@ Ten diagrams provide visual entrances, matching the [website gallery](https://bo
 
 - [Yinyang: circling fish](docs/yinyang-and-taiji.md) develops the participant/role
   distinction and mutual return shown by the article's paired-fish artwork.
-- [Two spirits, three domains](diagrams/triad-spirits.svg) shows person and model
-  moving across philosophy, psychology, and engineering, including combined
-  contributions. [中文](diagrams/triad-spirits.zh-CN.svg)
+- [Two spirits, three domains](diagrams/triad-spirits.svg) shows two roles acting
+  in one world. Person and model can each move across philosophy, psychology,
+  and engineering and contribute together. [中文](diagrams/triad-spirits.zh-CN.svg)
 - [Where should finite resources go?](diagrams/economic-allocation.svg) connects
   resources, combined investments, consequences, and revised allocation.
   [中文](diagrams/economic-allocation.zh-CN.svg)

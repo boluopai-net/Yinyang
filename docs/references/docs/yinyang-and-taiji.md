@@ -452,8 +452,8 @@ the person acquires more power to understand, judge, express, and create.
 The Sun's illumination gives that capacity an image. Receiving, questioning,
 and giving form can cultivate it too; the light grows through the encounter.
 
-**Earth** names the material and shared living environment: supporting
-conditions, common practice, other people's purposes, and the constraints
+**Earth** names the shared world in which both roles act: material conditions,
+common practices, other people's purposes, and the constraints
 that answer work. **Creations**—texts, theories, programs, actions—grow through
 shared care and acquire relative independence there. Others read them; a
 program fails; a theory encounters a counterexample. The wider world precedes
@@ -481,6 +481,11 @@ into a three-sided relation with the world's conditions and responses. The whole
 gives the encounter continuity; the difference between participants makes
 reciprocal contributions possible; the world gives their joint creations actual
 consequences.
+
+The person's and model's activities already occur in the world as they generate,
+receive, and revise. They can shape part of the conditions through the personal
+environment to help the person face their world. Reading, listening, and acting
+then bring responses from beyond what the two have built.
 
 All three levels operate within one act of creation. A person and model writing
 a poem share one activity while contributing different feelings and forms.

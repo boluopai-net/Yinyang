@@ -41,7 +41,7 @@ No service or credentials are provisioned by installing the Yinyang Skill.
    supported independent choice, not evidence that the native operation worked.
 
 Prefer projection to the familiar six
-`references/situated/{orientation,person,counterpart,relationship,environment,revision}.md`
+`references/situated/{orientation,person,counterpart,relationship,world,revision}.md`
 paths when that fits the consumer. If another native layout is useful, keep
 `references/situated/index.md` as the explicit private service/bank, six question
 IDs, source-scope and complete-body binding. It must expose all six reading
@@ -105,7 +105,10 @@ They do not automatically become Codex instructions or authorize host changes.
 ## Write model questions as detailed content specifications
 
 Keep six explicit native model questions: orientation, person, counterpart,
-relationship, environment and revision. Their full functional scope belongs to
+relationship, world and revision. The situated world question concerns the actual
+conditions and systems of shared activity and their consequences. Hindsight's
+native `world` fact type remains one source category for all six questions.
+Their full functional scope belongs to
 [the six-question method](design-and-revision.md#form-a-situated-version-from-actual-material)
 and the six complete formation guides. Read those guides together when defining
 or materially revising each `source_query`, so its scope preserves its own
@@ -115,8 +118,9 @@ role list does not supply the guides' full content.
 A question can specify purpose and consumer, subject scope, important relations,
 priority among concerns, organization, evidence distinctions, uncertainties,
 counterexamples and how the account should guide work. Its prose organization
-can vary with the material. Do not merge person, counterpart and relationship
-into one undifferentiated question or treat environment as only an inventory.
+can vary with the material. Give person, counterpart and relationship their own
+questions. Explain the situated world through the systems, conditions and effects
+that bear on the activity.
 The revision question must form the person's actual method for reconsidering
 purposes, material, interpretations, connected changes and verified use; native
 API procedures alone do not supply it. The six philosophical dimensions remain
@@ -125,8 +129,8 @@ questions of understanding, not a database storage schema.
 Specify the shared adopted premises and cross-question relations in the relevant
 questions while preserving each question's distinct contribution. For example,
 a chosen aim of voluntary participation must remain intelligible in the person
-account, wanted counterpart contribution, allocation of joint work, enabling
-environment and means of correction. This calls for connected reasoning, not
+account, wanted counterpart contribution, allocation of joint work, the world
+in which it happens and means of correction. This calls for connected reasoning, not
 six copies of one paragraph.
 
 ## Check coherence across the six questions
@@ -178,7 +182,7 @@ created = client.create_mental_model(
     formation guides and relevant original grounds. Explain actual capabilities
     and conditions, wanted contribution, independent judgment and fallibility.
     Relate them coherently to adopted direction, the actual person, joint work,
-    environment and situated revision. Distinguish observed effects, intended
+    the situated world and revision. Distinguish observed effects, intended
     arrangements and hypotheses; preserve conditions and unknowns.""",
     max_tokens=6000,
     trigger={"mode": "full", "fact_types": ["world", "experience", "observation"],

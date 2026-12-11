@@ -49,12 +49,13 @@ offers one way to weigh correspondence, coherence, and clarification.
 
 The [person](person.md), [counterpart](counterpart.md), and
 [relationship](relationship.md) remain three distinct subjects of understanding. The
-orientation supplies their adopted interpretive and evaluative direction;
-the [environment](environment.md) explains its working realization, and
-[revision](revision.md) guides the writing of one's actual revision method.
+orientation supplies their adopted interpretive and evaluative direction.
+The [World account](world.md) describes where the roles act and how a
+personal environment helps the person face their world.
+[Revision](revision.md) guides the writing of one's actual revision method.
 These files have different responsibilities. A value commitment differs
-from an explanation of a person's experience, and an environment differs from
-either participant.
+from an explanation of a person's experience, and the world of the activity
+is not another participant.
 
 Where an orientation values participation in more than one role, explain
 why. The [role-return account](../docs/yinyang-and-taiji.md#returning-through-the-other-the-dialectical-meaning-of-role-change)

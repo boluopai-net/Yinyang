@@ -99,7 +99,7 @@ Yinyang's crossed participation and dialectical return remain the organizing rel
 - **Person** brings together preference patterns, psychological grounds, capacities, and life conditions in distinct, connected passages.
 - **Counterpart** explains the model's actual contribution, including making patterns inspectable and carrying authorized changes.
 - **Relationship** develops how generation, judgment, correction, and preference revision occur between participants.
-- **Environment** explains how tools and circumstances realize those choices and shape further possibilities.
+- **World** explains how tools and circumstances realize those choices and shape further possibilities in the person's world.
 - **Revision** states how new material, comparison, the person's response, and actual use change the account and its realization.
 
 Use a category where it changes the model question, without repeating inventories. Keep originals with their evidence owners and richer derived understanding readable in the relevant Personal articles; native observations support that understanding backstage. A source gap limits the corresponding claim; preserving it explicitly is better than inventing the missing material. When the current purpose needs it resolved, continue to the actual source or the person's answer before claiming completion.

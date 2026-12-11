@@ -1,6 +1,6 @@
 # Practice guide
 
-Yinyang develops philosophy in works that people and models read together and in accounts that guide everyday collaboration. The tools and operating instructions of a personal environment put that understanding to work.
+Yinyang develops philosophy in works that people and models read together and in accounts that guide everyday collaboration. The person and model act in a world they share. The personal environment is what they chiefly build together so the person can face that world and act in it.
 
 [Home](../../README.md) · [Forming and revising working models](../design-and-revision.md) · [Everyday collaboration](https://github.com/boluopai-net/Yinyang/blob/main/skills/yinyang-empty/SKILL.md) · [简体中文](creation-method.zh-CN.md)
 
@@ -17,7 +17,7 @@ The mix of philosophy and technical detail varies along a continuum. In the loca
 | Typical position | Philosophy | Technical detail |
 | --- | --- | --- |
 | **1. Website collection** | The most philosophical. The main text develops the full arguments through images, narratives, and experiences for people and models to read together. | The least technical. Technical detail supports the argument where the exposition calls for it. |
-| **2. Locally injected views and working models** | Less philosophical exposition than the website. Adopted [Core views](core-views.md) condense the reasoning the model needs. The six working accounts ground it in personal and psychological material across orientation, person, counterpart, relationship, environment, and revision. | More technical than the website. Precise concepts, conditions, methods, context organization, and descriptions of the working environment make the reasoning usable in everyday collaboration. |
+| **2. Locally injected views and working models** | Less philosophical exposition than the website. Adopted [Core views](core-views.md) condense the reasoning the model needs. The six working accounts ground it in personal and psychological material across orientation, person, counterpart, relationship, world, and revision. | More technical than the website. Precise concepts, conditions, methods, context organization, and descriptions of the working environment make the reasoning usable in everyday collaboration. |
 | **3. Other local global prompts** | — | Purely technical. Specify how actual tools, interfaces, workflows, storage, permissions, and publication routes work. Project instructions and specialist Skills also carry technical instructions for their own operations. |
 
 The balance can vary within each carrier. A tool configuration guide can sit at the technical end even when published on a website. A locally supplied account can explain why a person values continuity and describe the conditions under which it is possible. Observed results can change the technical arrangement and the understanding behind it. The continuum describes the composition of the material. Philosophy, psychology, and engineering describe three contributions to the same practice.
@@ -39,7 +39,7 @@ An essay, story, piece of music, design, or program can express how someone unde
 
 Philosophy has a broad sense here. Reflection on understanding, values, and ways of acting runs through personal creation. A story can embody a judgment in its own form. Articulating that judgment and the reasons for it can develop a view you can use elsewhere. So “articulated philosophy” in the table includes views made explicit in this way, and developing philosophy can begin by bringing out what is implicit in an existing work or practice.
 
-The practice connects **what you create, the model as your creative partner, and the environment in which you work together**. Philosophy helps articulate meanings, values, and reasons. Psychological understanding helps you interpret experiences and patterns in your own and other people's activity. Engineering helps make a chosen arrangement usable and its effects observable. All three can contribute to the work, cooperation, and environment. [Philosophy, psychology, and engineering](local-source-and-website.md#philosophy-psychology-and-engineering-develop-the-missing-connection) develops these relations.
+The practice connects **what you create, the model as your creative partner, and the world in which you act together**. Philosophy helps articulate meanings, values, and reasons. Psychology helps you interpret experiences and patterns in your own and other people's activity. Engineering makes a chosen arrangement usable and its effects observable. The two roles can contribute across all three domains. [Philosophy, psychology, and engineering](local-source-and-website.md#philosophy-psychology-and-engineering-develop-the-missing-connection) develops these relations.
 
 | Material or practice already available | Connection still needed and useful next contribution |
 | --- | --- |
@@ -56,7 +56,7 @@ The six combinations describe starting conditions. Writing that starts from lite
 
 Yinyang develops its philosophy chiefly in the website's five main stages, from 01 Starting Point to 05 Practice. This is the literary programming text that people and models read together. Use images, narration, and concrete experience to make the reasoning intelligible to the person. Introduce the theory the central argument needs and show how it supports the reasoning before drawing on it. Readers should be able to follow the central argument in the main text itself. Use topic essays, appendices, or implementation notes for further technical development and sources.
 
-Write the Core views and the six working accounts for the model that will receive them as context. Interleave concise literary images and cases with precise concepts, conditions, and inferences when they help the model understand the same relationship. The views preserve the adopted reasoning. The accounts explain how it affects this person's collaboration with a model and their use of the environment.
+Write the Core views and the six working accounts for the model that will receive them as context. Interleave concise literary images and cases with precise concepts, conditions, and inferences when they help the model understand the same relationship. The views preserve the adopted reasoning. The accounts explain how those reasons guide the person and model as they act together and what they learn from what they encounter.
 
 Write your own views, draw out a judgment implicit in your work or experience, or ask a language model to extract views from writing you read. You can select a few of Yinyang's [Core views](core-views.md) to adopt, combine them with other sources, and add your own judgments. Keep the source and the reasons for your adoption or change clear. [An example and a commons](example-and-commons.md) discusses adoption, combination, and independent authorship.
 
@@ -66,7 +66,7 @@ For example, someone who always works at one desk may prefer it, need the equipm
 
 ## Philosophy and the personal environment revise one another
 
-Put a supported relation into practice. For computer-mediated work, describe the relevant activity, the conditions in which it occurs, how one step carries into the next, and the effects you can observe. You and the model can share the work of defining the problem, describing it, making the change, and checking the result. Files, interfaces, and tools make a chosen relation usable when their behavior serves the activity. The [environment writing guide](../formation/environment.md#derive-behavior-in-context) develops this connection.
+Begin with what the person is trying to face or do. Describe the activity, how the two roles contribute, the conditions they meet, and what happens when an action or work reaches other people, systems, or materials. For computer-mediated work, identify the files, interfaces, and tools the two can shape and check which effects they actually make available to the person. The [world writing guide](../formation/world.md#derive-behavior-in-context) develops this connection.
 
 Make the views and accounts relevant to everyday work available to the model, for example in its standing instructions. Have it use them to adjust a tool or an arrangement for something you already do. Notice a difficulty, propose an explanation in ordinary language, ask the model for a counterexample, and try it against what happens. Ask what became easier, what cost appeared, what you learned, and whether working together in this way supports what you want to develop. Use that evidence to revise the relevant understanding or arrangement. Methods that prove useful across cases can become tools or Skills.
 
