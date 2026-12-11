@@ -179,6 +179,13 @@ from implementation or deployment that remains outside the requested scope.
 
 ## Return a usable answer
 
+For a search-only request, give the supported answer, cite its sources, and add
+brief practical guidance. Connect the decisive finding to a next action and why
+it follows. If evidence cannot yet support a choice, explain the condition that
+would change the answer or give the most useful next check. For a design request,
+develop the evidence-backed recommendation into a concrete proposal with
+alternatives and tradeoffs.
+
 Use the caller's adopted purposes and preferences to select relevant comparison
 branches, then develop what each supported branch makes possible. Explain
 material conditions and differences together with your best current judgment,

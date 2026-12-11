@@ -114,7 +114,7 @@ A Skill carries a method that can serve more than one project. Teaching illustra
 
 **Add a short Chinese name at the start of a Skill's `description`, retaining its original English description.** The Chinese name lets you name the Skill; the English description lets the model discover it for a task. The Chinese portion needs only the name.
 
-User-authored Skills retain the `<用户自制>` marker; external Skills retain their authorship. A menu offers Chinese names alongside English identifiers or abbreviations. For example: **云端与本地协作 → `$cloud-local-workflow`**.
+User-authored Skills retain the `<用户自制>` marker; external Skills retain their authorship. A menu offers Chinese names alongside English identifiers or abbreviations. For example: **模型对话接续 → `$model-conversation-relay`**.
 
 **Give preference to user-authored methods that fit your purpose, and actively combine related methods as connected working capabilities.** They can contribute while understanding a need, configuring the environment, doing the work, and revising the result. Combine suitable external specialists where they help. Priority follows the task, scope, and fit.
 

@@ -14,9 +14,10 @@
 本 Skill 不负责该审计的领域路由或修复权限。
 
 进行实质拓扑设计时可使用 `multi-agent-patterns`，设计持久运行框架时可使用 `harness-engineering`，
-设计工具接口时可使用 `tool-design`。这些按需配套 Skill 目前尚未收录于本集合。具体工作也可能需要 `project-development`、
-`cloud-local-workflow` 或 `model-conversation-relay` 所负责的方法；普通委派不要求这些 Skill。遵循宿主当前的
-模型策略和实际智能体目录；本包不指定模型版本。
+设计工具接口时可使用 `tool-design`。这些按需配套 Skill 目前尚未收录于本集合。新建大语言模型项目时，
+可按需使用 `project-development`。本地工作需要参考已有网页讨论时，可用
+[`model-conversation-relay`](../model-conversation-relay/) 只读接续并保留出处。
+遵循宿主当前的模型策略和实际智能体目录。
 
 宿主原生角色、隔离与委派接口属于运行时能力，不是 Skill 依赖。派发前应检查这些能力；角色名称不兼容时，
 应报告实际差异，不要自行假定它们等价。

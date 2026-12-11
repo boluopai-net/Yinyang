@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "model-conversation-relay",
-  "version": "1.0.10",
-  "description": "<用户自制> 模型对话接续：继续已绑定的 ChatGPT 咨询会话，读取、等待、发送并留存回执。 Continue one exact advisory exchange with ordered-turn reconciliation, bounded retries, and immutable receipts.",
+  "version": "1.0.11",
+  "description": "<用户自制> 模型对话接续：只读已有 Web 对话，把探索、草稿和修正带回本地任务。 Read an existing Web discussion with source attribution for local work.",
   "author": {
     "name": "boluopai",
     "url": "https://github.com/boluopai-net"
@@ -14,10 +14,10 @@
     "com.openai": {
       "interface": {
         "displayName": "model-conversation-relay",
-        "shortDescription": "Continue an exact model exchange",
+        "shortDescription": "Read prior Web discussions for local work",
         "developerName": "boluopai",
         "websiteURL": "https://github.com/boluopai-net/Yinyang/tree/main/skills/model-conversation-relay",
-        "longDescription": "Continue one exact advisory exchange with ordered-turn reconciliation, bounded retries, and immutable receipts. For Codex users; includes the complete Skill and its supporting resources. Native conversation tools are conditional on host support. Browser operations require a configured browser tool. External tools, accounts, and services are not provisioned by installation.",
+        "longDescription": "Recover the original question, design drafts, answers and corrections from a specified Web conversation. Use an available native reader or an authorized browser. This Skill does not send messages or create chats.",
         "category": "Productivity",
         "capabilities": [],
         "supportURL": "https://github.com/boluopai-net/Yinyang/issues",

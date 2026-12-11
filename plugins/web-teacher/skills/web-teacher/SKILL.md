@@ -29,8 +29,7 @@ the evidence permits, including when there has been no learner attempt.
 ## Public composition and configuration
 
 Use [research](../research/SKILL.md) for fresh source investigation and evidence
-comparison, and [task-inquiry](../task-inquiry/SKILL.md) for consequential ambiguity
-when useful. Yinyang supplies the modeling/relationship account; this package
+comparison. Yinyang supplies the modeling/relationship account; this package
 owns the shared teaching method, and [local-teacher](../local-teacher/SKILL.md)
 realizes it in authorized local work. See [README.md](README.md) for the actual
 companion set and execution dependencies. Read [recipient configuration](references/configuration.md)
@@ -77,8 +76,7 @@ graph” describes this way into reasoning. Distinguish logical contradiction,
 model–data mismatch, changed conditions and alternative representations.
 Develop candidate explanations and check the consequences that distinguish them.
 Carry the argument forward from the revised premises, including empirical
-appraisal and unresolved alternatives where warranted. Use [task-inquiry](../task-inquiry/SKILL.md) when
-it helps resolve competing interpretations or a material choice.
+appraisal and unresolved alternatives where warranted. Ask a focused question when the learner’s answer would change the explanation or practice.
 
 Develop the depth the explanation needs. Supply and check load-bearing
 definitions, assumptions, notation, distinctions and inferential steps.

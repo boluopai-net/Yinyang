@@ -2,7 +2,7 @@
 
 ![用尽量少的复杂性辅助个人获得个人观点、工作模型以及个人 RSI 的全局提示词形式。五条主线为容纳不一致语义、阴阳辩证法、圣状与三位一体、持续学习、个人递归自改进。](assets/yinyang-cover.zh-CN.png)
 
-阴阳是一种个人递归自改进（RSI）的形式：在改进一次工作的同时，也改进产生这些改进的方法。这里收录讨论这套实践的文集，以及 **22 个可按需安装的 Skills**，用于研究、学习、设计环境和操作设备。
+阴阳是一种个人递归自改进（RSI）的形式：在改进一次工作的同时，也改进产生这些改进的方法。这里收录讨论这套实践的文集，以及 **21 个可按需安装的 Skills**，用于研究、学习、设计环境和操作设备。
 
 <!-- reading-cover:start -->
 ## 选择怎样阅读和使用
@@ -76,7 +76,6 @@ codex plugin add yinyang-empty@boluopai
 <tbody>
 <tr><td><a href="skills/yinyang-empty/README.zh-CN.md">yinyang-empty</a></td><td>把自己选定的材料整理为六份协作描述，形成自己的私人版本。</td></tr>
 <tr><td><a href="skills/personal-environment-design/README.zh-CN.md">personal-environment-design</a></td><td>从一件想做的事出发，把所需软件、工具和操作方式接成可以实际使用的环境。</td></tr>
-<tr><td><a href="skills/task-inquiry/README.zh-CN.md">task-inquiry</a></td><td>当同一请求有几种解释时，找出哪项分歧会改变下一步，再提出能解决它的问题。</td></tr>
 <tr><td><a href="skills/prompt-and-skill-lifecycle/README.zh-CN.md">prompt-and-skill-lifecycle</a></td><td>把指令的含义、维护责任、交付方式和实际使用证据连在一起，编写、审查与维护 Prompt 和 Skill。</td></tr>
 <tr><td><a href="skills/prompt-audit-orchestration/README.zh-CN.md">prompt-audit-orchestration</a></td><td>按实际范围审查学习、工作、Web 与自动化的指令和执行关系。</td></tr>
 </tbody>
@@ -87,7 +86,7 @@ codex plugin add yinyang-empty@boluopai
 <table>
 <thead><tr><th width="300" align="left">包与使用说明</th><th width="660" align="left">适合交给它的事</th></tr></thead>
 <tbody>
-<tr><td><a href="skills/research/README.zh-CN.md">research</a></td><td>比较一项技术的官方说明、使用记录和反例，说明证据支持哪种选择。</td></tr>
+<tr><td><a href="skills/research/README.zh-CN.md">research</a></td><td>查证问题，给出结果、来源，以及据此可以采取的简要做法。</td></tr>
 <tr><td><a href="skills/paper-retrieval/README.md">paper-retrieval</a></td><td>核对题录、版本与全文，把搜索结果交付为可验证的学术材料。</td></tr>
 <tr><td><a href="skills/video-subtitle/README.md">video-subtitle</a></td><td>取得带来源与时间线的视频讲话文本，再回到原视频核对。</td></tr>
 <tr><td><a href="skills/web-teacher/README.md">web-teacher</a></td><td>提供课程材料、教学方法、学习路径与学习空间的共同方法。</td></tr>
@@ -102,7 +101,7 @@ codex plugin add yinyang-empty@boluopai
 <thead><tr><th width="300" align="left">包与使用说明</th><th width="660" align="left">适合交给它的事</th></tr></thead>
 <tbody>
 <tr><td><a href="skills/agent-orchestration-master/README.zh-CN.md">agent-orchestration-master</a></td><td>把可独立完成的工作分给合适的模型，约定交接内容，再合并结果。</td></tr>
-<tr><td><a href="skills/model-conversation-relay/README.zh-CN.md">model-conversation-relay</a></td><td>回到指定的模型对话，确认上一条请求的结果，再接着提问。</td></tr>
+<tr><td><a href="skills/model-conversation-relay/README.zh-CN.md">model-conversation-relay</a></td><td>读取指定 Web 对话中的探索过程、设计稿和用户修正，接回本地工作。</td></tr>
 <tr><td><a href="skills/browser-relay/README.zh-CN.md">browser-relay</a></td><td>必须用 Chrome 时建议 Web Access，其余优先 Ego Lite，独立页面任务可并行。</td></tr>
 <tr><td><a href="skills/model-upgrade-check/README.zh-CN.md">model-upgrade-check</a></td><td>核对可用模型、用途分配与实际消费者，让升级保持一致。</td></tr>
 </tbody>

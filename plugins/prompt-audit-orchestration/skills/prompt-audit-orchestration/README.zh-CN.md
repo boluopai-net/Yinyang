@@ -14,8 +14,8 @@
 [`agent-orchestration-master`](../agent-orchestration-master/)，负责智能体角色、派发、协调和交接。
 它们各自拥有其方法；本 Skill 保留审计路由、领域权限和完成判断。
 
-需要外部证据时可使用 [`research`](../research/)；需要澄清未决的用户选择时可使用
-[`task-inquiry`](../task-inquiry/)。学习审计可按需使用 [local-teacher](../local-teacher/) 或
+需要外部证据时可使用 [`research`](../research/)。若仍有需要用户决定、会影响审计结果的
+选择，按本 Skill 的用户判断转达流程处理。学习审计可按需使用 [local-teacher](../local-teacher/) 或
 [web-teacher](../web-teacher/) 来理解相应教学方法；浏览器操作可参见
 [browser-relay](../browser-relay/)选择路线。下载需要的配套目录，
 并按各包说明配置自己的环境。宿主原生的智能体委派支持属于运行时能力，

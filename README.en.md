@@ -1,6 +1,6 @@
 # Yinyang
 
-Yinyang is a form of personal recursive self-improvement (RSI): improving a piece of work can also improve the method that produced it. This repository pairs a book about that practice with **22 individually installable Skills** for research, learning, environment design, and device use.
+Yinyang is a form of personal recursive self-improvement (RSI): improving a piece of work can also improve the method that produced it. This repository pairs a book about that practice with **21 individually installable Skills** for research, learning, environment design, and device use.
 
 <!-- reading-cover:start -->
 ## Choosing how to read and use the collection
@@ -74,7 +74,6 @@ After [installing in Codex](docs/codex.md), start a new chat. To install another
 <tbody>
 <tr><td><a href="skills/yinyang-empty/README.md">yinyang-empty</a></td><td>Develop six working accounts from materials you choose and keep your personal edition privately.</td></tr>
 <tr><td><a href="skills/personal-environment-design/README.md">personal-environment-design</a></td><td>Start from an activity and connect the software, tools, and interactions it needs.</td></tr>
-<tr><td><a href="skills/task-inquiry/README.md">task-inquiry</a></td><td>When a request has competing interpretations, identify the difference that would change the next step and ask about it.</td></tr>
 <tr><td><a href="skills/prompt-and-skill-lifecycle/README.md">prompt-and-skill-lifecycle</a></td><td>Connect instruction meaning, ownership, delivery, and evidence of use when authoring, auditing, and maintaining Prompts and Skills.</td></tr>
 <tr><td><a href="skills/prompt-audit-orchestration/README.md">prompt-audit-orchestration</a></td><td>Audit instructions and execution relationships across learning, work, Web, and automation within the requested scope.</td></tr>
 </tbody>
@@ -85,7 +84,7 @@ After [installing in Codex](docs/codex.md), start a new chat. To install another
 <table>
 <thead><tr><th width="300" align="left">Package guide</th><th width="660" align="left">When to use it</th></tr></thead>
 <tbody>
-<tr><td><a href="skills/research/README.md">research</a></td><td>Compare documentation, observations, and counterexamples to see which option the evidence supports.</td></tr>
+<tr><td><a href="skills/research/README.md">research</a></td><td>Check the evidence, cite sources and explain what to do next.</td></tr>
 <tr><td><a href="skills/paper-retrieval/README.md">paper-retrieval</a></td><td>Reconcile bibliography, editions, and full text to deliver verifiable scholarly material.</td></tr>
 <tr><td><a href="skills/video-subtitle/README.md">video-subtitle</a></td><td>Retrieve source-linked, timed spoken text and check it against the original video.</td></tr>
 <tr><td><a href="skills/web-teacher/README.md">web-teacher</a></td><td>Provide shared methods for course material, teaching, learning paths, and learning spaces.</td></tr>
@@ -100,7 +99,7 @@ After [installing in Codex](docs/codex.md), start a new chat. To install another
 <thead><tr><th width="300" align="left">Package guide</th><th width="660" align="left">When to use it</th></tr></thead>
 <tbody>
 <tr><td><a href="skills/agent-orchestration-master/README.md">agent-orchestration-master</a></td><td>Divide independent work among models, define the handoffs, and integrate the results.</td></tr>
-<tr><td><a href="skills/model-conversation-relay/README.md">model-conversation-relay</a></td><td>Resume a specified model conversation, confirm the last result, and continue the exchange.</td></tr>
+<tr><td><a href="skills/model-conversation-relay/README.md">model-conversation-relay</a></td><td>Read an existing Web conversation to recover prior exploration, drafts and corrections for local work.</td></tr>
 <tr><td><a href="skills/browser-relay/README.md">browser-relay</a></td><td>Use Web Access when Chrome is required. Otherwise prefer Ego Lite for browser work, including parallel work on independent pages.</td></tr>
 <tr><td><a href="skills/model-upgrade-check/README.md">model-upgrade-check</a></td><td>Reconcile available models, purpose-specific selections, and actual consumers.</td></tr>
 </tbody>

@@ -221,11 +221,12 @@ The current domain coordinator loads `prompt-and-skill-lifecycle` and
 delivery references for the actual target, including saved-task, reusable
 Workflow, and teaching Skills. Use their semantic-authoring, role,
 publication, and runtime-owner rules without transferring this Skill's domain
-coordination or repair route to the root. Select `research`, a host diagnostic method, or a controlled Browser only when
-its evidence is material and the current interface supports it, and keep the
-selected operation with the agent that owns the work. Use `task-inquiry` only
-when a user-owned choice remains unresolved after evidence and owner routes are
-exhausted. A Learning audit may use `local-teacher` or `web-teacher` when
+coordination or repair route to the root. Select `research`, a host diagnostic
+method, or a controlled Browser only when its evidence is material and the
+current interface supports it, and keep the selected operation with the agent
+that owns the work. Use the human-judgment route above for a consequential
+user-owned choice that the evidence and owner routes leave unresolved. A
+Learning audit may use `local-teacher` or `web-teacher` when
 available to interpret a teaching method. These are conditional Skills, not
 mandatory setup steps; host delegation capability is resolved separately from
 Skill availability.

@@ -2,57 +2,31 @@
 
 [简体中文](README.zh-CN.md)
 
-Relay one exact exchange with an already bound ChatGPT advisory conversation.
-Preserve the caller's request, the other model's response and their origins,
-while leaving interpretation, correctness and task acceptance with the caller.
+Read an existing ChatGPT Web discussion into a local task. Recover the earlier
+exploration, drafts, relevant turns, and later corrections with their sources
+intact. The local task owner interprets that material alongside current user
+input and local evidence, then continues the work.
 
-Read [SKILL.md](SKILL.md) for the complete method. Examples: continue waiting for
-an acknowledged request; reconcile an interrupted first submission; submit an
-authorized exact follow-up once; retain an immutable receipt for the bound answer.
-This relay does not create or select conversations, change models or rewrite
-either side of the exchange.
+The relay is one-way and read-only. It reads an exact existing target. Chat
+creation, outbound messages, and model or account changes are outside its
+operation. See [SKILL.md](SKILL.md) for the full method.
 
-## Install and bind
+## Install and use
 
 Install `model-conversation-relay@boluopai` through the collection's
 [Codex instructions](https://github.com/boluopai-net/Yinyang/blob/main/docs/codex.md),
-or obtain this complete directory through
-[GitHub source](https://github.com/boluopai-net/Yinyang/tree/main/skills/model-conversation-relay)
-and your client's supported Skill mechanism. Installation supplies instructions,
-not account access, message authorization, browser control or a running service.
+or provide this directory through your host's supported Skill mechanism.
+Supply the existing conversation link, ID, or attributable task reference
+and explain what the local work needs from it.
 
-| Capability or companion | Actual requirement |
-| --- | --- |
-| Caller and private task storage | Required: exact conversation/mode/readiness binding, authorized operation, exact request bytes and SHA-256, prior turn/attempt evidence, and a private location for immutable request, response and receipt files. The caller retains surrounding task/source provenance and answer judgment. |
-| Native conversation adapter | Conditional: a currently exposed tool and schema that address the exact target and expose sufficient ordered-turn, running and acknowledgement evidence. The Codex App tool names in the entrypoint are examples, not portable API guarantees. Observe and send are separate capabilities and authorities. |
-| Controlled browser adapter | When using a browser, follow the selected tool's instructions and bind the exact conversation in the intended authorized session. See [browser-relay](https://github.com/boluopai-net/Yinyang/tree/main/skills/browser-relay) for route selection. |
-| Host continuation and credential owners | Supply supported waiting/resumption, actual login/consent boundaries and safe desktop behavior. A note does not schedule a wake-up; without supported continuation report the retained pending exchange. |
-| `cloud-local-workflow` | Optional host-specific provenance owner when already present. It is not a public collection member or installation prerequisite. Without it, retain task, source, model-selection and first-submission evidence in the caller's existing records. |
+Use a native reader that can verify the conversation and read the relevant
+turns. When it returns only previews or omits needed material, a controlled
+browser can read the same target in the intended authorized session. See
+[browser-relay](../browser-relay/) for supported route selection. Resolve
+session, account, and any private task storage through your own host.
 
-Keep transport receipts, actual conversations, account/profile identifiers and
-private requests outside the public package, plugin cache and public repository.
-Resolve all bindings from the recipient's current host; no author account,
-credential, profile, path or conversation is supplied here.
-
-## Evidence and limits
-
-The method freezes target and request identity, reconciles ordered turns before
-mutation, keeps one attempt in flight and treats acknowledged sends as pending
-even before a remote turn becomes visible. An idle target or observation lag does
-not authorize a resend. Explicit non-acceptance or an observed terminal incomplete
-response can justify only the exact retry allowed by the entrypoint. Interruption
-recovery retains acknowledgement and retry history instead of resetting them.
-
-A completed transport receipt binds an observed response to its request and
-target; it does not certify the answer's correctness, evidence quality or task
-completion. Keep the original response intact when evaluating or forwarding it.
-
-Package/discovery checks and offline reconciliation scenarios can establish
-delivery and inspect decision boundaries without sending a message. Actual
-authenticated transport, provider completeness signals and continuation must be
-verified on the recipient's real authorized exchange. Installing, authoring or
-testing this Skill supplies no authorization for a test advisory message.
-
-This public adaptation preserves the local exchange, reconciliation, waiting,
-retry, provenance and receipt method, with recipient-resolved host bindings and
-an optional provenance companion.
+For example, ask to carry an existing Web design exploration into local work,
+including the drafts it refers to and the user's corrections. The return
+identifies the discussion and scope read, locates the relevant material, and
+reports gaps such as missing turns, unavailable artifacts, or an answer still
+generating. Keep any retained private material in the local task's records.

@@ -1,7 +1,7 @@
 interface:
   display_name: "model-conversation-relay"
-  short_description: "Relay one exact exchange with a cloud conversation"
-  default_prompt: "Use $model-conversation-relay to complete one exact exchange through capable per-operation adapters. Keep response-turn reconciliation in the relay, treat an acknowledged native send as in flight even before its turn is visible, preserve exact target and request identity, and leave semantic evaluation with the caller."
+  short_description: "Read an existing ChatGPT Web discussion into a local task"
+  default_prompt: "Use $model-conversation-relay to read the specified existing ChatGPT Web discussion and bring its relevant exploration, drafts, turns, and corrections into the local task with exact source attribution. Use only read operations and report material gaps."
 
 policy:
   allow_implicit_invocation: true

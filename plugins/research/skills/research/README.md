@@ -35,6 +35,10 @@ analysis; the method calls for abstract public queries instead of exposing them.
 
 ## What to expect
 
+For a search-only request, expect the answer, its sources, and a brief practical
+next step or check. A design request develops the evidence into a proposal with
+alternatives and tradeoffs.
+
 The result should answer the question with traceable evidence and explain material
 dates, versions, conditions, coverage gaps, and disagreement. Provider statements,
 community reports, and direct observations have different evidential roles. For

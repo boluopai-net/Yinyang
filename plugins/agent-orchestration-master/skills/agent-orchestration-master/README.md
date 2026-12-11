@@ -19,11 +19,10 @@ audit's domain routing or repair authority.
 
 The conditional companion Skills `multi-agent-patterns` (topology design),
 `harness-engineering` (durable agent Harnesses), and `tool-design` (tool
-interfaces) are not included in this collection yet.
-`project-development`, `cloud-local-workflow`, and
-`model-conversation-relay` may be useful for the specific work they own; they
-are not required for ordinary delegation. Follow the current host's model
-policy and actual agent catalog; no model version is prescribed here.
+interfaces) are not included in this collection yet. For a new LLM project,
+`project-development` may be useful. When local work draws on an existing Web
+discussion, use [`model-conversation-relay`](../model-conversation-relay/) to read
+it with source attribution. Follow the current host's model policy and agent catalog.
 
 Host-native role support, isolation, and delegation interfaces are runtime
 capabilities, not Skill dependencies. Inspect them before dispatch and report

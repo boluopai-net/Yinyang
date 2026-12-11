@@ -19,9 +19,9 @@ authoring, integration, and publication, and
 roles, dispatch, coordination, and handoffs. They own their methods; this
 Skill keeps audit routing, domain authority, and completion judgment.
 
-Use [`research`](../research/) when external evidence is material and
-[`task-inquiry`](../task-inquiry/) when an unresolved user-owned choice needs
-to be framed. Learning audits may conditionally use
+Use [`research`](../research/) when external evidence is material. Bring a
+consequential unresolved user choice through the audit's human-judgment route.
+Learning audits may conditionally use
 [local-teacher](../local-teacher/) or [web-teacher](../web-teacher/) to understand
 the corresponding teaching method. See [browser-relay](../browser-relay/) for
 choosing a browser route. Download the needed companion directories; each retains its own

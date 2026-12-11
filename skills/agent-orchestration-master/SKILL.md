@@ -94,11 +94,10 @@ Follow the repository's existing worktree and cleanup owner rather than
 inventing another allocation protocol. A failed writer returns evidence;
 the task owner chooses repair, a revised package or a different capable route.
 
-An external advisory conversation is a separately selected contribution.
-`cloud-local-workflow` preserves provenance and first-target binding;
-`model-conversation-relay` preserves subsequent exact exchanges. Advice does
-not replace local implementation, actual-entrypoint evidence, or required
-independent review.
+A selected existing Web discussion can supply evidence to local work. Use
+[`model-conversation-relay`](../model-conversation-relay/) to read the relevant
+turns and drafts with source attribution. Local implementation, verification
+at the actual entrypoint, and required independent review keep their owners.
 
 ## Independent review and integration
 
