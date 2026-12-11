@@ -356,7 +356,7 @@ its result, without treating a shared bank as semantic convergence. The
 
 ## Integrate revised writing with its current use
 
-Use the [shared writing principles](shared.md#write-for-the-actual-use) to
+Use the [writing method](overview.md#write-for-the-actual-use) to
 review the complete revised text. Develop the concepts and purposes actually
 adopted and examine whether an addition changes them. A safety or access
 condition belongs with the host or tool whose operation it governs. Where a

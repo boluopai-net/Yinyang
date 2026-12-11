@@ -1,6 +1,6 @@
 # Writing the Revision Account
 
-[简体中文](revision.zh-CN.md) · [Writing the six accounts](overview.md) · [Shared writing principles](shared.md) · [Practical revision method](revision-method.md)
+[简体中文](revision.zh-CN.md) · [Writing the six accounts](overview.md) · [Practical revision method](revision-method.md)
 
 The revision account answers how the people and models in this particular
 practice reconsider what they understand, what they do, and how they change

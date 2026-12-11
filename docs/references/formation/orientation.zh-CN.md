@@ -1,6 +1,6 @@
 # 立场与方向的写作方法
 
-[English](orientation.md) · [六份描述的写作方法](overview.zh-CN.md) · [共同写作要求](shared.zh-CN.md)
+[English](orientation.md) · [六份描述的写作方法](overview.zh-CN.md)
 
 立场与方向说明本人希望这段合作服务于什么，理由是什么。写出工具、项目或一时的
 分工改变后，仍能用来理解这项选择的理由和判断尺度。
@@ -46,7 +46,7 @@
 目标本身也可以重新考虑。无限增强与永远回到旧状态，
 都不能独自定义进步。采用者可以选择其他目的；把理由留在这里，不在相连模型中反复抄写整套哲学。
 
-按照[写作方法](shared.zh-CN.md#write-for-the-actual-use)，使用明确的模型用语。
+按照[写作方法](overview.zh-CN.md#write-for-the-actual-use)，使用明确的模型用语。
 意象可以让关系变得可理解，同时写清应指引判断和行动的含义。公开论证留在既有维护者处，
 私人理由与出处由[证据材料](revision-method.zh-CN.md#来源与证据)支持。
 

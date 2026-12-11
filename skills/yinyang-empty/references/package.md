@@ -8,8 +8,9 @@ practical method entrances. It is a complete package for this purpose and includ
 includes unfilled Personal and Situated starters, for formation in a private copy.
 
 Empty has no `docs/` or `diagrams/` tree. Its `references/formation/` contains the
-[eight writing guides](formation/overview.md) and [practical revision method](formation/revision-method.md)
-in both languages. `references/` also holds Core views, practice
+[writing overview](formation/overview.md), the six individual guides, and the
+[practical revision method](formation/revision-method.md) in both languages.
+`references/` also holds Core views, practice
 overview, formation and revision, Personal organization, and this package guide.
 The entrypoint owns daily collaboration. Links to the author's essays are optional
 website reading, not missing package dependencies or an instruction to fetch the

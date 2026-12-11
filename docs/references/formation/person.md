@@ -1,6 +1,6 @@
 # Writing the Person Account
 
-[简体中文](person.zh-CN.md) · [Writing the six accounts](overview.md) · [Shared writing principles](shared.md)
+[简体中文](person.zh-CN.md) · [Writing the six accounts](overview.md)
 
 Write how this person participates in work that matters to them. Show what
 they actually do, which conditions make it possible, and what they want to

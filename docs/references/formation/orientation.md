@@ -1,6 +1,6 @@
 # Writing the Orientation Account
 
-[简体中文](orientation.zh-CN.md) · [Writing the six accounts](overview.md) · [Shared writing principles](shared.md)
+[简体中文](orientation.zh-CN.md) · [Writing the six accounts](overview.md)
 
 The orientation account explains what the person wants this collaboration
 to serve and why. Write down the reasons and standards that can still make
@@ -71,7 +71,7 @@ unlimited amplification nor permanent return to an old state defines progress.
 Recipients can adopt other aims; keep reasons here rather than repeating the
 whole philosophy across the connected models.
 
-Use explicit model-facing prose under the [writing method](shared.md#write-for-the-actual-use).
+Use explicit model-facing prose under the [writing method](overview.md#write-for-the-actual-use).
 An image can make a relation intelligible; state the meaning that should guide
 judgment and action. Keep developed public arguments at their existing owners,
 with private reasons and attribution in the [evidence material](revision-method.md#sources-and-evidence).

@@ -1,11 +1,12 @@
 # Writing the Relationship Account
 
-[简体中文](relationship.zh-CN.md) · [Writing the six accounts](overview.md) · [Shared writing principles](shared.md)
+[简体中文](relationship.zh-CN.md) · [Writing the six accounts](overview.md)
 
-The relationship account describes joint activity. Choose an exchange whose
-sequence you can recover. The [person](person.md) and [counterpart](counterpart.md)
-accounts explain what each participant contributes. Here, show how one
-contribution affects the other's next judgment, decision, or action.
+The [person](person.md) and [counterpart](counterpart.md) accounts describe the
+two participants. The relationship account shows how their different
+contributions make one continuing activity. Choose an exchange whose
+sequence you can recover, then show how one contribution affects the other's
+next judgment, decision, or action.
 
 ## Explain how the contributions fit together
 

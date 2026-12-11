@@ -64,7 +64,7 @@
 | 追赶已经成为义务，却不清楚它在生活中的位置 | [从追逐到生活中的修习](docs/stealing-fire.zh-CN.md#从追逐到生活中的修习)考察组织追逐的进步与自我图景，把哲学治疗、筏喻与可修订的手段联系起来，再把问题带回选定的活动与周围生活。 |
 | 已有起点，却找不到学习路线 | [已有材料与起步条件](docs/creation-method.zh-CN.md#从已有材料与实践起步)区分已有哲学写作、心理或生活材料、可用环境及其两两组合，说明下一项与模型共同发展的贡献，不设置封闭阶段或三门学科的必修课程。 |
 | 请求被理解了，伙伴的贡献却仍然不合适 | [工作模型的形成与修订](design-and-revision.zh-CN.md)联系人的描述、实际伙伴与双方关系。它帮助判断这里需要什么贡献及其理由，而不从一种偏好直接推出永久角色；由此能够一起修订相关理解与分工。 |
-| 需要把理解写成情境化描述 | [工作模型的形成与修订](design-and-revision.zh-CN.md#基于实际材料形成情境化版本)把理解与凝练的方法接到按问题定义的模型：[取向](formation/orientation.zh-CN.md)、[人](formation/person.zh-CN.md)、[伙伴](formation/counterpart.zh-CN.md)、[关系](formation/relationship.zh-CN.md)、[世界模型](formation/world.zh-CN.md)和[修订](formation/revision.zh-CN.md)。永久指引说明怎样写，实际描述有独立私人路径。[证据指引](formation/shared.zh-CN.md#从可归属的材料写起)支持按问题定义的模型。按受影响对象深入，不把指引当作个人内容。 |
+| 需要把理解写成情境化描述 | [六份描述的写作方法](formation/overview.zh-CN.md)给出六个问题、取证和凝练方法，以及各篇写法。[工作模型的形成与修订](design-and-revision.zh-CN.md)说明怎样使用和修订它们。 |
 | 思路或意象很有吸引力，却不清楚它应怎样影响实际工作 | [阴阳的实践指南](docs/creation-method.zh-CN.md)追踪表达、解释、实现与后果之间的关系。它帮助辨认工作中什么需要改变，这项思路才产生实质作用；返回的结果又能怎样改变原来的理解。 |
 | 文字中的安排说得通，实际环境却做着别的事 | [世界模型写作指南](formation/world.zh-CN.md)从本人的目的出发，追踪两种角色如何活动、双方能够构建哪些条件、实际又遇到怎样的回应。用结果检验这些安排让本人能够面对什么、做什么。 |
 | 模型提供更多解释，人却仍然无法继续 | [共同反思与继续培育](docs/participation-and-support.zh-CN.md)区分理解、提取术语、开始、选择回应、中断与切换。它帮助把贡献对准缺少的连接，并考察安排支持的协调成本是否消耗了它的收益。 |
@@ -147,7 +147,7 @@
 
 这些链接在完整的阴阳目录中解析。[阴阳的文件与更新约定](docs/skill-package.zh-CN.md)
 解释分发与私人支撑；材料缺失时应指出，不声称读过。实际私人出处位于已形成私人包的
-`references/personal/sources.md`；公开[证据指引](formation/shared.zh-CN.md#从可归属的材料写起)说明怎样维护。
+`references/personal/sources.md`；公开[证据指引](formation/overview.zh-CN.md#从可归属的材料写起)说明怎样维护。
 
 十张图提供直观入口，与[网站图集](https://boluopai.net/repositories/prometheus/#diagrams)相接：
 

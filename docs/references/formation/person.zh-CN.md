@@ -1,6 +1,6 @@
 # 个人模型的写作方法
 
-[English](person.md) · [六份描述的写作方法](overview.zh-CN.md) · [共同写作要求](shared.zh-CN.md)
+[English](person.md) · [六份描述的写作方法](overview.zh-CN.md)
 
 写本人怎样参与对他重要的工作。说明他实际做了什么、哪些条件使这项贡献可行，以及
 希望维持或发展什么。先找一项能追回来源的活动，再判断该次活动的理解能够用到哪些

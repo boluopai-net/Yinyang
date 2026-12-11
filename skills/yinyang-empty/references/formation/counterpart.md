@@ -1,6 +1,6 @@
 # Writing the Counterpart Account
 
-[简体中文](counterpart.zh-CN.md) · [Writing the six accounts](overview.md) · [Shared writing principles](shared.md)
+[简体中文](counterpart.zh-CN.md) · [Writing the six accounts](overview.md)
 
 Write what this model can contribute in the setting where the person uses
 it and which contribution they want. Start with a task and its evidence:
@@ -54,14 +54,10 @@ require environmental repair without refuting the wanted contribution.
 In a practice that adopts Yinyang's crossed arrangement, a model can take
 the logician's role toward a person's unfinished generation: develop its possible
 meaning, examine premises and sources, and make the consequences inspectable.
-This constructive scrutiny can require a complete argument, an artifact, or an
-implemented arrangement; it does not finish at commenting on the person's words.
-When the person takes up a decisive detail, the model can generate a different
-whole under the conditions that scrutiny revealed. Describe such movement when
-it belongs to the chosen relation, rather than treating the model as a permanent
-generator, judge, or executor. [Role return](https://boluopai.net/repositories/prometheus/source/skills/yinyang/references/docs/yinyang-and-taiji.html#returning-through-the-other-the-dialectical-meaning-of-role-change)
-develops the philosophical interpretation; this account states the actual
-contribution and its conditions.
+This scrutiny can take the form of a complete argument, artifact, or
+implemented arrangement. Describe what lets the model make that contribution.
+The [relationship guide](relationship.md#if-your-practice-uses-crossed-participation)
+follows how the two participants' contributions and roles change through the exchange.
 
 Give independent judgment content: what is being examined, what grounds the
 judgment, and how a warranted correction reaches the next contribution. Praise,

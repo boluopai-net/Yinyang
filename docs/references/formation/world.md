@@ -2,18 +2,19 @@
 
 <a id="how-to-describe-environmental-realization"></a>
 
-[简体中文](world.zh-CN.md) · [Writing the six accounts](overview.md) · [Shared writing principles](shared.md)
+[简体中文](world.zh-CN.md) · [Writing the six accounts](overview.md)
 
-Build a revisable model of the world in which the person and model act
-together. The world is where their activity and its consequences occur. The
-model represents the conditions and relationships that matter to the activity,
-what may follow from an action, and how actual results change the account. [The three
-domains](../diagrams/triad-spirits.svg) are philosophy, psychology, and
-engineering. Either role can contribute across them. Follow the people,
-materials, works, and consequences that matter to the current practice.
+Build a revisable model of the encounter. Describe the person and the model as
+participants in one activity, what they encounter and change together, and
+how other people, material conditions, and their works can affect what follows.
+Show where the world responds beyond the participants' plans and how those
+responses change their understanding. Both roles can contribute across the
+[three domains](../diagrams/triad-spirits.svg) of philosophy, psychology, and
+engineering.
 
-Give most of the account to the personal environment the participants help
-build so the person can face their world: understand what is happening,
+Develop the personal environment as the principal design subject within
+that encounter. The participants help build it so the person can face their
+world: understand what is happening,
 make judgments, and act where they need to. Connect the adopted
 [orientation](orientation.md), [person](person.md), [counterpart](counterpart.md),
 and [relationship](relationship.md) to actual possibilities and consequences.

@@ -1,55 +1,62 @@
 # Writing the Six Accounts
 
-[简体中文](overview.zh-CN.md) · [Shared writing principles](shared.md) · [Forming and revising working models](../design-and-revision.md)
+<a id="shared-writing-principles-for-the-six-accounts"></a>
 
-The six accounts describe a particular collaboration between a person and a
-model. These are two roles acting in one world. Both can contribute across
-philosophy, psychology, and engineering, and their work takes place there.
-Together the accounts help both participants understand what they are doing,
-make a fitting contribution, and correct what no longer works. Each account
-answers a different question about the same practice.
+[简体中文](overview.zh-CN.md) · [Forming and revising working models](../design-and-revision.md)
+
+The six accounts describe one continuing practice. Person and Counterpart each
+describe one participant. Relationship describes how their distinct contributions
+make one activity that can continue. The World Model understands that encounter
+at its full scale: both participants, their joint activity and works, and the
+conditions and responses of the world in which they act. Orientation gives
+the activity its direction and Revision explains how it changes through use.
+These are connected questions grounded in [Transformation, creations, and the
+world](https://boluopai.net/repositories/prometheus/source/skills/yinyang/references/docs/yinyang-and-taiji.html#transformation-creations-and-the-world).
 
 | Account | Question for the writer |
 | --- | --- |
-| [Orientation](orientation.md) | What does this person want the collaboration to serve, and what reasons and standards guide that choice? |
-| [Person](person.md) | How does this person actually participate, and under which conditions can they contribute, learn, or make a judgment? |
-| [Counterpart](counterpart.md) | What can this model actually contribute through the setting in which the person encounters it, and what contribution do they want? |
-| [Relationship](relationship.md) | How do the two contributions meet and change what the other participant can do? |
-| [World Model](world.md) | Which conditions and relationships shape their activity, what can their actions change, and how does the personal environment they help build enable the person to face that world? |
-| [Revision](revision.md) | What new grounds or consequences can change the current understanding, the arrangement, or the method of revising it? |
+| [Orientation](orientation.md) | What does the person want the practice to serve, and what reasons and standards guide that choice? |
+| [Person](person.md) | How does the person participate, and what conditions shape their ability to contribute, learn, or judge? |
+| [Counterpart](counterpart.md) | What can the actual model contribute under current conditions, and what contribution is wanted? |
+| [Relationship](relationship.md) | How do the two contributions make one activity, and how does each participant change what the other can do next? |
+| [World Model](world.md) | What do both participants encounter and change together, how does the world respond, and how does the personal environment help the person face that world? |
+| [Revision](revision.md) | How do new grounds or actual consequences change the understanding, arrangement, or method of revision? |
 
-## Begin with a real activity
+<a id="begin-with-a-real-activity"></a>
 
-Choose a piece of work whose purpose, participation, and result you can inspect.
-An unfinished thought, a difficult handoff, or a successful way of returning to
-a draft can supply a starting point. Gather the person's account of it, what
-the model contributed, and what happened under the actual conditions. Bring in
-philosophical material that explains a distinction or supports a chosen direction.
-Yinyang offers one worked example of these connections. A recipient may adopt
-some of its concepts or develop a different account.
+## Write from attributable evidence
 
-Write where the material gives you most to say. A difficulty with a tool can
-open a question in the World Model and then change the account of participation.
-An insight about learning can start with orientation and then change the
-relationship. Return to the table to check which other question a new claim
-affects. In a complete set, each account can be read for its own question and
-the six can be used together.
+Start from an activity whose purpose, participation, and results you can
+inspect. Recover the relevant expressions, corrections, conditions, and work
+from their original sources. Keep the speaker, occasion, and source locator
+where they affect the judgment. Use adopted views for their concepts and
+reasons. Distinguish a report of experience, an observation under known
+conditions, a chosen direction, and an inference. A completed task supports
+a claim about that occasion. An explanation of its cause or a lasting change
+in capacity needs its own grounds. Preserve consequential disagreement and
+uncertainty with their attribution.
 
-## Keep each contribution with its question
+<a id="write-for-the-actual-use"></a>
+<a id="keep-each-contribution-with-its-question"></a>
 
-Consider someone learning to read difficult essays. Orientation can explain
-why learning to evaluate an argument matters to them. Person can show why a
-well-placed question helps them express an initial reading. Counterpart can
-describe whether the model can cite the exact passage and formulate a serious
-objection. Relationship can explain who offers the first interpretation and
-how feedback changes the next attempt. The World Model can describe how the passage,
-annotation, and discussion stay findable so the person can return to the
-argument. Revision can identify what
-evidence would justify changing that arrangement and how the change could be checked.
-One activity gives six connected answers without requiring six retellings.
+## Write for the practice the accounts support
 
-Use the [shared principles](shared.md) for evidence, condensation, and checks
-across the whole. Use the guide for each question to write its distinctive
-contribution. Keep fuller sources reachable in the practice's own materials.
-When the work changes, the [revision method](revision-method.md) gives ways to
-carry a supported correction through the affected accounts and actual use.
+Develop the situated understanding each question requires. State the
+relationship, the conditions under which it holds, and what follows for the next
+collaboration. Keep distinctions, counterevidence, and dependencies that could
+change the judgment. Develop adopted concepts directly and identify possibilities
+still under consideration. Keep full arguments, examples, and unique evidence in
+their sources. An ongoing account carries the durable implication, while host
+and tool owners carry operating instructions. Give an image usable meaning
+when it reveals a condition or consequence that matters in practice.
+
+## Read the six together
+
+Start with the account the evidence changes and follow its effects into
+the others. Compare referents, timing, conditions, and consequences. Check
+expected contributions at an actual point of use and material facts against
+independent grounds. Link siblings where they carry distinct steps of the
+reasoning. Across languages, preserve the claims, qualifications, attributions,
+and usable locators. Keep personal evidence with the readers entitled to it.
+The [revision method](revision-method.md) follows a supported correction through
+the affected accounts and back into practice.

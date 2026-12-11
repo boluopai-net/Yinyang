@@ -1,6 +1,6 @@
 # 修订方式的写作方法
 
-[English](revision.md) · [六份描述的写作方法](overview.zh-CN.md) · [共同写作要求](shared.zh-CN.md) · [实际工作的修订方法](revision-method.zh-CN.md)
+[English](revision.md) · [六份描述的写作方法](overview.zh-CN.md) · [实际工作的修订方法](revision-method.zh-CN.md)
 
 修订方式回答的是，在这项具体实践里，人与模型怎样重考原有理解、实际做法以及修订本身。
 写出什么会开启修改、谁的什么贡献能够改变判断，以及双方怎样知道改变取得了什么效果。

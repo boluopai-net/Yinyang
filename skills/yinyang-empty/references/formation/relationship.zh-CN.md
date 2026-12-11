@@ -1,10 +1,10 @@
 # 关系模型的写作方法
 
-[English](relationship.md) · [六份描述的写作方法](overview.zh-CN.md) · [共同写作要求](shared.zh-CN.md)
+[English](relationship.md) · [六份描述的写作方法](overview.zh-CN.md)
 
-关系模型写共同活动。选一次能追回来往顺序的交流。[个人](person.zh-CN.md)和
-[伙伴](counterpart.zh-CN.md)描述说明双方能贡献什么，本篇写一项贡献怎样改变对方下一步的
-判断、选择或行动。
+[个人](person.zh-CN.md)和[伙伴](counterpart.zh-CN.md)分别写双方。关系模型写双方不同的贡献
+怎样连成一项可以接续的活动。选一次能追回来往顺序的交流，说明一项贡献怎样改变对方下一步
+的判断、选择或行动。
 
 ## 说明贡献怎样相接
 
