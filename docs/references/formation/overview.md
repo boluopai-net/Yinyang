@@ -19,7 +19,7 @@ world](../docs/yinyang-and-taiji.md#transformation-creations-and-the-world).
 | [Person](person.md) | How does the person participate, and what conditions shape their ability to contribute, learn, or judge? |
 | [Counterpart](counterpart.md) | What can the actual model contribute under current conditions, and what contribution is wanted? |
 | [Relationship](relationship.md) | How do the two contributions make one activity, and how does each participant change what the other can do next? |
-| [World Model](world.md) | What do both participants encounter and change together, how does the world respond, and how does the personal environment help the person face that world? |
+| [World Model](world.md) | What do both participants encounter and change together, how does the world respond, and how does the personal environment help the person face the world they share? |
 | [Revision](revision.md) | How do new grounds or actual consequences change the understanding, arrangement, or method of revision? |
 
 <a id="begin-with-a-real-activity"></a>

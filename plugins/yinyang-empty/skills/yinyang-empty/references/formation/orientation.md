@@ -51,7 +51,7 @@ The [person](person.md), [counterpart](counterpart.md), and
 [relationship](relationship.md) remain three distinct subjects of understanding. The
 orientation supplies their adopted interpretive and evaluative direction.
 The [World Model](world.md) describes the conditions in which the roles act and how a
-personal environment helps the person face their world.
+personal environment helps the person face the world they share.
 [Revision](revision.md) guides the writing of one's actual revision method.
 These files have different responsibilities. A value commitment differs
 from an explanation of a person's experience, and the world of the activity

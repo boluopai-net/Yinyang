@@ -13,9 +13,8 @@ responses change their understanding. Both roles can contribute across the
 engineering.
 
 Develop the personal environment as the principal design subject within
-that encounter. The participants help build it so the person can face their
-world: understand what is happening,
-make judgments, and act where they need to. Connect the adopted
+that encounter. The participants help build it so the person can face the world they share,
+understand what is happening, make judgments, and act where they need to. Connect the adopted
 [orientation](orientation.md), [person](person.md), [counterpart](counterpart.md),
 and [relationship](relationship.md) to actual possibilities and consequences.
 Write what an arrangement enables, for whom, and under which conditions. For

@@ -555,7 +555,7 @@ among their grounds. Orientation articulates the values and direction you adopt;
 understanding of the actual person; counterpart relates available capacity to
 wanted contribution; relationship explains joint activity; the World Model
 describes the conditions and consequences of their activity and how the personal
-environment they help build lets the person face that world. The [writing guides](../design-and-revision.md#form-a-situated-version-from-actual-material)
+environment they help build lets the person face the world they share. The [writing guides](../design-and-revision.md#form-a-situated-version-from-actual-material)
 develop these different responsibilities.
 
 Preserve supported substance and rewrite the relations that changed. Distinguish
