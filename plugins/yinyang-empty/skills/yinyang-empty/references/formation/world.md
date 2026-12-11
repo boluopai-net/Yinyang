@@ -33,13 +33,7 @@ detailed operating or maintenance instructions when readers need them.
 
 ## Give the relation a reachable working form
 
-Start with activities the participants undertake and the points where a
-contribution depends on a resource, channel, or action route. A person may
-express an unfinished idea in speech; the counterpart receives a transcript,
-recovers a work, inspects sources, and writes or implements a result. Explain
-the passage among these contributions. Take account of the person's attention,
-places, other people, and social evaluation where they affect the activity,
-as well as the computer through which contributions are realized.
+Trace the people, resources, channels and conditions on which each contribution depends. Distinguish what the participants can change together from outcomes that depend on other people’s judgments and the properties of things.
 
 Ground the account in current evidence. Identify maintained owners and usable
 locators. A human-visible file is not automatically model-readable; a named
@@ -116,19 +110,6 @@ the next action inaccessible. Describe the actual passage that needs support,
 the contributions involved, and where it fails. Keep a proposed route recognizable
 as a proposal until its availability and effects are established.
 
-Consider a fictional return to an unfinished argument. The saved note accurately
-recalls the discussion, yet leaves the person to find the draft and reconstruct
-where to begin. The missing relation joins the open question, its passage in
-the current draft, and an available next contribution. More recap may preserve
-content without supplying that relation.
-
-A fitting direction could ask the model to recover the question in the draft,
-explain the unresolved difference, and prepare or carry the next authorized
-contribution there. A direct passage link or editable opening can make it usable.
-If the purpose is to practice constructing the argument, comparing possible
-openings may fit better than a completed replacement. The instruction, interface,
-and allocation express the same relation; actual use tests whether they do so.
-
 ## Attention, participation, and inquiry
 
 Allocate contributions by actual capability, available channels, and wanted
@@ -151,8 +132,7 @@ supervision, handoff repair, or repeated context reconstruction.
 Make the coupled system's working path concrete: what input reaches which
 participant, which description is interpreted, what tools or arrangements
 realize the change, and how its effects become available for comparison.
-Describe useful simulation resources already present, such as examples,
-sketches or prototypes, and the conditions they represent. Let actual use
+Describe useful simulation resources already present, and the conditions they represent. Let actual use
 test the expected relation. Software can change immediately while bodily
 skill, habits and social relations develop through later participation;
 the World Model supplies these conditions to evaluation and revision.
@@ -176,13 +156,6 @@ Existing permissions, consent, safety, and publication authority retain their sc
 Write what each kind of evidence establishes. A changed source establishes an
 edit. Successful retrieval establishes availability. Observing people use the
 ordinary entrypoint can show whether the arrangement supports the activity.
-
-For the return-to-writing example, inspect an actual return in an authorized
-task. Does the open claim lead to the correct passage and a usable contribution?
-If the instruction never reaches the model, investigate delivery or precedence.
-If it is followed but adds only recap, revise the interpretation of support.
-If a finished passage displaces wanted practice, reconsider the division of
-participation. These outcomes call for different repairs.
 
 Keep planned and realized arrangements distinct. An unavailable route may need
 repair; persistent poor fit may challenge the person account, relationship,

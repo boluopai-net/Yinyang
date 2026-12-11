@@ -18,35 +18,11 @@ structure is clear. The model can investigate and articulate it; the resulting
 proposal gives the person something new to understand, choose, or correct.
 Neither must finish their contribution before the other can begin.
 
-Write the actual division of work and the reason it serves this activity.
-A paragraph can follow the request, first contribution, reply, and resulting
-change. In a fictional drafting session: “I described a problem with the
-introduction. The model returned two ways of orienting a new reader. I chose
-the one that began with the disputed claim, and the model checked how that
-choice carried into the remaining headings.” In a writing exercise the same
-person might draft the openings before asking for comparison. Ground the
-choice of division in the purpose and evidence for each activity.
-
 <a id="explain-exchange-and-return-where-they-matter"></a>
 
 ## If your practice uses crossed participation
 
-Yinyang offers one example for practices that value development through
-different roles: **the person enacts the
-language-model-like role of open generation; the model enacts the human
-logician's role of developing, distinguishing, and scrutinizing.** The actual
-participants remain themselves. A generative opening can be an image, a
-question, or an objection, without first becoming a finished specification.
-The model develops it into arguments, alternatives, writing, and usable work,
-making relevant grounds available for the person's next contribution.
-
-For example, the person offers an unfinished account of independence. The model
-develops its implications and writes a passage. A detail makes the person
-recognize that receiving support has been confused with losing agency: the
-person now scrutinizes the distinction, while the model generates a different
-whole and carries the correction into the work. On returning, the person can
-retain both entrusting unfinished generation and taking up decisive judgment;
-the model's renewed generation retains the conditions exposed by scrutiny.
+When participants exchange roles, distinguish each participant from the role they take up. Describe who initiates generation, who develops and examines it, and how each uses the understanding gained through the other on returning.
 
 This [attempt, feedback, and renewed generation](../docs/yinyang-and-taiji.md#attempt-feedback-and-renewed-generation)
 brings the model's development and reasoned criticism into the person's next

@@ -50,6 +50,10 @@ their sources. An ongoing account carries the durable implication, while host
 and tool owners carry operating instructions. Give an image usable meaning
 when it reveals a condition or consequence that matters in practice.
 
+Write the accounts in the third person. Identify whose wishes, experiences, judgments and interpretations are being described. Reserve the first person for attributable quotations.
+
+**The six existing accounts are the examples of this writing method.** Read them together to see how the same material grounds different judgments and how the accounts connect. Check those judgments against the original statements, works and activities of the people involved.
+
 ## Read the six together
 
 Start with the account the evidence changes and follow its effects into

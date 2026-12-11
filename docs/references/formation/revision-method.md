@@ -375,9 +375,7 @@ Different materials support different claims. A person's report grounds what
 they expressed or experienced in context; an explanation offered with it still
 needs assessment. Observed work shows what happened under inspected conditions.
 A chosen commitment states a direction; philosophy contributes concepts and
-reasons. In a fictional reading example, reporting greater ease supports
-experienced ease, and reaching the right passage supports access. Lasting
-learning and the cause of improvement need further evidence.
+reasons. Lasting changes in capacity and their causes require further evidence.
 
 Keep temporal scope and uncertainty intelligible. Later speech may correct an
 interpretation, describe a new situation, or introduce unresolved conflict.
@@ -450,9 +448,7 @@ wholly technical. Maintain their concrete operating instructions, including tool
 access, file storage, and publication, with the owners of those operations.
 Use the [continuous balance described in the practice guide](../docs/creation-method.md#three-layers)
 to locate what needs revision, and follow what changes in meaning or practice.
-In the Core views and working models, interleave concise literary
-images or examples with precise concepts and technical reasoning where they
-clarify the same relation. Preserve the conclusions, distinctions, conditions,
+The Core views may develop arguments through images and examples. Before revising any account, read the [writing method](overview.md) and all six existing accounts. Describe the durable relationships supported by the material, omitting illustrations and arguments already supplied in the injected views. Preserve the conclusions, distinctions, conditions,
 dependencies, and inferences needed in use, with consequential tables and the
 explanation needed to interpret them. Compare the philosophical
 sources, the Core views, and the six practical accounts together. Merge

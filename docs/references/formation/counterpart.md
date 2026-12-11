@@ -24,26 +24,12 @@ limit. Inspect present conditions when they matter, and retain volatile model
 selection and credential mechanics with their actual environment owner.
 An account can identify the relevant consumer without duplicating a routing menu.
 
-Compose a paragraph that states the wanted contribution, its conditions,
-and the evidence of performance. For example: “In shared-document reviews
-the model can quote and compare the sections it has received. I want a grounded
-objection before I edit. In last week's reviews it found contradictory
-definitions. Editing the source goes through the document owner.” The reader
-can see which contribution to try and what evidence and authority it depends on.
-
 ## Make independent judgment usable
 
 When independent investigation is wanted, describe what the counterpart can
 recover or decide using the evidence available. State which differences or
 uncertainty the person needs to judge. A reasoned disagreement, useful
 alternative, or recognized error may be the contribution the work calls for.
-
-For a fictional example, help with an argument may mean drafting it, explaining
-an inference, or exposing a serious objection. A broad description such as
-“intellectual partner” cannot choose among them. The current purpose and exchange
-determine the needed contribution. Carrying the reasoning can support authorship
-in a production task while defeating a chosen exercise in making that inference.
-The [relationship guide](relationship.md) develops the resulting allocation.
 
 Describe observed response patterns and
 their conditions; explain uncertainty where it changes use. A tool failure can

@@ -9,12 +9,7 @@ judgment, and how the partners know what the change accomplished.
 
 ## Use a revision you can recover
 
-Start from a consequential example: a person corrects an interpretation,
-evidence challenges a premise, or an arrangement has an unexpected effect.
-Read the original expression, the interpretation previously adopted, the new
-grounds, and the observable result where available. Name what each source
-supports. A successful adaptation may show better access, while the proposed
-explanation of a person's experience remains open.
+Compare the original expression, the earlier interpretation, new grounds and observed effects. Explain what warrants changing the judgment and what remains open.
 
 Describe the triggering event and the relation it reopened. Show how the
 participants determined whether to revise a local statement, a division of
@@ -25,12 +20,7 @@ change what follows.
 
 ## Show how the correction travels
 
-Trace one significant change from its grounds to its observed consequence.
-Explain which of the other accounts it affects and where their evidence belongs.
-Give each dependency a reason. For instance, a change in what the person wants
-to learn can alter both the counterpart's expected contribution and the place
-where it appears in the working environment. Show what the participants can
-inspect once the change reaches use.
+Trace a change from its grounds to its consequences. Identify which accounts depend on the judgment, where the evidence belongs and how the participants can check the result in use.
 
 The World Model describes the current route and its effects. The
 revision account explains how use can alter that route and the understanding
@@ -40,21 +30,7 @@ the purposes, grounds, choices, and limits that give the procedure its meaning.
 
 ## Let experience revise the method itself
 
-Use a passage such as this fictional example to make the return concrete:
-
-> We used to mark a reading aid complete when its notes were saved. During
-> a real return to the text, the reader could find the notes but could not
-> reach the exact paragraph they discussed. We changed the acceptance check
-> to start at the reader's ordinary entry and follow one note back to its
-> passage. The next session verified that route. Whether the aid also improves
-> the reader's independent interpretation remains a separate question.
-
-The example identifies the earlier judgment, the observation that changed it,
-and the revised way of checking the work. In your account, explain what belongs
-to the person to decide, what the model can investigate or implement, and how
-either participant can reopen a provisional choice. An adopted method may
-change from one setting to another as participants, available sources, and
-ways of working change.
+Explain what the previous judgment missed, which observation prompted a change and how later use can establish whether the new method helps. Distinguish the person’s decisions from the model’s investigation and implementation. Revisit the scope of the method as participants, material and conditions change.
 
 End with a check the partners can actually use. Follow dependencies across
 the six accounts, keep consequential uncertainty with the affected claim, and

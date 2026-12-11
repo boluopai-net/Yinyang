@@ -39,15 +39,6 @@ support or obstruct that activity? What do they want to keep, change, or learn?
 These questions orient connected prose; they are not compulsory fields. Explain
 supported relations and keep an unknown relation unknown.
 
-A fictional paragraph might read: “In two discussions of an essay, a question
-about the author's conclusion helped me formulate my own reading. When the
-model supplied an outline first, I followed its argument and made fewer
-observations of my own. Next time I want to offer my reading first.” It
-connects a particular activity, the person's report, and a choice for a later
-occasion. Compare other episodes to distinguish the effect of timing from
-differences in text or prior knowledge. In work whose aim is a finished
-reference, the same person may prefer quicker delivery.
-
 <a id="event-stream-psychological-modeling"></a>
 <a id="psychological-modeling-from-event-history"></a>
 
@@ -91,7 +82,7 @@ automatically become this practice's method.
 Natural language can directly express meanings, situations, and relations,
 making condensed understanding available for cooperation. Its philosophical
 contribution comes from examining the concepts through which the person is
-understood, such as ability, progress, or selfhood. This differs from proposing
+understood. This differs from proposing
 an explanation of a psychological pattern, although the two can inform one
 another. Reading and using an account then becomes part of the next encounter:
 the person may recognize a relation, contest an interpretation, or find a new
@@ -108,12 +99,7 @@ to revise what the conceptual model says.
 
 ## Preserve the grounds of interpretation
 
-A reported experience, explanatory interpretation, preference, and chosen
-direction support different conclusions. A report that one exchange felt
-interruptive does not establish that every question harms attention. Choosing
-that the model carries implementation is a response whose fit still needs use.
-Preserve these distinctions wherever a future counterpart could turn a local
-observation into a standing rule.
+Experience reports, interpretations, preferences and chosen directions have different grounds. State the conditions that affect the judgment, what supports extending an observation across situations and which interpretations remain open.
 
 Understand selection in the person's adopted model and environment as a possible
 extended realization of preference. Compare expression, alternatives, use, and
@@ -144,15 +130,7 @@ a deficit.
 
 ## Let understanding change the collaboration
 
-Make the account useful for reasoning about change. Describe a relevant activity
-through its conditions and contributions: for example, a person sketches an
-idea, compares model-produced alternatives and identifies a relation to revise.
-Explain how a proposed support might alter that participation, what the person
-can already do, and what later experience would help distinguish the expectation
-from an alternative. Preserve embodied, relational and temporal conditions in
-such scenarios. Subsequent activity can correct the account and reveal a new
-capacity or cost. This functional understanding gives personal RSI a grounded
-object while richer Personal material retains the person's experience and history.
+Explain which conditions shape participation and what changes could open up further action. Distinguish present capability, expected effects and observed changes. Preserve bodily, relational and temporal conditions and the grounds for distinguishing competing explanations.
 
 Relate the account to the adopted [orientation](orientation.md), the actual
 [counterpart](counterpart.md), and the chosen [relationship](relationship.md).
