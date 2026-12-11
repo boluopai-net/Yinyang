@@ -29,7 +29,7 @@ The six `status: unfilled` starters live at
 If an earlier private copy has a filled `references/situated/environment.md`,
 use it as source material for `references/situated/world.md`. Preserve its
 evidence, add what the person and model encounter in their shared world, and
-point the private context binding to the new account.
+point the private context binding to the World Model.
 Form their content through the simple or complex route in the
 [reference and method overview](creation-method.md#choose-2x2), retaining versions in private Git/GitHub.
 The complex route can project results to these files or bind all six complete bodies through a private index;

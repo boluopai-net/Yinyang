@@ -46,7 +46,7 @@ Plugin cache files are replaceable. Keep your personal version in your own
 private Skill source, outside the plugin cache and marketplace checkout.
 Have Codex copy the complete Empty package there, preserve an existing
 personal version, form six accounts of orientation, person, counterpart, relationship,
-world, and revision under `references/situated/` and the evidence entrance at
+world model, and revision under `references/situated/` and the evidence entrance at
 `references/personal/sources.md`,
 and register that private Skill through your client's actual discovery mechanism.
 Once that personal Skill is active, disable the distribution plugin to avoid

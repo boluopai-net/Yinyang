@@ -14,7 +14,7 @@ practice.
 ## Common and situated content
 
 The six bilingual formation guides define the full questions and reading roles
-of orientation, person, counterpart, relationship, world and revision.
+of orientation, person, counterpart, relationship, world model and revision.
 Each synthesis instruction draws on the six complete guides and relevant actual
 grounds. [Formation and revision](../design-and-revision.md) owns their distinct
 subjects, connected scope and whole-six coherence.
@@ -34,7 +34,7 @@ this page locates the private files and their updates:
 | Person | `references/situated/person.md` |
 | Counterpart | `references/situated/counterpart.md` |
 | Relationship | `references/situated/relationship.md` |
-| World | `references/situated/world.md` |
+| World Model | `references/situated/world.md` |
 | Actual situated revision method | `references/situated/revision.md` |
 
 Before ordinary personal collaboration, all six complete actual accounts must

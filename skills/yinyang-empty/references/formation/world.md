@@ -1,10 +1,13 @@
-# Writing the World Account
+# Writing the World Model
 
 <a id="how-to-describe-environmental-realization"></a>
 
 [简体中文](world.zh-CN.md) · [Writing the six accounts](overview.md) · [Shared writing principles](shared.md)
 
-Describe the world in which the person and model act together. [The three
+Build a revisable model of the world in which the person and model act
+together. The world is where their activity and its consequences occur. The
+model represents the conditions and relationships that matter to the activity,
+what may follow from an action, and how actual results change the account. [The three
 domains](https://boluopai.net/repositories/prometheus/source/skills/yinyang/references/diagrams/triad-spirits.svg) are philosophy, psychology, and
 engineering. Either role can contribute across them. Follow the people,
 materials, works, and consequences that matter to the current practice.
@@ -152,7 +155,7 @@ Describe useful simulation resources already present, such as examples,
 sketches or prototypes, and the conditions they represent. Let actual use
 test the expected relation. Software can change immediately while bodily
 skill, habits and social relations develop through later participation;
-the World account supplies these conditions to evaluation and revision.
+the World Model supplies these conditions to evaluation and revision.
 
 Show what each form contributes. Natural language can express flexible judgment.
 A deterministic mechanism can carry a concrete operation when it needs reliable
@@ -162,7 +165,7 @@ it, or mark the candidate that remains to be tried.
 
 Give each consumer enough context and reason to perform its contribution
 independently. Different contracts or observed behavior can justify different
-instructions; model names alone do not. The World account records which
+instructions; model names alone do not. The World Model records which
 routes fit here, without introducing a registry or background rewrite service.
 Existing permissions, consent, safety, and publication authority retain their scope.
 

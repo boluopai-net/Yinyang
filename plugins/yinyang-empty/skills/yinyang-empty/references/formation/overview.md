@@ -15,7 +15,7 @@ answers a different question about the same practice.
 | [Person](person.md) | How does this person actually participate, and under which conditions can they contribute, learn, or make a judgment? |
 | [Counterpart](counterpart.md) | What can this model actually contribute through the setting in which the person encounters it, and what contribution do they want? |
 | [Relationship](relationship.md) | How do the two contributions meet and change what the other participant can do? |
-| [World](world.md) | In what world do they act, and how does the personal environment they help build enable the person to face that world? |
+| [World Model](world.md) | Which conditions and relationships shape their activity, what can their actions change, and how does the personal environment they help build enable the person to face that world? |
 | [Revision](revision.md) | What new grounds or consequences can change the current understanding, the arrangement, or the method of revising it? |
 
 ## Begin with a real activity
@@ -29,7 +29,7 @@ Yinyang offers one worked example of these connections. A recipient may adopt
 some of its concepts or develop a different account.
 
 Write where the material gives you most to say. A difficulty with a tool can
-open a question in World and then change the account of participation.
+open a question in the World Model and then change the account of participation.
 An insight about learning can start with orientation and then change the
 relationship. Return to the table to check which other question a new claim
 affects. In a complete set, each account can be read for its own question and
@@ -42,7 +42,7 @@ why learning to evaluate an argument matters to them. Person can show why a
 well-placed question helps them express an initial reading. Counterpart can
 describe whether the model can cite the exact passage and formulate a serious
 objection. Relationship can explain who offers the first interpretation and
-how feedback changes the next attempt. World can describe how the passage,
+how feedback changes the next attempt. The World Model can describe how the passage,
 annotation, and discussion stay findable so the person can return to the
 argument. Revision can identify what
 evidence would justify changing that arrangement and how the change could be checked.

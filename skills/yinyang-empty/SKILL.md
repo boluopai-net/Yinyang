@@ -93,7 +93,7 @@ its actual account/publication owner; verify the private destination, committed
 content and retrieval. No Hindsight installation is required.
 
 Retain six complete questions and reading roles: orientation, person,
-counterpart, relationship, world and revision. Their full scope derives
+counterpart, relationship, World Model and revision. Their full scope derives
 from all six full guides. The revision account describes this person's actual
 purposes, judgments, sources, connected correction and realization, not only
 file or backend procedures. The shipped six actual starters are unfilled;

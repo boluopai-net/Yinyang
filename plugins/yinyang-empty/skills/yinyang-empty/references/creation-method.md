@@ -53,7 +53,7 @@ For example, someone who always works at one desk may prefer it, need the equipm
 
 ## Philosophy and the personal environment revise one another
 
-Begin with what the person is trying to face or do. Describe the activity, how the two roles contribute, the conditions they meet, and what happens when an action or work reaches other people, systems, or materials. For computer-mediated work, identify the files, interfaces, and tools the two can shape and check which effects they actually make available to the person. The [world writing guide](formation/world.md#derive-behavior-in-context) develops this connection.
+Begin with what the person is trying to face or do. Describe how the two roles contribute, which conditions they meet, and what they expect an action or work to change. Test that expectation against what happens. For computer-mediated work, this can mean checking whether an interface change helps the reader return to their passage. See the [world model writing guide](formation/world.md#derive-behavior-in-context).
 
 Make the views and accounts relevant to everyday work available to the model, for example in its standing instructions. Have it use them to adjust a tool or an arrangement for something you already do. Notice a difficulty, propose an explanation in ordinary language, ask the model for a counterexample, and try it against what happens. Ask what became easier, what cost appeared, what you learned, and whether working together in this way supports what you want to develop. Use that evidence to revise the relevant understanding or arrangement. Methods that prove useful across cases can become tools or Skills.
 

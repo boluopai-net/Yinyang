@@ -286,7 +286,7 @@ same responsibilities natively. Tool choice does not change their grounding:
 4. **Synthesize the six, check the whole, and realize it.**
    Derive direct synthesis instructions, or each native `source_query`, from all
    six full guides and current grounds. Refresh the affected accounts, preserving orientation,
-   person, counterpart, relationship, world and actual revision as complete
+   person, counterpart, relationship, World Model and actual revision as complete
    functional questions. Check their shared premises, relations and practical
    consequences together, repair affected questions/sources and refresh dependent
    results. Carry necessary changes into Skills, prompts and the environment
@@ -315,7 +315,7 @@ Read all six complete accounts as a connected whole, not six independently
 successful jobs. Compare shared premises, concepts and referents, conditions
 and time, participant capacities, responsibilities and practical consequences.
 An adopted direction, described person, wanted counterpart contribution, joint
-relationship, world and actual revision method must make their
+relationship, World Model and actual revision method must make their
 relevant relations intelligible together. Preserve real conflict or uncertainty;
 coherence does not require fabricated agreement or collapse the subjects.
 
@@ -546,9 +546,9 @@ Read the philosophy alongside the personal references refreshed through the
 models serving a fitting personal environment, with psychological understanding
 among their grounds. Orientation articulates the values and direction you adopt; person grounds
 understanding of the actual person; counterpart relates available capacity to
-wanted contribution; relationship explains joint activity; World describes
-where they both act and how the personal environment they help build lets the
-person face that world. The [writing guides](../design-and-revision.md#form-a-situated-version-from-actual-material)
+wanted contribution; relationship explains joint activity; the World Model
+describes the conditions and consequences of their activity and how the personal
+environment they help build lets the person face that world. The [writing guides](../design-and-revision.md#form-a-situated-version-from-actual-material)
 develop these different responsibilities.
 
 Preserve supported substance and rewrite the relations that changed. Distinguish
@@ -606,7 +606,7 @@ Specialist Skills retain their own methods and task responsibilities.
 Repair actual mismatches: contradictory instructions, inaccessible context,
 an unsuitable interface, or machinery whose contribution has disappeared.
 Remove displaced guidance and keep what still works. The
-[World writing guide](world.md) develops realization;
+[World Model writing guide](world.md) develops realization;
 use your environment's actual authoring, implementation, and publication routes.
 
 <a id="make-webpage-revisions-visible-before-publication"></a>

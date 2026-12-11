@@ -50,7 +50,7 @@ offers one way to weigh correspondence, coherence, and clarification.
 The [person](person.md), [counterpart](counterpart.md), and
 [relationship](relationship.md) remain three distinct subjects of understanding. The
 orientation supplies their adopted interpretive and evaluative direction.
-The [World account](world.md) describes where the roles act and how a
+The [World Model](world.md) describes the conditions in which the roles act and how a
 personal environment helps the person face their world.
 [Revision](revision.md) guides the writing of one's actual revision method.
 These files have different responsibilities. A value commitment differs

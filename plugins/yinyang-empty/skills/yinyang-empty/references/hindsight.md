@@ -105,8 +105,8 @@ They do not automatically become Codex instructions or authorize host changes.
 ## Write model questions as detailed content specifications
 
 Keep six explicit native model questions: orientation, person, counterpart,
-relationship, world and revision. The situated world question concerns the actual
-conditions and systems of shared activity and their consequences. Hindsight's
+relationship, world model and revision. The world model connects conditions and
+relations to expected consequences and is revised in light of actual outcomes. Hindsight's
 native `world` fact type remains one source category for all six questions.
 Their full functional scope belongs to
 [the six-question method](design-and-revision.md#form-a-situated-version-from-actual-material)
@@ -119,7 +119,7 @@ A question can specify purpose and consumer, subject scope, important relations,
 priority among concerns, organization, evidence distinctions, uncertainties,
 counterexamples and how the account should guide work. Its prose organization
 can vary with the material. Give person, counterpart and relationship their own
-questions. Explain the situated world through the systems, conditions and effects
+questions. Ground the world model in the systems, conditions and effects
 that bear on the activity.
 The revision question must form the person's actual method for reconsidering
 purposes, material, interpretations, connected changes and verified use; native
