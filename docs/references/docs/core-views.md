@@ -339,7 +339,7 @@ These relations offer a constructive direction for personal practice: the six ac
 
 The six working accounts describe the same human–model practice. Each explains a relationship that can change the outcome of a proposed revision.
 
-Person and model are two roles whose activities take place in one world, across philosophy, psychology, and engineering. The personal environment is the main part they help build together so the person can face and act in their world. The World Model describes the parts of that world relevant to their activity. It lets both form expectations about what an action or arrangement could change, then revise their understanding against what happens.
+Person and model are two roles whose activities take place in one world, across philosophy, psychology, and engineering. They mainly help build the personal environment so the person can face and act in that shared world. The World Model describes the parts of that world relevant to their activity. It lets both form expectations about what an action or arrangement could change, then revise their understanding against what happens.
 
 | Working account | Relationship the self-model needs to explain | Contribution to a change |
 | --- | --- | --- |

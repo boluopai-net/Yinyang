@@ -599,6 +599,15 @@ examples, resources, and actual behavior support the contribution wanted?
 Include prompts, tools, and interfaces where their dependencies affect it.
 Specialist Skills retain their own methods and task responsibilities.
 
+When a model changes, start with the affected uses. Check what the model can
+now take on and what the person still wants to do, then revisit instructions,
+generators, and handoffs that rely on the old capabilities. These dependencies
+may need revision even after the host has switched models. Reuse a prior check
+when its source, point of use, and conditions that could affect the result
+remain the same. When a condition changes, follow the dependencies only where
+the result could differ. Maintain shared methods once and leave host-specific
+tools and permissions with their actual owners.
+
 Repair actual mismatches: contradictory instructions, inaccessible context,
 an unsuitable interface, or machinery whose contribution has disappeared.
 Remove displaced guidance and keep what still works. The
