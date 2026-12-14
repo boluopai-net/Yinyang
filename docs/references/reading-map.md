@@ -130,7 +130,7 @@ they do not all call for more data or stronger confidence.
 
 [Personal recursive self-improvement in economic reality](docs/economic-personal-rsi.md) then considers finite learning investment and comparative advantage: cultivate embodied, multimodal, situated judgment, use model capabilities as tools, and revise work allocation with economic and social conditions.
 
-[The Division of Cognitive Labor and Negative Feedback in Personal Recursive Self-Improvement](docs/cognitive-complexity.md) develops the next allocation question: which relations to understand and practise, which to retrieve, and which to let the model carry. [From adoption and combination to creating your own work](docs/example-and-commons.md) then considers how these works and methods can become resources for others.
+[The Division of Cognitive Labor and Negative Feedback in Personal Recursive Self-Improvement](docs/cognitive-complexity.md) develops the next allocation question: which relations to understand and practise, which to retrieve, and which to let the model carry. [Embodied experimental philosophy](docs/embodied-experimental-philosophy.md) examines how people test these judgments in practice and reconsider their own aims. [From adoption and combination to creating your own work](docs/example-and-commons.md) then considers how these works and methods can become resources for others.
 
 The collection also includes [Why write a personal philosophy](docs/why-yinyang.md),
 the [Argument for Cuteness](docs/meng.md), and

@@ -207,7 +207,7 @@ Lacan's text also uses triadic language. In *Seminar XXIII*, [16 March 1976](htt
 
 The [sinthome](writing-a-sinthome.md) therefore names **the concrete knotting of these contributions in a person's life**: what real they approach, how they experience and understand their life, and how they organize that understanding into sustainable practice. Philosophy becomes readable work; understanding of person and counterpart enters cooperation; computational ontology, methods, tools, and environment let these contents repeatedly enter collaboration. The fourth ring marks this holding function: an actual use can prompt joint revision of world understanding, personal experience, and engineering arrangements. The person uses it to understand what they are doing, the model to continue participating in construction, and lived consequences reveal what both need to change.
 
-[Embodied experimental philosophy](embodied-experimental-philosophy.md) next examines how this knotting persists and changes through use, opening further possibilities for understanding and creation.
+Returning from this practice to writing, [Writing one's own recursive improvement through literature](literary-recursive-improvement.md) asks how people and models can write methods for improving themselves into descriptions that can be revised.
 
 ## Sources and their contributions
 

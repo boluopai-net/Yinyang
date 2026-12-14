@@ -8,14 +8,15 @@
         "principle": "直观优于形式",
         "meaning": [
           "让本人凭日常经验就能看懂环境怎样使用、能用来做什么。",
-          "需要精确定义、计算或证明时，再引入相应的形式语言。"
+          "模型承担形式推理与核验。",
+          "判断形式条件时，给出符号和定义。"
         ]
       },
       {
         "context": "介绍概念",
         "principle": "清晰优于复杂",
         "meaning": [
-          "用日常语言直接说清一个概念指什么。",
+          "依据本人要判断的内容选择表达方式。",
           "保留决定含义的区别和条件，省去重复解释和琐碎限定。"
         ]
       },
@@ -24,7 +25,8 @@
         "principle": "图优于文字",
         "meaning": [
           "把布局、关系和变化画出来，让本人直接看见。",
-          "文字标明必要的名称和条件，本人就能对着配置作判断。"
+          "文字标明必要的名称和条件，本人就能对着配置作判断。",
+          "软件名、命令和选项保留原名，说明用途和适用条件。"
         ]
       }
     ]
@@ -38,14 +40,15 @@
         "principle": "Intuition over formalism",
         "meaning": [
           "Make the purpose and use of the environment apparent through everyday experience.",
-          "Introduce formal language when a precise definition, calculation, or proof calls for it."
+          "The model handles formal reasoning and verification.",
+          "Show notation and definitions when the person judges a formal condition."
         ]
       },
       {
         "context": "Introducing a concept",
         "principle": "Clarity over complexity",
         "meaning": [
-          "Say directly what the concept means in everyday language.",
+          "Choose the form that fits the judgment.",
           "Keep distinctions that matter to its meaning. Omit repetition and incidental caveats."
         ]
       },
@@ -54,7 +57,8 @@
         "principle": "Visuals over text",
         "meaning": [
           "Show layouts, relationships, and changes so the person can see them directly.",
-          "Use words for the names and conditions needed to judge the configuration."
+          "Use words for the names and conditions needed to judge the configuration.",
+          "Keep exact software names, commands, and options. Explain their use."
         ]
       }
     ]

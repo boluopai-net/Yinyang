@@ -6,20 +6,21 @@
 <path d="M456 166v129" stroke="#c0cec4" stroke-width="2"/>
 <text x="484" y="183" font-size="19" font-weight="400" fill="#2b443b">Make the purpose and use of the environment apparent through</text>
 <text x="484" y="208" font-size="19" font-weight="400" fill="#2b443b">everyday experience.</text>
-<text x="484" y="251" font-size="19" font-weight="400" fill="#2b443b">Introduce formal language when a precise definition,</text>
-<text x="484" y="276" font-size="19" font-weight="400" fill="#2b443b">calculation, or proof calls for it.</text>
+<text x="484" y="239" font-size="19" font-weight="400" fill="#2b443b">The model handles formal reasoning and verification.</text>
+<text font-size="19" font-weight="400" fill="#2b443b" xml:space="preserve"><tspan x="484" y="264">Show notation and definitions when the person </tspan><tspan x="484" y="289">judges a formal condition.</tspan></text>
 <rect x="46" y="351" width="1108" height="185" rx="14" fill="#eff1ec" stroke="#cbd6ce"/>
 <text x="77" y="393" font-size="19" font-weight="400" fill="#526b5f">Introducing a concept</text>
 <text x="76" y="451" font-size="32" font-weight="600" fill="#2b443b">Clarity over complexity</text>
 <path d="M456 379v129" stroke="#c0cec4" stroke-width="2"/>
-<text x="484" y="396" font-size="19" font-weight="400" fill="#2b443b">Say directly what the concept means in everyday language.</text>
+<text x="484" y="396" font-size="19" font-weight="400" fill="#2b443b">Choose the form that fits the judgment.</text>
 <text x="484" y="464" font-size="19" font-weight="400" fill="#2b443b">Keep distinctions that matter to its meaning. Omit repetition</text>
 <text x="484" y="489" font-size="19" font-weight="400" fill="#2b443b">and incidental caveats.</text>
 <rect x="46" y="564" width="1108" height="185" rx="14" fill="#e8efeb" stroke="#cbd6ce"/>
 <text x="77" y="606" font-size="19" font-weight="400" fill="#526b5f">Helping with personal configuration</text>
 <text x="76" y="664" font-size="32" font-weight="600" fill="#2b443b">Visuals over text</text>
 <path d="M456 592v129" stroke="#c0cec4" stroke-width="2"/>
-<text x="484" y="609" font-size="19" font-weight="400" fill="#2b443b">Show layouts, relationships, and changes so the person can see</text>
-<text x="484" y="634" font-size="19" font-weight="400" fill="#2b443b">them directly.</text>
-<text x="484" y="677" font-size="19" font-weight="400" fill="#2b443b">Use words for the names and conditions needed to judge the</text>
-<text x="484" y="702" font-size="19" font-weight="400" fill="#2b443b">configuration.</text></g></svg>
+<text x="484" y="602" font-size="19" font-weight="400" fill="#2b443b">Show layouts, relationships, and changes so the person can see</text>
+<text x="484" y="625" font-size="19" font-weight="400" fill="#2b443b">them directly.</text>
+<text x="484" y="652" font-size="19" font-weight="400" fill="#2b443b">Use words for the names and conditions needed to judge the</text>
+<text x="484" y="675" font-size="19" font-weight="400" fill="#2b443b">configuration.</text>
+<text x="484" y="702" font-size="19" font-weight="400" fill="#2b443b"><tspan x="484" y="702">Keep exact software names, commands, and </tspan><tspan x="484" y="725">options. Explain their use.</tspan></text></g></svg>

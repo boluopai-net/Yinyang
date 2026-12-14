@@ -111,7 +111,7 @@
 
 [经济现实中的个人递归自改进](docs/economic-personal-rsi.zh-CN.md)接着讨论有限学习投入与比较优势：培养具身、多模态和现实情境判断，把模型能力接成工具，并随经济社会条件变化修订分工。
 
-[个人递归自改进中的认知分工与负反馈](docs/cognitive-complexity.zh-CN.md)进一步追问分配：哪些关系值得理解并练习，哪些需要时检索，哪些交给模型承担。[从采用、组合到自己的创作](docs/example-and-commons.zh-CN.md)接着讨论这些作品与方法怎样成为他人的资源。
+[个人递归自改进中的认知分工与负反馈](docs/cognitive-complexity.zh-CN.md)进一步追问分配：哪些关系值得理解并练习，哪些需要时检索，哪些交给模型承担。[具身的实验哲学](docs/embodied-experimental-philosophy.zh-CN.md)考察人在实践中怎样检验这些判断，并重新审视自己的目的。[从采用、组合到自己的创作](docs/example-and-commons.zh-CN.md)接着讨论这些作品与方法怎样成为他人的资源。
 
 文集也收录[为什么要写个人哲学](docs/why-yinyang.zh-CN.md)、
 [萌的论证：开放、学习与适应](docs/meng.zh-CN.md)与

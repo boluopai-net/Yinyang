@@ -6,7 +6,7 @@
 small hesitation changes the question. A revised question gives the next
 arrangement another shape. The world has entered the argument.*
 
-The preceding account has formed a usable personal arrangement, and [The trinity of philosophy, psychology, and engineering](local-source-and-website.md) explains how it is sustained across actual life, source, and works. This essay examines its consequences: as the arrangement continues in use, which changes call for modifying tools, which alter understanding of person or counterpart, and which reach the original philosophy and developmental purpose?
+[Negative feedback](cognitive-complexity.md) lets an unexpected event change the next action. That change can also lead people to understand the original question anew. In the personal environment described in [The trinity of philosophy, psychology, and engineering](local-source-and-website.md), what needs to change? The tools, the understanding of the person or counterpart, or the original philosophy and developmental aims?
 
 Philosophy gives practice concepts, images, and reasons; the person encounters the arrangement they organize through perception, attention, effort, action, and other people's responses. Continue the reading example: direct passage access may make reading easier but impede grasping the whole with another kind of material. The participants must consider new use alongside the purposes, models, and design it encounters to locate the needed change. A new trajectory thereby returns the formed way of living to reflection.
 
