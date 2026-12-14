@@ -120,12 +120,12 @@ The six working accounts unfold this object through six connected perspectives:
 
 | Working account | Relationship the self-model needs to explain | Contribution to a change |
 | --- | --- | --- |
-| Orientation | What is worth developing and which gains and costs matter. | Selects substantive purposes for evaluation and lets consequences in life reopen them. |
-| Person | How the person perceives, expresses, learns, and acts, and which conditions make capacities available. | Anticipates what participation a change would enable and what actual attempts it requires. |
-| Counterpart | How the current model receives material, reasons, generates, uses tools, and fails. | Judges what it can undertake and which judgments still need human experience or other evidence. |
+| Orientation and direction | What is worth developing and which gains and costs matter. | Selects substantive purposes for evaluation and lets consequences in life reopen them. |
+| Model of the person | How the person perceives, expresses, learns, and acts, and which conditions make capacities available. | Anticipates what participation a change would enable and what actual attempts it requires. |
+| Counterpart model | How the current model receives material, reasons, generates, uses tools, and fails. | Judges what it can undertake and which judgments still need human experience or other evidence. |
 | Interaction model | How contributions continue, exchange, correct one another, and return. | Compares how different divisions of work affect understanding, judgment, and action. |
 | World Model | How the conditions of their world constrain or enable what each role can do across philosophy, psychology, and engineering. | Anticipates consequences of changes to the personal environment and checks expectations against what happens. |
-| Revision | How candidates form, consequences are simulated, results evaluated, and the system modified. | Keeps these practices and the revision method itself available for improvement. |
+| Revision method | How candidates form, consequences are simulated, results evaluated, and the system modified. | Keeps these practices and the revision method itself available for improvement. |
 
 The six perspectives jointly perform introspection. A difficulty in reading may involve the person's conditions of participation, the model's interpretation of the request, the interface, and the original completion criterion. Reading along these connections yields an understanding of one operating process. Person, counterpart, and interaction accounts constrain one another: human change alters the counterpart needed; new model capabilities alter the division of work; and that division and its environment alter actual human participation.
 
