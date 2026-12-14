@@ -160,7 +160,7 @@ remain binding; use permitted routes and describe what remains unsettled.
 When looking for software to adopt, start with communities where people share
 working solutions and their experience with them. Use relevant, accessible venues
 such as Linux.do for Chinese-language technical discussion, GitHub for global
-open-source projects and integrations, and Reddit for recent developments and
+open-source projects and integrations, and Reddit and X for recent developments and
 firsthand accounts. Verify promising leads against current documentation, releases,
 implementation, or direct observation as the claim requires. Consider complete
 products alongside reusable libraries, plugins, connectors, and integrations.
@@ -185,6 +185,13 @@ decision. A bounded disposable probe can settle a consequential compatibility or
 behavior question when the task already authorizes it. Distinguish the research
 conclusion from implementation or deployment that remains outside the requested
 scope.
+
+When recommending tools, explicitly list the viable tools you found by their
+official names, including the alternatives to your first choice. Give each
+tool's established technical category and explain in everyday language what
+it does here. A plain description alone can hide the very term the user
+needs to recognize or search for. For a combination, name its components
+and their roles. Mark the recommendation and the decisive tradeoff.
 
 ## Return a usable answer
 
