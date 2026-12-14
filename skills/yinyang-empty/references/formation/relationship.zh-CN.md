@@ -1,8 +1,8 @@
-# 关系模型的写作方法
+# 交互模型的写作方法
 
 [English](relationship.md) · [六份描述的写作方法](overview.zh-CN.md)
 
-[个人](person.zh-CN.md)和[伙伴](counterpart.zh-CN.md)分别写双方。关系模型写双方不同的贡献
+[个人](person.zh-CN.md)和[伙伴](counterpart.zh-CN.md)分别写双方。交互模型写双方不同的贡献
 怎样连成一项可以接续的活动。选一次能追回来往顺序的交流，说明一项贡献怎样改变对方下一步
 的判断、选择或行动。
 

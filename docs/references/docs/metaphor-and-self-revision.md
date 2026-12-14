@@ -30,7 +30,7 @@ personal creation: examine relevant meanings and reasons through a work and
 its formation, then distill grounded implications into working accounts.
 
 This essay follows the next passage: **distilling that philosophy together with
-the living material into models of the person, counterpart, and relationship**.
+the living material into models of the person, counterpart, and interaction**.
 The models make selected understanding usable across work. Their realization
 in an environment is developed in [From personal models to a sinthome](writing-a-sinthome.md).
 Once in use, the arrangement returns new material that can change its models
@@ -107,7 +107,7 @@ must be reconstructed on each occasion.
 
 The same work forms a **counterpart model**: the contributions wanted from a
 partner, the capacities the available model actually has, and the tools or
-conditions those contributions require. A **relationship model** connects the
+conditions those contributions require. An **interaction model** connects the
 two: who can initiate, question, carry work forward, judge a result, or change
 the arrangement. Person and counterpart models develop together through these
 relations; a portrait of the person alone cannot specify the collaboration.
@@ -521,7 +521,7 @@ what grounds would make a broad association intelligible? Establish the adopted
 reading approach before passages that rely on it, then use the fuller argument
 to reconsider the initial interpretation.
 
-Orientation, person, counterpart, relationship, world model, and revision answer
+Orientation, person, counterpart, interaction, world model, and revision answer
 different questions about one practice. An individually coherent person answer
 may expect the counterpart to develop arguments and carry routine implementation
 independently, while a relationship answer requires the person to supply every
@@ -555,7 +555,7 @@ contrary evidence, and actual use remain able to challenge them.
 
 The philosophical development explored here can be expressed as:
 
-`collaboratively produced trajectories → reflection on the trajectory and cooperation → authored personal philosophy → philosophy together with living material → person, counterpart, and relationship models → realization and use`
+`collaboratively produced trajectories → reflection on the trajectory and cooperation → authored personal philosophy → philosophy together with living material → person, counterpart, and interaction models → realization and use`
 
 The arrow into the models marks distillation: the philosophy and the material
 remain available as grounds for a compact, usable account. Realization and use

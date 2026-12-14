@@ -1,9 +1,9 @@
-# Writing the Relationship Account
+# Writing the Interaction Model
 
 [简体中文](relationship.zh-CN.md) · [Writing the six accounts](overview.md)
 
 The [person](person.md) and [counterpart](counterpart.md) accounts describe the
-two participants. The relationship account shows how their different
+two participants. The Interaction Model describes how their different
 contributions make one continuing activity. Choose an exchange whose
 sequence you can recover, then show how one contribution affects the other's
 next judgment, decision, or action.

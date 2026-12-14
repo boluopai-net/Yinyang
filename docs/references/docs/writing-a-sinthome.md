@@ -8,7 +8,7 @@ trajectory develops their understanding of each other and their cooperation.
 With this material and understanding available, they can create personal works,
 develop their understanding of world and life through them, and distill it
 together with the living material into models of the
-person, counterpart, and relationship. [From personal philosophy to personal
+person, counterpart, and interaction. [From personal philosophy to personal
 models](metaphor-and-self-revision.md) develops that passage. Here the question
 is what happens next: how does this understanding become a working arrangement
 in the person's actual environment, and how does use change it?
@@ -68,7 +68,7 @@ A personal model can describe the desired collaboration—for example, seeing a 
 
 The **counterpart model** likewise meets actual conditions. What must the needed counterpart be able to do? What can the current model do? Which work still depends on tools or other conditions? If the person wants a model to turn an idea into an inspectable work, an adept conversational tone is insufficient; actual abilities to investigate, reason, write, execute, and check are also needed.
 
-The relationship explains how these contributions work together. The person can express wishes, recognize mismatches, and judge results; the model can actively develop interpretations, object, and undertake realization. This division can change and assigns neither reasoning exclusively to the model nor intuition exclusively to the person. Collaboration is organized around actual purposes; both participants can generate and judge.
+The Interaction Model explains how these contributions work together. The person can express wishes, recognize mismatches, and judge results; the model can actively develop interpretations, object, and undertake realization. This division can change and assigns neither reasoning exclusively to the model nor intuition exclusively to the person. Collaboration is organized around actual purposes; both participants can generate and judge.
 
 ## Computational ontology in a private sinthome
 
@@ -198,7 +198,7 @@ distinction between what contributes and how the arrangement comes to be.
 
 The rings make a holding relation visible. In the French transcription of *Seminar XXIII*, [18 November 1975, p. 14](https://lutecium.org/mirror/www.valas.fr/IMG/pdf/s23_le_sinthome.pdf#page=14), Lacan introduces the sinthome as a fourth term tying the Real, Imaginary, and Symbolic together[[3]](#source-3). This essay borrows that tying function to examine how philosophy, psychology, and engineering remain connected in a person's practice.
 
-A person can write their philosophy as a website so it can be read, recognized, and revised; keep relevant content and methods on GitHub so they can be maintained; and give the model an understanding of person, counterpart, and relationship so it can configure and use the actual environment. The sinthome is this concretely embodied way of writing, maintaining, and using things. The fourth ring marks its holding function: judgments on the website enter local work, while encounters in that work can affect personal understanding, source material, and realization.
+A person can write their philosophy as a website so it can be read, recognized, and revised; keep relevant content and methods on GitHub so they can be maintained; and give the model an understanding of person, counterpart, and interaction so it can configure and use the actual environment. The sinthome is this concretely embodied way of writing, maintaining, and using things. The fourth ring marks its holding function: judgments on the website enter local work, while encounters in that work can affect personal understanding, source material, and realization.
 
 The [three Borromean rings](https://www.mi.sanu.ac.rs/vismath/bor/bor2.htm) supply an image of interdependence[[4]](#source-4); the fourth turns attention toward this person's particular way of tying things together. Its meaning lies in actual relations: which writings let cooperation continue, which tools make a wish realizable, and which uses keep thought connected with life. These relations can be reorganized as the person and environment change.
 

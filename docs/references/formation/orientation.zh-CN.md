@@ -22,7 +22,7 @@
 还是在新处境中另作选择。[阴阳关于根据与选择的论述](../docs/core-views.zh-CN.md#yy-06)
 提供了权衡符合、融贯与澄清的一种方法。
 
-[人](person.zh-CN.md)、[伙伴](counterpart.zh-CN.md)与[关系](relationship.zh-CN.md)
+[人](person.zh-CN.md)、[伙伴](counterpart.zh-CN.md)与[交互](relationship.zh-CN.md)
 仍是三个不同的理解对象。取向提供所采纳的解释与评价方向。[《世界模型》](world.zh-CN.md)
 交代两个角色在什么条件下行动，以及个人环境怎样帮助本人面对双方共同置身的世界。[修订](revision.zh-CN.md)
 指导写出自己的实际修订方法。价值承诺不同于对个人经验的解释，共同活动的世界也不是另一位参与者。

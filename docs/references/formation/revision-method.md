@@ -286,7 +286,7 @@ same responsibilities natively. Tool choice does not change their grounding:
 4. **Synthesize the six, check the whole, and realize it.**
    Derive direct synthesis instructions, or each native `source_query`, from all
    six full guides and current grounds. Refresh the affected accounts, preserving orientation,
-   person, counterpart, relationship, World Model and actual revision as complete
+   person, counterpart, interaction, World Model and actual revision as complete
    functional questions. Check their shared premises, relations and practical
    consequences together, repair affected questions/sources and refresh dependent
    results. Carry necessary changes into Skills, prompts and the environment
@@ -315,7 +315,7 @@ Read all six complete accounts as a connected whole, not six independently
 successful jobs. Compare shared premises, concepts and referents, conditions
 and time, participant capacities, responsibilities and practical consequences.
 An adopted direction, described person, wanted counterpart contribution, joint
-relationship, World Model and actual revision method must make their
+interaction, World Model and actual revision method must make their
 relevant relations intelligible together. Preserve real conflict or uncertainty;
 coherence does not require fabricated agreement or collapse the subjects.
 
@@ -549,7 +549,7 @@ Read the philosophy alongside the personal references refreshed through the
 models serving a fitting personal environment, with psychological understanding
 among their grounds. Orientation articulates the values and direction you adopt; person grounds
 understanding of the actual person; counterpart relates available capacity to
-wanted contribution; relationship explains joint activity; the World Model
+wanted contribution; the Interaction Model explains joint activity; the World Model
 describes the conditions and consequences of their activity and how the personal
 environment they help build lets the person face the world they share. The [writing guides](../design-and-revision.md#form-a-situated-version-from-actual-material)
 develop these different responsibilities.

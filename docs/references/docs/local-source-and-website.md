@@ -2,7 +2,7 @@
 
 [Home](../../README.md) · [简体中文](local-source-and-website.zh-CN.md)
 
-The preceding part moved from shared trajectories and reflection on cooperation to personal philosophy, distilled person, counterpart, and relationship models, and a usable sinthome realized in an environment. The question now turns to how that arrangement continues: how local use, maintained source, and readable works stay connected, and how new experience changes them. The contributions of philosophy, psychology, and engineering that formed it also revise one another through continuing practice.
+The preceding part moved from shared trajectories and reflection on cooperation to personal philosophy, distilled person, counterpart, and interaction models, and a usable sinthome realized in an environment. The question now turns to how that arrangement continues: how local use, maintained source, and readable works stay connected, and how new experience changes them. The contributions of philosophy, psychology, and engineering that formed it also revise one another through continuing practice.
 
 How does someone understand the life they want to live, come to know their own experience, and turn that understanding into usable arrangements? These three questions call for contributions from philosophy, psychology, and engineering. They meet within the same activity: a tool may run yet fail to suit the person; a detailed personal understanding may leave their circumstances unchanged; a claim about living may reveal problems when put to use.
 

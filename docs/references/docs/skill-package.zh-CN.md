@@ -12,7 +12,7 @@
 
 ## 公共内容与情境化内容
 
-六份中英文形成指南规定取向、人、伙伴、关系、世界模型与修订的完整问题及阅读职责。
+六份中英文形成指南规定取向、人、伙伴、交互、世界模型与修订的完整问题及阅读职责。
 每项综合指引从全部六份完整指南与有关实际根据形成。[形成与修订](../design-and-revision.zh-CN.md)
 维护不同对象、相连范围与六份整体融贯。
 
@@ -26,7 +26,7 @@
 | 取向 | `references/situated/orientation.md` |
 | 个人 | `references/situated/person.md` |
 | 伙伴 | `references/situated/counterpart.md` |
-| 关系 | `references/situated/relationship.md` |
+| 交互模型 | `references/situated/relationship.md` |
 | 世界模型 | `references/situated/world.md` |
 | 实际处境中的修订方法 | `references/situated/revision.md` |
 

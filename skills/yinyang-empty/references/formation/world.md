@@ -16,7 +16,7 @@ Develop the personal environment as the principal design subject within
 that encounter. The participants help build it so the person can face the world they share,
 understand what is happening, make judgments, and act where they need to. Connect the adopted
 [orientation](orientation.md), [person](person.md), [counterpart](counterpart.md),
-and [relationship](relationship.md) to actual possibilities and consequences.
+and [interaction](relationship.md) to actual possibilities and consequences.
 Write what an arrangement enables, for whom, and under which conditions. For
 a practice that values open generation and scrutiny, give an actual route
 through which each activity becomes possible and changes the next.
@@ -158,7 +158,7 @@ edit. Successful retrieval establishes availability. Observing people use the
 ordinary entrypoint can show whether the arrangement supports the activity.
 
 Keep planned and realized arrangements distinct. An unavailable route may need
-repair; persistent poor fit may challenge the person account, relationship,
+repair; persistent poor fit may challenge the person account, interaction model,
 or orientation. A record preserves material, action changes work, relief concerns
 experience, and development concerns what the person can understand or do,
 including through dependable supports. The [participation essay](https://boluopai.net/repositories/prometheus/source/skills/yinyang/references/docs/participation-and-support.html#continuation-records-and-relief)

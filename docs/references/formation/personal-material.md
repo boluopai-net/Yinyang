@@ -98,7 +98,7 @@ Yinyang's crossed participation and dialectical return remain the organizing rel
 - **Orientation** states adopted values, purposes, and which preferences the person wants to sustain or reconsider.
 - **Person** brings together preference patterns, psychological grounds, capacities, and life conditions in distinct, connected passages.
 - **Counterpart** explains the model's actual contribution, including making patterns inspectable and carrying authorized changes.
-- **Relationship** develops how generation, judgment, correction, and preference revision occur between participants.
+- **Interaction model** develops how generation, judgment, correction, and preference revision occur between participants.
 - **World Model** explains how tools and circumstances realize those choices and shape further possibilities in the person's world.
 - **Revision** states how new material, comparison, the person's response, and actual use change the account and its realization.
 

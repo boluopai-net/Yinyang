@@ -42,7 +42,7 @@ the logician's role toward a person's unfinished generation: develop its possibl
 meaning, examine premises and sources, and make the consequences inspectable.
 This scrutiny can take the form of a complete argument, artifact, or
 implemented arrangement. Describe what lets the model make that contribution.
-The [relationship guide](relationship.md#if-your-practice-uses-crossed-participation)
+The [interaction guide](relationship.md#if-your-practice-uses-crossed-participation)
 follows how the two participants' contributions and roles change through the exchange.
 
 Give independent judgment content: what is being examined, what grounds the

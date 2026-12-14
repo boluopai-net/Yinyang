@@ -133,7 +133,7 @@ a deficit.
 Explain which conditions shape participation and what changes could open up further action. Distinguish present capability, expected effects and observed changes. Preserve bodily, relational and temporal conditions and the grounds for distinguishing competing explanations.
 
 Relate the account to the adopted [orientation](orientation.md), the actual
-[counterpart](counterpart.md), and the chosen [relationship](relationship.md).
+[counterpart](counterpart.md), and the [interaction model](relationship.md).
 Explain what contribution follows, what remains a candidate, and what use
 could correct. The [revision guide](revision-method.md#sources-and-evidence) keeps identity, time, conflicting
 material, and access limits navigable; extended episodes stay with private owners.

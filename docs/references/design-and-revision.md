@@ -45,7 +45,7 @@ Have the model retrieve all six complete accounts and use them in an actual task
 
 Trace a mismatch to the understanding that needs to change. A new request might open an exception, narrow an existing condition, undermine an explanation, or change the direction of the work. Preserve earlier statements and observations with their sources.
 
-For instance, a relationship account might originally say, “The model carries implementation choices so the person can stay with the reading.” That helped the person continue reading when a minor change was needed. When they later set out to learn how to build a reading tool, they asked to try making the first consequential choice themselves.
+For instance, an interaction model might originally say, “The model carries implementation choices so the person can stay with the reading.” That helped the person continue reading when a minor change was needed. When they later set out to learn how to build a reading tool, they asked to try making the first consequential choice themselves.
 
 The revised account could say, “When the goal is a usable result, the model makes reversible implementation choices and bundles questions that can change the result. When the goal is to learn implementation, the model pauses at the first choice that would change the approach and lets the person try it.” The two occasions support different conditions for the same relationship. Check whether the revised passage lets the next model distinguish which task it is helping with and act accordingly.
 

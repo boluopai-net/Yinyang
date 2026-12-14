@@ -382,7 +382,7 @@ action while retaining its provenance.
 In the [Sun–Moon–Earth relation](yinyang-and-taiji.md#sun-moon-and-earth), Earth names the
 environment where these consequences occur. Roles do not fix either participant's
 faculties: both can generate, interpret, judge, and revise. Return can revise
-the account of the person, the counterpart, or their relationship, as well as
+the account of the person, the counterpart, or their interaction, as well as
 the work itself. These revisions can overlap: trying a tool can change the
 understanding of a role while a new reading changes the tool's purpose. A new
 question can emerge from reception, and a useful stable arrangement can survive it.
