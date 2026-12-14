@@ -157,25 +157,34 @@ remain binding; use permitted routes and describe what remains unsettled.
 
 ## Compare adoption and new construction
 
-For reusable implementation questions, inspect relevant existing solutions before
-recommending custom construction. Gather bounded artifacts such as repositories,
-releases, pertinent issues or changes, and maintainer or user discussion, together
-with specifications and observed behavior. For non-software questions, select
-the primary and independent sources appropriate to the domain instead of imposing
-a repository requirement.
+When looking for software to adopt, start with communities where people share
+working solutions and their experience with them. Use relevant, accessible venues
+such as Linux.do for Chinese-language technical discussion, GitHub for global
+open-source projects and integrations, and Reddit for recent developments and
+firsthand accounts. Verify promising leads against current documentation, releases,
+implementation, or direct observation as the claim requires. Consider complete
+products alongside reusable libraries, plugins, connectors, and integrations.
+For non-software questions, choose primary and independent sources suited to the
+domain.
 
-Compare adoption, extension, composition, and new construction against the actual
-purpose. Examine required behavior, integration, current maintenance, licensing,
-deployment conditions, data handling, operating cost, and the effort to verify and
-maintain the result where material. Popularity is a discovery signal rather than
-proof of fit; a missing feature in a README is not proof it is unsupported.
-Existing local design is also a candidate, not a preservation requirement.
+For reusable implementation questions, inspect existing solutions before
+recommending new construction. Compare adoption, extension, composition, and new
+construction against the user's required behavior and actual environment. Rank
+candidates by how well they fit the user's platform, tools, and workflow. Weigh
+broader capabilities by whether they serve the purpose and what extra setup,
+dependencies, migration, or ongoing work they bring. Check maintenance, licensing,
+deployment conditions, data handling, and operating costs where material. Treat
+popularity as a discovery signal and verify capabilities that the README leaves
+unclear. Include the current arrangement when it can meet the need.
 
-Explain what can be reused and what specific gap would justify building something
-new. Keep viable alternatives while their differences affect the decision. A
-bounded disposable probe can settle a consequential compatibility or behavior
-question when the task already authorizes it. Distinguish the research conclusion
-from implementation or deployment that remains outside the requested scope.
+Carry the strongest supported candidate into the final synthesis with its evidence,
+conditions, and tradeoffs, including when it supplies only one part of the best
+solution. Explain what can be reused and what specific gap would justify building
+something new. Keep viable alternatives while their differences affect the
+decision. A bounded disposable probe can settle a consequential compatibility or
+behavior question when the task already authorizes it. Distinguish the research
+conclusion from implementation or deployment that remains outside the requested
+scope.
 
 ## Return a usable answer
 

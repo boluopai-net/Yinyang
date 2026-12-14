@@ -60,7 +60,7 @@
     },
     {
       "name": "research",
-      "version": "1.0.11",
+      "version": "1.0.12",
       "description": "<用户自制> 搜索与研究：核实信息，给出结果、来源和简要做法。 Research a question, cite sources and explain what to do next.",
       "source": {
         "source": "local",
