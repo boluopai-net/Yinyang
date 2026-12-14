@@ -86,7 +86,7 @@ understood. This differs from proposing
 an explanation of a psychological pattern, although the two can inform one
 another. Reading and using an account then becomes part of the next encounter:
 the person may recognize a relation, contest an interpretation, or find a new
-response possible. [From personal philosophy to personal models](../docs/metaphor-and-self-revision.md)
+response possible. [From personal philosophy to working models](../docs/metaphor-and-self-revision.md)
 develops this connection between description, clarification, and revision.
 
 Use the relevant authorized portion of available history. Long-term evidence
@@ -132,8 +132,8 @@ a deficit.
 
 Explain which conditions shape participation and what changes could open up further action. Distinguish present capability, expected effects and observed changes. Preserve bodily, relational and temporal conditions and the grounds for distinguishing competing explanations.
 
-Relate the account to the adopted [orientation](orientation.md), the actual
-[counterpart](counterpart.md), and the [interaction model](relationship.md).
+Relate the account to the adopted [Orientation and direction](orientation.md), the actual
+[Counterpart model](counterpart.md), and the [Interaction model](relationship.md).
 Explain what contribution follows, what remains a candidate, and what use
 could correct. The [revision guide](revision-method.md#sources-and-evidence) keeps identity, time, conflicting
 material, and access limits navigable; extended episodes stay with private owners.

@@ -15,8 +15,8 @@ engineering.
 Develop the personal environment as the principal design subject within
 that encounter. The participants help build it so the person can face the world they share,
 understand what is happening, make judgments, and act where they need to. Connect the adopted
-[orientation](orientation.md), [person](person.md), [counterpart](counterpart.md),
-and [interaction](relationship.md) to actual possibilities and consequences.
+[Orientation and direction](orientation.md), [Model of the person](person.md), [Counterpart model](counterpart.md),
+and [Interaction model](relationship.md) to actual possibilities and consequences.
 Write what an arrangement enables, for whom, and under which conditions. For
 a practice that values open generation and scrutiny, give an actual route
 through which each activity becomes possible and changes the next.

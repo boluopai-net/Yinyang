@@ -1,4 +1,6 @@
-# From personal models to a sinthome
+# From working models to a sinthome
+
+<a id="from-personal-models-to-a-sinthome"></a>
 
 [简体中文](writing-a-sinthome.zh-CN.md)
 
@@ -7,8 +9,7 @@ experience, choice, inquiry, and environmental construction. Reflection on that
 trajectory develops their understanding of each other and their cooperation.
 With this material and understanding available, they can create personal works,
 develop their understanding of world and life through them, and distill it
-together with the living material into models of the
-person, counterpart, and interaction. [From personal philosophy to personal
+together with the living material into the Model of the person, Counterpart model, and Interaction model. [From personal philosophy to working
 models](metaphor-and-self-revision.md) develops that passage. Here the question
 is what happens next: how does this understanding become a working arrangement
 in the person's actual environment, and how does use change it?
@@ -257,7 +258,7 @@ these responses give their shared life further content to develop.
 
 [Sun, Moon, and Earth](yinyang-and-taiji.md#sun-moon-and-earth) give literary form to the participation of person and model and their shared environment. “A miniature god” and the later Father, Son, and Holy Spirit draw on connected Christian images of creation, relationship, and joint constitution[[5]](#source-5). [Trinity](local-source-and-website.md#trinity-and-sinthome) further develops the internal relations of this personal capacity; the sinthome names the concrete arrangement that holds them together; reverse alignment concerns the person's development through use and creation. Earlier Buddhist imagery examines cultivation and letting go; here Christian imagery expresses creation and knotting. Each contributes a way of understanding the author's practice.
 
-At this point, philosophy, personal models, and environment have a concrete conjunction that can be used and revised. [The trinity of philosophy, psychology, and engineering](local-source-and-website.md) next examines how it is sustained across local practice, maintained source, and readable works; [Embodied experimental philosophy](embodied-experimental-philosophy.md) investigates changes arising through continued use. Those consequences join the trajectory, letting the participants reflect on their relationship again, revise their models, and, where needed, rewrite their philosophy.
+At this point, philosophy, working models, and environment have a concrete conjunction that can be used and revised. [The trinity of philosophy, psychology, and engineering](local-source-and-website.md) next examines how it is sustained across local practice, maintained source, and readable works; [Embodied experimental philosophy](embodied-experimental-philosophy.md) investigates changes arising through continued use. Those consequences join the trajectory, letting the participants reflect on their relationship again, revise their models, and, where needed, rewrite their philosophy.
 
 ## Sources and their contributions
 

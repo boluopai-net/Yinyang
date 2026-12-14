@@ -1,6 +1,6 @@
 # 组织 Personal 个人材料
 
-[English](personal-material.md) · [人的文件](person.zh-CN.md) · [修订](revision-method.zh-CN.md)
+[English](personal-material.md) · [个人模型](person.zh-CN.md) · [修订](revision-method.zh-CN.md)
 
 Personal 是本人可以阅读的私人主题文章与支持材料集合，也为形成处境中的工作理解提供来源。按一份材料帮助理解什么来分类，同时在每个主题内部辨认原始证据、解释与本人现在的判断。Hindsight 可通过原生 Knowledge Pages 维护有实质内容的主题文章，Observations 在后台支持形成。原始证据保有维护者，不要求固定六文件输出或完整重复摘要。[原生形成](../hindsight.zh-CN.md)说明路线。
 

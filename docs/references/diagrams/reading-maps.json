@@ -5,8 +5,8 @@
       "Borrow fire, and use it to cultivate yourself"
     ],
     "description": [
-      "培养方向贯穿人与模型的共同实践。实践留下轨迹，共同反思为哲学写作准备材料。言说的回应与对立推动理解、前提和关系的重构，再凝练为人、伙伴与交互模型，用于构建生活环境和作品。新的经验返回轨迹，也能改变欲望与培养方向。",
-      "A developmental aim runs through shared practice. Its trajectory and shared reflection prepare philosophical writing. Responses and opposition prompt reconstruction of understanding, premises, and relationships, which are distilled into the person, counterpart, and interaction models and used to build environments and works. New experience can revise desires and the developmental aim."
+      "培养方向贯穿人与模型的共同实践。实践留下轨迹，共同反思为哲学写作准备材料。言说的回应与对立推动理解、前提和关系的重构，再凝练为个人模型、伙伴模型与交互模型，用于构建生活环境和作品。新的经验返回轨迹，也能改变欲望与培养方向。",
+      "A developmental aim runs through shared practice. Its trajectory and shared reflection prepare philosophical writing. Responses and opposition prompt reconstruction of understanding, premises, and relationships, which are distilled into the Model of the person, the Counterpart model, and the Interaction model and used to build environments and works. New experience can revise desires and the developmental aim."
     ],
     "purpose": [
       [
@@ -50,13 +50,15 @@
       "formation": [
         [
           "哲学与自我形成",
-          "人、伙伴",
-          "与交互模型"
+          "个人模型",
+          "伙伴模型",
+          "交互模型"
         ],
         [
           "Philosophy",
           "Self-formation",
-          "Person · counterpart",
+          "Model of the person",
+          "Counterpart model",
           "Interaction model"
         ]
       ],

@@ -13,7 +13,7 @@ Links lead to publisher records, samples, author materials, or public full texts
 
 ## Cognition, representation, and effort
 
-[From personal philosophy to personal models](metaphor-and-self-revision.md#listening-speaking-reading-and-writing-across-roles) connects multimodal participation with
+[From personal philosophy to working models](metaphor-and-self-revision.md#listening-speaking-reading-and-writing-across-roles) connects multimodal participation with
 delegating elaborate language work. The [essay on the division of cognitive labor and negative feedback](cognitive-complexity.md#cognitive-complexity-and-expressive-scope)
 uses the following research to compare a whole activity: understanding,
 expression, operation, supervision, and returning after interruption.

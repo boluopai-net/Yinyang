@@ -4,23 +4,23 @@
 
 [简体中文](overview.zh-CN.md) · [Forming and revising working models](../design-and-revision.md)
 
-The six accounts describe one continuing practice. Person and Counterpart each
-describe one participant. The Interaction Model describes how their distinct
+The six accounts describe one continuing practice. The Model of the person and Counterpart model each
+describe one participant. The Interaction model describes how their distinct
 contributions make one activity that can continue. The World Model understands
 that encounter at its full scale: both participants, their joint activity and works, and the
-conditions and responses of the world in which they act. Orientation gives
-the activity its direction and Revision explains how it changes through use.
+conditions and responses of the world in which they act. *Orientation and direction* gives
+the activity its direction and Revision method explains how it changes through use.
 These are connected questions grounded in [Transformation, creations, and the
 world](https://boluopai.net/repositories/prometheus/source/skills/yinyang/references/docs/yinyang-and-taiji.html#transformation-creations-and-the-world).
 
 | Account | Question for the writer |
 | --- | --- |
-| [Orientation](orientation.md) | What does the person want the practice to serve, and what reasons and standards guide that choice? |
-| [Person](person.md) | How does the person participate, and what conditions shape their ability to contribute, learn, or judge? |
-| [Counterpart](counterpart.md) | What can the actual model contribute under current conditions, and what contribution is wanted? |
+| [Orientation and direction](orientation.md) | What does the person want the practice to serve, and what reasons and standards guide that choice? |
+| [Model of the person](person.md) | How does the person participate, and what conditions shape their ability to contribute, learn, or judge? |
+| [Counterpart model](counterpart.md) | What can the actual model contribute under current conditions, and what contribution is wanted? |
 | [Interaction model](relationship.md) | How do the two contributions make one activity, and how does each participant change what the other can do next? |
 | [World Model](world.md) | What do both participants encounter and change together, how does the world respond, and how does the personal environment help the person face the world they share? |
-| [Revision](revision.md) | How do new grounds or actual consequences change the understanding, arrangement, or method of revision? |
+| [Revision method](revision.md) | How do new grounds or actual consequences change the understanding, arrangement, or method of revision? |
 
 <a id="begin-with-a-real-activity"></a>
 

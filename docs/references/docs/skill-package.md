@@ -7,14 +7,14 @@ Its own package guide owns recipient installation and updates.
 [Home](../../README.md) · [简体中文](skill-package.zh-CN.md)
 
 The public `docs/` directory maintains essays, diagrams, and shared formation
-methods. Actual private entrypoints and personal accounts stay with their
+methods. Actual private entrypoints and working models stay with their
 owners. Readers can study the philosophy here or use Empty to form their own
 practice.
 
 ## Common and situated content
 
 The six bilingual formation guides define the full questions and reading roles
-of orientation, person, counterpart, interaction, world model and revision.
+of Orientation and direction, Model of the person, Counterpart model, Interaction model, World Model, and Revision method.
 Each synthesis instruction draws on the six complete guides and relevant actual
 grounds. [Formation and revision](../design-and-revision.md) owns their distinct
 subjects, connected scope and whole-six coherence.

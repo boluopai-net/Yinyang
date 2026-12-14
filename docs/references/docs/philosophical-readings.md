@@ -325,7 +325,7 @@ For conflict in experience, relationships, and therapy, continue to [psychologic
 
 ## Lakoff, Johnson, and Gentner: metaphor and relational analogy
 
-George Lakoff and Mark Johnson's [Metaphors We Live By, chapters 1–3](https://press.uchicago.edu/ucp/books/book/chicago/M/bo3637992.html) concerns metaphor in everyday conceptual life. Dedre Gentner's [Structure-Mapping (1983)](https://groups.psych.northwestern.edu/gentner/papers/Gentner83.2b.pdf) makes relational mapping explicit. [Writing a personal philosophy through literary programming](literary-programming.md) and [From personal philosophy to personal models](metaphor-and-self-revision.md) already use these resources. Metaphor gives understanding a form; particular analogical inferences still need checking.
+George Lakoff and Mark Johnson's [Metaphors We Live By, chapters 1–3](https://press.uchicago.edu/ucp/books/book/chicago/M/bo3637992.html) concerns metaphor in everyday conceptual life. Dedre Gentner's [Structure-Mapping (1983)](https://groups.psych.northwestern.edu/gentner/papers/Gentner83.2b.pdf) makes relational mapping explicit. [Writing a personal philosophy through literary programming](literary-programming.md) and [From personal philosophy to working models](metaphor-and-self-revision.md) already use these resources. Metaphor gives understanding a form; particular analogical inferences still need checking.
 
 ## Mind, knowledge, and explanation
 
@@ -338,7 +338,7 @@ psychological question investigates how a particular arrangement operates.
 
 Clark and Chalmers's [*The Extended Mind*](https://www.consc.net/papers/extended.html)
 informs [Borrowing fire and cultivating creative capacity](stealing-fire.md)'s account of active environmental
-supports. [From personal philosophy to personal models](metaphor-and-self-revision.md) connects
+supports. [From personal philosophy to working models](metaphor-and-self-revision.md) connects
 that question with Hollan, Hutchins, and Kirsh's distributed-cognition
 research: understanding can develop across people, models, records, and tools.
 

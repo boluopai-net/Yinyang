@@ -7,13 +7,13 @@
 <!-- reading-cover:start -->
 ## 选择怎样阅读和使用
 
-这部文集讨论一种个人递归自改进的方法：把自己喜欢的哲学和观点同个人材料放在一起，由语言模型凝练成个人模型。个人模型可以用来调整工具和协作方式，实际使用的结果又为修订模型和改进方法提供依据。
+这部文集讨论一种个人递归自改进的方法：把自己喜欢的哲学和观点同个人材料放在一起，由语言模型凝练成工作模型。工作模型可以用来调整工具和协作方式，实际使用的结果又为修订模型和改进方法提供依据。
 
 阅读可以从[基本观点](docs/references/docs/core-views.zh-CN.md)开始。先挑几条感兴趣的观点，沿链接阅读相应正文，了解理由和例子，再与原有的看法比较。觉得合适的可以留下，也可以到其他作品中继续寻找喜欢的观点。
 
 这里的**个人哲学，就是表达个人看法的文章**。已有的文章可以直接用。是否把零散的想法另写成篇，取决于写作兴趣；选读和采用观点本身就有价值。
 
-需要把选定的哲学和观点用于实践时，可以结合个人材料凝练个人模型。个人模型是[六份工作描述](docs/references/formation/overview.zh-CN.md)中的一份，其余五份分别涉及立场与方向、模型伙伴、协作关系、世界模型和修订方式。世界模型描述双方活动所遇到的条件和关系，主要写双方协助构建的个人环境，以及它怎样帮助人面对自己的世界。选定的观点和六份描述可以放进语言模型的全局提示词，用于配置软件和工具，再随实践修订。具体做法见[实践指南](docs/references/docs/creation-method.zh-CN.md)。
+需要把选定的哲学和观点用于实践时，可以结合个人材料凝练[六份工作模型](docs/references/formation/overview.zh-CN.md)。世界模型描述双方活动所遇到的条件和关系，主要写双方协助构建的个人环境，以及它怎样帮助人面对自己的世界。选定的观点和六份描述可以放进语言模型的全局提示词，用于配置软件和工具，再随实践修订。具体做法见[实践指南](docs/references/docs/creation-method.zh-CN.md)。
 
 <!-- reading-cover:end -->
 
@@ -33,7 +33,7 @@
 <tbody>
 <tr><td>材料相互矛盾时，哪些结论还有根据？</td><td><a href="docs/references/docs/inconsistency-tolerant-semantics.zh-CN.md">容纳不一致语义</a></td></tr>
 <tr><td>我先提出一个直觉，模型可以怎样帮我检验它？</td><td><a href="docs/references/docs/yinyang-and-taiji.zh-CN.md">阴阳与太极</a></td></tr>
-<tr><td>一篇作品、一个伙伴、一套工具怎样支持我持续做一件事？</td><td><a href="docs/references/docs/writing-a-sinthome.zh-CN.md">从个人模型到圣状</a></td></tr>
+<tr><td>一篇作品、一个伙伴、一套工具怎样支持我持续做一件事？</td><td><a href="docs/references/docs/writing-a-sinthome.zh-CN.md">从工作模型到圣状</a></td></tr>
 <tr><td>过去的经验怎样改变后续学习？</td><td><a href="docs/references/docs/continual-learning.zh-CN.md">持续学习</a></td></tr>
 <tr><td>一次修改怎样让下一次修改做得更好？</td><td><a href="docs/references/docs/literary-recursive-improvement.zh-CN.md">用文学写出自己的递归改进</a></td></tr>
 <tr><td>哪些能力值得亲自练习，哪些工作可以交给模型？</td><td><a href="docs/references/docs/economic-personal-rsi.zh-CN.md">经济现实中的个人递归自改进</a> · <a href="docs/references/docs/cognitive-complexity.zh-CN.md">认知分工与负反馈</a></td></tr>

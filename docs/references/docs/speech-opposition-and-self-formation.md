@@ -4,7 +4,7 @@
 
 [Writing a personal philosophy through literary programming](literary-programming.md) has brought shared trajectories and reflection into writing: characters, images, and arguments give understanding a readable form. What happens once it is written? Encountering their expression and a counterpart's response, a person may recognize an unarticulated relation or discover that the way they organized the question needs to change.
 
-This essay follows an imagined exchange: “I don't want the model to decide for me.” “But I want it to compare options and point out what I have overlooked.” These statements propose a way of collaborating while making independence itself a question. Following the exchange, we examine how meaning returns to earlier expression, how opposition prompts changes in premises and relationships, and how new understanding supplies material for personal models. Lacan and Hegel supply distinct questions; connecting them with philosophical Skills and model collaboration is this essay's contemporary development.
+This essay follows an imagined exchange: “I don't want the model to decide for me.” “But I want it to compare options and point out what I have overlooked.” These statements propose a way of collaborating while making independence itself a question. Following the exchange, we examine how meaning returns to earlier expression, how opposition prompts changes in premises and relationships, and how new understanding supplies material for working models. Lacan and Hegel supply distinct questions; connecting them with philosophical Skills and model collaboration is this essay's contemporary development.
 
 ## What is said and the position of speaking
 
@@ -49,7 +49,7 @@ are different achievements. The [subject supposed to know](lacan-reading-guide.m
 makes the attribution of knowledge to a position available for examination[[14]](#source-14). Bringing these
 questions into collaboration connects examination of an account's grounds,
 its reception, and its participation in later activity. The next essay carries
-this argument into the condensation of personal models.
+this argument into the condensation of working models.
 
 ## How opposition calls for reconstructing premises and relationships
 
@@ -227,13 +227,15 @@ A Skill can disclose already written material as needed; speech can also form me
 
 **A philosophical Skill can become a form of speech that others can take up: it gathers present understanding, lets it participate in life, and remains open to retroactive revision through later speech.** Here, developing truth concerns how new understanding forms, how a person assumes their history anew, and how possibilities for life change. It does not guarantee that every revision improves matters. Polishing may close an older interpretation more tightly; factual judgments still answer to material, and formal consequences require checking their premises.
 
-## From developing understanding to personal models
+<a id="from-developing-understanding-to-personal-models"></a>
+
+## From developing understanding to working models
 
 <a id="self-description-and-formal-views"></a>
 
 Following this exchange, we might form a provisional account: “I value participating in setting direction and welcome a counterpart's comparison, criticism, and execution; different tasks need different delegations, with the possibility of changing the arrangement.” It receives experience and proposes a direction for subsequent practice. This unity includes differentiated contributions without declaring every tension resolved.
 
-Such understanding still needs comparison with concrete living material before becoming a working model for actual participants. Whether a refusal concerned only its immediate conditions, what assistance actually helped, and what the counterpart can do each need understanding. Psychological and life material and its maintained interpretations have their home under `references/personal/`; the situated working models select what cooperation and environmental fit require. For example, the history of a refusal and its competing interpretations remain with the references, while a working account can retain the agreed possibility of changing delegation. [From personal philosophy to personal models](metaphor-and-self-revision.md) takes up that distillation next, after reading the adopted philosophy and refreshing the relevant references; [Writing a life as a sinthome](writing-a-sinthome.md) then considers how it becomes a sustainable arrangement.
+Such understanding still needs comparison with concrete living material before becoming a working model for actual participants. Whether a refusal concerned only its immediate conditions, what assistance actually helped, and what the counterpart can do each need understanding. Psychological and life material and its maintained interpretations have their home under `references/personal/`; the situated working models select what cooperation and environmental fit require. For example, the history of a refusal and its competing interpretations remain with the references, while a working account can retain the agreed possibility of changing delegation. [From personal philosophy to working models](metaphor-and-self-revision.md) takes up that distillation next, after reading the adopted philosophy and refreshing the relevant references; [From working models to a sinthome](writing-a-sinthome.md) then considers how it becomes a sustainable arrangement.
 
 Correcting the relevant Personal understanding precedes synthesis of the six
 working answers. A language model can write their files directly; optional
@@ -241,7 +243,7 @@ native memory can maintain sources, interpretations, and readable articles.
 The mechanism changes how the work is carried, while all six complete answers
 still need to be read together for mutual coherence.
 
-The order of formation retains return: using personal models and arrangements can change this understanding again. Works can be completed and tasks can end, while later events can reopen speech.
+The order of formation retains return: using working models and arrangements can change this understanding again. Works can be completed and tasks can end, while later events can reopen speech.
 
 <details>
 <summary>Formal comparison: records, premises, and consequences</summary>
@@ -266,7 +268,7 @@ The sources supply distinct accounts of speech, opposition, and philosophical cl
 6. <a id="source-6"></a> Daniel W. Graham, Heraclitus, Stanford Encyclopedia of Philosophy, “Unity of Opposites”. [Source](https://plato.stanford.edu/entries/heraclitus/#UniOpp). A scholarly account of fragments and disputed readings, not a primary proof that Heraclitus adopted this framework’s logic.
 7. <a id="source-7"></a> Wittgenstein, Philosophical Investigations, §133. [Text](https://www.wittgensteinproject.org/w/index.php/Philosophische_Untersuchungen). Supplies the comparison of philosophical methods with therapies; distinguishing verbal impasses from material constraints is developed here.
 8. <a id="source-8"></a> Hegel, Encyclopaedia Logic, §81. [Text](https://www.marxists.org/reference/archive/hegel/works/sl/sl_vi.htm). Supplies dialectical movement through finite determinations’ own one-sidedness; the autonomy example is contemporary.
-9. <a id="source-9"></a> Hegel, Phenomenology of Spirit, Introduction §§84–86. [Text](https://www.marxists.org/reference/archive/hegel/works/ph/phintro.htm). Supplies experience as the examination and change of knowledge and its object; the essay extends this question to personal model revision.
+9. <a id="source-9"></a> Hegel, Phenomenology of Spirit, Introduction §§84–86. [Text](https://www.marxists.org/reference/archive/hegel/works/ph/phintro.htm). Supplies experience as the examination and change of knowledge and its object; the essay extends this question to working-model revision.
 10. <a id="source-10"></a> Cohen and colleagues (2023/2024), A Randomized, Controlled, Preliminary Study to Assess the Efficacy of Logic-Based Therapy in Reducing Anxiety and/or Depression in Family Caregivers, “Six Steps of LBT”. [Source](https://link.springer.com/article/10.1007/s10942-023-00532-z). Supplies the method of examining practical premises and philosophical alternatives. The comparison here does not transfer the study’s clinical findings to model collaboration.
 11. <a id="source-11"></a> Lacan (1951), Intervention on Transference. [Text](https://recherche-lacan.gnipl.fr/2015/07/02/les-ecrits-intervention-sur-le-transfert-1951/). Supplies dialectical reversals in the reading of Dora; a tool modification alone does not establish a change of subjective position.
 12. <a id="source-12"></a> Lacan (1953), Function and Field of Speech and Language in Psychoanalysis, excerpts. [Source](https://www.causefreudienne.org/textes-fondamentaux/fonction-et-champ-de-la-parole-et-du-langage-en-psychanalyse/). Supplies full speech’s relation to the subject’s history; neither text length nor revision count measures that function.

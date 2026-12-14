@@ -11,8 +11,8 @@
 
 个人环境是这场相遇中的主要设计对象。说明双方怎样借共建的实际安排帮助本人面对双方共同置身的世界，理解发生的
 事情、形成判断，并在需要处行动。联系所采用的
-[立场](orientation.zh-CN.md)、[个人](person.zh-CN.md)、[伙伴](counterpart.zh-CN.md)和
-[交互](relationship.zh-CN.md)，具体说明哪种安排让谁在什么条件下能够做什么。若一种实践
+[立场与方向](orientation.zh-CN.md)、[个人模型](person.zh-CN.md)、[伙伴模型](counterpart.zh-CN.md)和
+[交互模型](relationship.zh-CN.md)，具体说明哪种安排让谁在什么条件下能够做什么。若一种实践
 重视开放生成与认真检验，给出各自实际可发生的路径，以及它怎样改变下一步活动。
 
 模型的 **Harness** 是由提示、工具、界面与工作条件构成的工作安排。它与人的环境相互

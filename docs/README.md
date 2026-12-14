@@ -4,7 +4,7 @@
 
 This public collection holds essays, views, diagrams, and writing guides. Ask a model to extract claims and reasons from these essays or other sources. Select views you adopt, revise or extend them, or write your own directly.
 
-Separately, distill your working model from the philosophy you adopt, your writing, experiences, and impressions. The six accounts explain your circumstances in light of your material and cite independently maintained views when needed. Use the [Empty method package](../skills/yinyang-empty/README.md) to form your version; the [practice guide](references/docs/creation-method.md) explains how to begin.
+Separately, distill your working models from the philosophy you adopt, your writing, experiences, and impressions. The six accounts explain your circumstances in light of your material and cite independently maintained views when needed. Use the [Empty method package](../skills/yinyang-empty/README.md) to form your version; the [practice guide](references/docs/creation-method.md) explains how to begin.
 
 <a id="use-and-understand-yinyang"></a>
 

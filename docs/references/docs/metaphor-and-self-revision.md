@@ -1,4 +1,6 @@
-# From personal philosophy to personal models
+# From personal philosophy to working models
+
+<a id="from-personal-philosophy-to-personal-models"></a>
 
 [Home](../../README.md) · [简体中文](metaphor-and-self-revision.zh-CN.md)
 
@@ -30,9 +32,9 @@ personal creation: examine relevant meanings and reasons through a work and
 its formation, then distill grounded implications into working accounts.
 
 This essay follows the next passage: **distilling that philosophy together with
-the living material into models of the person, counterpart, and interaction**.
+the living material into the Model of the person, Counterpart model, and Interaction model**.
 The models make selected understanding usable across work. Their realization
-in an environment is developed in [From personal models to a sinthome](writing-a-sinthome.md).
+in an environment is developed in [From working models to a sinthome](writing-a-sinthome.md).
 Once in use, the arrangement returns new material that can change its models
 and philosophy. That feedback enriches the formation rather than erasing what
 it has drawn on.
@@ -96,7 +98,7 @@ the other. Valuing creation does not by itself tell a counterpart how someone
 begins an unfinished idea; an isolated interaction does not establish why that
 way of working matters to them.
 
-A personal working model selects the relations needed for a counterpart to contribute.
+The model of the person selects the relations needed for a counterpart to contribute.
 Relevant habits can give an abstract preference a setting:
 how an idea is usually begun, when a question helps, what kind of expression
 makes a difference intelligible, or which recurring friction an arrangement
@@ -235,7 +237,7 @@ connects these relations to maintenance.
 
 ## Personal models and philosophical clarification
 
-The personal working model described here can be revisable prose drawn from long
+The model of the person described here can be revisable prose drawn from long
 dialogue, habits, everyday circumstances, and philosophical interpretation.
 Its natural-language form can express meanings, tensions, and relations in
 their relevant contexts. It is suitable for that work in its own right;
@@ -521,7 +523,7 @@ what grounds would make a broad association intelligible? Establish the adopted
 reading approach before passages that rely on it, then use the fuller argument
 to reconsider the initial interpretation.
 
-Orientation, person, counterpart, interaction, world model, and revision answer
+Orientation and direction, Model of the person, Counterpart model, Interaction model, World Model, and Revision method answer
 different questions about one practice. An individually coherent person answer
 may expect the counterpart to develop arguments and carry routine implementation
 independently, while a relationship answer requires the person to supply every
@@ -555,7 +557,7 @@ contrary evidence, and actual use remain able to challenge them.
 
 The philosophical development explored here can be expressed as:
 
-`collaboratively produced trajectories → reflection on the trajectory and cooperation → authored personal philosophy → philosophy together with living material → person, counterpart, and interaction models → realization and use`
+`collaboratively produced trajectories → reflection on the trajectory and cooperation → authored personal philosophy → philosophy together with living material → Model of the person, Counterpart model, and Interaction model → realization and use`
 
 The arrow into the models marks distillation: the philosophy and the material
 remain available as grounds for a compact, usable account. Realization and use

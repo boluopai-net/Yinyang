@@ -104,8 +104,7 @@ They do not automatically become Codex instructions or authorize host changes.
 
 ## Write model questions as detailed content specifications
 
-Keep six explicit native model questions: orientation, person, counterpart,
-interaction, world model and revision. The world model connects conditions and
+Keep six explicit native model questions: Orientation and direction, Model of the person, Counterpart model, Interaction model, World Model, and Revision method. The world model connects conditions and
 relations to expected consequences and is revised in light of actual outcomes. Hindsight's
 native `world` fact type remains one source category for all six questions.
 Their full functional scope belongs to

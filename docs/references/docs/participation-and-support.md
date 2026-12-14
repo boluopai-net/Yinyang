@@ -236,9 +236,9 @@ and room to develop through others.
 The following [literary programming essay](literary-programming.md) asks what philosophy they want to author from
 these experiences and relationships: how they understand creation, independence,
 shared capacity, and a way of living worth maintaining. That philosophy then
-meets living material again in [From personal philosophy to personal models](metaphor-and-self-revision.md),
-where it is distilled into models of the person, counterpart, and interaction.
-Their realization and revision in use are developed in [From personal models
+meets living material again in [From personal philosophy to working models](metaphor-and-self-revision.md),
+where it is distilled into the Model of the person, Counterpart model, and Interaction model.
+Their realization and revision in use are developed in [From working models
 to a sinthome](writing-a-sinthome.md). Shared reflection supplies concerns,
 questions, and tested possibilities for this work; philosophical authorship
 and model formation give them further articulation. Later use can return

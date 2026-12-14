@@ -1,6 +1,6 @@
 # Organizing Personal material
 
-[简体中文](personal-material.zh-CN.md) · [Person account](person.md) · [Revision](revision-method.md)
+[简体中文](personal-material.zh-CN.md) · [Model of the person](person.md) · [Revision](revision-method.md)
 
 Personal is a private, human-readable collection of topic articles and supporting material, as well as a source for forming situated working understanding. Organize it by the subject a record helps understand, while keeping original evidence, interpretation, and the person's current judgment distinguishable within that subject. Hindsight can maintain substantive topic articles through native Knowledge Pages; observations support their formation backstage. Original evidence retains its owners. No fixed six-file output or complete duplicate summary is required. [Native formation](../hindsight.md) explains the route.
 

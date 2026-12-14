@@ -16,7 +16,7 @@ continue revising the earlier understanding.
 Adapt the approach to your purpose, materials, and environment. You may be
 writing a different philosophy, revising one personal interpretation, or changing
 a tool. The connections below help identify what needs attention; their order
-and extent follow the work. Updating the personal working models uses the
+and extent follow the work. Updating the working models uses the
 material-refresh sequence below, with retrieval scoped to the affected question.
 The method itself can also be revised when experience
 shows a better way to proceed.
@@ -285,8 +285,7 @@ same responsibilities natively. Tool choice does not change their grounding:
    this step.
 4. **Synthesize the six, check the whole, and realize it.**
    Derive direct synthesis instructions, or each native `source_query`, from all
-   six full guides and current grounds. Refresh the affected accounts, preserving orientation,
-   person, counterpart, interaction, World Model and actual revision as complete
+   six full guides and current grounds. Refresh the affected accounts, preserving Orientation and direction, Model of the person, Counterpart model, Interaction model, World Model, and Revision method as complete
    functional questions. Check their shared premises, relations and practical
    consequences together, repair affected questions/sources and refresh dependent
    results. Carry necessary changes into Skills, prompts and the environment
@@ -538,11 +537,10 @@ useful as the philosophy changes.
 ## Let philosophy and personal material revise working accounts
 
 Read the philosophy alongside the personal references refreshed through the
-[sequence above](#establish-the-current-material). The working models are working
-models serving a fitting personal environment, with psychological understanding
-among their grounds. Orientation articulates the values and direction you adopt; person grounds
-understanding of the actual person; counterpart relates available capacity to
-wanted contribution; the Interaction Model explains joint activity; the World Model
+[sequence above](#establish-the-current-material). The working models serve a fitting personal environment, with psychological understanding
+among their grounds. *Orientation and direction* articulates the values and direction you adopt. The Model of the person grounds
+understanding of the actual person. The Counterpart model relates available capacity to
+wanted contribution; the Interaction model explains joint activity; the World Model
 describes the conditions and consequences of their activity and how the personal
 environment they help build lets the person face the world they share. The [writing guides](../design-and-revision.md#form-a-situated-version-from-actual-material)
 develop these different responsibilities.

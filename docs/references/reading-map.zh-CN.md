@@ -10,8 +10,8 @@
 [例子与知识共有地](docs/example-and-commons.zh-CN.md)展开这条创作路径。
 阅读、选择性使用与完整采用，是可以选择的用途，不是必须依次完成的阶段。
 
-[工作模型的形成与修订](design-and-revision.zh-CN.md)展开解释证据、建立人、伙伴及交互模型的
-共同工作。`references/formation/` 的六份公开指南，分别说明怎样写出取向、人、伙伴、交互、世界模型与修订；
+[工作模型的形成与修订](design-and-revision.zh-CN.md)展开解释证据、建立个人模型、伙伴模型与交互模型的
+共同工作。`references/formation/` 的六份公开指南，分别说明怎样写出立场与方向、个人模型、伙伴模型、交互模型、世界模型与修订方式；
 `references/situated/` 的私人描述赋予 Skill 情境化实质，`references/personal/` 的证据
 支持它们。公开分发不包含两个私人目录。完整采用时，[主入口](https://github.com/boluopai-net/Yinyang/blob/main/skills/yinyang-empty/SKILL.zh-CN.md)
 维护参与、完整工作上下文的使用及缺失正文的取得。[世界模型写作指南](formation/world.zh-CN.md)
@@ -68,7 +68,7 @@
 | 思路或意象很有吸引力，却不清楚它应怎样影响实际工作 | [阴阳的实践指南](docs/creation-method.zh-CN.md)追踪表达、解释、实现与后果之间的关系。它帮助辨认工作中什么需要改变，这项思路才产生实质作用；返回的结果又能怎样改变原来的理解。 |
 | 文字中的安排说得通，实际环境却做着别的事 | [世界模型写作指南](formation/world.zh-CN.md)从本人的目的出发，追踪两种角色如何活动、双方能够构建哪些条件、实际又遇到怎样的回应。用结果检验这些安排让本人能够面对什么、做什么。 |
 | 模型提供更多解释，人却仍然无法继续 | [共同反思与继续培育](docs/participation-and-support.zh-CN.md)区分理解、提取术语、开始、选择回应、中断与切换。它帮助把贡献对准缺少的连接，并考察安排支持的协调成本是否消耗了它的收益。 |
-| 多个模型、笔记与工具产生许多活动，却不清楚共同贡献是什么 | [从个人哲学到个人模型](docs/metaphor-and-self-revision.zh-CN.md)区分个人模型、外部表征、角色分配与实际耦合认知。它帮助追踪一份贡献怎样抵达下一项活动，并说明独立检查为何需要接触来源或结果，而不是反复复制同一摘要。 |
+| 多个模型、笔记与工具产生许多活动，却不清楚共同贡献是什么 | [从个人哲学到工作模型](docs/metaphor-and-self-revision.zh-CN.md)区分工作模型、外部表征、角色分配与实际耦合认知。它帮助追踪一份贡献怎样抵达下一项活动，并说明独立检查为何需要接触来源或结果，而不是反复复制同一摘要。 |
 
 例如，对文章尚未完成的口头异议，可能需要模型取回段落、展开比较并维护形成的论证。
 如果本人希望练习组织论证，同一材料也可能支持一个可编辑的开头，以及对再次尝试的批评。
@@ -101,7 +101,7 @@
 | 选择方式怎样成为可以重新检视的对象？ | [让未明说的选择方式变得可见](docs/preference-harness.zh-CN.md#让未明说的选择方式变得可见)把实际采用的安排与保留的历史，接到可见、可修订的偏好说明。形式对照关乎判断，不是个人发展的机制。 |
 | 对这个问题，更丰富的模型是否有用而且可行？ | [有限探究与节制的抽象](docs/finite-inquiry-and-abstraction.zh-CN.md)展开有限证据、选择性保留与抽象的代价。它帮助比较解释收益与所需的假设、表示和计算，而不把物理奠基等同于能够实现的计算。 |
 | 描述怎样从实际参与中学习，又怎样提出研究主张？ | [具身的实验哲学](docs/embodied-experimental-philosophy.zh-CN.md)区分实践与科研循环、公开作品，以及可修订的边界与目的。它帮助辨认处境中的成功已经显示什么，以及哪种更广泛解释仍需在自身尺度上展开探究。 |
-| 写出的哲学怎样在回应与对立中改变理解？ | [言说、对立与自我形成](docs/speech-opposition-and-self-formation.zh-CN.md)是“形成”部分第二篇：从言说与回溯进入前提和关系的重构，再为个人模型准备内容。原文概念由[拉康导读](docs/lacan-reading-guide.zh-CN.md)支撑，形式比较保留在文章末尾。 |
+| 写出的哲学怎样在回应与对立中改变理解？ | [言说、对立与自我形成](docs/speech-opposition-and-self-formation.zh-CN.md)是“形成”部分第二篇：从言说与回溯进入前提和关系的重构，再为工作模型准备内容。原文概念由[拉康导读](docs/lacan-reading-guide.zh-CN.md)支撑，形式比较保留在文章末尾。 |
 
 ## 理解作者相连的哲学
 
@@ -127,7 +127,7 @@
 | --- | --- |
 | 为什么借用生成能力，又为什么选择培养作为用途？ | [借火与创造能力的培养](docs/stealing-fire.zh-CN.md)联系集体取得、有限生命、哲学澄清与培养，解释理解、欲望、能力与周围条件怎样共同改变，以及为什么可用的力量仍让目的有待判断。 |
 | 太阳、月亮、地球与太极在这份哲学中做什么？ | [阴阳与太极中的共同生成](docs/yinyang-and-taiji.zh-CN.md)展开生生不息的转化、相互为根与 Shuang yu。它让有区别的生成、承接、赋形及世界后果作为关系变得可理解；实际参与者仍能超出或交换所描绘的角色。 |
-| 个人材料与双方模型怎样成为可用的实践安排？ | [从个人模型到圣状](docs/writing-a-sinthome.zh-CN.md)给出本文所称圣状的具体内容，展开它的形成、表示、实现与使用，并交代术语的拉康来源。 |
+| 个人材料与双方模型怎样成为可用的实践安排？ | [从工作模型到圣状](docs/writing-a-sinthome.zh-CN.md)给出本文所称圣状的具体内容，展开它的形成、表示、实现与使用，并交代术语的拉康来源。 |
 | 哲学、心理与工程怎样属于同一份实践？ | [哲学、心理与工程的三位一体](docs/local-source-and-website.zh-CN.md)把同一变化的物理现实、共同发展的计算模型与有区别的贡献，接到本地、仓库和网页形式。它帮助理解哲学描述怎样取得工作实现与公开表达，而不让这些形式成为同一个东西。 |
 
 若希望连贯地理解概念，「目的 → 基本观点 → 实践说明」是一条可选路径。
@@ -156,7 +156,7 @@
 - [有限投入，怎样分配？](diagrams/economic-allocation.zh-CN.svg)连接有限资源、组合投入、实际后果与分配方法的修订。[English](diagrams/economic-allocation.svg)
 - [为人与 AI 的耦合系统做负反馈](diagrams/coupled-feedback.zh-CN.svg)展示多轮纠正如何积累，以及怎样根据它们对人的发展的影响，调整负反馈本身。[English](diagrams/coupled-feedback.svg)
 
-- [全书关系](diagrams/formation-path.zh-CN.html)联系生活轨迹、共同反思、个人哲学、个人模型与实际实现。[English](diagrams/formation-path.html) · [SVG](diagrams/formation-path.zh-CN.svg)
+- [全书关系](diagrams/formation-path.zh-CN.html)联系生活轨迹、共同反思、个人哲学、工作模型与实际实现。[English](diagrams/formation-path.html) · [SVG](diagrams/formation-path.zh-CN.svg)
 - [借火与培养](diagrams/borrowed-fire.zh-CN.html)联系共同积累的能力、共同创造、人的能力发展与世界的回应。[English](diagrams/borrowed-fire.html) · [SVG](diagrams/borrowed-fire.zh-CN.svg)
 - [三位一体怎样成为生活中的圣状](diagrams/trinity-sinthome.zh-CN.html)用连续四格连接三种贡献、伙伴进入生活、具体的系结以及造物后的反馈。[English](diagrams/trinity-sinthome.html) · [SVG](diagrams/trinity-sinthome.zh-CN.svg)
 

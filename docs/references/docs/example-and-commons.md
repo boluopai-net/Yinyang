@@ -18,10 +18,9 @@ original philosophy or article is a choice of interest, rather than the required
 destination of that use. The [use statement](https://github.com/boluopai-net/Yinyang/blob/main/README.en.md#intended-use-and-mental-health)
 distinguishes this work from psychological self-help.
 
-If you choose to write your own philosophy, your trajectory and shared reflection can supply material. Philosophical concepts, literary images, argument, and dialogue develop an understanding of the world and relationships worth sustaining. Distill that philosophy together with living material into personal models and bring them into the actual environment. Once formed, a clearer philosophical expression can revise an existing model, while private reflection and actual use can supply questions for the next essay. Formation's dependencies and subsequent reciprocal revision thereby retain their distinct contributions.
+If you choose to write your own philosophy, your trajectory and shared reflection can supply material. Philosophical concepts, literary images, argument, and dialogue develop an understanding of the world and relationships worth sustaining. Distill that philosophy together with living material into working models and bring them into the actual environment. Once formed, a clearer philosophical expression can revise an existing model, while private reflection and actual use can supply questions for the next essay. Formation's dependencies and subsequent reciprocal revision thereby retain their distinct contributions.
 
-Six formation guides develop orientation, person, counterpart, interaction,
-world model, and revision. A language model can directly synthesize six files
+Six formation guides develop Orientation and direction, Model of the person, Counterpart model, Interaction model, World Model, and Revision method. A language model can directly synthesize six files
 from adopted philosophy and corrected Personal understanding, with private
 Git/GitHub retaining versions. For more complex histories, Hindsight offers
 optional native retention and maintained pages configured for the actual

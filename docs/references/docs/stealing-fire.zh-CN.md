@@ -266,7 +266,7 @@
 
 阴阳把这种可能性延伸到当代处境。关于自身的语言，能够被具有解释和行动能力的生成式伙伴读到。写出关系，可以参与生成一种此前还没有如此组织起来的实践。文本进入对话、调查、作品与决定；它们的后果又返回自我理解。
 
-这就是[圣状的形成](writing-a-sinthome.zh-CN.md)进入论述的位置。本文沿用这个名称，指称由个人材料、个人与伙伴模型、可用表达及实际实现共同形成的个人实践安排。已经可用的生成能力，通过这样的安排进入相关生活与创造活动。它可以帮助人接续工作、稳定生活，也可能在使用中暴露不合。具体材料、组织关系与实际参与使安排具有个人内容，使用的后果则帮助判断它是否合适、怎样修订。
+[从工作模型到圣状](writing-a-sinthome.zh-CN.md)用「圣状」指称由个人材料、个人与伙伴模型、可用表达及实际实现共同形成的个人实践安排。已经可用的生成能力，通过这样的安排进入相关生活与创造活动。它可以帮助人接续工作、稳定生活，也可能在使用中暴露不合。具体材料、组织关系与实际参与使安排具有个人内容，使用的后果则帮助判断它是否合适、怎样修订。
 
 ## 在真假命题之前的意义
 
@@ -470,7 +470,7 @@ Alex Tamkin 的同一项实验。两种表达可以帮助理解，却没有提�
 
 *许多双手把火带来。人给它以生活中的位置，遇见它开启的可能，再次开始。造物返回，改变造物者。火继续生成。*
 
-这条培养路径的技术结构，在独立篇章[用文学写出自己的递归改进](literary-recursive-improvement.zh-CN.md)中展开：哲学与个人模型成为生成式描述，语言模型参与解释、评估和实现，具身实践使结果返回；描述还包含自己的修订方法，使创造逐渐改变下一次怎样创造。
+这条培养路径的技术结构，在独立篇章[用文学写出自己的递归改进](literary-recursive-improvement.zh-CN.md)中展开：哲学与工作模型成为生成式描述，语言模型参与解释、评估和实现，具身实践使结果返回；描述还包含自己的修订方法，使创造逐渐改变下一次怎样创造。
 
 ## 来源及其贡献
 
@@ -506,7 +506,7 @@ Alex Tamkin 的同一项实验。两种表达可以帮助理解，却没有提�
 23. <a id="source-23"></a> 国际能源署（2025），Energy and AI，第 247 页，Box 5.5。[完整报告](https://iea.blob.core.windows.net/assets/ed0483fd-aab4-4cf9-b25a-5aa362b56a2f/EnergyandAI.pdf)。 IT 设备消耗的电力转化为热；信息输出与有根据知识的区分属于本文的论证。
 
 24. <a id="source-24"></a> Thomas R. Gruber（1993），A Translation Approach to Portable Ontology Specifications，Knowledge Acquisition 5(2)，199–220，尤其第 1–2 节。[作者提供的全文](https://tomgruber.org/writing/ontolingua-kaj-1993.pdf)。知识表示中本体与概念化、对象、关系及共享词汇的联系。
-25. <a id="source-25"></a> 高丹娜（2013），Information, Computation, Cognition. Agency-based Hierarchies of Levels。[作者预印本](https://arxiv.org/abs/1311.0413)。信息结构、计算动态与多层次行动者的自然哲学框架；本文的事件流与个人模型是进一步的解释与选择。
+25. <a id="source-25"></a> 高丹娜（2013），Information, Computation, Cognition. Agency-based Hierarchies of Levels。[作者预印本](https://arxiv.org/abs/1311.0413)。信息结构、计算动态与多层次行动者的自然哲学框架；本文的事件流与工作模型是进一步的解释与选择。
 
 26. <a id="source-26"></a> Indrė Žliobaitė（2010 公开预印本），Learning under Concept Drift: an Overview。[作者全文入口](https://arxiv.org/abs/1010.4784)。讨论随时间变化的非平稳学习、训练与应用数据的不匹配及适应机制；个人环境的比较由本文提出。
 

@@ -5,13 +5,13 @@ Yinyang is a form of personal recursive self-improvement (RSI): improving a piec
 <!-- reading-cover:start -->
 ## Choosing how to read and use the collection
 
-This collection explores a method of personal recursive self-improvement. A language model draws on a selection of personally appealing philosophies and views, together with personal material, to develop a model of the person. That model can guide changes to tools and collaboration. What happens in practice gives grounds for revising the model and improving the method.
+This collection explores a method of personal recursive self-improvement. A language model draws on a selection of personally appealing philosophies and views, together with personal material, to develop working models. These models can guide changes to tools and collaboration. What happens in practice gives grounds for revising the models and improving the method.
 
 The [Core views](docs/references/docs/core-views.md) offer a starting point. A few views of interest can be followed into the corresponding essays, where their reasons and examples invite comparison with views already held. Some may be worth keeping. Other works may offer further views worth seeking out.
 
 Here, **personal philosophy means articles that express personal views**. Existing articles can be used directly. Developing scattered thoughts into new essays is a matter of interest in writing. Exploring and adopting views can be worthwhile in its own right.
 
-When the aim is practical use, the selected philosophies and views can be brought together with personal material to form a model of the person. This is one of [six working accounts](docs/references/formation/overview.md). The others address orientation, the model as counterpart, the working relationship, the World Model, and the revision method. The World Model describes the conditions and relationships the two encounter, with a focus on the personal environment they help build so the person can face that world. The selected views and six accounts can guide software and tool configuration through a language model’s global prompt and be revised through use. See the [Practice guide](docs/references/docs/creation-method.md).
+When the aim is practical use, the selected philosophies and views can be brought together with personal material to form [six working models](docs/references/formation/overview.md). The World Model describes the conditions and relationships the two encounter, with a focus on the personal environment they help build so the person can face that world. The selected views and six accounts can guide software and tool configuration through a language model’s global prompt and be revised through use. See the [Practice guide](docs/references/docs/creation-method.md).
 
 <!-- reading-cover:end -->
 
@@ -31,7 +31,7 @@ When the aim is practical use, the selected philosophies and views can be brough
 <tbody>
 <tr><td>Which conclusions hold when the evidence conflicts?</td><td><a href="docs/references/docs/inconsistency-tolerant-semantics.md">Inconsistency-tolerant semantics</a></td></tr>
 <tr><td>How can a model help me test an intuition?</td><td><a href="docs/references/docs/yinyang-and-taiji.md">Yinyang and Taiji</a></td></tr>
-<tr><td>How do a work, a counterpart, and tools sustain an activity?</td><td><a href="docs/references/docs/writing-a-sinthome.md">From personal models to a sinthome</a></td></tr>
+<tr><td>How do a work, a counterpart, and tools sustain an activity?</td><td><a href="docs/references/docs/writing-a-sinthome.md">From working models to a sinthome</a></td></tr>
 <tr><td>How does prior experience shape later learning?</td><td><a href="docs/references/docs/continual-learning.md">Continual learning</a></td></tr>
 <tr><td>How can one revision improve the next?</td><td><a href="docs/references/docs/literary-recursive-improvement.md">Writing recursive improvement through literature</a></td></tr>
 <tr><td>Which abilities are worth practising, and which work can I delegate?</td><td><a href="docs/references/docs/economic-personal-rsi.md">Economic reality</a> · <a href="docs/references/docs/cognitive-complexity.md">Division of cognitive labor and negative feedback</a></td></tr>

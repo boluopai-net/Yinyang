@@ -5,7 +5,7 @@ description: "<用户自制> 阴阳空白版：形成自己的个人阴阳，接
 
 # yinyang-empty
 
-When forming a personal version, keep views and the working model independent. Help the person extract views from essays, select those they adopt, and add their own. They may write a view directly. Distill the six working accounts from their chosen philosophy, their own material and impressions; when an account cites a view, explain its situated grounds and consequences.
+When forming a personal version, keep views and the working models independent. Help the person extract views from essays, select those they adopt, and add their own. They may write a view directly. Distill the six working accounts from their chosen philosophy, their own material and impressions; when an account cites a view, explain its situated grounds and consequences.
 
 The collection offers one way to work with a coherent ontology and often inconsistent data. When forming your own six accounts, choose concepts that work together across them and preserve the provenance of conflicting observations. Use these distinctions in your environment to interpret new reports, then revise an account or its underlying concepts when actual use gives a reason.
 
@@ -92,8 +92,8 @@ Persist intended private source in Git and a private GitHub repository through
 its actual account/publication owner; verify the private destination, committed
 content and retrieval. No Hindsight installation is required.
 
-Retain six complete questions and reading roles: orientation, person,
-counterpart, interaction, World Model and revision. Their full scope derives
+Retain six complete questions and reading roles: Orientation and direction, Model of the person,
+Counterpart model, Interaction model, World Model, and Revision method. Their full scope derives
 from all six full guides. The revision account describes this person's actual
 purposes, judgments, sources, connected correction and realization, not only
 file or backend procedures. The shipped six actual starters are unfilled;

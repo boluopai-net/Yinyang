@@ -10,8 +10,8 @@ conditions.
 
 ## Relate available capability to wanted contribution
 
-Start from the actual [person account](person.md) and adopted
-[orientation](orientation.md). What can this counterpart understand from the
+Start from the actual [Model of the person](person.md) and adopted
+[Orientation and direction](orientation.md). What can this counterpart understand from the
 available material, investigate, generate, implement, and check? What should it
 bring to this person's activity: an independent argument, a completed work,
 help recognizing a possibility, or support for practice? Explain why that

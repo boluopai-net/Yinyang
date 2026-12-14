@@ -41,7 +41,7 @@ observations give investigation something to explain.
 
 The model can carry implementation and investigation while the person
 understands through the resulting work, contributes experience, and redirects
-the inquiry. [From personal philosophy to personal models](metaphor-and-self-revision.md)
+the inquiry. [From personal philosophy to working models](metaphor-and-self-revision.md)
 explains how representations and contextual roles connect these contributions.
 Their division follows the purpose. Learning a particular skill may require
 exercising it; understanding and using a work can warrant a different division.
@@ -101,7 +101,7 @@ A usable arrangement still raises a philosophical question: what kind of life
 and participation does it sustain? Greater efficiency does not decide whether
 its purpose is worth pursuing. A model can make an accepted division of work
 easier to maintain while that division continues to exclude possibilities the
-participants have reason to value. [Forming a sinthome](writing-a-sinthome.md)
+participants have reason to value. [From working models to a sinthome](writing-a-sinthome.md)
 therefore concerns both a sustaining arrangement and the meaning of what it
 sustains.
 

@@ -2,7 +2,7 @@
 
 [简体中文](lacan-reading-guide.zh-CN.md) · [Philosophical readings](philosophical-readings.md) · [Reading by task question](../reading-map.md)
 
-When encountering “the Other,” “retroaction,” “the divided subject,” “full speech,” “half-saying,” or “sinthome,” the difficulty often lies beyond defining an individual word: why do these concepts appear in the same account, and how do they connect to personal models, writing, and tools? This guide approaches them through those relations, for first reading and later review. It offers conceptual explanation alongside the main reading route. Begin wherever a difficulty arises, then return to the original essay.
+When encountering “the Other,” “retroaction,” “the divided subject,” “full speech,” “half-saying,” or “sinthome,” the difficulty often lies beyond defining an individual word: why do these concepts appear in the same account, and how do they connect to working models, writing, and tools? This guide approaches them through those relations, for first reading and later review. It offers conceptual explanation alongside the main reading route. Begin wherever a difficulty arises, then return to the original essay.
 
 One important line of inquiry Lacan offers this site is: **how do people express themselves through language and images received from others, and how do expression and its return reveal that they do not fully coincide with that account?** Later expression can change the meaning of earlier speech; an established self-image can also be challenged by new encounters. The later discussions of knots and the sinthome further ask how these different relations connect in a person's concrete existence. Bringing them into model collaboration and engineering realization is work this site develops further.
 
@@ -24,7 +24,7 @@ Six short reading paths are available:
 - To understand how a changed participant position can reorganize a problem, read [dialectical reversal](#dialectical-reversal-changing-understanding-and-position), then return to the main sequence's [how a solution becomes a new problem](speech-opposition-and-self-formation.md#how-a-solution-becomes-a-new-problem).
 - To understand why an earlier meaning may only become recognizable later, read [retroaction and retrospective understanding](#retroaction-and-retrospective-understanding), then return to [speaking and retrospective meaning](speech-opposition-and-self-formation.md#the-other-and-retrospective-meaning).
 - To understand how sustained writing connects with truth, read [full speech, half-saying, and truth](#full-speech-half-saying-and-truth), then return to [half-saying truth and continuing revision](speech-opposition-and-self-formation.md#half-saying-truth-and-continuing-revision).
-- To understand the three registers and the sinthome, begin with [the registers](#the-three-registers-different-relations-within-the-same-experience), then read [the sinthome](#sinthome-from-lacans-question-to-this-sites-definition), and finally return to [Forming a sinthome](writing-a-sinthome.md).
+- To understand the three registers and the sinthome, begin with [the registers](#the-three-registers-different-relations-within-the-same-experience), then read [the sinthome](#sinthome-from-lacans-question-to-this-sites-definition), and finally return to [From working models to a sinthome](writing-a-sinthome.md).
 
 ## Language, signifiers, and the Other
 
@@ -299,7 +299,7 @@ Traversal concerns a change in the subject's relation to the scene sustaining de
 
 In Seminar XXIII Lacan asks where a knot can fail and where a correction acts. In the [11 May 1976 session, p. 9](https://ecole-lacanienne.net/wp-content/uploads/2016/04/1976.05.11.pdf#page=9), changing a crossing allows the Imaginary ring to slip away. The [corrected diagram on p. 10](https://ecole-lacanienne.net/wp-content/uploads/2016/04/1976.05.11.pdf#page=10) places the ego where it can hold the ring in this particular construction. Read the two drawings together: the function of a fourth term depends on where it acts. Lacan uses this construction to develop his reading of Joyce's writing.
 
-[Forming a sinthome](writing-a-sinthome.md) develops Yinyang's own use of this concept.
+[From working models to a sinthome](writing-a-sinthome.md) develops Yinyang's own use of this concept.
 
 ## Which relations does formal translation capture?
 
@@ -319,7 +319,7 @@ Formalization and personal understanding can help each other: clear representati
 Formalization can make an interpretation's choices inspectable: which objects
 are represented, which relations become rules, and what those rules produce.
 The studies below offer different constructions and questions. Together they
-do not establish a validated personal-model method. This account selects their
+do not establish a validated method for forming working models. This account selects their
 specific contributions while distinguishing the authors' proposals from its
 own extensions.
 
@@ -377,7 +377,7 @@ The table lists entrances in chronological order. It helps locate a concept with
 | [1970: Seminar XVII, 11 March, p. 47](https://www.lutecium.org/no/Jacques_Lacan/Media/pdf/1969.11.01-17-lenvers.pdf#page=47) | How does the enigma illuminate half-saying, and how does it differ from subjective division? | [Half-saying and the limit of saying all](#19701974-half-saying-and-the-limit-of-saying-all) |
 | [1974: Television, opening](https://lacanianworksexchange.net/wp-content/uploads/2023/07/19740131Television198740October6.pdf#page=1) | Why does continuing speech not amount to eventually saying the whole truth? | [Half-saying truth and continuing revision](speech-opposition-and-self-formation.md#half-saying-truth-and-continuing-revision) |
 | [1974–1975: R.S.I. excerpts](https://www.freud-lacan.com/documents-ged/extraits-du-seminaire-xxii-de-jlacan-rsi-2/) | Why do connections among the registers become a question, and how do knots enter the discussion? | [The general Trinity and its individual instance](local-source-and-website.md) |
-| [1976: Sinthome, 17 February](https://recherche-lacan.gnipl.fr/2013/07/26/lxxiii-le-sinthome-1975-1976-lecon-du-17-fevrier-1976/); [11 May](https://recherche-lacan.gnipl.fr/2013/07/26/lxxiii-le-sinthome-1975-1976-lecon-du-11-mai-1976/) | How do particular writing and practices participate in a person's knot? | [Forming a sinthome](writing-a-sinthome.md) |
+| [1976: Sinthome, 17 February](https://recherche-lacan.gnipl.fr/2013/07/26/lxxiii-le-sinthome-1975-1976-lecon-du-17-fevrier-1976/); [11 May](https://recherche-lacan.gnipl.fr/2013/07/26/lxxiii-le-sinthome-1975-1976-lecon-du-11-mai-1976/) | How do particular writing and practices participate in a person's knot? | [From working models to a sinthome](writing-a-sinthome.md) |
 
 This timeline points to conceptual development: mirror identification, language and the subject, and the later knot discussions each have their own questions and contexts. Later terms can help reread earlier questions without implying that the earlier texts already contained the entire later theory. On returning to this site, retain a simple reading movement: identify what question the original concept answers, see which relation this account selects, then check whether that relation remains clear in expression and realization.
 

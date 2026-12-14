@@ -31,12 +31,12 @@ interpretation or expresses a new choice in changed circumstances.
 [Yinyang's account of grounds and selection](../core-views.md#yy-06)
 offers one way to weigh correspondence, coherence, and clarification.
 
-The [person](person.md), [counterpart](counterpart.md), and
-[interaction](relationship.md) remain three distinct subjects of understanding. The
+The [Model of the person](person.md), [Counterpart model](counterpart.md), and
+[Interaction model](relationship.md) remain three distinct subjects of understanding. The
 orientation supplies their adopted interpretive and evaluative direction.
 The [World Model](world.md) describes the conditions in which the roles act and how a
 personal environment helps the person face the world they share.
-[Revision](revision.md) guides the writing of one's actual revision method.
+[Revision method](revision.md) guides the writing of one's actual revision method.
 These files have different responsibilities. A value commitment differs
 from an explanation of a person's experience, and the world of the activity
 is not another participant.

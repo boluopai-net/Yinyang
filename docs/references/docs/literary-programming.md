@@ -4,7 +4,7 @@
 
 The preceding finite inquiry and environmental accumulation already involve person and model working together. Experiences, choices, interpretations, works, and revisions leave trajectories that can be revisited: Git/GitHub version history and ChatGPT’s Computer History are two main entrances for gathering these histories. The former retains changes to works; the latter connects computer activity across applications, placing versions alongside actual use. In “Encounter,” the participants then explore and reflect on those trajectories together, recognizing how each participates and which relationships can be cultivated further. At this point there is both collaboratively produced living material and an understanding of cooperation itself. We can now ask what understanding of the world these experiences express, which relationships deserve sustaining, and how we wish to go on living.
 
-This part begins by authoring a personal philosophy. Literary programming, metaphor, and analogy help unfold relations from trajectories and shared reflection into a philosophy of one's own. The next essay examines how written expression returns and changes understanding through opposition; subsequent essays distill personal models with living material and realize a concrete sinthome. This essay establishes the means and content of writing.
+This part begins by authoring a personal philosophy. Literary programming, metaphor, and analogy help unfold relations from trajectories and shared reflection into a philosophy of one's own. The next essay examines how written expression returns and changes understanding through opposition; subsequent essays distill working models with living material and realize a concrete sinthome. This essay establishes the means and content of writing.
 
 ## How one image can hold many relationships
 
@@ -24,7 +24,7 @@ Metaphor gathers relationships into a perceptible image; analogy then asks which
 
 Expression can also gradually lay out a map. Successive utterances mark the assumptions, support, conflicts, analogies, and paused uncertainties of different branches. A receiver can return to a branch point, compare another explanation, and reason further. The speaker's intended map, the expressed relations, and the recipient's understanding each need to be checked through response. Literary programming can thus give people and models means for shared inquiry as well as an attractive conclusion.
 
-Writing those relations into external records and assigning their development to different models in different situations enters the organization of distributed cognition[[7]](#source-7). [From personal philosophy to personal models](metaphor-and-self-revision.md) develops this account of listening, speaking, reading, and writing, and the bounded comparisons with a general interpreter and a personal Gödel machine.
+Writing those relations into external records and assigning their development to different models in different situations enters the organization of distributed cognition[[7]](#source-7). [From personal philosophy to working models](metaphor-and-self-revision.md) develops this account of listening, speaking, reading, and writing, and the bounded comparisons with a general interpreter and a personal Gödel machine.
 
 ## Alternating the image and its relations
 
@@ -45,7 +45,7 @@ change what the other means.
 The eight rows of [the Trinity table](local-source-and-website.md#trinity-and-sinthome)
 apply this method to one personal practice. Each mapping is intended to anchor
 its subject and return corrective feedback; fitting their different relations together can
-form a more complete personal model. The [preference essay](preference-harness.md) develops how selection enters this practice; the [semantics appendix](inconsistency-tolerant-semantics.md) supplies the formal distinctions used to examine its claims. The usefulness of a literary mapping remains a question for actual use.
+form more complete working models. The [preference essay](preference-harness.md) develops how selection enters this practice; the [semantics appendix](inconsistency-tolerant-semantics.md) supplies the formal distinctions used to examine its claims. The usefulness of a literary mapping remains a question for actual use.
 
 ## Why condensation makes revision easier
 
@@ -109,7 +109,7 @@ For example, a sequence of works may reveal that a person prefers discovering th
 
 Written philosophy brings particular experience into conceptual relations that can be discussed, but it also encounters responses. A counterpart may propose another interpretation; the person may recognize a concern not previously articulated or reject a self-image in the draft. These responses become new material for writing.
 
-How does expression change understanding, and which conflicts call for revising the premises that organize them? [Speech, opposition, and self-formation](speech-opposition-and-self-formation.md) develops that movement next. The following essay then asks how the developing philosophy and particular living material can be distilled into adequate personal models.
+How does expression change understanding, and which conflicts call for revising the premises that organize them? [Speech, opposition, and self-formation](speech-opposition-and-self-formation.md) develops that movement next. The following essay then asks how the developing philosophy and particular living material can be distilled into adequate working models.
 
 ## How Yinyang uses this writing
 
@@ -123,7 +123,7 @@ Literary programming writes a path for fire borrowed from outside into personal 
 
 At this point in the writing, the writer also enters the program. If one writes oneself as a completed person who merely needs the world to execute one's wishes, new encounters will find it hard to change that picture. For this writing to continue, a person needs to retain the capacity to become a “baby”: to receive what is not yet known, let their understanding be touched, and keep growing with the help of partners stronger than themselves. Literary programming thus pushes “how to write” toward “how to become.”
 
-[What kind of person do we want to cultivate? — Baby Heraclitus](baby-heraclitus.md) has given continuing becoming a character. This essay writes trajectories and shared reflection into philosophy. Next, [Speech, opposition, and self-formation](speech-opposition-and-self-formation.md) examines how that writing returns and changes understanding; [From personal philosophy to personal models](metaphor-and-self-revision.md) distills grounded accounts, and [From personal models to a sinthome](writing-a-sinthome.md) realizes sustainable practice.
+[What kind of person do we want to cultivate? — Baby Heraclitus](baby-heraclitus.md) has given continuing becoming a character. This essay writes trajectories and shared reflection into philosophy. Next, [Speech, opposition, and self-formation](speech-opposition-and-self-formation.md) examines how that writing returns and changes understanding; [From personal philosophy to working models](metaphor-and-self-revision.md) distills grounded accounts, and [From working models to a sinthome](writing-a-sinthome.md) realizes sustainable practice.
 
 ## Sources and their contributions
 

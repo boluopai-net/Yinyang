@@ -2,7 +2,7 @@
 
 [Home](../../README.md) · [简体中文](local-source-and-website.zh-CN.md)
 
-The preceding part moved from shared trajectories and reflection on cooperation to personal philosophy, distilled person, counterpart, and interaction models, and a usable sinthome realized in an environment. The question now turns to how that arrangement continues: how local use, maintained source, and readable works stay connected, and how new experience changes them. The contributions of philosophy, psychology, and engineering that formed it also revise one another through continuing practice.
+The preceding part moved from shared trajectories and reflection on cooperation to personal philosophy, the Model of the person, Counterpart model, and Interaction model, and a usable sinthome realized in an environment. The question now turns to how that arrangement continues: how local use, maintained source, and readable works stay connected, and how new experience changes them. The contributions of philosophy, psychology, and engineering that formed it also revise one another through continuing practice.
 
 How does someone understand the life they want to live, come to know their own experience, and turn that understanding into usable arrangements? These three questions call for contributions from philosophy, psychology, and engineering. They meet within the same activity: a tool may run yet fail to suit the person; a detailed personal understanding may leave their circumstances unchanged; a claim about living may reveal problems when put to use.
 
@@ -18,7 +18,7 @@ song, or program can likewise express and change understanding of world and
 life. Philosophical reflection runs through these personal creations; the
 author's philosophical essays are one concrete kind of work. Choices and meanings
 within a work, interpreted and discussed with a partner and encountered in use,
-can therefore become material for revising personal models and environments.
+can therefore become material for revising working models and environments.
 This step connects philosophy in its broad sense with available practice.
 
 ## The general relation and its individual instance
@@ -58,7 +58,7 @@ The earlier [objects, models, expression, and realization table](personal-first-
 
 Naturalism and the image of fire express the adopted understanding of a changing world in which all three activities occur; process ontology concerns formation, persistence, and change. **Computational ontology** explicitly expresses a particular domain's objects, events, states, relations, and transitions for a model to understand and use. In a private sinthome it organizes relations among person, counterpart, work, correction, and continuation. Natural-language psychological accounts use these distinctions to describe changing concerns, propose hypotheses, or explain an imagined character's role in someone's life. The person's imagining is actual activity; the imagined content has its meaning within the selected domain.
 
-Philosophical accounts of world, existence, truth, knowing, value, and method provide grounds for interpretation and judgment in this work. Personal-first humanism guides goal selection; psychological accounts develop candidate explanations of actual participants; engineering connects those understandings to usable arrangements. Claims about the person answer to their life, while evidence supports revisable judgments. Hypothetical or fictional models develop consequences under a given interpretation, and valid inference concerns what follows from premises. These distinctions help the participants use personal models, explore possibilities, and check consequences together.
+Philosophical accounts of world, existence, truth, knowing, value, and method provide grounds for interpretation and judgment in this work. Personal-first humanism guides goal selection; psychological accounts develop candidate explanations of actual participants; engineering connects those understandings to usable arrangements. Claims about the person answer to their life, while evidence supports revisable judgments. Hypothetical or fictional models develop consequences under a given interpretation, and valid inference concerns what follows from premises. These distinctions help the participants use working models, explore possibilities, and check consequences together.
 
 <a id="personal-understanding-and-a-model-counterpart"></a>
 

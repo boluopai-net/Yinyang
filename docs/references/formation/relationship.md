@@ -2,15 +2,15 @@
 
 [简体中文](relationship.zh-CN.md) · [Writing the six accounts](overview.md)
 
-The [person](person.md) and [counterpart](counterpart.md) accounts describe the
-two participants. The Interaction Model describes how their different
+The [Model of the person](person.md) and [Counterpart model](counterpart.md) accounts describe the
+two participants. The Interaction model describes how their different
 contributions make one continuing activity. Choose an exchange whose
 sequence you can recover, then show how one contribution affects the other's
 next judgment, decision, or action.
 
 ## Explain how the contributions fit together
 
-Connect the adopted [orientation](orientation.md) to real activities and the
+Connect the adopted [Orientation and direction](orientation.md) to real activities and the
 participant accounts. Explain who carries which work, why that arrangement
 serves the purpose, what each contribution depends on, and how one changes the
 next. The person may recognize a mismatch or express an intuition before its
