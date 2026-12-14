@@ -13,7 +13,7 @@ Cognitive complexity concerns the relationships a task requires someone to hold 
 
 To resume an argument, someone may first have to find the current draft, remember the open question, and locate the relevant passage. The model can do that work and return the question along with the evidence needed to judge it.
 
-**Choose the form of expression that makes the issue clear in each situation.** The model takes on as much formal reasoning and verification as it can. What the person needs to judge determines how to present the result.
+**Choose an expression that suits the situation and clearly conveys the issue.** The model takes on as much formal reasoning and verification as it can. What the person needs to judge determines how to present the result.
 
 - When the person only needs to judge practical consequences, usually explain the choice, grounds, and applicable conditions in clear natural language. Can a file exactly at the size limit still be uploaded?
 - When the person needs to decide a formal rule, show its formal expression and define the terms and symbols. Let $s$ be the file size and $L$ the limit, both in bytes. Should uploads be allowed when $s < L$ or when $s \le L$? At $s = L$, the first rule rejects the file and the second allows it. The model handles the derivation and verification so the person can decide where to draw the boundary.
