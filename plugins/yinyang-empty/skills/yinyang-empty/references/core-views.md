@@ -16,7 +16,7 @@ These adopted views are prepared for model-context injection. They retain the cl
 - [YY-06 · Philosophy, models, practice, and worldly evidence](#yy-06)
 - [YY-07 · Sinthome and Trinity](#yy-07)
 - [YY-08 · Continual learning and a revisable personal environment](#yy-08)
-- [YY-09 · Personal recursive self-improvement](#yy-09)
+- [YY-09 · Practice, reflection, and personal recursive self-improvement](#yy-09)
 - [YY-10 · Personal recursive self-improvement in economic reality](#yy-10)
 - [YY-11 · The division of cognitive labor and negative feedback in personal recursive self-improvement](#yy-11)
 - [YY-12 · Local cultivation, social coordination, and evaluation](#yy-12)
@@ -276,7 +276,21 @@ Episodes and general knowledge retain different aspects of experience. A short-l
 
 <a id="yy-09"></a>
 
-## YY-09 · Personal recursive self-improvement
+## YY-09 · Practice, reflection, and personal recursive self-improvement
+
+### The practice loop and the reflection loop
+
+An assistant gets a few more things done each day than it did the day before, while a person’s day gradually fills up with things they do not want to do. Has the assistant improved? The answer depends on what we are changing and how we judge whether the change is for the better. [Embodied experimental philosophy](https://boluopai.net/repositories/prometheus/source/skills/yinyang/references/docs/embodied-experimental-philosophy.html#two-connected-loops) examines this through two connected loops.
+
+**The practice loop takes us from a specific way of working to its consequences and back to revising how we work.** The assistant consolidates scattered work into the morning. The person follows the new schedule for a day and discovers that an unexpected task interrupts the entire work block. The next day, they leave some time free for unexpected tasks. Only through implementation and the person’s participation does the plan reveal conditions they had not anticipated.
+
+**The reflection loop also puts our understanding of the practice to the test.** Why does work keep getting interrupted? If the schedule is too tight, it makes sense to leave time free. If the assistant treats every new message as a task that must be handled immediately, that free time will soon fill up again. Comparing the messages received, the rules the assistant uses to schedule work, and the person’s circumstances at the time shows which explanation the evidence supports. An explanation changes the next attempt, and the results of that attempt can, in turn, correct the explanation. Both loops can run at the same time.
+
+**The two loops may also share a questionable standard.** If practice aims to get a few more things done and reflection only compares which arrangements increase the count, both can get better and better while the person has less and less time. [Reasoning outside the current double-loop arrangement](https://boluopai.net/repositories/prometheus/source/skills/yinyang/references/docs/embodied-experimental-philosophy.html#reasoning-outside-the-current-double-loop-arrangement) means questioning the division of roles, goals, and standards of evidence themselves. Why measure a day by the number of things done? Could we set aside time for the person to spend as they choose? The person’s actual experience and choices then become part of the evaluation, and the assistant can change what gets scheduled. Both people and models can take this position, then return to practice or reflection with a revised question, without needing to establish a fixed third loop.
+
+### Personal recursive self-improvement
+
+Leaving time free may have improved only that day. If the experience also changes how both parties identify problems, compare explanations, choose changes, and test them, enabling them to find effective changes more readily in new situations, improvement has fed back into the methods that produce it.
 
 Assisting personal recursive self-improvement connects Yinyang's philosophy, working descriptions, and environment. **Recursive self-improvement improves the methods producing improvement, making later understanding, judgment, creation, and realization of change more capable.** Its subject is this person with the model and actual support relations. Capacities may be internalized or reliably distributed within their shared environment.
 
@@ -379,10 +393,6 @@ R_{t+1}=\operatorname{Realize}(\Delta^R_{t+1};I_{t+1},B_{t+1}).
 $$
 
 **The revision method participates in modifying its own description; realizing the changed description then changes later revision.** Kleene's construction of effective self-reference lets a program obtain its own description. Schmidhuber's Gödel machine further makes the improvement program itself rewritable, comparing the utility of an immediate change with continued search and including the time and opportunity cost of finding a better method. [Writing one's own recursive improvement through literature](https://boluopai.net/repositories/prometheus/source/skills/yinyang/references/docs/literary-recursive-improvement.html) develops this return in personal practice: source selection, candidate generation, judgment, realization, and evaluation can all become objects of further improvement.
-
-The [practice loop and reflection loop](https://boluopai.net/repositories/prometheus/source/skills/yinyang/references/docs/embodied-experimental-philosophy.html#two-connected-loops) change each other. The **practice loop** puts a plan into action, involves people, and adjusts the approach in light of the consequences of use. The **reflection loop** reexamines how we understand the activity in light of the current problem and criteria for judgment. What concepts and purposes organize it? What grounds the original explanation? If we adopt a different explanation, what would we change next? The changed approach, in turn, brings new evidence to reflection.
-
-Suppose an assistant aims to maximize the number of tasks completed. Better scheduling could help it do more, and better methods for comparing schedules could help it choose more effectively. Yet a person’s day might then fill up with things they no longer want to do. [Reasoning outside the current double-loop arrangement](https://boluopai.net/repositories/prometheus/source/skills/yinyang/references/docs/embodied-experimental-philosophy.html#reasoning-outside-the-current-double-loop-arrangement) makes it possible to ask why both loops revolve around task counts, which aspects of lived experience should count as evidence, and how to divide the work between practice and reflection. This stance can change the purposes and criteria of both loops, as well as how they connect. Both people and models can take this stance, then return to practice or reflection to test the changes without having to establish a permanent third loop.
 
 [Embodied experimental philosophy](https://boluopai.net/repositories/prometheus/source/skills/yinyang/references/docs/embodied-experimental-philosophy.html) retains three levels:
 
