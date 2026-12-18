@@ -24,7 +24,7 @@ The passage requires more than carrying a text into another conversation.
 An account of how someone wishes to create must meet a counterpart's actual
 capacities, available tools, retrievable context, and consequences in life.
 As these relations acquire a concrete form and are revised through use, they
-form the personal arrangement this essay calls a **sinthome**.
+reveal how this person holds a practice together.
 
 For example, someone often has ideas they cannot yet fully articulate. They can sense what is interesting or wrong, but want a counterpart to undertake retrieval, development, writing, and implementation. They need more than a written description of themself: the model must also understand relevant context, grasp the help wanted on this occasion, and complete the work under actual conditions. Understanding this person, arranging collaboration, and making that collaboration happen are aspects of the same question.
 
@@ -32,19 +32,15 @@ For example, someone often has ideas they cannot yet fully articulate. They can 
 
 <a id="why-sinthome"></a>
 
-“Sinthome” borrows Lacan's term **sinthome**. In the particular knot construction of [*Seminar XXIII*, the session of 17 February 1976](https://recherche-lacan.gnipl.fr/2013/07/26/lxxiii-le-sinthome-1975-1976-lecon-du-17-fevrier-1976/), the sinthome participates in repairing the knot[[1]](#source-1); the [11 May session](https://recherche-lacan.gnipl.fr/2013/07/26/lxxiii-le-sinthome-1975-1976-lecon-du-11-mai-1976/) further discusses the relations among Joyce's writing, ego, and the knot[[2]](#source-2). These discussions let writing be considered through how it functions for a person as well as through what a work expresses. See the [Lacan reading guide](lacan-reading-guide.md) for the related concepts.
+“Sinthome” borrows from Lacan's discussion of how writing functions in a person's life[[1]](#source-1) [[2]](#source-2). The [Lacan reading guide](lacan-reading-guide.md#sinthome-from-lacans-question-to-this-sites-definition) develops the knot construction and Joyce's writing.
 
-Here the name refers to a contemporary personal arrangement: personal creation,
-a model counterpart, and an actual environment support one another, sustaining
-a way of living and creating. Philosophy, psychology, and engineering offer
-three perspectives on this arrangement: articulating understanding of world,
-life, and value; connecting concrete experience and relationships; and constructing
-usable conditions. Each foregrounds a contribution, while all participate in
-forming works, the partnership, and the environment.
+**In the sense of personal truth, the sinthome is truth.** In Yinyang this names the singular way someone knots together desire, division and creation. People can say how they want to live. Their works, the points at which they keep turning to a counterpart and the sentence they insist on changing themselves also disclose how they live. A relation can take shape repeatedly in a work before its author finds words for it.
 
-In the opening example, writing can articulate how the person participates in creation and what the model should undertake; records and retrieval make earlier work continuable; tools turn ideas into essays, diagrams, or programs; actual exchange lets both participants discover which understandings fail to fit. The sinthome refers to this arrangement with its content, realization, and use. An essay, a Skill, or an operation can be part of it.
+The writer in the opening example delegates an essay and points to one passage that feels wrong. The model revises it. The writer starts speaking from that passage again. After several returns, a distinction emerges. The writer willingly delegates the labor of developing an argument and wants to retain the chance to change the question personally, starting from a feeling that still resists expression. The interruptions let the writer hear what remained unsaid in “Write it for me.” Here the half-saying of truth meets the sustaining function of the sinthome. A relation already sustains creation while the writer is still learning to speak of it.
 
-It occurs within life and may help someone accommodate desire, bear tensions, or continue creating. How these effects occur depends on the particular person and process of use. Forming an arrangement and understanding what it actually does are connected questions: the former requires explaining its constitution, the latter understanding how it enters life.
+**How could we tell what this arrangement does for this particular writer?** Suppose the counterpart turns each interruption into a rule for automatic revision. Essays might arrive sooner while the writer loses occasions to start thinking. The opposite is possible too. Freed from repeating an old objection, the writer may finally have room to pose a new question. Attributing either change to the rule raises a scientific question about facts and mechanisms. Even a study of this one person would have to compare works before and after the rule took effect, the writer’s accounts of their experience, the contributions still open to them and other changes that could explain the difference.
+
+Personal truth takes form in this singular knot. Scientific truth concerns whether our judgments about it accord with the facts. Inquiry can change what the writer understands by “Write it for me” and how they arrange their next collaboration. Coming to know the relation thus helps change the object of subsequent inquiry.
 
 The eight rows of the table in [The trinity of philosophy, psychology, and engineering](local-source-and-website.md) also form a table of the sinthome. Consider one piece of writing. The row for work, counterpart, and devices invites a question: where can I read the draft my counterpart revised, and can I resume at the sentence I want to change? Sun, Moon, and Earth bring out another relation in that same work. I propose an idea, my counterpart gives it a shape I can examine, and a reader's response reveals something I missed. The two rows open different opportunities for correction. If the manuscript is safely kept but the reader's objection never reaches the writer, we can identify which connection works and which still needs to be built. The table borrows [P-AR's selection-and-acceptance pattern](inconsistency-tolerant-semantics.md) in natural language: the author's preferences select the readings to examine, and each must give grounds for the same judgment that this arrangement sustains his activity and lets him correct it. Whether it does so depends on actual opportunities to resume, change, or finish the work.
 
@@ -147,9 +143,7 @@ activity they want to sustain.
 This connects philosophical clarification with cultivation. Seeing through an
 unhelpful picture can open another response; continuing that response may
 require conditions that make it available amid fatigue, competing demands,
-and other people's purposes. The sinthome names the concrete conjunction of
-understanding and such conditions. Its contribution is encountered in how
-someone attends, judges, responds, and continues living through it. A better
+and other people's purposes. The same understanding and the same conditions may help one person begin to speak again and leave another feeling that everything has been said for them. The singularity of the sinthome lies in how this person sustains a life through those conditions. A better
 description becomes part of transformation through its use and consequences.
 
 ## How use changes the arrangement
@@ -197,9 +191,9 @@ understanding, and engineering can each contribute at several points in that
 movement. Use can revise an earlier understanding while preserving this
 distinction between what contributes and how the arrangement comes to be.
 
-The rings make a holding relation visible. In the French transcription of *Seminar XXIII*, [18 November 1975, p. 14](https://lutecium.org/mirror/www.valas.fr/IMG/pdf/s23_le_sinthome.pdf#page=14), Lacan introduces the sinthome as a fourth term tying the Real, Imaginary, and Symbolic together[[3]](#source-3). This essay borrows that tying function to examine how philosophy, psychology, and engineering remain connected in a person's practice.
+The fourth ring borrows Lacan's tying function[[3]](#source-3) to examine how philosophy, psychology, and engineering remain connected in a person's practice.
 
-A person can write their philosophy as a website so it can be read, recognized, and revised; keep relevant content and methods on GitHub so they can be maintained; and give the model an understanding of person, counterpart, and interaction so it can configure and use the actual environment. The sinthome is this concretely embodied way of writing, maintaining, and using things. The fourth ring marks its holding function: judgments on the website enter local work, while encounters in that work can affect personal understanding, source material, and realization.
+A person can write their philosophy as a website so it can be read, recognized, and revised; keep relevant content and methods on GitHub so they can be maintained; and give the model an understanding of person, counterpart, and interaction so it can configure and use the actual environment. The movement between writing, maintenance and use reveals what this person sustains through them. The fourth ring marks its holding function: judgments on the website enter local work, while encounters in that work can affect personal understanding, source material, and realization.
 
 The [three Borromean rings](https://www.mi.sanu.ac.rs/vismath/bor/bor2.htm) supply an image of interdependence[[4]](#source-4); the fourth turns attention toward this person's particular way of tying things together. Its meaning lies in actual relations: which writings let cooperation continue, which tools make a wish realizable, and which uses keep thought connected with life. These relations can be reorganized as the person and environment change.
 

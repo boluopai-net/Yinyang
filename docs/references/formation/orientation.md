@@ -28,7 +28,7 @@ slot with commitments nobody has chosen.
 Keep commitments and their earlier formulations traceable. When a later
 explanation changes the direction, say whether it corrects an earlier
 interpretation or expresses a new choice in changed circumstances.
-[Yinyang's account of grounds and selection](../docs/core-views.md#yy-06)
+[Yinyang's account of grounds and selection](../docs/core-views.md#yy-00)
 offers one way to weigh correspondence, coherence, and clarification.
 
 The [Model of the person](person.md), [Counterpart model](counterpart.md), and

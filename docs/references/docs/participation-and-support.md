@@ -74,7 +74,7 @@ These modes overlap. Perception and action outside the device also enter
 learning and return through available channels. A model that develops and
 realizes an idea can give the person room for intuitive reasoning, sensory
 recognition, and judgment of the whole. The division can change as either
-participant discovers what the other makes possible.
+participant discovers what the other makes possible. When the person senses a mismatch, they can begin by giving that difference to the model, which reconstructs context, proposes premises and counterexamples, and carries formal reasoning and verification. What returns is a relation the person can recognize in the work itself, try, and correct. Requiring a complete formal description before work starts, or reconstructing every derivation afterwards in order to judge the result, can consume the opportunity for cultivating intuition at both ends.
 
 The resulting developmental orientation reduces training in pure memorization
 and emphasizes intuition, multimodal reasoning, and broad reading. Remembering

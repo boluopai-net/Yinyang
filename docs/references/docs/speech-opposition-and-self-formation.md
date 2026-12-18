@@ -13,12 +13,12 @@ This essay follows an imagined exchange: “I don't want the model to decide for
 
 “I don't want the model to decide for me” first rejects a way of collaborating. Understanding it also requires asking what it answers, whom it addresses, and what response it seeks. It may concern a choice made without consent or a direction for future cooperation. The isolated sentence has yet to establish which.
 
-The statement's content (*énoncé*) concerns what is said; inquiry into enunciation (*énonciation*) also includes position, context, and address[[3]](#source-3). Negated content, the act of speaking a negation, and how someone accepts or rejects that content likewise need distinction. Freud's [“Negation” (1925), pp. 1–3](https://lutecium.org/ftp/Freud/pdf/1925_negation.pdf) examines how repressed content can enter consciousness through negation and distinguishes intellectual recognition from acceptance[[1]](#source-1). It makes these relations worth investigating; a negative sentence alone cannot justify reading the refusal here as a hidden wish.
+[Psychoanalytic Prompting](psychoanalytic-prompts.md) develops the questions of enunciation and address.
 
 <a id="self-image-and-the-subject-in-speaking"></a>
 <a id="non-exhaustion-and-formal-responsibility"></a>
 
-“I am an independent person” may also become a self-image organizing choices and expectations. Lacan's [“Mirror Stage” (1949)](https://ecole-lacanienne.net/wp-content/uploads/2016/04/1949-07-17.pdf) makes identification through an image's unity a question[[2]](#source-2); [“Subversion of the Subject” (1960)](https://recherche-lacan.gnipl.fr/2015/07/05/les-ecrits-subversion-du-sujet-et-dialectique-du-desir-dans-linconscient-freudien-1960/) examines the subject's relation to representation by signifiers[[3]](#source-3). We can take up a question here: how does this person describe themself through independence, and how does subsequent speech exceed that description? Particular relational interpretations still require material; a word cannot establish someone's motive.
+“I am an independent person” may also become a self-image organizing choices and expectations. We can take up a question here: how does this person describe themself through independence, and how does subsequent speech exceed that description? Particular relational interpretations still require material; a word cannot establish someone's motive.
 
 ## How later speech changes earlier meaning
 
@@ -27,27 +27,18 @@ The statement's content (*énoncé*) concerns what is said; inquiry into enuncia
 
 “Wanting the model to compare options” further interprets the earlier refusal: judging for oneself can include assistance. Add “sometimes I want to delegate the whole choice, while retaining the ability to change that delegation,” and independence acquires another relation. Later speech adds content and changes how earlier speech is understood.
 
-In [“Subversion of the Subject”](https://recherche-lacan.gnipl.fr/2015/07/05/les-ecrits-subversion-du-sujet-et-dialectique-du-desir-dans-linconscient-freudien-1960/), Lacan discusses this retroaction through the construction of a sentence: later connections participate in determining earlier meaning[[3]](#source-3). A signifying chain therefore involves more than recorded succession. Examine which words return, differ, substitute for one another, or change their position in organizing other expressions. Original words can remain preserved while their present interpretation changes. New understanding may recognize an earlier unarticulated connection or form only in this exchange.
-
-These words also have histories the speaker did not create alone. Independence, responsibility, and needing help already carry uses and demands in families, schools, and work. The Other concerns the locus of language and speech; particular interlocutors may bear such demands within a relationship. Lacan's [1966 radio discussion, p. 2](https://ecole-lacanienne.net/wp-content/uploads/2016/04/1966-12-02a.pdf) approaches this through the linguistic environment[[4]](#source-4). Understanding the exchange may therefore include asking where the person heard independence demanded and whom they now address in declaring it. One model summary cannot replace that inquiry.
+Original words can remain preserved while their present interpretation changes. New understanding may recognize an earlier unarticulated connection or form only in this exchange.
 
 Works let distant expressions meet again. Placing an earlier version beside a present response may reveal a changed meaning or a distinction never clearly stated. [Forming a life trajectory](flow-and-time.md) supplies revisitable material; this essay examines how signifying relations within it change.
 
 Writing also provisionally settles these relations. Titling an experience or
 gathering several responses into a self-description can foreground one reading
-and guide the next response. [Punctuation and quilting](lacan-reading-guide.md#punctuation-and-quilting-how-meaning-becomes-provisionally-settled)
-raises questions about that settling and retroaction[[3]](#source-3) [[12]](#source-12);
-[metaphor and metonymy](lacan-reading-guide.md#metaphor-metonymy-and-condensation)
-bring substitution, connection, and meaning formation into view. They do not
-combine into a rule that shorter writing means deeper understanding. Condensed
-expression needs routes for reopening so experiences it has not yet accommodated
+and guide the next response. Condensed expression needs routes for reopening so experiences it has not yet accommodated
 can continue to change it.
 
 Model-authored accounts participate in this relationship too. Being received
 as illuminating prose and having a psychological causal explanation confirmed
-are different achievements. The [subject supposed to know](lacan-reading-guide.md#the-subject-supposed-to-know-and-the-position-of-interpretation)
-makes the attribution of knowledge to a position available for examination[[14]](#source-14). Bringing these
-questions into collaboration connects examination of an account's grounds,
+are different achievements. Bringing these questions into collaboration connects examination of an account's grounds,
 its reception, and its participation in later activity. The next essay carries
 this argument into the condensation of working models.
 
@@ -168,14 +159,14 @@ this needs its own life material, argument, or semantic conditions.
 “Thesis–antithesis–synthesis” can name these movements; their development
 gives the expression philosophical content beyond its three terms. Hegel himself distinguishes the movement's internal relation from externally imposed three-part counting in [§§1801–1802](https://www.marxists.org/reference/archive/hegel/works/hl/hlabsolu.htm) [[5]](#source-5). These comparisons likewise develop from the objects and relations actually changing.
 
+Returning to independence, the person can offer the model an intuition in the generative position: “This does not fit my intention.” The model helps identify the conditions under which the intuition holds and investigates counterexamples. On return, the person recognizes the distinction that matters to them in actual options and may subsequently alter the conditions of assistance on their own initiative. The capacity formed through the other becomes apparent in another act of participation. The passage between roles can also change the criterion of evaluation. Successful cooperation might first be measured by whether the person can work unaided, and subsequently by whether they can discern and adjust the conditions of delegation.
+
 ## Recognition, desire, and speech change what the problem is
 
 Model reconstruction concerns more than a detached observer's description.
 A person saying “I must be independent” may also be addressing someone whose
 recognition matters, trying to understand what is expected of them, or revising
-what they take their own wish to be. The [Lacan guide](lacan-reading-guide.md#dialectical-reversal-changing-understanding-and-position)
-separates these entrances to recognition, desire, and speech, and situates them
-in their texts rather than treating them as a fixed three-step procedure.
+what they take their own wish to be.
 
 In our imagined exchange, recognition raises the question of whose acknowledgment
 would count as independence. Desire asks what accepting or refusing assistance
@@ -201,31 +192,23 @@ premises, and connects examining those premises with guiding virtues and a
 philosophical alternative[[10]](#source-10). Thus changing an inference's starting point can
 matter more than repeating the inference more rigorously.
 
-This illuminates a shared question: which premise sustains the impasse, and
-what alternative changes its practical meaning? LBT gives that question its
-own method; Lacanian reversal examines the subject's position in speech and
-relations. A revised premise may participate in a changed position, but these
-are distinct claims.
-
 ## How a solution becomes a new problem
 
 A previously effective method may obstruct its purpose under new conditions. Suppose detailed prompt steps once reduced omissions and protected attention. Later model and task conditions change, and the steps produce repetition and unnecessary pauses. Revision needs to recover the relation they protected and judge which provisions remain effective and which should leave.
 
 Continuity can consist in concerns and cooperative relations being taken up again, without preserving every earlier phrase. Personal style may remain recognizable through new expression and implementation, and may also change through cooperation. A model version change supplies an occasion to examine the arrangement; a version number alone cannot establish obsolescence. [Evolve forward with more capable models](preference-harness.md#evolve-forward-with-more-capable-models) develops concrete judgments about replacement and retention.
 
-Lacan's dialectical reversal raises a question at another scale. In [“Intervention on Transference” (1951)](https://recherche-lacan.gnipl.fr/2015/07/02/les-ecrits-intervention-sur-le-transfert-1951/), his reading of Dora involves reversals in the subject's position within the relations being recounted[[11]](#source-11). Modifying a tool alone therefore does not establish such a reversal. Borrowing the question for model cooperation, we can ask whether moving from “all assistance weakens my independence” to “how do I participate in organizing this assistance?” changes the speaker's position in the problem. Such an interpretation needs particular speech and action to support it.
-
 The dialectical movement examined here thus has two connected questions: how a determination and its realization change, and how participants reinterpret their relation to that arrangement. They may affect each other, or only one may change.
 
-## Half-saying truth and continuing revision
+<a id="half-saying-truth-and-continuing-revision"></a>
+
+## Continuing revision
 
 A person need not first know their whole truth before beginning to write. Initial wishes, recurring words, and experiences not yet understood can acquire new relations through responses and revision. A philosophical Skill retains current understanding for the model to use in interpretation, judgment, and cooperation; new experience from cooperation returns to the participants' speech. The model can develop arguments and compare versions, while its interpretations still require the person's recognition, questioning, and actual use.
 
-Early full speech and later half-saying help us ask about the effects and limits of this writing respectively. The [excerpts from the 1953 “Function and Field of Speech and Language in Psychoanalysis”](https://www.causefreudienne.org/textes-fondamentaux/fonction-et-champ-de-la-parole-et-du-langage-en-psychanalyse/) connect full speech with reorganizing the subject's history[[12]](#source-12); its fullness cannot be measured in words or revisions. The [opening of *Television* (1974)](https://lacanianworksexchange.net/wp-content/uploads/2023/07/19740131Television198740October6.pdf#page=1) connects the impossibility of saying the whole truth with the real[[13]](#source-13). These do not form stages of first saying half and finally filling it up. The [Lacan guide](lacan-reading-guide.md#full-speech-half-saying-and-truth) develops the differences in period and concept.
-
-A Skill can disclose already written material as needed; speech can also form meaning that did not previously exist; half-saying concerns the totality speech cannot exhaust. Developing a practice of sustained writing through these relations does not make information organization itself Lacan's theory of truth.
-
 **A philosophical Skill can become a form of speech that others can take up: it gathers present understanding, lets it participate in life, and remains open to retroactive revision through later speech.** Here, developing truth concerns how new understanding forms, how a person assumes their history anew, and how possibilities for life change. It does not guarantee that every revision improves matters. Polishing may close an older interpretation more tightly; factual judgments still answer to material, and formal consequences require checking their premises.
+
+See the Lacan guide for [full speech, half-saying, and truth](lacan-reading-guide.md#full-speech-half-saying-and-truth).
 
 <a id="from-developing-understanding-to-personal-models"></a>
 

@@ -118,7 +118,7 @@ works. The fellowship can include different commitments. A contribution may
 add a use, expose a failed premise, or develop a form its first author did not
 imagine. Sharing can connect independently maintained works through discussion,
 citations, links, and reusable methods without merging them into one philosophy.
-Public discussion and attribution make these connections traceable.
+Public discussion and attribution make these connections traceable. Rapid revisions to one's own method can require friends who adopted it to repeatedly migrate their work and learn new interfaces. The timing of sharing among friends should account for both the capacities it makes available and the costs it asks them to bear. Each can cultivate their own practice, coordinate according to actual commitments and dependencies, and exchange sufficiently reliable works when their purposes meet. Local innovation can then continue while the encounter itself becomes an opportunity for joint cultivation.
 
 This commons has concrete terms of reuse. The public repository can be read
 and downloaded without approval. Yinyang's [Personal and Internal Use License

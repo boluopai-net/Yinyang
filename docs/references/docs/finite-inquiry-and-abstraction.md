@@ -58,6 +58,15 @@ its limits. A manageable description does not establish that omitted
 relationships are absent. Selective retention remains answerable to the
 question and the actual episode it is meant to explain.
 
+What must be retained can include a temporal relation. If the bridge closed
+after the traveler crossed it, a map that now shows the closure may help plan
+tomorrow's journey but would mislead if read as a map of yesterday's conditions.
+The traveler may still rely on the memory of that crossing, and the current
+map may be out of date. The condition of the bridge, the traveler's recollection,
+and the map's representation each bear differently on the inquiry. A finite
+account needs to preserve their temporal distinctions wherever the judgment
+depends on them.
+
 <a id="computational-articulation-and-physical-reduction"></a>
 
 ## Computational articulation within modest naturalism
@@ -89,11 +98,15 @@ are meaningful relations at the level of activity. A claim about the bodily or
 technical mechanisms supporting them needs evidence of those mechanisms.
 The practical account can develop while that investigation remains incomplete.
 
-Three questions guide the comparison: which relations an explanation makes
-intelligible, what evidence supports it, and whether a usable method can obtain
-the needed result within available resources. An elegant explanation can be
-hard to compute; a fast computation can preserve the wrong distinctions.
-Keeping these questions connected makes economical abstraction assessable.
+The economy of a representation can be considered at several points in its
+use. Can a reader or a program recover the intended distinctions? What follows
+under its interpretation and premises? Where the resulting claims concern
+the world, what evidence warrants their acceptance? Can the method obtain
+the needed result within available resources? The simplest map can support
+a valid inference about its own roads while embodying an inaccurate account
+of the actual town. An elegant explanation can be hard to compute, and a fast
+computation can preserve the wrong distinctions. Keeping these questions
+connected makes economical abstraction assessable.
 
 ## A public comparison with Professor Feng Ye
 

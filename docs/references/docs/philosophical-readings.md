@@ -336,6 +336,8 @@ for empirical work on cognitive demands. The philosophical question concerns
 where a supported capacity belongs and what counts as participation; the
 psychological question investigates how a particular arrangement operates.
 
+This distinction also matters for the cultivation of capacities. A reliable external support may participate in what someone can ordinarily understand and do. Where the person seeks to form a particular judgment through their own practice, the arrangement needs occasions for that judgment and its correction. For the present division of work, examine how a relation first understood through expression, objection, and trial becomes perceptible in a fresh situation. The [account of cognitive labor](cognitive-complexity.md#what-the-person-develops-and-what-the-model-carries) develops this practical question from the comparison with the following works.
+
 Clark and Chalmers's [*The Extended Mind*](https://www.consc.net/papers/extended.html)
 informs [Borrowing fire and cultivating creative capacity](stealing-fire.md)'s account of active environmental
 supports. [From personal philosophy to working models](metaphor-and-self-revision.md) connects
@@ -370,6 +372,9 @@ help ask what returns from experience and what it changes. The technical
 construction of self-reference and successors belongs to the engineering
 sources; the philosophical argument concerns its purposes, interpretation,
 and place in a life.
+
+[Designing negative feedback](cognitive-complexity.md#designing-your-own-negative-feedback)
+brings these accounts to reasoning with models. Preference can guide the choice of a pursuit. A claim about the circumstances of that pursuit remains answerable to facts. Hegel's question about the change of object and criterion and Dewey's account of experience help distinguish correction of a means from revision of a purpose. The person's concerns and the consequences of the revised arrangement provide grounds for the latter. This is Yinyang's use of the philosophical sources alongside a contemporary account of feedback.
 
 ## Source scope
 

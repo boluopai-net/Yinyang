@@ -159,6 +159,15 @@ person's circumstances. It may compare cases or construct a more explicit
 model. Its findings can return to the practical arrangement. Practice also
 changes as reflection proceeds; later use brings earlier results into new comparisons.
 
+The two returns warrant different judgments. The practice loop can establish
+that a revised interface actually lets the person continue reading under the
+conditions of the trial. The reflection loop develops an explanation of how
+this happened and seeks the comparisons needed to support it. A successful
+arrangement gives the reflection a concrete result to explain. When an
+explanation distinguishes the effects of navigation, attention, and task
+structure, it can in turn specify what the next practical experiment should
+vary or preserve.
+
 The investigator participates too. An explanation changes what a reader notices;
 a tool changes what a person can do; asking a question can change the response.
 The inquiry therefore needs relevant records of its own interventions, not
@@ -219,6 +228,15 @@ serves this life, and what kinds of experience should inform judgment. They
 can then change the reflection loop's purpose, evidence standards, or relation to
 practice, as well as the assistant's behavior. The revised arrangement meets
 the world again through its consequences.
+
+Changing what is counted has practical consequences of its own. If the
+revised purpose is to support a person's ability to return to a thought,
+both loops need to recognize interruptions and recoveries that the old
+output measure passed over. The reflection loop can develop ways to recognize
+them, while the practice loop can arrange earlier encounters with actual use.
+Either participant can initiate this reorganization. Its lasting effect
+becomes visible when subsequent inquiries acquire and act on evidence that
+would previously have had no influence.
 
 “Outside” is relative to the framework currently being examined. This reasoning
 still draws on situated experience, language, other representations, and the

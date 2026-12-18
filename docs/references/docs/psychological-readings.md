@@ -28,6 +28,8 @@ expression, operation, supervision, and returning after interruption.
 | Tankelevitch et al. (2024), [The Metacognitive Demands and Opportunities of Generative AI](https://doi.org/10.1145/3613904.3642902) | Prompting, evaluating model output, organizing workflow, and design support. |
 | Altmann and Trafton (2002), [Memory for goals: an activation-based model](https://doi.org/10.1207/S15516709COG2601_2) | Goal suspension, retrieval cues, and resumption. |
 
+When comparing forms of assistance, use the [cognitive-offloading and AI-assisted learning studies](cognitive-complexity.md#what-the-person-develops-and-what-the-model-carries) to distinguish immediate assisted performance, later memory, and transfer to a different task under specified conditions. Which activity the person must perform to develop a chosen capacity is an empirical question. Reliable support can also become part of what the person can ordinarily accomplish, and its maintenance and demands on attention enter the comparison.
+
 ### Valuation and the allocation of effort
 
 [Economic reality](economic-personal-rsi.md#three-economic-perspectives-on-one-choice)
@@ -111,6 +113,8 @@ These studies address meaning, coordination, epistemic trust, and learning in re
 | --- | --- |
 | De Jaegher and Di Paolo (2007), [Participatory Sense-Making](https://doi.org/10.1007/s11097-007-9076-9) | Include interaction, coordination, and sense-making in an explanation; ask what separate descriptions of participants' internal states might omit. |
 | Fonagy and Allison (2014), [The Role of Mentalizing and Epistemic Trust in the Therapeutic Relationship](https://discovery.ucl.ac.uk/id/eprint/1428567/) | Institutional manuscript entrance. Connect understanding mental states, epistemic trust, and social learning. |
+
+In person–model interaction, examine how the relation itself shapes the judgments at issue. The [negative-feedback essay](cognitive-complexity.md#designing-your-own-negative-feedback) compares model accommodation of the person's views and evidence that can independently correct them, including research on sycophancy and agent influence on professional analytical decisions. Agreement is an outcome of interaction and may arise from shared premises or reciprocal influence. Investigate how the interpretation responds to independent evidence and how the resulting change enters later activity.
 
 ## Psychological research and professional methods
 

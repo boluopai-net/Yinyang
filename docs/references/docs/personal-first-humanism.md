@@ -223,6 +223,17 @@ The improvement should be assessed through actual work: can the person
 understand the choice, influence its direction, and use what is produced?
 Output volume and the model's reassurance are different observations.
 
+For the reader who used to lose the thread between passages, a reported
+feeling of relief is already evidence about the life at stake. Whether the
+relief comes from finding passages faster, seeing their relation, or being
+freed from an unnecessary responsibility is a further question. The answer
+can change both the proposed design and the kind of understanding it should
+cultivate. A person who can recognize the relation in a new text, with
+support that remains available in ordinary life, has gained something beyond
+the success of this particular reading session. Assessing that gain involves
+the conditions under which it persists, including the attention and
+maintenance demanded of others.
+
 ## Society is an encounter among persons
 
 Society includes institutions and norms that shape what people can do. It also

@@ -48,6 +48,8 @@ A trial can begin with a small change: another medium of expression, a counterpa
 
 If the trial makes work more rigid or leaves someone busy only maintaining tools, rearrange the connections. Conditions for stopping, sleeping, spending time with others, and returning to the work also belong within this personal philosophy.
 
+Return to the songwriting example. A new arrangement may yield a recording the singer loves, and a new way of listening to the singer's own voice. The quality of the recording establishes something about the work. The latter gain becomes recognizable when the person brings that way of listening into a different song or can deliberately seek a counterpart's help in recovering it. To learn which connections contributed, the singer might compare recordings and experiences with different patterns of accompaniment and feedback. This is where becoming meets the inquiry of [embodied experimental philosophy](embodied-experimental-philosophy.md), giving the transformations of an assemblage consequences that can guide its next formation.
+
 Becoming here acquires a form we can try: change the connections making an activity possible, observe how works return, and judge which new capacities deserve a place in life. [What kind of person do we want to cultivate? — Baby Heraclitus](baby-heraclitus.md) gives this openness a character; [The trinity of philosophy, psychology, and engineering](local-source-and-website.md) develops how trials leave expressions others can continue, making another person's reading a new encounter.
 
 ## Reading sources and scope of comparison

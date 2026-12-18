@@ -72,6 +72,8 @@ Make the views and accounts relevant to everyday work available to the model, fo
 
 Either philosophy or an existing environment can give the first direction. When usable results from both are available, they can also change the method that organized the work. If a difficulty keeps recurring, revise how you discover or address it. On the next occasion, see whether the changed method leads to an earlier discovery or a better response. This is the return that matters for strong RSI. It can also develop intuition, embodied reasoning, and reasoning in everyday language. The [RSI essay](literary-recursive-improvement.md#from-rewriting-words-to-changing-the-next-activity) explains the mechanism, and [its reading example](literary-recursive-improvement.md#how-one-reading-changes-the-way-reading-is-improved) follows an actual change in method.
 
+Choose where to invest your own effort in this process. Let the model investigate, implement, and verify the changes it can undertake reliably. Compare what the arrangement enables you to do with what you learn to notice or judge on later occasions. When model capabilities change, test a new division of work against an activity you already know. Use the consequences to revise how you choose, test, and incorporate new capabilities into your environment.
+
 <a id="choose-2x2"></a>
 
 ## Begin with Empty

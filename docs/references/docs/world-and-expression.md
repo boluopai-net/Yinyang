@@ -275,6 +275,19 @@ the work, while the person's experience of using it needs its own expression.
 Connecting these sources can recover part of the activity without turning the
 record into the process itself.
 
+Consider returning to the reading interface after a repair. The current
+external situation may be that the passages now open together. The reader
+may retain a hesitation acquired through earlier failures, and the model may
+still describe the old interface using its records. All three are present
+in a particular sense. The actual interface determines which operations are
+available now. The hesitation is an actual bodily experience whose cause can
+be investigated. The working account establishes what the model currently
+represents. Treating their differences as disagreements about one fact would
+obscure a temporal relation. A reliable record date establishes when it was made.
+Its content can refer to earlier events, and finding a sequence of events
+helps constrain explanations of why the hesitation persisted. Establishing
+the cause also requires examining how those events affect one another.
+
 Distinguish that model from its expression. A sentence, diagram, paper, or
 program gives a relation a form that can be encountered. Producing and reading
 the expression are themselves events in the continuing process. A model can

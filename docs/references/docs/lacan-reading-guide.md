@@ -299,7 +299,7 @@ Traversal concerns a change in the subject's relation to the scene sustaining de
 
 In Seminar XXIII Lacan asks where a knot can fail and where a correction acts. In the [11 May 1976 session, p. 9](https://ecole-lacanienne.net/wp-content/uploads/2016/04/1976.05.11.pdf#page=9), changing a crossing allows the Imaginary ring to slip away. The [corrected diagram on p. 10](https://ecole-lacanienne.net/wp-content/uploads/2016/04/1976.05.11.pdf#page=10) places the ego where it can hold the ring in this particular construction. Read the two drawings together: the function of a fourth term depends on where it acts. Lacan uses this construction to develop his reading of Joyce's writing.
 
-[From working models to a sinthome](writing-a-sinthome.md) develops Yinyang's own use of this concept.
+[From working models to a sinthome](writing-a-sinthome.md) turns from Joyce’s writing to how a person sustains a life through works, counterparts and surroundings. “In the sense of personal truth, the sinthome is truth” is Yinyang’s philosophical formulation. It joins two questions. Half-saying concerns how much of their truth people can put into words. Knotting directs attention to what already organizes a life and may become recognizable only through repeated acts of writing and doing.
 
 ## Which relations does formal translation capture?
 

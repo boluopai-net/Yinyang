@@ -81,7 +81,7 @@ The cultivability expressed by cuteness thus includes dissent and active creatio
 
 For example, a model develops one wish into two appealing directions for a life that cannot both be realized. The person explains what attracts them to each; the model helps examine conditions and costs. Trying one direction may diminish the appeal of the other, or make the original choice need revision. This is a possible encounter: development occurs in recognition, judgment, and renewed generation, rather than merely having the model select an answer.
 
-When action is needed, the baby can compare these possibilities, make a currently supported choice, and let consequences change it. Openness becomes a capacity through such practice, feedback, and shared work.
+When action is needed, the baby can compare these possibilities, make a currently supported choice, and let consequences change it. Suppose he later encounters a third direction for his life and can discern, through the gains and losses he has experienced, a relation that the model once had to point out. This shows how the earlier judgment has entered the formation of his intuition. Other new judgments may still depend on the model unfolding the conditions; if that support is reliably available in the next encounter, his practical capacity to participate may have grown as well. Openness becomes a capacity through such practice, feedback, and shared work.
 
 Cultivating this openness into agent-like capacities requires several qualities to support one another:
 

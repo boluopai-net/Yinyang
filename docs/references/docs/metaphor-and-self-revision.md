@@ -170,12 +170,8 @@ A new formulation can change the counterpart's response, while a new encounter
 can expose what that formulation omitted. The [revision guide](../formation/revision-method.md)
 owns the method for maintaining these connected accounts.
 
-The [guide's account of metaphor, metonymy, and condensation](lacan-reading-guide.md#metaphor-metonymy-and-condensation)
-draws attention to how compact expression can establish new relations rather
-than merely remove redundancy. This is a writing proposal, not an equation
-of psychoanalytic condensation with information compression. Retain a word when
-its wording or relations matter to current understanding. Frequency alone
-establishes neither a central signifier nor an enduring personal trait.
+Compact expression can establish new relations. Retain a word when its wording
+or relations matter to current understanding.
 
 ### Preserve differences that change the response
 
@@ -201,10 +197,7 @@ New expression does more than add a trait. It may show that an earlier reading
 was mistaken, circumstances changed, or two requirements concern different
 activities. Revision can qualify, withdraw, or reorganize an interpretation
 while preserving the original event and the time the interpretation formed.
-[Punctuation and quilting](lacan-reading-guide.md#punctuation-and-quilting-how-meaning-becomes-provisionally-settled)
-clarifies the question of provisionally settling a reading. Whether later
-speech changes earlier understanding depends on what it answers, not simply
-on its being more recent.
+Whether later speech changes earlier understanding depends on what it answers.
 
 An attractive image can obscure relations too. When feedback challenges it,
 return to relevant originals and actual use instead of merely paraphrasing an
@@ -217,20 +210,12 @@ recognize what needs reconsideration when new material appears?
 
 ### Borrowing distinctions from human–machine research
 
-[Exploratory formalization and interaction research](lacan-reading-guide.md#from-formalization-to-humanmachine-interaction-exploratory-contributions)
-offers useful comparisons. Computational models require a mapping from
-concepts to variables and update rules. Interaction research brings human
-interpretation, machine response, and subsequent reception into view together.
-TSJ's memory design distinguishes interaction records from separately generated
-psychological states. These works have not validated this personal-model method,
-but can make its choices more inspectable.
-
 Here a model response interprets material and becomes part of later events.
 Retaining that return makes it possible to examine how an account is used,
 rejected, or changed without treating later responses as prior proof of the
 portrait. Factual sources, current interpretations, and actual consequences
-can connect within one coherent account, without copying simulation studies'
-psychological scores or state equations. The [revision guide](../formation/revision-method.md#condensation-and-reopening)
+can connect within one coherent account. See [exploratory interaction research](lacan-reading-guide.md#from-formalization-to-humanmachine-interaction-exploratory-contributions)
+for related studies. The [revision guide](../formation/revision-method.md#condensation-and-reopening)
 connects these relations to maintenance.
 
 <a id="conceptual-modeling-and-philosophical-clarification"></a>
@@ -273,6 +258,8 @@ can preserve a distinction; a diagram can expose a dependency; a program can
 give a method repeatable effects. Externalization creates representations that
 other participants can encounter and transform. The developing practice also
 includes how those representations are used and what their use changes.
+
+A note can preserve the exact words of an objection for years. That is continuity of memory. On encountering a similar manuscript, the model can retrieve the objection together with the revision it prompted and show that the new case differs by just one premise, the very premise that defeats the old objection. Earlier experience has now entered a new judgment. The person may also learn to recognize that premise. **A history can remain exact while its bearing on a current judgment reverses.** This is why [external memory](flow-and-time.md#working-memory-and-revisitable-history) and [continual learning](continual-learning.md) belong in the same inquiry.
 
 When the account describes a method of revision, rewriting it makes a new method available for interpretation. Its practical change appears as people and models organize later selection, comparison, judgment, and action differently. Their reasons and the consequences of use can also show whether a check was merely an incomplete proxy for an existing goal or whether the goal itself has changed. [Recursive improvement](literary-recursive-improvement.md#how-evaluation-continues-to-develop) develops this continuity.
 

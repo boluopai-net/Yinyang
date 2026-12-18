@@ -127,7 +127,7 @@ clearer relations and adequate grounds. Writing order supplies the history
 of this development; the quality of the accounts supplies the reasons for
 retaining or changing them.
 
-When a chapter table carries a Core view's central comparison, include the headings and rows needed to understand it. Draw on the surrounding argument to explain what is being compared and what follows from the differences between rows. In YY-10, the four questions connect the division of work to a later choice about where to invest effort. Let that connection determine how much prose the view needs.
+When a chapter table carries a Core view's central comparison, include the headings and rows needed to understand it. Draw on the surrounding argument to explain what is being compared and what follows from the differences between rows. In YY-11, the four questions connect the division of work to a later choice about where to invest effort. Let that connection determine how much prose the view needs.
 
 | Part of the whole | What revision must carry through |
 | --- | --- |
@@ -383,7 +383,7 @@ and what limits their use. Several summaries of one source add no independent
 support.
 
 Rewrite current accounts through the [relative weight of correspondence, coherence, and current
-interpretation](../core-views.md#yy-06), keeping original words and context at their source.
+interpretation](../core-views.md#yy-00), keeping original words and context at their source.
 Later clarification usually helps interpret the present; factual grounds and coherence of the whole
 determine the account adopted. Completing a useful arrangement and establishing an explanation of
 it each require their appropriate checks.
@@ -639,11 +639,12 @@ test can help isolate a real problem. Keep meaningful checks for high-consequenc
 effects, while deferring unrelated tests and refinements that delay a usable
 first release without resolving a material risk.
 
-Make the actual work available for inspection at a point when it can still
-change. A new page can be previewed as readable HTML, a local interface change
-as a screenshot, and a revised diagram in its rendered form. Use the actual
-current version. Explain consequential changes and refresh the preview if a
-further edit changes what the reader would judge.
+While the work can still change, compare meanings in a table and show design
+diagrams and revised figures directly. Omit screenshots by default. Link one
+preview directly or list each page with its title, link and change. For new
+or substantially revised pages, provide complete, directly readable HTML
+preserving the actual content, layout and interactions. Refresh the preview
+when further edits change what the reader would judge.
 
 Continue work within the authority provided by the task. An already-authorized
 release can proceed after its relevant checks. A consent, permission, or

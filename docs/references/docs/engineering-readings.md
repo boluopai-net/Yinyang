@@ -31,6 +31,8 @@ documentation references particular interfaces. Links include course notes, open
 
 A useful beginning is a small project built with model assistance whose inputs, outputs, files, and results you can understand. Follow these entrances when a concept becomes unclear. Engineering reading can interleave with the work already underway.
 
+Choose the depth of study according to what the reading must enable. Learning to implement requires occasions to implement software yourself. Learning to judge a program's behavior or decide an interface's requirements can draw on a verified implementation produced with model assistance. The [economic essay](economic-personal-rsi.md#how-amortization-reverses-the-priorities-of-personal-cultivation) connects this choice to the cost of obtaining a capability, the benefit of personal proficiency, and competing uses of time and attention. Retain the concepts that allow you to understand, detect consequential errors, and reconnect the result with actual use.
+
 ## Git and GitHub: continuing a work through its changes
 
 | Material | What it addresses |
@@ -122,6 +124,8 @@ develops feedback's effects on disturbances, positive feedback, and stability.
 design rationale of amplification and correction, with role mediation and preservation of contributions
 explaining dialectical return. Follow separately the loop's direction, the actual grounds supporting
 it, and how the return enters the next activity.
+
+For an engineering loop, specify the relevant variable, conditions, observation, and effect of the returning action before judging its feedback function. [Cognitive labor and negative feedback](cognitive-complexity.md#designing-your-own-negative-feedback) extends the question to a person–model arrangement. There the participants can also revise what they measure, how evidence is obtained, who performs which part of the work, and the aim itself. Compare these changes with subsequent effects in life. The practical account draws on control theory's feedback distinctions while its wider revisions require their own grounds.
 
 The [economic RSI essay](economic-personal-rsi.md) also uses these sources
 to connect capability, resources, and changing conditions:

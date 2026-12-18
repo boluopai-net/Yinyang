@@ -31,6 +31,8 @@ A useful trajectory lets later participants find relevant material and understan
 
 Two related expressions develop here. Event sources retain what was said, done, or observed at the time; a current account distills purposes, judgments, usable arrangements, and unresolved questions now considered important. The current account helps work resume quickly, while sources let the participants examine and rewrite it. Concluding that the first version addressed the wrong problem need not erase that version: it explains how they reached the present.
 
+For resuming an interrupted inquiry, retain enough of the current account to recover the last difference that mattered. Suppose the participants have established that the link returns to the correct book, and are comparing a missing passage location with a missing connection to another text as explanations of the lost thread. A handoff can give the question, the evidence for the correct link, the remaining explanations, and the reading situation in which the explanations would have different consequences. The participants can then focus their attention on continuing that comparison, leaving the rest of the reading history available for retrieval as needed.
+
 The trajectory also contains branches. An unused layout can remain a candidate, and a failed attempt can show why a condition matters; details with no contribution to later understanding need not remain in working attention. Continuation and inquiry determine the scale of accumulation: adopted understanding remains usable, while important alternatives and corrections remain revisitable. The distinctions between streams, time, and memory below explain how such a trajectory can preserve change while supporting present action.
 
 Git branches can give alternatives places to develop, while differences make retained changes comparable. A file can contain several candidates and a view can span several works, so branches do not map one-to-one to views. The commit graph records acyclic ancestry; a functional return from use to method and then to a later work produces new events within that history. [Recursive improvement](literary-recursive-improvement.md#gitgithub-making-change-comparable-and-continuable) connects those versions with the reasons and consequences that make the return intelligible.
@@ -74,6 +76,8 @@ timing. Records make the connections available for later examination; participan
 still judge what changed, why, and whether it improved the original activity.
 
 An environment can change before an inquirer notices, while the inquirer's actions can change that environment. Memory therefore makes representational lag possible. An old observation can remain accurate; a recent observation can mislead. Applicability under current conditions is the question to check. Temporal age matters through the relevant changes: yesterday's measurement may still describe a stable object, while an observation from a moment ago may concern a condition that has already changed.
+
+A retrievable record that says a link opened the wrong page establishes the availability of a report. To judge its factual content, identify the page, link, and version involved and examine the evidence of use. To judge whether the report still warrants a repair, examine the corresponding behavior in the version actually used now. A confirmed past error can remain valuable grounds for studying the evolution of the reading environment even after the repair has taken effect.
 
 ## How continual learning happens
 

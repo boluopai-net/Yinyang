@@ -23,10 +23,12 @@ a proposition is available. Articulation makes selected relations open to
 discussion and checking. Its development into candidates and local judgments
 is itself part of the trajectory.
 Yinyang's worldview places these activities within one changing world; its
-ontology asks how objects form, persist, and change. A **working computational
-ontology** explicitly expresses the objects, events, states, relations, and
-transitions needed for a question, for the model to interpret, reason with, and
-use. Process ontology guides these distinctions here. They can describe actual
+ontology asks how objects form, persist, and change. A domain ontology identifies
+the relevant objects, events, relations, and constraints. A conceptual model
+organizes an explanation, and a **working computational ontology** articulates
+distinctions in objects, events, states, relations, and transitions that a model
+or program needs for interpretation, reasoning, and use. Process ontology guides
+these distinctions here. They can describe actual
 psychological activity or develop hypothetical situations and fictional objects,
 supporting simulation where useful. Person and language model form the question and this
 model together, divide explicit reasoning, construction, and observation by
@@ -38,7 +40,7 @@ of hypothesis formation.
 
 ## Process and current view
 
-An abductive–predictive stream accommodates material that does not yet fit together. A discrepancy may suggest a hidden relation; candidate explanations organize it; those explanations yield conditional predictions; observation distinguishes, supports, or revises them. Several explanations can remain available, including mutually exclusive or incomparable ones. Conflict opens a question without deciding which explanation is true. Context, time, and representational differences can also explain an apparent conflict, and inquiry need not always begin with one.
+An abductive–predictive stream accommodates material that does not yet fit together. A discrepancy may suggest a hidden relation; candidate explanations organize it; those explanations yield conditional predictions. An observation can distinguish explanations when their consequences differ under the observed conditions. An outcome they all predict can support a common expectation while leaving the choice among them open. Several explanations can remain available, including mutually exclusive or incomparable ones. Conflict opens a question without deciding which explanation is true. Context, time, and representational differences can also explain an apparent conflict, and inquiry need not always begin with one.
 
 A **working view** is a usable understanding formed for the present question: what is being explained, which grounds are provisionally adopted, which candidates remain under comparison, and how the participants intend to infer, try, or check something. It can be expressed in a few paragraphs, a diagram, or an explicit knowledge base. Participants construct it in their situation. Discovering a relation or reformulating the question can change it, beyond selecting content from an existing archive. Papers, diagrams, speech, and records retain articulated relations so that this construction can return to its grounds.
 
@@ -142,7 +144,15 @@ formation open to examination.
 
 Before comparing conflicting candidates, establish whether their assertions
 concern the same object, time, and conditions. Yesterday's failed run and
-today's successful run can both be accurately reported. [Forming a life trajectory](flow-and-time.md)
+today's successful run can both be accurately reported. A person can still feel
+the frustration of yesterday's failure even after today's run succeeds, and a
+model can have an outdated account of both. The external situation, actual
+experience, and present working model each have their own history. What
+happened, how it was experienced, and what the current account says about it
+call for corresponding grounds. The latest clarification is especially relevant
+to a person's current direction. Claims about the environment are true by
+correspondence with its actual state, and evidence of that state warrants
+accepting them. [Forming a life trajectory](flow-and-time.md)
 develops how retained reports bear on a present judgment.
 
 Optional native memory can support these distinctions without settling their judgments.
@@ -169,6 +179,16 @@ the person's use and clarification bear on the second. If the correct book
 opens but requires repeated searching, a successful operation and an unmet
 purpose can both be accurately reported. The next version might offer a direct
 return to the passage, whose usefulness still needs actual use.
+
+The failure also helps locate what needs changing. The expressed purpose
+may have been misunderstood, the working ontology may have omitted the
+distinction between a book and a passage, the navigation may fail to realize
+an adequate design, or the design's prediction of uninterrupted reading may
+be defeated by actual use. Each possibility calls for its own check, from
+reconstructing the person's meaning and testing the distinctions in the model
+to operating the actual interface and comparing its consequences with the
+proposed explanation. A valid inference about opening a book and a faithful
+report of interrupted reading can thus coexist.
 
 The resulting inquiry history can connect the original request, the two
 candidates, the inspected version and opening operation, the person's report,

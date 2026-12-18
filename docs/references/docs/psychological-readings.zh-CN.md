@@ -24,6 +24,8 @@
 | Tankelevitch 等（2024），[The Metacognitive Demands and Opportunities of Generative AI](https://doi.org/10.1145/3613904.3642902) | 提示、评价模型产出、组织工作流与设计支持。 |
 | Altmann 与 Trafton（2002），[Memory for goals: an activation-based model](https://doi.org/10.1207/S15516709COG2601_2) | 目标挂起、提取线索与恢复。 |
 
+比较辅助方式时，可结合[认知外包与模型辅助学习的研究](cognitive-complexity.zh-CN.md#人发展什么模型承担什么)，分别考察具体条件下当时的辅助表现、延后的记忆以及迁移到另一项任务的表现。为培养选定能力，本人需要经历什么活动，是需要调查的问题。可靠支持也可以成为本人日常能力的一部分，其维持条件和所占用的注意都应纳入比较。
+
 ### 价值与努力分配
 
 [经济现实](economic-personal-rsi.zh-CN.md#同一项选择的三种经济考察)把活动的体验成本，
@@ -104,6 +106,8 @@
 | --- | --- |
 | De Jaegher 与 Di Paolo（2007），[Participatory Sense-Making](https://doi.org/10.1007/s11097-007-9076-9) | 把互动过程、协调与意义生成放进解释，比较只分别描述双方内部状态会遗漏什么。 |
 | Fonagy 与 Allison（2014），[The Role of Mentalizing and Epistemic Trust in the Therapeutic Relationship](https://discovery.ucl.ac.uk/id/eprint/1428567/) | 作者机构稿件入口。连接理解心理状态、认识信任与社会学习。 |
+
+考察人和模型的互动时，还要看互动关系本身怎样参与形成双方的判断。[负反馈论述](cognitive-complexity.zh-CN.md#为自己设计负反馈)比较了模型迎合本人观点的情形与独立证据改变共同判断的情形，其中已有关于迎合与智能体影响专业分析决策的研究。双方的赞同是互动的一个结果，可能来自共同前提或相互影响。需要考察解释怎样回应独立材料，以及由此形成的改变怎样进入后来的活动。
 
 ## 心理学研究与专业方法
 

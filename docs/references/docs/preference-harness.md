@@ -1,6 +1,6 @@
 # How preference participates in choice and reasoning
 
-[Home](../../README.md) · [Core views](core-views.md#yy-00) · [简体中文](preference-harness.zh-CN.md)
+[Home](../../README.md) · [Core views](core-views.md#yy-01) · [简体中文](preference-harness.zh-CN.md)
 
 A person encounters more accounts, impressions, and possibilities than they can settle at once. Some conflict; others remain uncertain. To continue, they judge which grounds to work with and which possibilities to develop. Preference participates in that judgment before it necessarily becomes an explicit account of what they prefer.
 
@@ -10,9 +10,11 @@ Yinyang understands this preference through the person's activity with models an
 
 Across actual tasks, a reading with coherent support may continue to be considered. When an applicable user preference helps select readings, [P-Brave](inconsistency-tolerant-semantics.md) keeps a possibility available if at least one preferred reading gives it grounds. Without such a preference, Brave leaves grounded possibilities open across the available readings. A trained model habit or harness default does not become a user preference merely by being present. Separately supported readings need not be jointly true; compatible measures can both be taken when purpose, known facts, capabilities, and permissions allow. Source reliability and external requirements keep their own evidential force.
 
-This orientation can inform interpretation, proposals, and practice across tasks. The person receives a result relevant to the present judgment; consequential alternatives remain explained, with their support and reasons for deferral reachable through History. Actual consequences can return a deferred path to consideration or change the preference itself.
+This orientation can inform interpretation of materials, proposals, and practice across tasks. The person's immediate request, including a later clarification of its scope or direction, is understood through the conversation and its actual referents. The resulting choice can guide inquiry into the relevant materials. The person receives a result relevant to the present judgment; consequential alternatives remain explained, with their support and reasons for deferral reachable through History. Actual consequences can return a deferred path to consideration or change the preference itself.
 
 The appendix's [two-dimensional framework](inconsistency-tolerant-semantics.md#two-dimensional-framework) develops this structure of judgment: what is provisionally accepted as a basis, and what that basis warrants. In ordinary inquiry, judging source reliability, choosing what matters for a task, and preferring an outcome can all affect selection, but they supply different reasons. Wanting an outcome does not make evidence for it stronger. When evidence cannot settle everything, one can work from a qualified selection, retain several alternatives, or suspend a particular conclusion while continuing elsewhere.
+
+The formal priority relation compares conflicting assertions, and P specifically selects Pareto-optimal repairs. In practical inquiry, a preference may select questions or proposed arrangements as well as readings of evidence. Consider the choice of a direct passage link. A preference for continuous reading gives a reason to explore that arrangement. Whether it actually preserves continuity needs evidence from use. P-Brave can keep a possibility under consideration when at least one preferred reading supports it. P-AR can establish that a conclusion follows under every preferred reading, even when their reasons differ. Selecting fewer readings can make this latter test easier while removing support for other possibilities. Whether accepting the common conclusion is warranted in practice depends in part on the grounds for the selection and the evidence retained.
 
 A **working view** is a usable understanding formed for the present question:
 which grounds and relations are adopted, which candidates remain under comparison,
@@ -80,6 +82,8 @@ Keep the history rich enough to distinguish the alternatives. Choosing direct li
 ## Returning to and revising preference
 
 Making a pattern visible changes what can be judged. A person can ask whether a preference still serves their life, which alternatives it routinely excludes, what costs its realization creates, or whether they want to cultivate another way of choosing. Revising an interface or instruction can then change the preference's practical realization; revising its purpose can change what the environment is designed to support.
+
+Suppose the reading tool is evaluated by the number of clicks needed to open a book. This measure may favor a particular arrangement while leaving the continuity of the person's thought unexamined. Returning to experience can lead to a new measure of the original purpose, another way of realizing that purpose, or a different purpose altogether. These revisions have different effects. When a revised evaluation is subsequently used to discover reading friction and judge further changes, the way preference participates in improvement has itself become an object of improvement.
 
 This gives the connection with Lacan a specific point. In “Subversion of the Subject,” later signifying connections can participate in determining earlier meaning [[1]](#source-1). Here, encountering a comparison of one's earlier choices can disclose a relation that was not previously formulated, or alter how an earlier choice is understood. The original event remains recorded while its place in the current account changes. Applying that question to model-assisted histories is this essay's development.
 

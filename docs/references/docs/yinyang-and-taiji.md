@@ -230,14 +230,9 @@ content: generation and judgment can correct one another within
 the same person's participation, and generation can continue carrying scrutiny.
 Their differences persist in the changed relation.
 
-### Lacan: from a role to a position within the relation
+<a id="lacan-from-a-role-to-a-position-within-the-relation"></a>
 
-In [“Intervention on Transference” (1951), PDF pp. 2–3](https://ecole-lacanienne.net/wp-content/uploads/2016/04/1951-11-01.pdf#page=2),
-Lacan connects dialectical reversal with a change in the subject's position
-within the relations recounted [[7]](#source-7). The question includes how the speaker
-participates in those relations, addresses others, and thereby gives their
-objects meaning. This deepens the question about role reversal: after the
-exchange, does the person understand and take up their participation differently?
+### From a role to a position within the relation
 
 For example, the person may initially understand themselves as a user who
 must independently supply complete specifications and the model as an
@@ -249,13 +244,10 @@ understanding of “what counts as my thinking and acting,” beyond the work
 allocation. The model's response also helps form that understanding, so its
 interpretations and position remain open to challenge.
 
-This is a cooperative interpretation developed from Lacan's question. An
-exchange of tasks may change operations alone; a change of position acquires
+An exchange of tasks may change operations alone; a change of position acquires
 content when understanding and participation concerning self, counterpart,
 and relationship also change. The [Lacan guide](lacan-reading-guide.md#historical-development-and-the-contemporary-comparison)
-develops its relation to revised explanations. Role return here leaves both
-participants open to further change, without making a finally complete
-subject its destination.
+develops its relation to revised explanations.
 
 ### Turning and corrective feedback
 
@@ -508,7 +500,7 @@ The movement therefore has two connected dimensions. Contributions can change ha
 
 ## From role exchange to relational positions
 
-The two fish show how each participant can enter the other’s contribution. The person can generate an explanation and the model test it; the model can propose a reading and the person supply a counterexample. The Taiji circle holds those returns within one continuing encounter. A further question now arises. When a person points out a problem, are they setting the direction of inquiry or returning an unsupported claim to its writer? The next essay, [Relational positions: who speaks to whom, and who answers next](relational-positions.md), follows planning, research, writing and review to explain what gives each response the power to change the work.
+The two fish show how each participant can enter the other’s contribution. The person can generate an explanation and the model test it; the model can propose a reading and the person supply a counterexample. The Taiji circle holds those returns within one continuing encounter. Once the model has developed an intuition into a task, where can the person rejoin it so that a difference they notice changes its direction? [Relational positions: who speaks to whom, and who answers next](relational-positions.md) follows a contribution through planning, research, writing and review to see which subsequent judgments it can change.
 
 ## Sources, imagery, and this construction
 

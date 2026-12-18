@@ -19,7 +19,7 @@
 ## 把取向接到情境化理解
 
 保留承诺及其早先表达的归属。本人后来的解释改变方向时，查清是在纠正原有解释，
-还是在新处境中另作选择。[阴阳关于根据与选择的论述](../docs/core-views.zh-CN.md#yy-06)
+还是在新处境中另作选择。[阴阳关于根据与选择的论述](../docs/core-views.zh-CN.md#yy-00)
 提供了权衡符合、融贯与澄清的一种方法。
 
 [个人模型](person.zh-CN.md)、[伙伴模型](counterpart.zh-CN.md)与[交互模型](relationship.zh-CN.md)
