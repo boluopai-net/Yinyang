@@ -1,11 +1,13 @@
 # Yinyang
 
+![A guide to writing philosophical prompts. Philosophical questions: worldview, epistemology, methodology. Personal philosophical understanding: philosophical position, ways of knowing, practical methods. Forms in the prompt: personal views, working models, methods of recursive self-improvement.](assets/yinyang-cover.en.png)
+
 How can you put your own views, working models and methods of personal recursive self-improvement (RSI) into a language model’s global prompt? Yinyang offers one example of how to write such a prompt. The repository also includes **21 individually installable Skills** for research, learning, environment design and device use.
 
 <!-- reading-cover:start -->
 ## Choosing how to read and use the collection
 
-A philosophical prompt can begin with three questions. How do I understand the world, and what grounds my judgments? How do the model and I revise our understanding through each other’s responses? How can the results of this collaboration improve the way we work next time? The [Core views](docs/references/docs/core-views.md) approach these questions through worldview, epistemology and methodology.
+How do you understand the world, come to know things and put your understanding into practice? You can express your answers in a prompt through personal views, working models and methods of recursive self-improvement. The [Core views](docs/references/docs/core-views.md) offer one example.
 
 Follow a view that interests you into the essays. Compare the author’s reasons with your own experience and other accounts. Decide which views to adopt, which to rewrite and which to leave open.
 
@@ -27,11 +29,11 @@ For everyday collaboration, ask the model to draw on your experience to write [s
 ## The three chapters of the Core views
 
 <table>
-<thead><tr><th align="left">Perspective</th><th align="left">Chapter</th><th align="left">Question</th></tr></thead>
+<thead><tr><th align="left">Chapter</th><th align="left">Question</th></tr></thead>
 <tbody>
-<tr><td>Worldview</td><td><a href="docs/references/docs/core-views.md#world-and-judgment">World and judgment</a></td><td>How do we understand the world and judge whether a claim accords with the facts?</td></tr>
-<tr><td>Epistemology</td><td><a href="docs/references/docs/core-views.md#person-and-model">Person and model</a></td><td>How do people and models develop, test and revise their understanding through one another?</td></tr>
-<tr><td>Methodology</td><td><a href="docs/references/docs/core-views.md#recursive-self-improvement">Recursive self-improvement</a></td><td>How can an improvement change the way we make the next one?</td></tr>
+<tr><td><a href="docs/references/docs/core-views.md#world-and-judgment">World and judgment</a></td><td>How do we understand the world and judge whether a claim accords with the facts?</td></tr>
+<tr><td><a href="docs/references/docs/core-views.md#person-and-model">Person and model</a></td><td>How do people and models develop, test and revise their understanding through one another?</td></tr>
+<tr><td><a href="docs/references/docs/core-views.md#recursive-self-improvement">Recursive self-improvement</a></td><td>How can an improvement change the way we make the next one?</td></tr>
 </tbody>
 </table>
 

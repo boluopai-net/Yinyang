@@ -1,13 +1,13 @@
 # 阴阳 · Yinyang
 
-![哲学提示词写作参考 · 个人观点、工作模型与个人 RSI。世界观对应世界与判断，认识论对应人与模型，方法论对应递归自我进化。](assets/yinyang-cover.zh-CN.png)
+![哲学提示词写作参考。哲学问题：世界观、认识论、方法论。个人的哲学理解：哲学立场、认识方式、实践方法。提示词中的形式：个人观点、工作模型、递归自我进化的方法。](assets/yinyang-cover.zh-CN.png)
 
 怎样把自己的观点、工作模型和个人递归自我进化（RSI）的方法写进语言模型的全局提示词？《阴阳》提供一种可供参考的写法。仓库另有 **21 个可按需安装的 Skills**，用于研究、学习、设计环境和操作设备。
 
 <!-- reading-cover:start -->
 ## 选择怎样阅读和使用
 
-写哲学提示词，可以先想清楚三个问题。我怎样理解世界，凭什么作出判断？我与模型怎样通过彼此的回应修订理解？这次合作的结果，能怎样改进我们下次做事的方法？[《基本观点》](docs/references/docs/core-views.zh-CN.md)依次从世界观、认识论和方法论展开这三个问题。
+从哲学问题出发，你怎样理解世界，怎样认识事物，又怎样实践？把自己的理解写进提示词，可以从个人观点、工作模型和递归自我进化的方法入手。[《基本观点》](docs/references/docs/core-views.zh-CN.md)给出了一种写法。
 
 你可以沿着感兴趣的观点读到正文，比较作者的理由、自己的经历和其他作品里的解释。哪些值得采纳，哪些要改写，哪些仍有疑问，都由你判断。
 
@@ -29,11 +29,11 @@
 ## 从《基本观点》的三章进入文集
 
 <table>
-<thead><tr><th align="left">哲学视角</th><th align="left">章节</th><th align="left">问题</th></tr></thead>
+<thead><tr><th align="left">章节</th><th align="left">问题</th></tr></thead>
 <tbody>
-<tr><td>世界观</td><td><a href="docs/references/docs/core-views.zh-CN.md#世界与判断">世界与判断</a></td><td>我们怎样理解世界，又凭什么判断一种说法是否符合事实？</td></tr>
-<tr><td>认识论</td><td><a href="docs/references/docs/core-views.zh-CN.md#人与模型">人与模型</a></td><td>人和模型怎样经由对方形成、检验和修订自己的理解？</td></tr>
-<tr><td>方法论</td><td><a href="docs/references/docs/core-views.zh-CN.md#递归自我进化">递归自我进化</a></td><td>怎样让一次改进也改变我们下一次改进的方法？</td></tr>
+<tr><td><a href="docs/references/docs/core-views.zh-CN.md#世界与判断">世界与判断</a></td><td>我们怎样理解世界，又凭什么判断一种说法是否符合事实？</td></tr>
+<tr><td><a href="docs/references/docs/core-views.zh-CN.md#人与模型">人与模型</a></td><td>人和模型怎样经由对方形成、检验和修订自己的理解？</td></tr>
+<tr><td><a href="docs/references/docs/core-views.zh-CN.md#递归自我进化">递归自我进化</a></td><td>怎样让一次改进也改变我们下一次改进的方法？</td></tr>
 </tbody>
 </table>
 
