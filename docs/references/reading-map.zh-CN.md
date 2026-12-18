@@ -42,7 +42,7 @@
 
 | 当前问题 | 基本观点与具体阅读 |
 | --- | --- |
-| 世界中的判断怎样进入合作，又怎样从实践中得到修订？ | 从[世界与判断](docs/core-views.zh-CN.md#yy-00)读到[人与模型](docs/core-views.zh-CN.md#yy-03)，再看[递归自我进化](docs/core-views.zh-CN.md#yy-08)怎样改变判断与合作的方法。 |
+| 世界中的判断怎样进入合作，又怎样从实践中得到修订？ | 从[世界观](docs/core-views.zh-CN.md#yy-00)读到[认识论](docs/core-views.zh-CN.md#yy-03)，再看[递归自我进化的方法](docs/core-views.zh-CN.md#yy-08)怎样改变判断与合作的方法。 |
 | 为什么生成还需要不同根据，正负反馈怎样支持阴阳辩证法？ | [YY-04](docs/core-views.zh-CN.md#yy-04)与[转动与纠偏反馈](docs/yinyang-and-taiji.zh-CN.md#转动与纠偏反馈)联系放大、纠正、独立伙伴与世界，以及角色返回怎样改变下一次生成。 |
 | 哪些值得本人练习，哪些交给模型承担？ | 先读[阴阳与太极](docs/yinyang-and-taiji.zh-CN.md)与 [YY-04](docs/core-views.zh-CN.md#yy-04)，理解人怎样锻炼具身推理和自然语言推理，模型怎样承担形式推理与实现。再读 [YY-05](docs/core-views.zh-CN.md#yy-05)，看这种往返怎样进入听说读写。[认知复杂度与表达范围](docs/cognitive-complexity.zh-CN.md#认知复杂度与表达范围)比较不同安排的表达、监督与恢复成本。 |
 | 人与模型怎样在设计、理解和构造之间换位？ | [YY-07](docs/core-views.zh-CN.md#yy-07)与[三个位置之间的往返](docs/local-source-and-website.zh-CN.md#人与模型在三个位置之间往返)，将交互设计、认知与行为、AI／计算接到哲学、心理与工程。 |

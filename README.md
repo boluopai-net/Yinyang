@@ -31,9 +31,9 @@
 <table>
 <thead><tr><th align="left">章节</th><th align="left">问题</th></tr></thead>
 <tbody>
-<tr><td><a href="docs/references/docs/core-views.zh-CN.md#世界与判断">世界与判断</a></td><td>我们怎样理解世界，又凭什么判断一种说法是否符合事实？</td></tr>
-<tr><td><a href="docs/references/docs/core-views.zh-CN.md#人与模型">人与模型</a></td><td>人和模型怎样经由对方形成、检验和修订自己的理解？</td></tr>
-<tr><td><a href="docs/references/docs/core-views.zh-CN.md#递归自我进化">递归自我进化</a></td><td>怎样让一次改进也改变我们下一次改进的方法？</td></tr>
+<tr><td><a href="docs/references/docs/core-views.zh-CN.md#世界观">世界观</a></td><td>我们怎样理解世界，又凭什么判断一种说法是否符合事实？</td></tr>
+<tr><td><a href="docs/references/docs/core-views.zh-CN.md#认识论">认识论</a></td><td>人和模型怎样经由对方形成、检验和修订自己的理解？</td></tr>
+<tr><td><a href="docs/references/docs/core-views.zh-CN.md#递归自我进化的方法">递归自我进化的方法</a></td><td>怎样让一次改进也改变我们下一次改进的方法？</td></tr>
 </tbody>
 </table>
 

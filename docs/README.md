@@ -23,7 +23,7 @@ The essays answer connected questions rather than forming a compulsory course:
 | Question | Reading |
 | --- | --- |
 | What is the developmental purpose? | [Borrowing fire and cultivating creative capacity](references/docs/stealing-fire.md) connects available capacities, personal cultivation, and reciprocal understanding. |
-| How do the arguments connect? | Read [world and judgment](references/docs/core-views.md#yy-00), [person and model](references/docs/core-views.md#yy-03) and [recursive self-improvement](references/docs/core-views.md#yy-08) as one account of how practice revises its own methods. |
+| How do the arguments connect? | Read [Worldview](references/docs/core-views.md#yy-00), [Epistemology](references/docs/core-views.md#yy-03) and [Methods of recursive self-improvement](references/docs/core-views.md#yy-08) as one account of how practice revises its own methods. |
 | How does meaning acquire a working form? | [Practice guide](references/docs/creation-method.md) connects expression, relation, realization, and evidence. |
 | How do the contributions fit together? | [The trinity of philosophy, psychology, and engineering](references/docs/local-source-and-website.md) connects philosophy, psychology, engineering, and their practical carriers. |
 | What does the central image express? | [Mutual becoming through Yinyang and Taiji](references/docs/yinyang-and-taiji.md) develops mutual grounding, transformation, and Sun–Moon–Earth. |

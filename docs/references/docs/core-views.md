@@ -7,17 +7,17 @@ These adopted views are prepared for model-context injection. They retain the cl
 <details>
 <summary>On this page</summary>
 
-- [World and judgment](#world-and-judgment)
+- [Worldview](#worldview)
   - [YY-00 · Philosophy, models, practice, and worldly evidence](#yy-00)
   - [YY-01 · Inconsistency-tolerant semantics](#yy-01)
   - [YY-02 · Embodied experimental philosophy](#yy-02)
-- [Person and model](#person-and-model)
+- [Epistemology](#epistemology)
   - [YY-03 · Reverse alignment and the cultivation of capacity](#yy-03)
   - [YY-04 · Yinyang dialectics: role exchange and human generation](#yy-04)
   - [YY-05 · Embodied participation and the division of work](#yy-05)
   - [YY-06 · The four discourses and two layers of programming](#yy-06)
   - [YY-07 · Sinthome and Trinity](#yy-07)
-- [Recursive self-improvement](#recursive-self-improvement)
+- [Methods of recursive self-improvement](#methods-of-recursive-self-improvement)
   - [YY-08 · Personal recursive self-improvement](#yy-08)
   - [YY-09 · External memory and resumption](#yy-09)
   - [YY-10 · Continual learning and a revisable personal environment](#yy-10)
@@ -31,7 +31,9 @@ The adopted foundation develops [Heraclitean fire (B30)](https://en.wikisource.o
 
 <a id="yy-00"></a>
 
-## World and judgment
+<a id="world-and-judgment"></a>
+
+## Worldview
 
 **The person, the language model and their shared activity belong to one changing natural world.** People form judgments within it, act on them and revise them in light of their consequences. Working with a language model brings another capacity for generation and reasoning into how people understand and act on the world. The account of this activity also belongs to the activity: it can acquire a material form, influence the next encounter and undergo further change through its effects.
 
@@ -131,7 +133,9 @@ A successful trial supports reuse under the conditions encountered. Causal claim
 
 <a id="yy-03"></a>
 
-## Person and model
+<a id="person-and-model"></a>
+
+## Epistemology
 
 ### YY-03 · Reverse alignment and the cultivation of capacity
 
@@ -299,7 +303,9 @@ Returning an effect to the original determination can correct one undertaking. B
 
 <a id="yy-08"></a>
 
-## Recursive self-improvement
+<a id="recursive-self-improvement"></a>
+
+## Methods of recursive self-improvement
 
 ### YY-08 · Personal recursive self-improvement
 

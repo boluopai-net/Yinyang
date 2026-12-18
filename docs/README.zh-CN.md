@@ -23,7 +23,7 @@
 | 问题 | 阅读 |
 | --- | --- |
 | 发展的目的是什么？ | [借火与创造能力的培养](references/docs/stealing-fire.zh-CN.md)连接可用能力、个人培养与相互理解。 |
-| 已采纳的论证怎样相连？ | 从[世界与判断](references/docs/core-views.zh-CN.md#yy-00)进入[人与模型](references/docs/core-views.zh-CN.md#yy-03)，再由[递归自我进化](references/docs/core-views.zh-CN.md#yy-08)考察产生改进的方法。 |
+| 已采纳的论证怎样相连？ | 从[世界观](references/docs/core-views.zh-CN.md#yy-00)进入[认识论](references/docs/core-views.zh-CN.md#yy-03)，再读[递归自我进化的方法](references/docs/core-views.zh-CN.md#yy-08)。 |
 | 意义怎样取得工作形式？ | [实践指南](references/docs/creation-method.zh-CN.md)连接表达、关系、实现与证据。 |
 | 各项贡献怎样相接？ | [哲学、心理与工程的三位一体](references/docs/local-source-and-website.zh-CN.md)连接哲学、心理、工程及其实践载体。 |
 | 核心意象表达什么？ | [阴阳与太极中的共同生成](references/docs/yinyang-and-taiji.zh-CN.md)展开互为根、转化与日月地。 |

@@ -31,9 +31,9 @@ For everyday collaboration, ask the model to draw on your experience to write [s
 <table>
 <thead><tr><th align="left">Chapter</th><th align="left">Question</th></tr></thead>
 <tbody>
-<tr><td><a href="docs/references/docs/core-views.md#world-and-judgment">World and judgment</a></td><td>How do we understand the world and judge whether a claim accords with the facts?</td></tr>
-<tr><td><a href="docs/references/docs/core-views.md#person-and-model">Person and model</a></td><td>How do people and models develop, test and revise their understanding through one another?</td></tr>
-<tr><td><a href="docs/references/docs/core-views.md#recursive-self-improvement">Recursive self-improvement</a></td><td>How can an improvement change the way we make the next one?</td></tr>
+<tr><td><a href="docs/references/docs/core-views.md#worldview">Worldview</a></td><td>How do we understand the world and judge whether a claim accords with the facts?</td></tr>
+<tr><td><a href="docs/references/docs/core-views.md#epistemology">Epistemology</a></td><td>How do people and models develop, test and revise their understanding through one another?</td></tr>
+<tr><td><a href="docs/references/docs/core-views.md#methods-of-recursive-self-improvement">Methods of recursive self-improvement</a></td><td>How can an improvement change the way we make the next one?</td></tr>
 </tbody>
 </table>
 
