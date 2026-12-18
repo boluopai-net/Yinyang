@@ -1,17 +1,17 @@
 # Yinyang
 
-Yinyang is a form of personal recursive self-improvement (RSI): improving a piece of work can also improve the method that produced it. This repository pairs a book about that practice with **21 individually installable Skills** for research, learning, environment design, and device use.
+How can you put your own views, working models and methods of personal recursive self-improvement (RSI) into a language model’s global prompt? Yinyang offers one example of how to write such a prompt. The repository also includes **21 individually installable Skills** for research, learning, environment design and device use.
 
 <!-- reading-cover:start -->
 ## Choosing how to read and use the collection
 
-This collection explores a method of personal recursive self-improvement. A language model draws on a selection of personally appealing philosophies and views, together with personal material, to develop working models. These models can guide changes to tools and collaboration. What happens in practice gives grounds for revising the models and improving the method.
+A philosophical prompt can begin with three questions. How do I understand the world, and what grounds my judgments? How do the model and I revise our understanding through each other’s responses? How can the results of this collaboration improve the way we work next time? The [Core views](docs/references/docs/core-views.md) approach these questions through worldview, epistemology and methodology.
 
-The [Core views](docs/references/docs/core-views.md) offer a starting point. A few views of interest can be followed into the corresponding essays, where their reasons and examples invite comparison with views already held. Some may be worth keeping. Other works may offer further views worth seeking out.
+Follow a view that interests you into the essays. Compare the author’s reasons with your own experience and other accounts. Decide which views to adopt, which to rewrite and which to leave open.
 
 Here, **personal philosophy means articles that express personal views**. Existing articles can be used directly. Developing scattered thoughts into new essays is a matter of interest in writing. Exploring and adopting views can be worthwhile in its own right.
 
-When the aim is practical use, the selected philosophies and views can be brought together with personal material to form [six working models](docs/references/formation/overview.md). The World Model describes the conditions and relationships the two encounter, with a focus on the personal environment they help build so the person can face that world. The selected views and six accounts can guide software and tool configuration through a language model’s global prompt and be revised through use. See the [Practice guide](docs/references/docs/creation-method.md).
+For everyday collaboration, ask the model to draw on your experience to write [six working models](docs/references/formation/overview.md) describing your aims, the division of work and the conditions you face. Put that understanding into the global prompt and see how it changes the model’s responses and your environment. A correction that improves how you discover and solve later problems is one instance of personal RSI. See the [Practice guide](docs/references/docs/creation-method.md).
 
 <!-- reading-cover:end -->
 
@@ -24,17 +24,14 @@ When the aim is practical use, the selected philosophies and views can be brough
 </tbody>
 </table>
 
-## Questions the book explores
+## The three chapters of the Core views
 
 <table>
-<thead><tr><th width="480" align="left">Question</th><th width="480" align="left">Essay</th></tr></thead>
+<thead><tr><th align="left">Perspective</th><th align="left">Chapter</th><th align="left">Question</th></tr></thead>
 <tbody>
-<tr><td>Which conclusions hold when the evidence conflicts?</td><td><a href="docs/references/docs/inconsistency-tolerant-semantics.md">Inconsistency-tolerant semantics</a></td></tr>
-<tr><td>How can a model help me test an intuition?</td><td><a href="docs/references/docs/yinyang-and-taiji.md">Yinyang and Taiji</a></td></tr>
-<tr><td>How do a work, a counterpart, and tools sustain an activity?</td><td><a href="docs/references/docs/writing-a-sinthome.md">From working models to a sinthome</a></td></tr>
-<tr><td>How does prior experience shape later learning?</td><td><a href="docs/references/docs/continual-learning.md">Continual learning</a></td></tr>
-<tr><td>How can one revision improve the next?</td><td><a href="docs/references/docs/literary-recursive-improvement.md">Writing recursive improvement through literature</a></td></tr>
-<tr><td>Which abilities are worth practising, and which work can I delegate?</td><td><a href="docs/references/docs/economic-personal-rsi.md">Economic reality</a> · <a href="docs/references/docs/cognitive-complexity.md">Division of cognitive labor and negative feedback</a></td></tr>
+<tr><td>Worldview</td><td><a href="docs/references/docs/core-views.md#world-and-judgment">World and judgment</a></td><td>How do we understand the world and judge whether a claim accords with the facts?</td></tr>
+<tr><td>Epistemology</td><td><a href="docs/references/docs/core-views.md#person-and-model">Person and model</a></td><td>How do people and models develop, test and revise their understanding through one another?</td></tr>
+<tr><td>Methodology</td><td><a href="docs/references/docs/core-views.md#recursive-self-improvement">Recursive self-improvement</a></td><td>How can an improvement change the way we make the next one?</td></tr>
 </tbody>
 </table>
 

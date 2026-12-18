@@ -1,19 +1,19 @@
 # 阴阳 · Yinyang
 
-![用尽量少的复杂性辅助个人获得个人观点、工作模型以及个人 RSI 的全局提示词形式。五条主线为容纳不一致语义、阴阳辩证法、圣状与三位一体、持续学习、个人递归自改进。](assets/yinyang-cover.zh-CN.png)
+![哲学提示词写作参考 · 个人观点、工作模型与个人 RSI。世界观对应世界与判断，认识论对应人与模型，方法论对应递归自我进化。](assets/yinyang-cover.zh-CN.png)
 
-阴阳是一种个人递归自改进（RSI）的形式：在改进一次工作的同时，也改进产生这些改进的方法。这里收录讨论这套实践的文集，以及 **21 个可按需安装的 Skills**，用于研究、学习、设计环境和操作设备。
+怎样把自己的观点、工作模型和个人递归自我进化（RSI）的方法写进语言模型的全局提示词？《阴阳》提供一种可供参考的写法。仓库另有 **21 个可按需安装的 Skills**，用于研究、学习、设计环境和操作设备。
 
 <!-- reading-cover:start -->
 ## 选择怎样阅读和使用
 
-这部文集讨论一种个人递归自改进的方法：把自己喜欢的哲学和观点同个人材料放在一起，由语言模型凝练成工作模型。工作模型可以用来调整工具和协作方式，实际使用的结果又为修订模型和改进方法提供依据。
+写哲学提示词，可以先想清楚三个问题。我怎样理解世界，凭什么作出判断？我与模型怎样通过彼此的回应修订理解？这次合作的结果，能怎样改进我们下次做事的方法？[《基本观点》](docs/references/docs/core-views.zh-CN.md)依次从世界观、认识论和方法论展开这三个问题。
 
-阅读可以从[基本观点](docs/references/docs/core-views.zh-CN.md)开始。先挑几条感兴趣的观点，沿链接阅读相应正文，了解理由和例子，再与原有的看法比较。觉得合适的可以留下，也可以到其他作品中继续寻找喜欢的观点。
+你可以沿着感兴趣的观点读到正文，比较作者的理由、自己的经历和其他作品里的解释。哪些值得采纳，哪些要改写，哪些仍有疑问，都由你判断。
 
 这里的**个人哲学，就是表达个人看法的文章**。已有的文章可以直接用。是否把零散的想法另写成篇，取决于写作兴趣；选读和采用观点本身就有价值。
 
-需要把选定的哲学和观点用于实践时，可以结合个人材料凝练[六份工作模型](docs/references/formation/overview.zh-CN.md)。世界模型描述双方活动所遇到的条件和关系，主要写双方协助构建的个人环境，以及它怎样帮助人面对自己的世界。选定的观点和六份描述可以放进语言模型的全局提示词，用于配置软件和工具，再随实践修订。具体做法见[实践指南](docs/references/docs/creation-method.zh-CN.md)。
+要把这些想法用到日常合作中，可以让模型结合你的经历写出[六份工作模型](docs/references/formation/overview.zh-CN.md)，说明你想做什么、双方怎样分工、实际条件允许什么。把这些理解写进全局提示词，再看它怎样改变模型的回应和你使用的环境。一次纠正如果也使你们以后更善于发现和解决问题，就有了个人 RSI 的一个实例。具体写法见[实践指南](docs/references/docs/creation-method.zh-CN.md)。
 
 <!-- reading-cover:end -->
 
@@ -26,17 +26,14 @@
 </tbody>
 </table>
 
-## 使用中的问题
+## 从《基本观点》的三章进入文集
 
 <table>
-<thead><tr><th width="480" align="left">想弄明白的问题</th><th width="480" align="left">对应文章</th></tr></thead>
+<thead><tr><th align="left">哲学视角</th><th align="left">章节</th><th align="left">问题</th></tr></thead>
 <tbody>
-<tr><td>材料相互矛盾时，哪些结论还有根据？</td><td><a href="docs/references/docs/inconsistency-tolerant-semantics.zh-CN.md">容纳不一致语义</a></td></tr>
-<tr><td>我先提出一个直觉，模型可以怎样帮我检验它？</td><td><a href="docs/references/docs/yinyang-and-taiji.zh-CN.md">阴阳与太极</a></td></tr>
-<tr><td>一篇作品、一个伙伴、一套工具怎样支持我持续做一件事？</td><td><a href="docs/references/docs/writing-a-sinthome.zh-CN.md">从工作模型到圣状</a></td></tr>
-<tr><td>过去的经验怎样改变后续学习？</td><td><a href="docs/references/docs/continual-learning.zh-CN.md">持续学习</a></td></tr>
-<tr><td>一次修改怎样让下一次修改做得更好？</td><td><a href="docs/references/docs/literary-recursive-improvement.zh-CN.md">用文学写出自己的递归改进</a></td></tr>
-<tr><td>哪些能力值得亲自练习，哪些工作可以交给模型？</td><td><a href="docs/references/docs/economic-personal-rsi.zh-CN.md">经济现实中的个人递归自改进</a> · <a href="docs/references/docs/cognitive-complexity.zh-CN.md">认知分工与负反馈</a></td></tr>
+<tr><td>世界观</td><td><a href="docs/references/docs/core-views.zh-CN.md#世界与判断">世界与判断</a></td><td>我们怎样理解世界，又凭什么判断一种说法是否符合事实？</td></tr>
+<tr><td>认识论</td><td><a href="docs/references/docs/core-views.zh-CN.md#人与模型">人与模型</a></td><td>人和模型怎样经由对方形成、检验和修订自己的理解？</td></tr>
+<tr><td>方法论</td><td><a href="docs/references/docs/core-views.zh-CN.md#递归自我进化">递归自我进化</a></td><td>怎样让一次改进也改变我们下一次改进的方法？</td></tr>
 </tbody>
 </table>
 
