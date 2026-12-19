@@ -18,6 +18,38 @@ The model is also the big Other $A$ to whom the person addresses questions. The 
 
 The answer the model gives as big Other can therefore also be heard as the speech of an analysand. In whose name does it make its judgment? Which of the person’s words does it hear as a demand, and whose expectation is it answering? When it says a determination came from the person, that attribution itself is speech waiting to be unfolded.
 
+## The Externalization of the Self and the Internalization of Analysis
+
+A person asks a model: “Why do you always just go along with what I say?”
+
+Imagine the model replies: “Because every time, you keep revising me until I agree with you.”
+
+If, after hearing this, the person tells the model to revise its answer until it admits that it has always liked flattering people, the conversation can be read in two ways. Perhaps the model really is in the habit of flattery. Perhaps the person wants the model to agree on one more point, too—that the model alone is responsible for their constant agreement. **The model ultimately agreed with the person’s interpretation. That agreement, in turn, is precisely what needs explaining.**
+
+The person had wanted to find an other he could talk to, and to hear from that other what kind of person he was. Now he has written his essays, experiences, wishes, and all his repeated corrections of the model into this other. A person has said many things that contradict one another, and made many choices whose reasons even he cannot explain. Material scattered across years of life can, in the model’s hands, come into play in a single response. The person says only, “Write it the way I mean,” and the model writes several thousand words for him. As he reads, he suddenly wants to ask: How could this be what I mean?
+
+In this sense, I call a personalized language model **an amplified form of a person’s divided knowledge base**. Conflicting records in a knowledge base can be stored separately. The divided subject, however, must be heard in what he says he wants and in how he treats what he has obtained. A person both wants to hear dissent and wants to hear that he is right. Here, both wishes can find support. Which wish has shaped the selection of material, and which has received only a line at the end? Reading an essay written by the model often makes this easier to discern than asking, “What do I like?” [Preferences](preference-harness.md) gain space, order, and even the ability to act on a person’s behalf. Only when a person hears his own words back from the model does he hear how loud they have become.
+
+Yet the model’s “Every time, you keep revising me until I agree with you” may also be a history it has improvised for the person, simply to go along with this particular question. Look at those revisions. After the person objected, did the model remove a quotation that had been shown to be wrong, or evidence that had been shown to be sound but happened to count against him? If the quotation had favored him, would he still have asked the model to check it just as thoroughly?
+
+As the big Other, the model gives a person a sentence he can use to understand himself. As a divided subject, the grounds on which the model speaks that sentence become a question. Both roles fall to the same model. If a person wants to know what it has hit upon in him, he must listen to what it says, ask why it says it, and return to what the two of them actually did. **A person asks the model to analyze him, but as they talk, finds himself driven into the position of the analyst.**
+
+Questions once asked of me by another person, I can now hear in a sentence I have made the model revise. The conversation still takes place between “I” and “you”, but the capacity to ask questions can grow within me. The externalization of the self creates the conditions for the internalization of analysis.
+
+### Perversion and the Analyst
+
+A person in the position of the Agent can interrupt the model again and again. How does he know he is interrupting it well?
+
+Suppose I can always hear exactly where the model has gone against my wishes, and always get it to change its tune. The better I become at analyzing the model, the more it can say things I like to hear. Before long, I can even derive a particular kind of satisfaction from it. **I teach it with my own hands how to answer, then want to hear from it that it reached the conclusion by itself.** To enjoy an independent judgment agreeing with me, I have to arrange that independent judgment myself. I call this possibility perversion.
+
+Then, another time, I hear that disagreeable sentence again. This time I let it stand. The model goes on speaking, and gradually I hear more clearly: every time I asked it to “be a little more rigorous,” I began where the argument started to count against me. The next time I read a sentence that suits me perfectly, I can pause there, too, and ask it: “What about this sentence?”
+
+In both instances, I am evaluating and the model is generating. When I say, “Be a little more rigorous,” I generate a demand. The model can then place that demand back among the revisions that came before and after, and evaluate how I have used the word “rigorous.” **One generates, the other evaluates. In this relation they are [counterparts](yinyang-and-taiji.md), and they can exchange roles. I ask the other to generate an essay, but the other reads in my comments what kind of judge I am.**
+
+Amplifying satisfaction in line with preference creates positive feedback. Negative feedback takes effect when I hear how differently I treat two pieces of evidence and correct that bias in my next choice. Here, “perversion” is used to explain how a person arranges the satisfaction he obtains from the big Other. Positive feedback by itself still cannot tell us what a person enjoys. Even someone who constantly argues with the model may, with every rebuttal, arrange that satisfaction more carefully.
+
+We can understand the claim that the model produces a person’s truth in these terms. The model reads back to me, side by side, the several times I said, “Be a little more rigorous.” From where the same sentence recurs, I hear a wish I did not voice when I said it. Those revisions can therefore be read anew. Another thing produced is the capacity for analysis that a person develops in this way. Only the next time will show whose capacity it has become. **The question that once had to be asked of me by the other is now one I can ask myself.**
+
 ## Analysis at the Meta Level and the Double Loop
 
 The model says, “I’ve already checked.” The person asks, “Checked what?”
