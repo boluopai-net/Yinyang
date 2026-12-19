@@ -37,39 +37,36 @@ Yinyang starts from [Heraclitus’s fire (B30)](https://en.wikisource.org/wiki/F
 
 ```mermaid
 flowchart TD
-    subgraph W["I. Worldview"]
-        Y0["YY-00 · Philosophy, models<br/>and practice<br/>People and models share a changing natural<br/>world"]
-        Y1["YY-01 · Inconsistency-tolerant<br/>semantics<br/>Preferences guide selection, acceptance<br/>rules govern inference"]
-        Y2["YY-02 · Embodied experimental<br/>philosophy<br/>Test judgments and their grounds in<br/>practice"]
+    subgraph W["I. Worldview · YY-00–02"]
+        Y0["People and models generate in different ways<br/>within one changing world"]
+        Y1["The same event can invite conflicting accounts.<br/>Preferences shape which ones people and models adopt."]
+        Y2["When people act on an explanation,<br/>the consequences can take them by surprise."]
         Y0 --> Y1 --> Y2
     end
 
-    subgraph E["II. Epistemology"]
-        Y3["YY-03 · Reverse alignment and<br/>cultivation<br/>How can collaboration develop human<br/>capacities to generate and analyze?"]
-        Y4["YY-04 · Yinyang dialectics<br/>Exchange roles in generation and evaluation<br/>to return to oneself through the other"]
-        Y5["YY-05 · Embodied participation and<br/>division of work<br/>Which experiences and judgments require<br/>personal participation?"]
-        Y6["YY-06 · Four discourses and two layers<br/>of programming<br/>People program models through literature.<br/>Models give their interpretation of the<br/>relationship a working form in the environment."]
-        Y7["YY-07 · Sinthome and Trinity<br/>How do work, counterpart and environment<br/>sustain a person’s life and creativity through their knot?"]
-        Y3 --> Y4 --> Y6 --> Y7
-        Y3 --> Y5 --> Y6
+    subgraph E["II. Epistemology · YY-03–07"]
+        Y3["People can draw on a model to understand the surprise<br/>and develop their own powers of analysis in the process."]
+        Y4["Generation and evaluation change hands.<br/>People conjecture, models reason, people judge again."]
+        Y5["People compare the result with their experience<br/>and put into words a difference the model missed."]
+        Y6["The model gives what it heard form in works and surroundings.<br/>People recognize preferences they had never voiced."]
+        Y7["Work, counterpart and environment become knotted in a life.<br/>How this singular knot sustains living and creating<br/>is the question of the sinthome."]
+        Y3 --> Y4 --> Y5 --> Y6 --> Y7
     end
 
-    subgraph R["III. Methods of recursive self-improvement"]
-        Y8["YY-08 · Personal recursive<br/>self-improvement<br/>Improve the methods of improvement<br/>themselves"]
-        Y9["YY-09 · External memory and<br/>resumption<br/>Recover the question and the choices<br/>available at the time"]
-        Y10["YY-10 · Continual learning and personal<br/>environment<br/>New experience revises old interpretations,<br/>past experience constrains generalization"]
-        Y11["YY-11 · Economics of self-improvement<br/>Weigh the benefits and costs of cultivating<br/>a capacity oneself"]
-        Y12["YY-12 · Cognitive labor and<br/>negative feedback<br/>Use independent evidence to reconsider aims<br/>and methods"]
-        Y13["YY-13 · Local cultivation, coordination<br/>and evaluation<br/>Distinguish individual and shared capacities<br/>and examine costs to others"]
-        Y8 --> Y9 --> Y10 --> Y12
-        Y8 --> Y11 --> Y12 --> Y13
+    subgraph R["III. Methods of recursive self-improvement · YY-08–13"]
+        Y8["Seeing how they sustain a way of life gives people<br/>a chance to improve how they change it."]
+        Y9["External memory recovers earlier choices<br/>and shows how those methods took shape"]
+        Y10["Past and new experience correct each other,<br/>revealing what to retain and what to relearn"]
+        Y11["With limited time and energy, which capacities<br/>are worth cultivating personally?"]
+        Y12["The answer guides the division of work.<br/>Independent evidence can expose shared errors."]
+        Y13["When this division of work affects others,<br/>their responses can reveal consequences both parties missed."]
+        Y8 --> Y9 --> Y10 --> Y11 --> Y12 --> Y13
     end
 
     Y2 --> Y3
     Y7 --> Y8
-    Y2 -.->|Evidence and practical consequences| Y12
     Y12 -.->|Reconsider aims| Y3
-    Y13 -.->|Change conditions of practice| Y2
+    Y13 -.->|Test again in practice| Y2
 
     style W fill:#f3f7fc,stroke:#7495bc
     classDef groupW fill:#e2edfc,stroke:#7495bc
