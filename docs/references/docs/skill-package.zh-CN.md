@@ -4,7 +4,7 @@
 [Empty](https://github.com/boluopai-net/Yinyang/tree/main/skills/yinyang-empty)，
 使用者的安装与更新由 Empty 自己的包说明负责。
 
-[首页](../../README.zh-CN.md) · [English](skill-package.md)
+[English](skill-package.md)
 
 公开的 `docs/` 目录维护文章、图示与共同形成方法。
 实际私人入口与工作模型保留在各自来源。读者可以阅读哲学，或从 Empty

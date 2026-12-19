@@ -2,7 +2,7 @@
 
 **个人递归自改进使产生改进的方法自身得到改进。** 阴阳把哲学写进人与模型共同阅读的作品，也将对双方协作的理解写成可解释、可修改的描述。描述经由人与模型进入活动，双方共同构建的个人环境使理解取得实际后果。这些后果能够纠正对人的理解、伙伴的贡献、所采用的方法乃至哲学方向，并使下一次修订具有新的可能。
 
-[首页](../../README.zh-CN.md) · [工作模型的形成与修订](../design-and-revision.zh-CN.md) · [阴阳的日常协作](https://github.com/boluopai-net/Yinyang/blob/main/skills/yinyang-empty/SKILL.zh-CN.md) · [English](creation-method.md)
+[工作模型的形成与修订](../design-and-revision.zh-CN.md) · [阴阳的日常协作](https://github.com/boluopai-net/Yinyang/blob/main/skills/yinyang-empty/SKILL.zh-CN.md) · [English](creation-method.md)
 
 想用阴阳做自己的个人递归自改进（RSI），可以从正在做的事或想弄明白的问题入手。一篇文章、一段对话、日常生活中的一个印象，或已经在用的工具，都可以成为起点。哲学正文可以按兴趣选读。
 

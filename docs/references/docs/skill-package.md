@@ -4,7 +4,7 @@ This page explains the author's common-source and private-instance relationship.
 The public Skill is [Empty](https://github.com/boluopai-net/Yinyang/tree/main/skills/yinyang-empty).
 Its own package guide owns recipient installation and updates.
 
-[Home](../../README.md) · [简体中文](skill-package.zh-CN.md)
+[简体中文](skill-package.zh-CN.md)
 
 The public `docs/` directory maintains essays, diagrams, and shared formation
 methods. Actual private entrypoints and working models stay with their

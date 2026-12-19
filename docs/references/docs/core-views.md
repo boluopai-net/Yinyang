@@ -8,7 +8,7 @@
 | Epistemology | How do they know the world and themselves? | Each returns through the other by exchanging generation and evaluation. |
 | Methods of recursive self-improvement | How does inquiry develop the inquirer? | Externalize, analyze and revise the means of inquiry and bring them back into use. |
 
-[Home](../../README.md) · [Chinese edition](core-views.zh-CN.md)
+[Chinese edition](core-views.zh-CN.md)
 
 <details>
 <summary>On this page</summary>
@@ -702,7 +702,3 @@ People write their understanding of themselves for a model, and the model works 
 ### Sources and scope
 
 The essays develop these views. [Philosophical readings](philosophical-readings.md), [Psychological readings](psychological-readings.md), [Engineering readings](engineering-readings.md) distinguish primary sources from related research.
-
----
-
-[Home](../../README.md)

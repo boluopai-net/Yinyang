@@ -2,7 +2,7 @@
 
 <a id="参与可用性与支持"></a>
 
-[阴阳说明](../../README.zh-CN.md) · [实践指南](creation-method.zh-CN.md) · [English](participation-and-support.md)
+[实践指南](creation-method.zh-CN.md) · [English](participation-and-support.md)
 
 **支持的目的，在于使人能够参与自己希望参与的活动。** 支持把理解、判断和意愿接到实际行动，使其中的关系以可以承受的成本成为可用能力。解释可以提供这种连接，可用的起点、保留的语境、由伙伴承担的操作也能从不同方面提供它。
 

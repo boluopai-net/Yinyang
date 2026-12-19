@@ -1,6 +1,6 @@
 # How preference participates in choice and reasoning
 
-[Home](../../README.md) · [Core views](core-views.md#yy-01) · [简体中文](preference-harness.zh-CN.md)
+[Core views](core-views.md#yy-01) · [简体中文](preference-harness.zh-CN.md)
 
 **A knower’s preferences can participate in the selection of materials and can themselves become objects of inquiry.** A finite knower must choose which grounds to provisionally adopt from among the claims, impressions, and possibilities available. Materials that can jointly hold form one understanding; materials that conflict can instead give rise to separate, well-grounded understandings. People’s preferences become apparent in their choices, but their stated preferences, the preferences that actually operate, and their explanations of their own choices may not align.
 

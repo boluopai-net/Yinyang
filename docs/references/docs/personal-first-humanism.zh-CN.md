@@ -1,6 +1,6 @@
 # 个人优先的人本主义
 
-[首页](../../README.zh-CN.md) · [English](personal-first-humanism.md)
+[English](personal-first-humanism.md)
 
 *一个人遇到为一般人设计的安排。自己生活中某种重要的东西，在其中没有
 位置。让这个差别可以被理解，就可能开始改变安排的工作。*

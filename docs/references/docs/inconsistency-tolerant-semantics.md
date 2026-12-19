@@ -1,6 +1,6 @@
 # Inconsistency-tolerant semantics: repairs, priorities, and answers
 
-[Home](../../README.md) · [Preference Harness](preference-harness.md) · [Reasoning](reasoning.md) · [简体中文](inconsistency-tolerant-semantics.zh-CN.md)
+[Preference Harness](preference-harness.md) · [Reasoning](reasoning.md) · [简体中文](inconsistency-tolerant-semantics.zh-CN.md)
 
 **The ontology is consistent; the data may be inconsistent.** A knower’s simultaneous possession of mutually conflicting materials is a state that can occur in reality. What the materials assert, however, has its own truth conditions within a fixed ontology. If mutually contradictory assertions are all taken as premises in classical logic, the resulting knowledge base has no model and entails every query. Accommodating inconsistent semantics gives separate inferential forms to what is warranted as possible and to conclusions that withstand various readings.
 

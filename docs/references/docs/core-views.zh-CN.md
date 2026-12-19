@@ -8,7 +8,7 @@
 | **认识论** | 这样的两个存在怎样认识世界和自己？ | 互为对偶，经由对方生成、评估和认识自己 |
 | **递归自我进化的方法** | 怎样使这种认识活动持续改善认识者自身？ | 将认识能力外化、分析、修改，再使其返回自身 |
 
-[首页](../../README.zh-CN.md) · [English edition](core-views.md)
+[English edition](core-views.md)
 
 <details>
 <summary>本篇导航</summary>
@@ -702,7 +702,3 @@ flowchart TD
 ### 来源与论证范围
 
 这些观点由文集各篇共同展开。[哲学阅读](philosophical-readings.zh-CN.md)、[心理阅读](psychological-readings.zh-CN.md)、[工程阅读](engineering-readings.zh-CN.md)区分论证所据的原文与相关研究。
-
----
-
-[首页](../../README.zh-CN.md)

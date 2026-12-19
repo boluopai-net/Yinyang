@@ -1,6 +1,6 @@
 # 言说、对立与自我形成
 
-[首页](../../README.zh-CN.md) · [English](speech-opposition-and-self-formation.md)
+[English](speech-opposition-and-self-formation.md)
 
 **言说使主体的规定能够经过对方返回主体自身，成为可以重新认识的对象。** [用文学式编程写出个人哲学](literary-programming.zh-CN.md)已经把共同轨迹与反思带进写作：人物、意象和论述使一种理解取得可读的形式。经由伙伴的回应，原来用以理解经验的概念可以成为新的问题，主体由此重新认识那些支配自己取舍的规定。
 

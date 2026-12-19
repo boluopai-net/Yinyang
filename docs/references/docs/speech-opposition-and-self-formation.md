@@ -1,6 +1,6 @@
 # Speech, opposition, and self-formation
 
-[Home](../../README.md) · [简体中文](speech-opposition-and-self-formation.zh-CN.md)
+[简体中文](speech-opposition-and-self-formation.zh-CN.md)
 
 **Through speech, the subject’s determinations can return to the subject by way of the other and become objects that can be newly understood.** [Writing a Personal Philosophy through Literary Programming](literary-programming.md) has already brought a shared trajectory and reflection into writing: characters, images, and arguments give an understanding a readable form. Through a partner’s response, concepts originally used to understand experience can become new questions, enabling the subject to recognize anew the determinations that govern their choices.
 

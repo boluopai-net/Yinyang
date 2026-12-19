@@ -1,6 +1,6 @@
 # 容纳不一致语义：修复、优先关系与答案
 
-[首页](../../README.zh-CN.md) · [偏好 Harness](preference-harness.zh-CN.md) · [推理](reasoning.zh-CN.md) · [English](inconsistency-tolerant-semantics.md)
+[偏好 Harness](preference-harness.zh-CN.md) · [推理](reasoning.zh-CN.md) · [English](inconsistency-tolerant-semantics.md)
 
 **本体一致，数据可以不一致。** 认识者同时持有互相冲突的材料，是现实中可以发生的一种状态。材料所断言的内容则在固定的本体中具有各自的真值条件。若把相互矛盾的断言一并作为经典逻辑的前提，所得知识库没有模型，会推出任何查询。容纳不一致语义使有根据的可能和能经受各种读法的结论分别取得推理形式。
 

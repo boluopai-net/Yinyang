@@ -1,6 +1,6 @@
 # 从采用、组合到自己的创作
 
-[首页](../../README.zh-CN.md) · [阴阳方法](https://github.com/boluopai-net/Yinyang/blob/main/skills/yinyang-empty/SKILL.zh-CN.md) · [English](example-and-commons.md)
+[阴阳方法](https://github.com/boluopai-net/Yinyang/blob/main/skills/yinyang-empty/SKILL.zh-CN.md) · [English](example-and-commons.md)
 
 **一个人的创造能够成为他人创造的条件。** 借用能力、共同积累轨迹、反思关系、编写哲学、凝练模型，以及形成和检验个人安排，沿途留下的作品与方法，都能使别人的实践从一个不同的起点开始。共享的价值也就在于此：另一位创造者能够把这些东西带进自己的生活，形成原作者尚未想到的关系，并让新的所得回到彼此的生活中。
 

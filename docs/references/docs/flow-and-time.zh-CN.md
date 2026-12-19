@@ -1,6 +1,6 @@
 # 生活轨迹的形成
 
-[首页](../../README.zh-CN.md) · [English](flow-and-time.md)
+[English](flow-and-time.md)
 
 *火焰通过变化维持轮廓。河流携带已经发生的事，而不把每一滴水留在原处。一个视图画在水边；当我们回来看它，画本身也已加入河流的历史。*
 

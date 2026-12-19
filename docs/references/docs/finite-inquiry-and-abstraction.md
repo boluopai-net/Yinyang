@@ -1,6 +1,6 @@
 # Finite inquiry and economical abstraction
 
-[Home](../../README.md) · [简体中文](finite-inquiry-and-abstraction.zh-CN.md)
+[简体中文](finite-inquiry-and-abstraction.zh-CN.md)
 
 **Abstraction is restrained when it preserves the relations on which an answer to a problem depends, at a limited cost in representation and reasoning.** People inhabit a natural world that is constantly changing, and the limits of time, perception, and attention make understanding selective. Yet selection must still answer to what is being studied; omitted relations can enter inquiry through new experience. Abstraction gives these relations a graspable structure, while restraint concerns which structures are worth the cost of understanding, computation, and revision.
 

@@ -1,6 +1,6 @@
 # 具身的实验哲学
 
-[首页](../../README.zh-CN.md) · [English](embodied-experimental-philosophy.md)
+[English](embodied-experimental-philosophy.md)
 
 *一个安排在纸面上显得清楚。有人实际经历它，一次小小的迟疑便改变了问题。
 修订后的问题，给下一个安排以另一种形状。世界进入了论证。*

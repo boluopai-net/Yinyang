@@ -1,6 +1,6 @@
 # The trinity of philosophy, psychology, and engineering
 
-[Home](../../README.md) · [简体中文](local-source-and-website.zh-CN.md)
+[简体中文](local-source-and-website.zh-CN.md)
 
 **Philosophy, psychology, and engineering are unified in shared activity in the world.** Philosophy provides concepts and reasons for understanding and making choices; psychological inquiry examines how understanding, desire, and action arise in actual participants; engineering gives selected arrangements a usable form. Human experience and a model’s contributions, through these connections, form personal practice; the consequences of that practice can in turn revise one’s understanding of the world, modes of participation, and their implementation. The preceding part starts from a shared trajectory and reflection on collaboration, articulates a personal philosophy, distills a working model, and gives these understandings the practical form of a sinthome in the environment. This section asks how this set of relations can be sustained.
 

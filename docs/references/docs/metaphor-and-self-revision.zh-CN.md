@@ -2,7 +2,7 @@
 
 <a id="从个人哲学到个人模型"></a>
 
-[首页](../../README.zh-CN.md) · [English](metaphor-and-self-revision.md)
+[English](metaphor-and-self-revision.md)
 
 *一个意象让尚未完成的关系有了形状。对方接过这个形状，通过它做出一些东西。
 实际发生的事情可能揭示意象曾遮住的关系。下一次表达便带着这份发现。*
