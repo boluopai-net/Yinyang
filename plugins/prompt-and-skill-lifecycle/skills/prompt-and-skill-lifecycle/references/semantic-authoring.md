@@ -59,15 +59,35 @@ the mismatch before choosing what to revise. Correspondence between an essay,
 instructions, and observed behavior requires interpretation and checking; it
 is not established by restating the same words in each.
 
-When a proposed instruction changes participation or judgment, unfold a
-representative situation: what the consumer receives, which contribution the
-text invites, and what observable difference is expected. Contrast a relevant
-alternative when it would distinguish the design. Such a walkthrough makes
-the proposal assessable; actual use supplies the result. A mismatch can revise
-the instruction and the author's way of selecting context, generating
-candidates, or checking consequences. Keep that correction with its method
-owner, then judge its value in later related work. Use the authoring flow to
-select faithful behavior evidence for the actual consumer.
+### Explanatory priority and strength
+
+When a method must support judgment across changing conditions, write the
+theory first. Define the objects and the relation that matters. State what
+grounds the relation, how it yields the judgment and which changes in conditions
+would alter that judgment. The resulting account should allow a reader to
+derive the decision without reconstructing an unstated premise from an example.
+
+A theory is weak when it names a result yet leaves the decisive relation
+unexplained. Identify what each inference depends on and which inferences
+must be reconsidered if those grounds fail. Independent grounds can sustain
+the same conclusion. Preserve the strongest
+claim its grounds warrant. State what follows necessarily under the premises,
+what depends on observations, and what remains a choice of purpose. Do not
+weaken a supported conclusion into a possibility or turn an interpretation
+into an established cause.
+
+Develop the theory directly, without illustrative scenarios. Use primary
+evidence to examine its premises and actual behavior to test its consequences.
+A concrete operation can be specified directly when its interface determines
+the result. Keep the explanation at the level needed to decide what to do
+when the circumstances change.
+
+When an instruction changes participation or judgment, identify the conditions
+that select the action, the information available to the consumer, and the
+observable difference the change predicts. Use the authoring flow to compare
+that prediction with actual behavior. If they diverge, trace the cause through
+the instruction, its selection and its realization. Repair the responsible
+method and assess the effect in later work.
 
 ## Writing and revision
 
