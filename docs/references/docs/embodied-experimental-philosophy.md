@@ -1,14 +1,12 @@
 # Embodied Experimental Philosophy
 
-[Home](../../README.md) · [简体中文](embodied-experimental-philosophy.zh-CN.md)
+[Home](../../README.md) · [简体中文](embodied-experimental-philosophy.md)
 
 *An arrangement looks clear on the page. Someone lives through it, and a
 small hesitation changes the question. A revised question gives the next
 arrangement another shape. The world has entered the argument.*
 
 [Negative feedback](cognitive-complexity.md) lets an unexpected event change the next action. That change can also lead people to understand the original question anew. In the personal environment described in [The trinity of philosophy, psychology, and engineering](local-source-and-website.md), what needs to change? The tools, the understanding of the person or counterpart, or the original philosophy and developmental aims?
-
-Philosophy gives practice concepts, images, and reasons; the person encounters the arrangement they organize through perception, attention, effort, action, and other people's responses. Continue the reading example: direct passage access may make reading easier but impede grasping the whole with another kind of material. The participants must consider new use alongside the purposes, models, and design it encounters to locate the needed change. A new trajectory thereby returns the formed way of living to reflection.
 
 **Embodied experimental philosophy** names the proposal developed here:
 construct a meaningful arrangement, participate in it, and let its consequences
@@ -17,14 +15,11 @@ the person gives the inquiry a concrete situation. Experiment gives a proposed
 relation a way to meet something beyond its own coherence. Reflection develops
 what that encounter warrants and what should change next.
 
+Philosophy offers practice concepts, images, and reasons. Through perception, attention, exertion, action, and the responses of others, people encounter the arrangements organized by this understanding. Because knowledge about oneself also helps organize one’s own activity, people can change themselves while realizing philosophy. Experience can thus enter reflection in two ways: by considering what the understanding grasped under the original conditions, and by considering what consequences acting on it made possible.
+
 ## Participation and explanation
 
-Participating in a practice and explaining it ask different questions. A reader
-may understand a theory of attention yet discover through using an interface
-that its explanations arrive at an exhausting rhythm. Someone else may use
-the same interface easily while remaining unable to explain why. Experience
-can disclose a relevant distinction; investigation can examine its conditions
-and develop an explanation.
+Participating in a practice allows participants to feel how it acts upon them; interpreting the practice makes it possible to connect these feelings with the conditions under which they arise and their consequences. Experiences do occur as real events; establishing an interpretation requires grounds for the relations it describes.
 
 Dewey's *Reconstruction in Philosophy* connects experience with acting and
 undergoing the consequences of action, and argues for an operative,
@@ -48,50 +43,15 @@ exercising it; understanding and using a work can warrant a different division.
 
 ## Intuition proposes; consequences distinguish
 
-An intuition can recognize a mismatch before a full explanation is available.
-Perhaps repeated questions interrupt the work; perhaps an autonomous action
-misses a choice only the person could make. Each perception opens competing
-interpretations. The problem may involve wording, timing, a missing fact, a
-tool's behavior, or an inappropriate allocation of responsibility.
+Intuition can identify a mismatch before a complete interpretation is available. Abduction proposes an explanation that would make an observation intelligible. Reasoning unfolds its consequences. An experiment changes the conditions of participation in ways that correspond to the proposed relations, making the different consequences of competing explanations possible to encounter where they diverge.
 
-Abduction proposes an explanation that would make the observations intelligible.
-Reasoning unfolds its consequences. A small construction can then make the
-important difference encounterable. If the hypothesis concerns timing, changing
-only the wording may leave it unexamined. If it concerns responsibility, a new
-interface may succeed because it changes who makes a decision. Explicit
-relations help the experiment discriminate rather than merely produce another
-impressive output.
-
-The consequence must bear on the claim. If fewer interruptions improve a task,
-that supports the arrangement's usefulness under those conditions. It does
-not yet show whether timing, wording, or responsibility caused the improvement,
-or whether the person developed a new ability. To distinguish those claims,
-examine cases where the candidate explanations predict different outcomes.
-A valid derivation unfolds premises; experience helps judge their fit to the
-phenomenon. Either the explanation or the way it was examined can need revision.
+Consequences must answer to claims. The effects achieved through a participation, the causal explanation of those effects, and the capacities a person develops in later activity each have their own conditions of evaluation. An experiment can change the conditions of an arrangement and compare the differences that candidate explanations predict under those conditions; valid deduction unfolds the premises, while experience helps judge whether the premises fit the phenomena. Judgments about capacity must also return to later participation. Both interpretations and the ways of examining them may change as a result.
 
 ## When a self-description becomes part of the event
 
-A revisable personal interpretation brings another involvement into view.
-Suppose someone reads an account connecting their difficulty beginning with
-fear of evaluation. Recognizing the account, resisting it, or trying to act
-through it can each change what happens next. An apparent confirmation may
-partly reflect the attention the description directs; a changed response may
-reveal a possibility it helped open. Inquiry therefore considers what the
-account said, how it was received, what arrangement followed, and what actually
-happened. Those relations help distinguish an earlier pattern from a pattern
-partly formed through describing it.
+**Self-descriptions can become conditions under which the people described develop.** A person may accept an interpretation of themselves and thereby change their attention and behavior, or may change their understanding of themselves by opposing it. Once an interpretation of a person enters the environment that supports them, it can also act through the conditions of activity they encounter. An arrangement may cultivate a capacity, or gradually leave a capacity someone already has with no opportunity to manifest. Thus, facts observed later may support two different explanations: that they were already part of the person’s prior life, or that they took their present form through the effects of this interpretation on that life. Distinguishing between these explanations requires considering activity before the intervention, the conditions it changed, and the changes that actually emerged afterward.
 
-Philosophical and psychological questions remain connected here. Clarifying
-that supported action can count as one's own changes a criterion of agency.
-Whether a particular support reduces hesitation or permits sustained activity
-is a question about its actual effects. The person may accept the distinction
-yet find the support exhausting, or use the support successfully while
-rejecting the proposed explanation of their hesitation. These differences
-give revision a direction: reconsider the picture of agency, the psychological
-interpretation, or the arrangement according to what the encounter reveals.
-The life affected by the account keeps contributing evidence and objections
-that its initial prose could not anticipate.
+Philosophical and psychological questions are connected here. Autonomy concerns whether a person can form present purposes, judge consequences, choose means, and change direction; being able to complete an operation independently after a particular support is withdrawn concerns a specific capacity. Reliable divisions of labor can expand autonomy while also reducing opportunities to practice a particular independent capacity. A philosophical understanding of development thus helps determine which capacity an experiment is meant to bring to light, and which support conditions to preserve or change. A life affected by descriptions can, in turn, alter understandings of development, psychology, and the division of labor through actual participation.
 
 <a id="rereading-ones-patterns-philosophical-reflection-and-loosening-fantasy"></a>
 
@@ -113,14 +73,7 @@ as success. The concept has its own psychoanalytic history, developed in the
 [Lacan guide](lacan-reading-guide.md#fantasy-and-its-traversal-the-subjects-position-in-a-relationship). Its use here
 examines the form of a claim and its consequences for cooperation.
 
-Consider the claim that an action is truly one's own only when every part is
-performed unaided. Within that picture, model assistance already threatens
-agency before any particular collaboration has been examined. Another account
-can locate agency in contributing purposes, generating possibilities, judging
-consequential differences, and changing the arrangement through which work is
-done. Assistance and agency then need not exclude one another. The argument
-changes a philosophical criterion; whether a concrete collaboration supports
-the person remains answerable to its actual conditions and consequences.
+When a subject takes independently completing every operation to be a necessary condition of their own action, dependence within cooperation has already acquired meaning within that picture. Another understanding of agency enables people to participate in their own lives by forming purposes, generating possibilities, discerning consequential differences, and changing work arrangements. What changes is a philosophical criterion; whether concrete cooperation can support this person is still answered by actual conditions and consequences.
 
 “Loosening” in this philosophical comparison names the possibility of questioning
 an exclusive picture and articulating another relation. The human–model role crossing
@@ -159,14 +112,7 @@ person's circumstances. It may compare cases or construct a more explicit
 model. Its findings can return to the practical arrangement. Practice also
 changes as reflection proceeds; later use brings earlier results into new comparisons.
 
-The two returns warrant different judgments. The practice loop can establish
-that a revised interface actually lets the person continue reading under the
-conditions of the trial. The reflection loop develops an explanation of how
-this happened and seeks the comparisons needed to support it. A successful
-arrangement gives the reflection a concrete result to explain. When an
-explanation distinguishes the effects of navigation, attention, and task
-structure, it can in turn specify what the next practical experiment should
-vary or preserve.
+The return of the practice loop supports judgments about how an arrangement works under the conditions encountered. The return of the reflection loop goes further, placing the effects that have occurred within relations of explanation and examining the grounds for different explanations. The effects achieved in practice give reflection an actual object that needs explaining; the distinctions formed through reflection, in turn, enable the next practice to select more meaningful conditions.
 
 The investigator participates too. An explanation changes what a reader notices;
 a tool changes what a person can do; asking a question can change the response.
@@ -192,12 +138,7 @@ distinguish three levels [[7]](#source-7):
 | Weak RSI | Improve performance using existing methods. | Later results are better. |
 | Strong RSI | Improve the methods that produce improvements. | Later work can better discover, judge, and realize effective changes. |
 
-For example, improving an essay with the same checking method is weak RSI;
-improving that method in response to omissions so that it better detects
-consequential errors in later work is strong RSI. Strong RSI returns to
-**how improvement is produced**.
-[Writing one's recursive improvement through literature](literary-recursive-improvement.md)
-develops how descriptions, interpretation, and realization carry that return.
+Strong RSI returns to **how improvement is produced**. Existing ways of improving also have conditions that shape them and relations that can be changed. By bringing those relations into inquiry, improvement can act on the capacity to produce future improvement. [Writing your own recursive improvement through literature](literary-recursive-improvement.md) describes how description, explanation, and realization can carry this return.
 
 Both loops and their relation can themselves become objects of inquiry.
 Improving practice under an existing question, or reflection under its accepted
@@ -218,25 +159,9 @@ including the reflective arrangement through which it is assessed, available
 for reconsideration. This further move is the essay's philosophical proposal,
 rather than a claim established by those technical accounts.
 
-Suppose an assistant maximizes completed outputs, while a reflection
-loop compares ways of improving that measure. Better scheduling changes
-practice; a better comparison changes reflection. The whole arrangement may
-nevertheless keep filling the person's day with work they no longer want.
-Taking a standpoint outside this pair allows the person and model to question
-why output count organizes both loops, whether the practice–reflection division
-serves this life, and what kinds of experience should inform judgment. They
-can then change the reflection loop's purpose, evidence standards, or relation to
-practice, as well as the assistant's behavior. The revised arrangement meets
-the world again through its consequences.
+Practice and reflection can improve together yet still diverge from their life-purpose because both can also follow an evaluative standard that has already gone awry. Reconsidering this standard involves not only whether a method can effectively achieve a given purpose, but also how it acquires the power to organize life. The two can thereby change the purpose of the reflection loop, its standards of evidence, or its relation to practice, while also changing how they participate in one another.
 
-Changing what is counted has practical consequences of its own. If the
-revised purpose is to support a person's ability to return to a thought,
-both loops need to recognize interruptions and recoveries that the old
-output measure passed over. The reflection loop can develop ways to recognize
-them, while the practice loop can arrange earlier encounters with actual use.
-Either participant can initiate this reorganization. Its lasting effect
-becomes visible when subsequent inquiries acquire and act on evidence that
-would previously have had no influence.
+After evaluation changes, experiences that previously fell outside its scope may gain the power to change practice. Reflection needs to develop ways to recognize these experiences, while practice needs to provide conditions in which they can occur and become apparent. Either can initiate this reorganization. Its continuation and effects become visible when later inquiry can obtain evidence that previously had no effect and use it to change action.
 
 “Outside” is relative to the framework currently being examined. This reasoning
 still draws on situated experience, language, other representations, and the
@@ -269,40 +194,13 @@ In *Thus Spoke Zarathustra*, III, “The Convalescent,” §2, the animals' song
 circular return meets Zarathustra's account of the suffering the thought has
 cost him. Describing a circle and bearing its return are different achievements.
 
-Here the connection is an authorial extension: experimental returns permit
-changes, whereas Nietzsche's demon announces the recurrence of the same. His
-question brings the life sustained by the loops into view. Could one affirm
-a life that includes acting, questioning, revising, and beginning again, with
-its difficulty as well as its joy? In the output-count example, this question
-can disclose why a more efficient arrangement still gives the person little
-reason to welcome another day within it. It can lead outside the current pair
-to reconsider what makes the activity worth returning to, then back into
-either loop with a changed purpose. A finished work, rest, and leaving a
-practice can all belong to the life under consideration. Returning need not
-make every task endless; it keeps the relation between a way of working and
-a life worth affirming open to encounter and judgment.
+The connection here is an extension of this essay: return in experiment permits change, whereas Nietzsche’s demon declares the recurrence of the same.
+His question brings into view the life sustained by these loops. Can a person affirm such a life:
+one that includes acting, questioning, revising, and beginning again, along with their difficulties and joys? Efficiency pertains to certain chosen activities within life; affirmation concerns how this activity becomes part of life as a whole. This question can take a person beyond the current double loop, prompting a renewed examination of what makes the activity worth returning to, and then lead them back into either loop with a changed purpose. Completing a work, resting, and leaving a practice can all belong to the life under examination. Return need not make every task endless; it keeps the relation between a way of working and a life worth affirming open to further encounters and judgments.
 
 ## A public work as a concrete experiment
 
-Consider a hypothetical philosophical essay published on the Web from a
-maintained GitHub source. A reader follows its diagram and finds that a crucial
-arrow seems to express causation although the text intended analogy. Their
-correction gives the author and model a specific difference to examine. They
-revise the relation, its explanation, and the diagram at the source, then
-check the website's rendered result. If the same misunderstanding shaped an
-assistant's conduct, they also revise the affected instructions and inspect
-actual behavior.
-
-The published work has acquired enough independence to be understood in a way
-its makers did not predict. That difference is evidence about the expression;
-its further implications depend on whether the same relation organizes actual
-practice. [The trinity of philosophy, psychology, and engineering](local-source-and-website.md) situates these returns within
-the connection of philosophy, psychology, and engineering.
-
-When someone chooses to share a work on WeChat Moments, responses can likewise
-disclose a question or an unexpected interpretation. Such a circle supplies
-situated clues, with silence open to several explanations, rather than a
-representative sample of society.
+A public work, as understanding that has taken external form, can enter into encounters with other knowers. Its argumentative relations may become clear under different conditions of reading, while its form and realization can also lead its creator to encounter consequences they had not anticipated. Differences in reading can prompt revisions to the argument, and changes to the argument can, in turn, make the original practical needs worth reconsidering. [The Triad of Philosophy, Psychology, and Engineering](local-source-and-website.md) situates these returns within the connections among philosophy, psychology, and engineering.
 
 ## Finish a version, leave room for return
 
@@ -327,9 +225,7 @@ This returns to the purpose opening [Borrowing fire and cultivating creative cap
 
 ## Sources and scope
 
-The two-loop organization and
-examples are this essay's synthesis, not reports of completed experiments or
-a general demonstration of model-assisted human development.
+The dual-cycle organization and its relation to embodied life constitute the philosophical synthesis proposed in this text; its practical effects are evaluated through participation and further inquiry.
 
 1. <a id="source-1"></a> John Dewey (1920), Reconstruction in Philosophy, especially chapters IV–V. [Original text](https://www.gutenberg.org/files/40089/40089-h/40089-h.htm). Acting, undergoing, and operative philosophical inquiry.
 2. <a id="source-2"></a> Joshua Knobe and Shaun Nichols (2008), An Experimental Philosophy Manifesto, pp.3–14 in Experimental Philosophy. [Author-hosted proof](https://campuspress.yale.edu/joshuaknobe/files/2016/02/manifesto-1qhrtmk.pdf). The distinct contemporary empirical tradition; the linked file is an uncorrected proof.

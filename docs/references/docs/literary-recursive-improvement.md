@@ -1,12 +1,12 @@
 # Writing one's own recursive improvement through literature
 
-[中文](literary-recursive-improvement.zh-CN.md)
+[中文](literary-recursive-improvement.md)
 
 People borrow fire, create works, and change themselves through creation. Among these works another takes shape: a description of how one perceives, understands, generates, and acts. Personal philosophy gives it direction, a working model brings it close to actual life, and a language model unfolds it into new interpretations, tools, and activities. The description continues into itself: how understanding forms, how possibilities are compared, how a change is judged worth keeping, and how these practices can themselves be revised.
 
 **Recursive improvement happens in this return: what one round of practice yields changes how the next round produces improvement.** A better work gives a person a useful result; a more fitting method gives later work a new starting point; and capacities developed through repeated participation can change how the person poses questions, understands feedback, and organizes help. Yinyang expresses these connections as a personal arrangement that can be read, used, and revised.
 
-This chapter gathers the arguments of the preceding essays around a functional question: **How can a system composed of person and model understand its own operation and use that understanding to improve the person's technical and living capacities, together with the methods producing those improvements?** Reverse alignment, as developed in [Borrowing fire and cultivating creative capacity](stealing-fire.md), supplies the developmental direction; embodied participation and listening, speaking, reading, and writing supply entrances; role return organizes joint judgment; trajectories retain grounds; reasoning organizes candidates; and the trinity connects description with realization. Together they form a functional self-model of a coupled human–model system.
+**A system composed of people and models can take joint activity itself as an object of understanding and transformation.** The reverse alignment discussed in [“Borrowing Fire and Cultivating Creative Capacity”](stealing-fire.md) provides a direction for human development; embodied participation and listening, speaking, reading, and writing provide entry points into activity; role reversal organizes joint judgment; trajectory retention provides grounds; reasoning organizes candidates; and the trinity connects description with implementation. These relations constitute a functional self-model of human–machine coupling, enabling the system to improve people’s technical and everyday capacities while also making the methods that produce these improvements objects of practice.
 
 Zhang, Yuan, and Zhang's paper on self-referential introspection makes introspection concrete through understanding one's own operation, simulation, evaluation, and directed modification [[8]](#source-8). Yinyang develops a simple version from this problem structure: the objects of improvement are the person's actual body and support relations, and the description of this practice. The model participates by helping the person understand, imagine alternatives, judge, and realize changes. Technical capacities, living capacities, and relationships with other people and the environment connect through the same practice.
 
@@ -37,7 +37,7 @@ Add a module $D$ with an auxiliary function, and let the description cover all o
 Suppose the part of the description specifying $D$ changes to specify $D'$, while construction, copying, and control remain functional. A successor can then have
 
 $$
-(A+B+C+D')+\phi(A+B+C+D')
+(A+B+C+D')+\phi(A+B+C+D'),
 $$
 
 and pass on that difference. Changing a working component while retaining the old description can instead restore the old arrangement at the next construction. Where a change occurs determines its heritability. A change that disrupts construction or control can interrupt transmission.
@@ -50,7 +50,7 @@ On printed pages 78–80, von Neumann examines a tension: ordinary machines appe
 
 A, B, C, and the encoded description make this question concrete. Continuing construction needs parts, interpretation, description copying, and successors that retain these functions. D shows how continuity can also carry variation. **The threshold concerns whether these capacities form an organization able to continue.** The chosen elementary parts, the environment's contribution, and the interpreter affect what must be realized.
 
-For example, an available universal interpreter can support a short locally stored description. Including that interpreter among the objects to be reconstructed and changed also requires its construction specification. Description and interpreting environment jointly carry the capacity. The later connection between literary descriptions and language models must examine this same allocation of work and cost.
+Constructive capacity is jointly borne by description and the environment that interprets it. Borrowing a general-purpose interpreter from the environment can reduce the description one needs to retain oneself; if the interpreter too is included among the objects that must be reconstructed and changed, then grounds for its construction must be provided. This dependency likewise determines the role and cost of literary descriptions when they are used in conjunction with language models.
 
 ## Self-reference makes a method its own object
 
@@ -60,16 +60,16 @@ $$
 \varphi_e \simeq \varphi_{F(e)}.
 $$
 
-The comparison concerns computational behavior. A program can supply its own index to a given transformation and have the same behavior as the transformed program. Kleene's original account and Moschovakis's construction establish this possibility [[2]](#source-2), [[3]](#source-3). Using it for improvement requires giving $F$ actual simulation, evaluation, and modification work.
+This equation gives a fixed point, in the sense of computational behavior, for a program-number transformation. By construction, a program can pass its own number to a given transformation and obtain behavior identical to that of the program produced by the transformation. Kleene’s original text and Moschovakis’s construction explain this possibility [[2]](#source-2), [[3]](#source-3). To use self-reference for improvement, the transformation must also be assigned actual work in simulation, evaluation, and modification.
 
 With current source $e_t$, bounded simulator $f_{T_t}$, evaluator $V_t$, and modifier $M_t$, write one successor-producing step as
 
 $$
-e_{t+1}=M_t\!\left(V_t\!\left(f_{T_t}(e_t)\right)\right),
+e_{t+1}=M_t\!\left(e_t,V_t\!\left(f_{T_t}(e_t)\right)\right),
 \qquad S_t=\operatorname{Run}(e_t).
 $$
 
-Simulation produces a finite execution trace; evaluation assesses it against an objective; modification produces successor source. The source also passes through the pipeline so the modifier can use it. Applying the recursion theorem above assumes total computable evaluators and modifiers, so each bounded stage returns a result. The next stage executes $e_{t+1}$. Description becomes material for examining behavior and forming candidates. Evaluation and modification can themselves be encoded, regenerated, and continued.
+The simulator obtains a run trajectory in finitely many steps; the evaluator compares the result against the objective; and the modifier receives the current source code and evaluation result to produce successor source code. To connect this set of operations to the recursion theorem above, use wholly computable evaluation and modification operators, so that each finite processing step yields a result. The next stage executes $e_{t+1}$. This turns description from material to be copied into material for examining its own behavior and generating candidates. Evaluation and modification themselves can also be encoded, regenerated, and continued, provided that the successor retains an organization capable of accessing and processing its own description.
 
 ## The introspection threshold: why the first system is foundational
 
@@ -77,7 +77,7 @@ In **§3.4.3**, Zhang, Yuan, and Zhang connect a single construction to a recurs
 
 **The first system is foundational because it can make itself an object of modification and pass that capacity to its successor.** Producing new source leaves a further question: how will the new version recover its own description, use its evaluation and modification methods, and produce another executable successor? Recursion must realize this continuity too. The initial construction establishes the organizational conditions in which later changes can occur.
 
-Evaluation, modification, and simulation horizons can also become objects of change. An old system might compare only speed; its successor adds error checks; another iteration finds that simulation omitted actual inputs and improves the simulator. These changes concern task performance, evaluative capacity, and the method producing improvements. Including the last of these gives content to strong RSI's improvement of the capacity to improve [[5]](#source-5).
+The evaluator, modifier, and scope of simulation can also become objects of modification. Expanding the range of outcomes on which evaluation is based, improving the simulation’s coverage of actual inputs, and changing how the modifier searches for candidates can all improve the capacity to produce improvements. Strong RSI is concerned precisely with this capacity being improved, as evidenced by the effectiveness of subsequent improvements [[5]](#source-5).
 
 The threshold poses an architectural question: what organization can sustain this self-referential modification chain? Continuing gains pose evaluative questions: does a candidate improve the objective, does simulation predict actual effects, and is further search worth its cost? The paper frames its threshold thesis as a conditional conjecture; realized gains depend on these conditions. Schmidhuber's Gödel machine further uses formal proof to compare the utility of modifying now with continuing the search, incorporating opportunity cost [[4]](#source-4). Structural continuity and worthwhile improvement become connected questions.
 
@@ -98,7 +98,7 @@ Reflexivity connects description with execution; recurrence lets that connection
 
 ## Body, generative description, and interpreter
 
-We now connect these relations to Yinyang. The chosen unit of improvement is a person together with the model and their actual support relations: the body participates in life; descriptions make relevant operation understandable and revisable; interpretation and realization bring changes into subsequent activity. Within this ongoing practice, distinguish three functions:
+The unit of improvement in Yinyang is the person, the model, and the practical relationship between them. The body participates in life; description makes the relevant operations understandable and open to revision; interpretation and implementation enable modifications to enter subsequent activity. The same participant may perform all three functions, or they may be distributed across different parts of a shared practice.
 
 | Function | What it bears in Yinyang | How it produces subsequent consequences |
 | --- | --- | --- |
@@ -108,7 +108,7 @@ We now connect these relations to Yinyang. The chosen unit of improvement is a p
 
 Body here has a distributed practical meaning. When a capacity is maintained jointly by a person's judgment, a model's elaboration, available tools, and records one can return to, we understand it along those actual connections. The person's body is the center of life and the entrance to feeling and action; the model makes more expression, comparison, and construction available as contributions. As support, the model belongs to this organization, and in reading and unfolding the description it also serves as interpreter.
 
-A generative description expresses relationships that can continue to be unfolded. For example, “a counterpart who unfolds a question together with the person” can lead to investigation, formation of candidates, making, checking, and revision. New situations have not yet been listed individually, but the relationship already gives the model a direction for interpreting them. On seeing the result, the person may also reconsider how that sentence should be written. Both participate in interpretation, and engineering supplies actual means for the parts that need to be enacted.
+A generative description sets out relationships that can be further developed. It specifies activity in terms of the purpose of a contribution, key distinctions, and dependencies, enabling the model to organize inquiry, candidate generation, production, checking, and revision in light of new conditions. The consequences of these activities also change how both parties understand these specifications. Both parties participate in interpretation, while engineering provides practical means for the parts that need to be carried out.
 
 The [trinity of philosophy, psychology, and engineering](local-source-and-website.md#trinity-and-sinthome) thus acquires a set of technical connections: philosophy develops the description and its reasons, psychology understands the activity of embodied participants, and engineering organizes interpretation and realization. The three change one another along the same practice.
 
@@ -127,11 +127,11 @@ The six working accounts unfold this object through six connected perspectives:
 | World Model | How the conditions of their world constrain or enable what each role can do across philosophy, psychology, and engineering. | Anticipates consequences of changes to the personal environment and checks expectations against what happens. |
 | Revision method | How candidates form, consequences are simulated, results evaluated, and the system modified. | Keeps these practices and the revision method itself available for improvement. |
 
-The six perspectives jointly perform introspection. A difficulty in reading may involve the person's conditions of participation, the model's interpretation of the request, the interface, and the original completion criterion. Reading along these connections yields an understanding of one operating process. The Model of the person, Counterpart model, and Interaction model constrain one another: human change alters the counterpart needed; new model capabilities alter the division of work; and that division and its environment alter actual human participation.
+These six perspectives jointly support self-reflection. A practical difficulty may simultaneously involve the conditions of human participation, how the model interprets an expression, how the environment organizes activity, and the original mode of evaluation. Only by relating these conditions can we understand the same process of operation. The personal model, partner model, and interaction model thereby also constrain one another: changes in the person alter what kind of partner is needed; the partner’s new capabilities alter the division of labor; and the division of labor and the environment, in turn, alter the person’s practical participation.
 
 **Functionality** requires the description to help answer “How does this work under these conditions, and what would changing this affect?” **Fidelity** requires checkable correspondence between those answers and actual operation. The description retains distinctions that change the present judgment: sound or transcription, difficulty understanding or initiating action, original source or summary, a saved edit or an edit actually in use. Natural language, examples, tables, and local mathematical models can all contribute; the contemplated change determines the needed precision.
 
-For example, “This person needs clear explanations” gives too little guidance. “They can identify relationships in a diagram, but reconstructing references across long passages takes considerable effort; presenting related objects together is expected to help them identify omissions” supplies conditions, a candidate relationship, a change, and observable consequences. Comparison may support it or locate the difficulty elsewhere. Uncertain causes remain candidates, allowing the self-model to keep learning.
+For a description to have explanatory power, it must be able to identify the conditions on which actual performance depends and how changing a relationship would alter that performance. Candidates developed in this way must be compared in the relevant activities, so as to determine whether the differences stem from the representation, the environment, the division of labor, or the participants themselves. When the cause remains uncertain, retain explanations that can undergo further testing, so that the self-model can continue to learn.
 
 ## How modeling, simulation, evaluation, and modification work
 
@@ -186,7 +186,7 @@ Here inconsistency tolerance meets recursive improvement. **Local reasoning prod
 
 ## From rewriting words to changing the next activity
 
-Writing a method into a description makes it identifiable and modifiable. How it actually works also takes shape through the model's understanding, tools, a person's habits, and current conditions. “Compare two options,” for example, must be unfolded into which outcomes to compare, how to obtain them, which differences would change the choice, and who undertakes the comparison. These concrete activities can themselves be revisited.
+A method is written into the description, making it an identifiable and modifiable object. How it actually works also takes its substance from the model’s understanding, the tools, human habits, and current conditions. Comparing candidates requires determining the object of evaluation, the means of obtaining evidence, the differences that would change the choice, and the division of labor needed for comparison. The process of actual comparison also becomes material for the next round of revision.
 
 A set of working notations gathers the relationship:
 
@@ -210,23 +210,17 @@ The first step compares current understanding with relevant experience and write
 
 ## How one reading changes the way reading is improved
 
-Continue with the hypothetical reading environment from the earlier essay. A person wants to resume reading easily. The model organizes a bookshelf and checks the result by asking whether the selected book can be opened. The correct book does open, yet the person still has to find the previous passage and reconstruct the argument just followed. The operational result and the reading experience together clarify the problem: opening the book is one step, while resuming understanding also requires recovering a thread.
+Improvements to the reading environment must take actual reading activity as their object. The material being accessible, lines of argument being recoverable, and readers being able to continue developing their judgments are interdependent outcomes, each with its own evidence. [External Memory and the Continuation of Activity](core-views.md#yy-09) explains that continuation requires regaining the question, the progress made, and the grounds that bear on judgment. Version history can locate changes to entry points; only the actual course of reading and the reader’s own expression can show whether the lines of argument were recovered and which relations still need support.
 
-The participants can retain two candidates. One holds that the destination is wrong; the other that the original check covered only part of the purpose. Inspecting the actual page can examine the first explanation; once the book is found to be correct, the course of reading helps illuminate the second. The sources retain the original request, the version actually opened, the person's response, and the checking process; the current working view uses them to select the next modification.
+Recursion now focuses on methods for improving reading. Choosing ways to check against the actual purpose of reading makes it possible to discover at the design stage the gap between opening material and carrying on with understanding. Whether later activity can identify key conditions earlier and select support more effectively tests whether this method has improved. The overview needed for new reading and the direct access needed to continue reading can also be determined together by the conditions of each activity, allowing reasons preserved earlier to enter into reconstruction.
 
-The first modification returns the page directly to the relevant passage, and its effect is examined during reading. Git retains the original bookshelf and the later entry point, while feedback from use explains why the difference matters. If the new arrangement makes reading easier to resume, it provides grounds for claiming an improvement to this work.
+On this basis, distinguish three levels of effectiveness.
 
-The recursive next step is to rewrite the improvement practice as well: when modifying a reading environment in future, first recover the activity the user wants to continue, then select acceptance checks from that activity. Guided by this method, the model identifies a return point to preserve earlier in another reading task, and the participants can more easily form a fitting arrangement. Subsequent work then provides grounds for judging the method improved.
-
-Further use may reveal that new reading calls for an overview, while resumed reading calls for direct access. The participants therefore retain both entry points and explain the activity each serves. An idea previously set aside in favor of the current proposal becomes part of the reconstructed arrangement. “Keeping hold of the thread” can condense these relationships; examples, conditions, and realization continually enrich its meaning.
-
-The example connects three kinds of result:
-
-| Object improved | How it appears in the example | Where subsequent grounds come from |
+| Object of improvement | How it is improved | Where to find grounds afterward |
 | --- | --- | --- |
-| Work | The page supports return to the needed passage. | How this page works in actual reading. |
-| Method | Checks are selected from the activity to be continued. | How later related tasks produce fitting arrangements more effectively. |
-| Capacity | The person and supporting environment can more readily recover, understand, and continue reading. | The activities they can subsequently initiate, judge, and sustain in practice. |
+| Work | The page supports returning to the required passage. | How this page works in actual reading. |
+| Method | Choose ways to check according to the activity to be continued. | How, in later related tasks, more effective and appropriate arrangements are produced. |
+| Capacity | People and their support environments can more easily recover, understand, and continue reading. | The activities that can actually be initiated, judged, and sustained thereafter. |
 
 These results can support one another and can also appear at different speeds. Support that remains available can itself become part of a person's distributed capacity.
 
@@ -234,7 +228,7 @@ These results can support one another and can also appear at different speeds. S
 
 Improvement requires something worth improving. Personal philosophy supplies a direction for life, particular tasks unfold that direction into comparable outcomes, and methods organize how those outcomes are obtained and understood. Evaluation therefore also has content that can be revised.
 
-In the reading example, changing “can open the book” to “can resume understanding” corrects a proxy under the same purpose in life. A later wish to preserve opportunities to explore unfamiliar material may change the trade-off: some navigation helps form an overview, while other steps are the burden of repeatedly recovering context. Later still, the person may reconsider how much to invest in reading, creation, and rest. Revision can occur at the distinct positions of checks, means, and ends.
+Revising evaluation methods can change the indicators being checked, the means of implementation, or the original purpose. For the same reading purpose, developing an accessibility indicator into a test of whether reading can actually be continued changes the grounds for evaluation. The different conditions of participation in new reading and continued reading mean that the value of the same navigational tool changes with the activity. When a person reconsiders how much reading, creating, and resting they wish to devote themselves to, this changes the higher-level purposes of life.
 
 By connecting the original direction, difficulties encountered, reasons for change, and later results, changes in evaluation acquire an intelligible continuity. The participants can explain what a new standard sees, what the earlier one missed, and what gains and costs the new choice brings. The model contributes comparison, explanation, and realization; the person contributes lived experience, direction, and judgment; the world supplies further material through use of the work and responses from others.
 
@@ -260,7 +254,7 @@ Descriptions of how to revise methods can enter the same history. The participan
 
 ## The benefits of condensation come from existing interpretive capacity
 
-Literature lets an image organize many connected activities. “Borrowing fire” connects acquiring capacity, cultivating oneself, and continuing to create; “keeping hold of the thread” connects returning to a place, recovering context, and resuming understanding. Readers unfold a short phrase because language, culture, examples, and shared experience already participate in their understanding.
+Literature can use an image to organize many connected activities. “Borrowing fire” links acquiring abilities, cultivating oneself, and continuing to create. Readers unfold the content of a short sentence because language, culture, and shared experience have already taken part in shaping their understanding.
 
 Discussing genetic descriptions, von Neumann paid particular attention to how a description operates in an already organized environment: sometimes it need only provide cues for selection and triggering, with existing organization doing much of the work [[1]](#source-1). This helps illuminate the cooperation of a short description and a capable interpreter. Yinyang's literary expression likewise entrusts much of the unfolding to participants who already possess knowledge and contextual understanding.
 
@@ -268,7 +262,7 @@ The benefits of condensation must be assessed across the whole practice. Easier 
 
 Good condensation therefore has both **organizing and unfolding power**: it can bring practices in different places back into one relationship, and can elaborate its reasons and conditions where they matter. It retains distinctions that would change judgment and entrusts other details to the interpreter and environment currently able to bear them. Revising a set of core relationships can consequently change many related activities together.
 
-This also shows where complexity resides. A description can be concise because interpreter, body, tools, and shared history bear other organizing work. The question is whether this division of work can continue at an affordable cost and whether, when a new problem arises, the relevant relationships can be found and changed. Literature thus becomes a practical means of revision: easy to return to, easy to rewrite, and capable of generating new arrangements.
+Complexity is distributed across descriptions, interpreters, bodies, tools, and shared histories. A condensed division of labor must be able to function sustainably at an affordable cost and, when new problems arise, still make it possible to find and change the relevant relations. Literature thus becomes a means of revision through which we can return, rewrite, and generate new arrangements.
 
 ## Developing with a changing interpreter
 
@@ -278,7 +272,7 @@ This is one concrete form of reverse alignment. The person develops an understan
 
 External model upgrades and local development of methods support each other in the same practice. When explaining an improvement, retaining the models, tools, materials, and conditions of participation involved helps clarify which capacities came from new support and which relationships formed through shared work. The person's body, habits, and environment each change at their own pace; the personal description connects them in a time to which the participants can continue to return.
 
-Suppose a new model can inspect interfaces directly and reconstruct the thread of a reading activity, which the person previously had to explain from memory. This new contribution can improve a work made with it. The participants can also examine their method of deciding what to entrust to a model: they might replace a capability judgment based on the previous model with a small test of the new one using the original reading cases. If this method later helps them recognize new capabilities, change their division of work at the right time, and retain a reliable outcome, the interpreter's progress has helped develop a method that can absorb further progress. The person's increased time for reading and the capacity to resume with reliable assistance are benefits whose persistence can be examined in subsequent activity.
+The interpreter’s progress becomes a condition for recursive improvement when it can change how subsequent progress is absorbed. Reassessing capability judgments in light of actual performance on existing tasks with the new model can then inform adjustments to the division of labor, supervision, and testing. Subsequent activity can show whether these arrangements are better at detecting new capabilities and reliably changing the division of labor. A model upgrade provides new external capabilities, creating an opportunity to improve the methods for absorbing them as well. The time I actually gain, my participation, and my ability to call on these capabilities sustainably each provide evidence for this improvement.
 
 Yinyang's RSI therefore centers development on this person and their actual relationships of support. Literature makes self-understanding a readable work, philosophy explains why to cultivate in this way, model and engineering give it function, and embodied experimental philosophy lets consequences continue to participate in the argument. **Creation changes the work and the creator; when that change further improves how the next round learns, judges, and creates, recursive self-improvement acquires its own practical content.**
 

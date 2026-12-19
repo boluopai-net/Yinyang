@@ -4,15 +4,9 @@
 
 [简体中文](writing-a-sinthome.zh-CN.md)
 
-A person and model's earlier work produces a recoverable trajectory of
-experience, choice, inquiry, and environmental construction. Reflection on that
-trajectory develops their understanding of each other and their cooperation.
-With this material and understanding available, they can create personal works,
-develop their understanding of world and life through them, and distill it
-together with the living material into the Model of the person, Counterpart model, and Interaction model. [From personal philosophy to working
-models](metaphor-and-self-revision.md) develops that passage. Here the question
-is what happens next: how does this understanding become a working arrangement
-in the person's actual environment, and how does use change it?
+**Sinthome concerns how a person sustains life and creates while bearing their own division.** Philosophical understandings of the world and life, relations formed through shared activity between a person and their partners, and the actual environment that enables understanding to continue having an effect can become intertwined in a person’s life. *Yinyang* uses “sinthome” to name the distinctive way this person sustains these things. Concrete acts of writing, collaboration, and use both constitute the activity it sustains and gradually give it form.
+
+[From personal philosophy to working model](metaphor-and-self-revision.md) brings the trajectory of shared life into the work, then brings philosophy and materials from life into the formation of a working model. This article examines how these understandings enter into actual activity through the environment and are revised through use.
 
 This developmental account gives philosophical authorship a possible place in
 formation. Actual revision can proceed from already adopted philosophy: retrieve
@@ -20,29 +14,21 @@ new grounds, correct relevant Personal understanding, synthesize all six working
 answers, and examine their coherence together. Directly written files and an
 optional native memory implementation can both carry that work.
 
-The passage requires more than carrying a text into another conversation.
-An account of how someone wishes to create must meet a counterpart's actual
-capacities, available tools, retrievable context, and consequences in life.
-As these relations acquire a concrete form and are revised through use, they
-reveal how this person holds a practice together.
-
-For example, someone often has ideas they cannot yet fully articulate. They can sense what is interesting or wrong, but want a counterpart to undertake retrieval, development, writing, and implementation. They need more than a written description of themself: the model must also understand relevant context, grasp the help wanted on this occasion, and complete the work under actual conditions. Understanding this person, arranging collaboration, and making that collaboration happen are aspects of the same question.
+An understanding of creation and life needs to take on a sustained practical form through a partner’s actual capacities, available tools, and retrievable context. This also makes understanding something that can be corrected by its consequences. Philosophy, psychology, and engineering all come into play in such activity.
 
 ## The concrete form named sinthome
 
 <a id="why-sinthome"></a>
 
-“Sinthome” borrows from Lacan's discussion of how writing functions in a person's life[[1]](#source-1) [[2]](#source-2). The [Lacan reading guide](lacan-reading-guide.md#sinthome-from-lacans-question-to-this-sites-definition) develops the knot construction and Joyce's writing.
+“Sinthome” borrows Lacan's term **sinthome**. In the particular knot construction of [*Seminar XXIII*, the session of 17 February 1976](https://recherche-lacan.gnipl.fr/2013/07/26/lxxiii-le-sinthome-1975-1976-lecon-du-17-fevrier-1976/), the sinthome participates in repairing the knot[[1]](#source-1); the [11 May session](https://recherche-lacan.gnipl.fr/2013/07/26/lxxiii-le-sinthome-1975-1976-lecon-du-11-mai-1976/) further discusses the relations among Joyce's writing, ego, and the knot[[2]](#source-2). These discussions let writing be considered through how it functions for a person as well as through what a work expresses. See the [Lacan reading guide](lacan-reading-guide.md) for the related concepts.
 
-**In the sense of personal truth, the sinthome is truth.** In Yinyang this names the singular way someone knots together desire, division and creation. People can say how they want to live. Their works, the points at which they keep turning to a counterpart and the sentence they insist on changing themselves also disclose how they live. A relation can take shape repeatedly in a work before its author finds words for it.
+**As far as personal truth is concerned, the sinthome is truth.** Yinyang uses this sentence to point to how a person binds together their desire, division, and creativity. They can say how they want to live; the works they repeatedly produce, their relationships with partners, and the sentence they must revise themselves each time also reveal how they live. Sometimes a person acquires, through repeated speech, a word with which to name a relationship only after that relationship has already helped sustain their life. The half-saying of truth and the sustaining of the sinthome thus come together.
 
-The writer in the opening example delegates an essay and points to one passage that feels wrong. The model revises it. The writer starts speaking from that passage again. After several returns, a distinction emerges. The writer willingly delegates the labor of developing an argument and wants to retain the chance to change the question personally, starting from a feeling that still resists expression. The interruptions let the writer hear what remained unsaid in “Write it for me.” Here the half-saying of truth meets the sustaining function of the sinthome. A relation already sustains creation while the writer is still learning to speak of it.
+**Scientific truth concerns the conditions under which judgments about such a knotting accord with the facts.** If a change is attributed to a way of working, one must identify the concrete differences in activity before and after the change, as well as what other relationships could have produced such differences. Even when research concerns only one person, it must examine the basis for observation, competing explanations, and evidence sufficient to change the judgment.
 
-**How could we tell what this arrangement does for this particular writer?** Suppose the counterpart turns each interruption into a rule for automatic revision. Essays might arrive sooner while the writer loses occasions to start thinking. The opposite is possible too. Freed from repeating an old objection, the writer may finally have room to pose a new question. Attributing either change to the rule raises a scientific question about facts and mechanisms. Even a study of this one person would have to compare works before and after the rule took effect, the writer’s accounts of their experience, the contributions still open to them and other changes that could explain the difference.
+Personal truth takes form in a person’s particular knotting, providing an object for scientific inquiry. Scientific inquiry, in turn, can correct a person’s understanding of themselves. Bringing this changed understanding into writing, life, and relationships with partners also changes the object faced by the next inquiry.
 
-Personal truth takes form in this singular knot. Scientific truth concerns whether our judgments about it accord with the facts. Inquiry can change what the writer understands by “Write it for me” and how they arrange their next collaboration. Coming to know the relation thus helps change the object of subsequent inquiry.
-
-The eight rows of the table in [The trinity of philosophy, psychology, and engineering](local-source-and-website.md) also form a table of the sinthome. Consider one piece of writing. The row for work, counterpart, and devices invites a question: where can I read the draft my counterpart revised, and can I resume at the sentence I want to change? Sun, Moon, and Earth bring out another relation in that same work. I propose an idea, my counterpart gives it a shape I can examine, and a reader's response reveals something I missed. The two rows open different opportunities for correction. If the manuscript is safely kept but the reader's objection never reaches the writer, we can identify which connection works and which still needs to be built. The table borrows [P-AR's selection-and-acceptance pattern](inconsistency-tolerant-semantics.md) in natural language: the author's preferences select the readings to examine, and each must give grounds for the same judgment that this arrangement sustains his activity and lets him correct it. Whether it does so depends on actual opportunities to resume, change, or finish the work.
+The eight-row table in [“The Trinity of Philosophy, Psychology, and Engineering”](local-source-and-website.md) presents the same whole from different perspectives. The row on work, partners, and equipment raises the question of how work is read and revised, and how revision is enabled by partners and equipment. The row on the sun, moon, and Earth brings into view the relations among generation, formation, and the world’s correction of both. A connection already realized in the former row may still point, in the latter, to a relationship yet to be formed. Read through [P-AR’s choice-and-acceptance mode](inconsistency-tolerant-semantics.md), the author’s preferences help determine the perspective of inquiry, while each perspective must provide its own grounds for the shared judgment. The analogy directs different kinds of reasons toward one practical question: does this arrangement allow the activity to continue, be corrected, and reach an end?
 
 ## Bring grounded models into realization
 
@@ -59,9 +45,9 @@ what remains unclear. Realization now asks whether the environment can support
 the collaboration they describe. Their grounds remain available when use
 reveals an ambiguity or a mismatch.
 
-In the opening example, “not wanting to spell out every detail” can mean different things: the present idea has yet to take shape; the person already knows what to do but wants the model to investigate independently; or the current means of expression makes continuing difficult. Different interpretations call for different responses. The model needs to judge through actual exchange, rather than fixing the person's manner of participation from one generalization.
+The same description in a working model may acquire different practical specifications in different circumstances. An understanding of expression and participation should be able to return to what was said at the time, the actions that were possible, and their consequences, and to reassess them when conditions change. In this way, preferences that indicate a chosen direction and claims that explain a person’s consistent behavior become subject to different forms of examination.
 
-A personal model can describe the desired collaboration—for example, seeing a complete result first, then identifying mismatches—and connect it with experience, emotion, and relationships. The project [condenses personal models from event history, philosophy, and personal material](../formation/person.md#condense-personal-models-from-event-history-philosophy-and-personal-material), with understanding of one's own and others' psychology contributing to the account. A stated preference, an interpretation of past participation, and the previously authored philosophy's understanding of creation and independence have different grounds within that account. Keeping them connected with concrete material helps a counterpart distinguish a chosen orientation from a claim about how the person always behaves.
+**The personal model** concerns a person’s wishes and the ways they can participate under different conditions. It connects experience, emotion, and relationships with practical participation. This project [distills a personal model from event history, philosophy, and personal materials](../formation/person.md#condense-personal-models-from-event-history-philosophy-and-personal-material), incorporating understandings of one’s own and others’ minds. Explicitly stated preferences, interpretations of past participation, and previously written philosophical understandings of creation and independence rest on different grounds within the same description. Connecting them to concrete materials helps partners distinguish chosen directions from claims about the person’s consistent behavior.
 
 The **counterpart model** likewise meets actual conditions. What must the needed counterpart be able to do? What can the current model do? Which work still depends on tools or other conditions? If the person wants a model to turn an idea into an inspectable work, an adept conversational tone is insufficient; actual abilities to investigate, reason, write, execute, and check are also needed.
 
@@ -69,15 +55,9 @@ The Interaction Model explains how these contributions work together. The person
 
 ## Computational ontology in a private sinthome
 
-Writing such a sinthome for a person involves articulating what belongs in their
-world of collaboration and how it relates: person, counterpart, work, wishes,
-records, tools, and environment, together with beginning, interruption,
-correction, continuation, and completion. Their meanings affect how a model
-understands the present situation. An unfinished work can remain the same essay
-while its open question changes; a correction connects a new judgment to the
-particular passage or arrangement it revises. Process ontology draws attention
-to this persistence and change; personal material gives the distinctions their
-situated content.
+Writing such a sinthome for a person requires explaining what exists in their collaborative world and how those things are connected:
+the person, partners, works, wishes, records, tools, environments, and also beginnings, interruptions, corrections, continuations, and completions.
+How concepts are defined affects how a model understands and engages with the persistence and change of objects. A work can retain its identity while its unresolved questions have already changed. “Correction,” in turn, connects a new judgment to the specific passage or arrangement it modifies. Process ontology concerns this persistence and change; personal materials give concepts content that accords with actual activity.
 
 **Making these objects, relations, conditions, and changes explicit for a
 language model to understand and use forms the computational ontology meant
@@ -97,15 +77,9 @@ interpretation and is assessed through actual continuation. A description-logic
 ontology obtains explicitness through its chosen formal language, interpretations,
 and inference rules; each approach has particular conditions of expression and use.
 
-For example, a private account connects completion with a realized, usable result
-and correction with revising an earlier understanding or arrangement. Prompts
-bring those meanings into current work, Skills supply methods, and tools and
-environment make retrieval, revision, and checking possible. **Computational
-ontology supplies a private sinthome's model-usable conceptual organization;
-actual writing, counterpart relations, and environment give that organization
-form in a life.** Failed interpretation can prompt revised conceptual relations,
-tool failure can prompt changed realization, and personal experience can change
-what the participants understand as worth continuing.
+**Computational ontology gives a personal sinthome concepts organized for a model to use, while actual writing, partnerships, and environments give this organization its form in life.** The definition of completion connects an outcome with its actual use; the definition of correction connects a changed understanding with the object it affects. Prompts bring these definitions into the current work, a Skill provides the necessary methods, and tools and environments make searching, revision, and verification possible.
+In concrete use, a model’s misinterpretation can prompt a rewriting of conceptual relations, a tool’s failure can prompt an adjustment to its implementation,
+and the person’s experience can lead both parties to reconsider what is worth continuing.
 
 ## Turn understanding into a usable arrangement
 
@@ -129,16 +103,9 @@ develops its two-sided role through memory, interfaces, and division of work.
 Under different technical conditions, the same relations can use different
 carriers. Their fit depends on the collaboration they actually support.
 
-Returning to the opening example, the account of collaboration needs to tell the model that when the user offers an unfinished idea, it should continue investigating and constructing, then deliver an inspectable result. Relevant records must be retrievable, needed tools available, and results presented in a way the user can understand. Realizing these conditions together turns “the model undertakes explicit development” from a wish into an actual division of work.
+**To make a relation operational, one must identify the actual conditions on which it depends.** For a model to take on explicitly articulated work, relevant records must be retrievable, its actual capabilities must suffice for investigation and construction, and the work must be presented in a way that supports human judgment. Only when these conditions are realized together can a philosophical specification enter into the actual division of labor.
 
-Clarified understanding can also take form in habits, relationships, and the
-material environment. Suppose a person comes to understand beginning with
-help as an exercise of agency. A readily available workspace, a habit of
-returning to an unfinished object, and an agreement that a counterpart may
-develop a first version can give that understanding practical continuity.
-Each supports a different part of acting; a prompt alone cannot supply them
-all. Which supports matter follows from the person's circumstances and the
-activity they want to sustain.
+The same understanding can also take form in habits, relationships, and the material environment. Agency is expanded through reliable support: in part, through a workspace that is readily accessible; in part, through partners’ capabilities and the ways of communicating they have built together; and in part, through capabilities the person develops through participation. Together, these connected conditions sustain a relation.
 
 This connects philosophical clarification with cultivation. Seeing through an
 unhelpful picture can open another response; continuing that response may
@@ -152,7 +119,7 @@ description becomes part of transformation through its use and consequences.
 
 The arrangement need not be complete before its first use. A clear purpose, some context, and an available capability may already suffice for the next piece of work; difficulties encountered can then reveal what is missing.
 
-Suppose the model delivers a complete proposal, but the user finds that it misunderstands the most important relation. The investigation may need to examine the understanding of the person, the context the model read, or its judgment about the task. If the interpretation is correct but the tools cannot complete the work, the conditions of realization need revision. Different problems call for different changes; every failure cannot be attributed to “the personal model is not detailed enough.”
+**The point at which a specification takes effect in use becomes something that can be traced.** A misunderstanding may arise from an understanding of the person, from how that understanding is invoked in a task, from the model’s own judgment, or from a tool giving some judgment unnoticed force. Different grounds direct revision to different points. Only by finding the relation that takes effect in operation can one determine whether a new description has entered the environment.
 
 [Speech, opposition, and self-formation](speech-opposition-and-self-formation.md) has examined changes in understanding. Here the question is whether those changes reach realization: whether the counterpart reads the revised account, tools and participation adjust, and actual use improves. Some tensions can be resolved, others reorganized, and others borne through the arrangement; forming a sinthome does not establish the elimination of every opposition.
 
@@ -191,7 +158,7 @@ understanding, and engineering can each contribute at several points in that
 movement. Use can revise an earlier understanding while preserving this
 distinction between what contributes and how the arrangement comes to be.
 
-The fourth ring borrows Lacan's tying function[[3]](#source-3) to examine how philosophy, psychology, and engineering remain connected in a person's practice.
+**The fourth ring makes visible how a person sustains the relation among the three.** In *Le sinthome*, Lacan introduces the sinthome as a fourth term that links the Real, the Imaginary, and the Symbolic ([French transcript of the November 18, 1975, session, p. 14](https://lutecium.org/mirror/www.valas.fr/IMG/pdf/s23_le_sinthome.pdf#page=14))[[3]](#source-3). This article draws on that knotting function to examine how philosophy, psychology, and engineering remain connected through a person's practice.
 
 A person can write their philosophy as a website so it can be read, recognized, and revised; keep relevant content and methods on GitHub so they can be maintained; and give the model an understanding of person, counterpart, and interaction so it can configure and use the actual environment. The movement between writing, maintenance and use reveals what this person sustains through them. The fourth ring marks its holding function: judgments on the website enter local work, while encounters in that work can affect personal understanding, source material, and realization.
 

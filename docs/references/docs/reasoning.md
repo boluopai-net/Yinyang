@@ -2,21 +2,9 @@
 
 [简体中文](reasoning.zh-CN.md)
 
-A trajectory of shared work becomes intelligible when we can recover more
-than its latest conclusion. What question were the participants trying to
-answer, which alternatives did they consider, what did they try, what happened,
-and why did their judgment change? [Forming a life trajectory](flow-and-time.md)
-explains how traces connect earlier activity with the present. This essay
-develops their organization as an **inquiry history**, in which a conclusion
-remains connected with its grounds and the path by which it was reached.
+**The grounds for reasoning take shape in activity, and activity in turn can change in response to the results of reasoning.** In a world of becoming, reasoning has both logical consequences relative to its current premises and a history concerning how those premises took shape. The knower’s selection among materials can itself become an object of knowledge, just like those materials. This is where reflection differs from continuing to derive conclusions from the existing premises.
 
-The reading environment introduced in [World, process, and expression](world-and-expression.md)
-provides a continuing example. “Make access convenient” first directs shared
-construction. A tidy shelf is implemented, yet the person reports difficulty
-resuming a passage. The inquiry must now distinguish what was built from what
-was wanted, compare explanations, and try a revision. Retaining this movement
-makes later reflection possible: a finished interface alone cannot show how
-the person and counterpart learned what convenient access meant here.
+[The formation of life trajectories](flow-and-time.md) explains how traces connect earlier activity to the present. This essay organizes them further into a **history of inquiry**, linking conclusions to the process by which they were formed: What was known at the time? What relations made it a problem? Which possibilities did the knower discern, and on what grounds did they choose among them? These recoverable relations give present conclusions a chance to open themselves to their own premises.
 
 Inquiry can begin with an image, tension, question, or tendency to act before
 a proposition is available. Articulation makes selected relations open to
@@ -44,13 +32,9 @@ An abductive–predictive stream accommodates material that does not yet fit tog
 
 A **working view** is a usable understanding formed for the present question: what is being explained, which grounds are provisionally adopted, which candidates remain under comparison, and how the participants intend to infer, try, or check something. It can be expressed in a few paragraphs, a diagram, or an explicit knowledge base. Participants construct it in their situation. Discovering a relation or reformulating the question can change it, beyond selecting content from an existing archive. Papers, diagrams, speech, and records retain articulated relations so that this construction can return to its grounds.
 
-The working view connects with the [generative description](literary-recursive-improvement.md#body-generative-description-and-interpreter): philosophy, collaborative direction, and revision methods help the participants understand how to work here; the current view brings them to a particular question. A reading task can take “preserve the thread of thought” as its direction, then determine which passage to return to and what would establish resumed reading. Differences encountered in use can in turn change the more enduring description. The distinction concerns their functions; the same passage can perform one or both functions in different activities.
+The work view connects with [generative description](literary-recursive-improvement.md#body-generative-description-and-interpreter). Personal philosophy, collaborative direction, and revision methods participate in organizing work at different moments, while the current view allows the conditions, materials, and judgments of a concrete problem to unfold. The distinction between them lies in the purposes they serve; the same passage of text can serve one or both functions in different activities. More enduring descriptions participate in constituting the current view, and the progress of inquiry can in turn revise those descriptions. In this way, the knower gains a means of changing how they know.
 
-Articulation changes what can be checked. A sense that a result is wrong may
-first become a question about its destination, then a candidate explanation
-of how it was produced. Each formulation opens some checks and leaves others
-outside its scope. Inquiry must therefore assess its formulation alongside
-the answers it obtains. The reading-environment example below makes this movement concrete.
+Expression changes what can be examined. Through expression, an initial perception can become a question about what happened, and then a candidate explanation of what gave rise to it. Each formulation selects some of the relations that can be examined. Inquiry therefore examines both how the question is formulated and the answer obtained.
 
 ## Relations before sentences
 
@@ -76,7 +60,7 @@ Yinyang develops this connection as **accommodating possibilities and selecting 
 
 An expression judged better across several perspectives needs grounds for that comparison. Logical entailment establishes what follows under specified premises and interpretation; it does not establish effectiveness in most real situations. The relevant situations, purposes, and empirical support still need examination. Retaining multiple views can make a conclusion less dependent on one selection, while their shared omissions remain revisable. This is the difference between giving a choice intelligible consequences and treating its importance as a substitute for evidence.
 
-The [learning practice](research-and-learning.md#understanding-and-evaluation) supplies a concrete example. Broad preparation keeps questions and alternatives available. Actual practice removes most of that coverage, selects very few points by their present importance, and strengthens them through examples, diagrams, and repeated checks. Feedback may change which points matter, returning the participants to the wider material or to a different organization of the question. Selection concentrates attention without exhausting what can later become meaningful.
+[Learning practice](research-and-learning.md#understanding-and-evaluation) further connects the choice of what matters with the direction actually cultivated. Feedback changes which relations are worth attending to in the current view, while broad reading allows materials whose significance was previously unapparent to enter new inquiries.
 
 ## A working ontology forms with its question
 
@@ -112,7 +96,7 @@ and checks which earlier conclusions still apply.
 
 The author's thesis self-assessment motivates a distinction between selecting grounds and accepting an answer; the [formal appendix](inconsistency-tolerant-semantics.md#fixed-rules-and-maximal-consistent-repairs) supplies its precise scope. During one repair comparison, a coherent ontology fixes the concepts, relations, and constraints. Assertions from several sources can nevertheless conflict under those constraints. A repair selects an inclusion-maximal consistent subset of those assertions. Choosing the eligible repair family and choosing how a query must be supported within that family are then separate decisions. Keeping a possibility available under one repair, obtaining the same answer under every repair, and deriving it from their common assertions have different requirements.
 
-The wider inquiry can change what this local comparison holds fixed. New evidence can correct an assertion; a changed priority can alter which repairs are eligible; a different answer test can alter acceptance with the same repairs. A revised ontology changes the concepts or constraints under which conflicts and consequences were identified, requiring those judgments to be examined again. Locating the change matters: a correction to one report need not replace the ontology, while an omitted distinction cannot always be repaired by selecting different reports.
+Broader inquiry can change what this round of local comparison holds fixed. New evidence can correct an assertion; a change in priority relations can alter which repairs are available; and a change in how answers are tested can alter acceptance outcomes even when the repair itself remains unchanged. Revision of the ontology, by contrast, changes the concepts or constraints used to identify conflicts and consequences, so the relevant judgments need to be reconsidered. The knower can also bring into the inquiry the priority relations they ordinarily use as conditions for choice. At this point, those relations both participate in knowing and become objects to be known. [YY-01](core-views.md#yy-01) proceeds from here to self-knowledge.
 
 This is also a useful discipline for natural-language inquiry. Keep an intelligible account of the concepts currently in use, the attributed assertions being compared, the grounds for preferring some, and what warrants the proposed conclusion. A later correction can address any of these separately. The self-assessment offers an interpretive motivation for this practice; its adequacy in lived reasoning remains a question for actual inquiry, beyond the formal result.
 
@@ -142,62 +126,19 @@ choice or expose a condition that has changed. The current account states what
 the participants now judge; the retained trajectory makes that judgment's
 formation open to examination.
 
-Before comparing conflicting candidates, establish whether their assertions
-concern the same object, time, and conditions. Yesterday's failed run and
-today's successful run can both be accurately reported. A person can still feel
-the frustration of yesterday's failure even after today's run succeeds, and a
-model can have an outdated account of both. The external situation, actual
-experience, and present working model each have their own history. What
-happened, how it was experienced, and what the current account says about it
-call for corresponding grounds. The latest clarification is especially relevant
-to a person's current direction. Claims about the environment are true by
-correspondence with its actual state, and evidence of that state warrants
-accepting them. [Forming a life trajectory](flow-and-time.md)
-develops how retained reports bear on a present judgment.
+Before comparing conflicting candidates, it is necessary to determine whether their assertions concern the same object, time, and conditions. The external situation, actual experience, and current working model each have their own histories of formation. What actually happened, what was experienced, and what the present account asserts each require an appropriate basis. A subject can even have feelings and judgments formed at different times, along with expressions of them. Thus, a knower’s more recent expression can help explain their present direction, while earlier materials can provide grounds for an account of how that direction was formed. A judgment about the environment is true insofar as it corresponds to how the environment actually is; the grounds for adopting it come from evidence about the actual situation. [The formation of a life trajectory](flow-and-time.md) elaborates how retained reports participate in present judgment.
 
-Optional native memory can support these distinctions without settling their judgments.
-In the [reading-environment example](flow-and-time.md#shared-work-produces-the-trajectory),
-a retained report, an observed page change, and an explanation of reading friction
-have different grounds. Hindsight facts retain attributed content; observations
-consolidate revisable interpretations; question-defined pages develop accounts
-for use. A generated account remains answerable to originals and current checks.
-Six sibling answers sharing those sources are coordinated interpretations, not
-six independent witnesses to the explanation. The distinction between selecting
-a working view and establishing its grounds survives the change of tool.
+The relations among questions, materials, and explanations also determine the independence of evidence from one another. The same source can contribute to multiple mutually coherent explanations through repeated summarization, synthesis, and transformation, while their factual basis must still be traced back to the original occurrence and to the independent observations required.
 
 ## Seeking explanations and comparing consequences
 
 Abduction seeks possible explanatory structures from observations; deduction develops consequences within a proposed structure. A response, failure, or unexpected result can indicate how a system filters input, which distinctions it uses, or which assumption is missing. Several explanations may predict the same response. A single observation rarely identifies a unique internal mechanism, and an interaction can change the conditions it is probing.
 
-Return to the hypothetical reading environment. The model reports that access
-works because a test opens the selected book. The person still cannot resume
-reading conveniently. One candidate is an execution defect: perhaps the
-interface opens the wrong destination. Another is a mismatch in the question:
-opening a book was checked, but returning to the relevant passage was wanted.
-An operation trace and inspection of the displayed result can check the first;
-the person's use and clarification bear on the second. If the correct book
-opens but requires repeated searching, a successful operation and an unmet
-purpose can both be accurately reported. The next version might offer a direct
-return to the passage, whose usefulness still needs actual use.
+When studying a knower, abduction especially needs to address the loop of self-explanation. The principles a knower professes, their actual choices, and their own understanding of the relationship between the two may be inconsistent with one another. If two principles have always led to the same choice in the available evidence, that evidence is insufficient to distinguish which one was operative. Only by deriving the consequences of each principle from its own grounds under different conditions, and examining the options and choices that actually existed, can we begin to understand the relations that shape judgment.
 
-The failure also helps locate what needs changing. The expressed purpose
-may have been misunderstood, the working ontology may have omitted the
-distinction between a book and a passage, the navigation may fail to realize
-an adequate design, or the design's prediction of uninterrupted reading may
-be defeated by actual use. Each possibility calls for its own check, from
-reconstructing the person's meaning and testing the distinctions in the model
-to operating the actual interface and comparing its consequences with the
-proposed explanation. A valid inference about opening a book and a faithful
-report of interrupted reading can thus coexist.
+An explanation of oneself may also change subsequent choices. If the person concerned is guided by a new explanation to change their activity, later observations then include evidence both about the earlier activity and about this intervention. To distinguish explanatory judgment from generative influence, historical inquiry must also preserve when and how the explanation entered this activity. One condition of a knower’s ability to know themself is that they can investigate these relations at the same time.
 
-The resulting inquiry history can connect the original request, the two
-candidates, the inspected version and opening operation, the person's report,
-the changed question, and the revised interface. It also retains that the
-execution-defect candidate was considered and, if the check rules it out,
-why it was set aside. A later summary saying only “the person prefers direct
-links” would lose this history of how the relation was discovered, tested,
-and given a working form. The example illustrates what those connections
-make recoverable; it reports no actual experiment.
+[YY-06](core-views.md#yy-06) places this reflection within the relationship between humans and models. A model’s utterances connect some of a person’s choices in external form, and bring previously unarticulated determinations to light through the consequences of inference. By analyzing the grounds of these choices, a person may also discern a different determination that the model has given its own expression. The two counterparts can therefore change local reasoning as well as the scale that governs it. By repeatedly returning from a formed explanation to the relations that generated it, this activity can help cultivate a person’s capacity to initiate analysis.
 
 Candidate comparison needs both directions. First reconstruct possible assumptions and relations; then derive consequences that would distinguish them and compare those consequences with observation. An internally coherent story is insufficient. A prediction can fail because of an unsupported premise, an omitted condition, a mistaken reconstruction, or an unsuitable inference method. Locating the failure helps decide what to revise.
 
@@ -230,14 +171,14 @@ Learning and accomplishing a task remain distinguishable purposes. A collaborati
 
 An observation, method, formal design, or particular claim can itself become the object of inquiry. A result at one level can prompt revision at another. Relations, constraints, priorities, and causal dependencies have different meanings; representing them as undifferentiated edges loses what inference needs. Speaking order is only one path through the activity.
 
-The reading-environment example makes the object of each return concrete:
+Feedback can return inquiry to different levels and act upon the knower themself:
 
-| Object reconsidered | What is discovered | How it enters subsequent work |
+| What needs to be reconsidered | Grounds for judgment | How it enters subsequent work |
 | --- | --- | --- |
-| Judgment about the work | The right book opened, but reading did not resume. | Retain the operation result and the reading report separately; revise the judgment that access was sufficiently convenient. |
-| Relations organizing the question | Opening a file and recovering an argument are different achievements. | Include reading position and context in the working view, and select what to check anew. |
-| Actual arrangement | Returning to the passage may reduce repeated searching. | Change the entrance and examine its effects through use. |
-| Method producing improvement | The original check treated one operation as the whole purpose. | In later work, understand the activity to be continued before selecting checks, and examine that method in subsequent tasks. |
+| Judgments about the object | The relationship between actual consequences and predictions. | Revise assertions and adopted explanations, preserving the grounds that distinguish among explanations. |
+| The relations that organize the problem | Whether existing concepts and constraints make important differences visible. | Reconstruct the problem and working ontology, then reexamine the relevant inferences. |
+| Practical arrangements | The aims, feasible conditions, and effects actually encountered by participants. | Modify implementation and the division of labor, and examine their effects through use. |
+| Methods for producing improvement | Why a method previously denied some evidence or possibilities the opportunity to inform judgment. | Reexamine the rules for making choices, generating candidates, and checking them; assess their improvement in subsequent inquiry. |
 
 Human understanding, model interpretation, available tools, and actual activity
 connect these relations. An unarticulated feeling can open a question, while
@@ -257,16 +198,7 @@ records. A view sufficient for its present question can support completion;
 new objects, evidence, or methodological problems encountered later can return
 the relevant understanding to inquiry.
 
-Reasoning reaches a local result when a conclusion is clear enough to guide
-an act and expose its grounds. Its scope indicates what has been answered,
-which alternatives remain consequential, and what new evidence would require
-reconsideration. The activity can finish without becoming immune to correction.
-This leaves a more precise question: how do we choose the views to work with,
-and what evidence and inferential rules warrant accepting their conclusions?
-The [Preference Harness](preference-harness.md) develops these distinct
-contributions of selection and support. In the reading trajectory, that means
-retaining both why direct passage access was chosen and what observations
-support saying that the revised arrangement actually helped.
+When conclusions are clear enough to guide action and make their grounds apparent, reasoning achieves a local result. Its scope indicates what has been answered, which alternative explanations still have material influence, and what new evidence would require reconsideration. The activity can be completed while remaining corrigible. This leaves a more precise question: how should one choose the view adopted in the work, and what evidence and rules of inference support accepting its conclusions? [Preference Harness](preference-harness.md) further elaborates the respective contributions of choice and support.
 
 ## Sources and contribution
 

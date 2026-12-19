@@ -2,19 +2,19 @@
 
 [Home](../../README.md) · [Core views](core-views.md#yy-01) · [简体中文](preference-harness.zh-CN.md)
 
-A person encounters more accounts, impressions, and possibilities than they can settle at once. Some conflict; others remain uncertain. To continue, they judge which grounds to work with and which possibilities to develop. Preference participates in that judgment before it necessarily becomes an explicit account of what they prefer.
+**A knower’s preferences can participate in the selection of materials and can themselves become objects of inquiry.** A finite knower must choose which grounds to provisionally adopt from among the claims, impressions, and possibilities available. Materials that can jointly hold form one understanding; materials that conflict can instead give rise to separate, well-grounded understandings. People’s preferences become apparent in their choices, but their stated preferences, the preferences that actually operate, and their explanations of their own choices may not align.
 
 Yinyang understands this preference through the person's activity with models and an environment. Models develop possibilities and carry choices into works; software, tools, and arrangements give those choices a continuing form. Their history can make a selection pattern visible even when the person has never described it. Once visible, that pattern can itself become something to question and change.
 
 ## Selection and inference
 
-Across actual tasks, a reading with coherent support may continue to be considered. When an applicable user preference helps select readings, [P-Brave](inconsistency-tolerant-semantics.md) keeps a possibility available if at least one preferred reading gives it grounds. Without such a preference, Brave leaves grounded possibilities open across the available readings. A trained model habit or harness default does not become a user preference merely by being present. Separately supported readings need not be jointly true; compatible measures can both be taken when purpose, known facts, capabilities, and permissions allow. Source reliability and external requirements keep their own evidential force.
+**The basis for selection and the acceptance of conclusions are two distinct judgments.** [Inconsistency-tolerant semantics](inconsistency-tolerant-semantics.md) forms mutually consistent repairs from conflicting assertions under fixed and consistent ontological constraints. Brave leaves possible any conclusion supported by at least one repair; AR requires the same conclusion to be supported by all repairs; IAR continues reasoning from premises shared by all repairs. A common conclusion may have different justifications across repairs, while separate support in two possible repairs may not jointly support them. Acceptance conditions thus specify what kind of judgment a basis can sustain.
 
 This orientation can inform interpretation of materials, proposals, and practice across tasks. The person's immediate request, including a later clarification of its scope or direction, is understood through the conversation and its actual referents. The resulting choice can guide inquiry into the relevant materials. The person receives a result relevant to the present judgment; consequential alternatives remain explained, with their support and reasons for deferral reachable through History. Actual consequences can return a deferred path to consideration or change the preference itself.
 
-The appendix's [two-dimensional framework](inconsistency-tolerant-semantics.md#two-dimensional-framework) develops this structure of judgment: what is provisionally accepted as a basis, and what that basis warrants. In ordinary inquiry, judging source reliability, choosing what matters for a task, and preferring an outcome can all affect selection, but they supply different reasons. Wanting an outcome does not make evidence for it stronger. When evidence cannot settle everything, one can work from a qualified selection, retain several alternatives, or suspend a particular conclusion while continuing elsewhere.
+The appendix’s [two-dimensional framework](inconsistency-tolerant-semantics.md#the-two-dimensional-framework) separates the acceptance conditions above from the selection of repairs. In practical inquiry, judgments about source reliability, what matters most for a task, and preferences for certain outcomes may all inform selection, each for different reasons. A desired outcome guides action; whether a fact is true depends on whether it corresponds to the world. When not all the evidence can yet be assessed, one may provisionally adopt part of it, retain several alternatives, or suspend judgment on a conclusion while continuing work elsewhere.
 
-The formal priority relation compares conflicting assertions, and P specifically selects Pareto-optimal repairs. In practical inquiry, a preference may select questions or proposed arrangements as well as readings of evidence. Consider the choice of a direct passage link. A preference for continuous reading gives a reason to explore that arrangement. Whether it actually preserves continuity needs evidence from use. P-Brave can keep a possibility under consideration when at least one preferred reading supports it. P-AR can establish that a conclusion follows under every preferred reading, even when their reasons differ. Selecting fewer readings can make this latter test easier while removing support for other possibilities. Whether accepting the common conclusion is warranted in practice depends in part on the grounds for the selection and the evidence retained.
+Formal preference relations compare conflicting assertions; P specifically denotes the selection of Pareto-optimal repairs. P-Brave and P-AR apply existential and universal tests, respectively, to the nonempty family of repairs selected by preference. Narrowing the family of repairs can preserve conclusions originally supported by all repairs while excluding every witness to a possibility. Preference therefore also helps determine which interpretations still have a chance to enter into judgment. Habits formed through model training and the Harness’s default trade-offs must have their own provenance. Practical inquiry can also use preferences to select questions and proposed arrangements, and examine those selections in light of their consequences in use.
 
 A **working view** is a usable understanding formed for the present question:
 which grounds and relations are adopted, which candidates remain under comparison,
@@ -26,9 +26,9 @@ choosing action.
 
 Inquiry can also revise its concepts, question, source priorities, and way of accepting an answer. Evidence, purpose, and consequences provide different reasons for such revisions. [Recursive improvement](literary-recursive-improvement.md#retaining-conflict-and-forming-a-view-for-action) follows this return from local inference to improvement of the selection method itself.
 
-A change of philosophy can change where a preference bears on a choice. Under a philosophy of cultivation, one asks which division of work gave the person a chance to try. In an inquiry concerned with delivery, one asks which version could actually be used. Both questions can draw on the same record. Identifying the objects, relations, and grounds for judgment in each case distinguishes a conflict in the record from a difference in what the two accounts value.
-
 ## Reading a rich account through supported branches
+
+A change of philosophy can change where a preference bears on a choice. Under a philosophy of cultivation, one asks which division of work gave the person a chance to try. In an inquiry concerned with delivery, one asks which version could actually be used. Both questions can draw on the same record. Identifying the objects, relations, and grounds for judgment in each case distinguishes a conflict in the record from a difference in what the two accounts value.
 
 A personal account can preserve changing experiences, competing interpretations,
 and literary perspectives in one readable whole. Begin by identifying who
@@ -46,14 +46,9 @@ recoverable grounds, and checkable inferences. Revision can restore a difference
 lost through overgeneralization or supply the missing grounds of a loose
 association. Both changes improve fidelity to the person.
 
-When this reading approach is adopted, establish it before the literary and
-personal material that depends on it. Orientation can introduce it concisely;
-the shared arguments then develop its grounds, and the situated accounts put
-it to work. The reading order itself becomes part of the environment to check.
-
 ## Preference extended through the environment
 
-A personal environment can participate in preference rather than merely transmit a preference already complete inside the person. Someone values sustained reading, asks a model to reorganize a library, adopts direct links, and keeps revising the interface through use. The resulting ability to select and continue reading is realized through the person, model, documents, and software together. The arrangement helps determine what is noticed, chosen, and made possible next.
+**Once a preference takes operational form, it can continue to have effects without being stated again.** It organizes action through documents, software, and partner organizations, changing which materials are easier to access and which choices are easier to implement. The choices people later make are therefore shaped both by their present intentions and by conditions created by earlier choices. The environment thus preserves part of a preference’s history while also helping shape the choices available to people next time.
 
 In this sense, model-assisted activity can be **extended human preference in operation**. A person need not know every implementation detail for a fitting arrangement to carry their direction. The object of understanding is this situated way of selecting, including its tools and conditions; stripping the environment away would remove part of what is being understood.
 
@@ -73,7 +68,7 @@ History also retains why a possibility still has support, which practice used it
 
 ## Making an implicit selection pattern visible
 
-The model can compare these traces and formulate a pattern the person has not yet articulated. For example, several revisions may replace elaborate navigation with direct passage links. Reading the corresponding requests and use episodes may reveal a preference for preserving connected thought through the environment. The model can show the contrasts and explain the interpretation, giving the person something recognizable to accept, refine, or challenge.
+**Traces of choice help identify which preference was operative only when different interpretations predict different trade-offs.** If shortening navigation and maintaining continuity of thought both point to the same choice, then even repeated instances of that choice make it difficult to tell which relation was actually operative. The model must compare the relevant requests, feasible alternatives, and history of use to distinguish choices made by the person, outcomes defaulted to by the environment, and subsequent explanations. By presenting well-grounded candidate interpretations, it gives the person something identifiable to affirm, refine, or challenge.
 
 This is more than collecting explicit “I prefer” statements. Selection can already be operative in a repository, prompt, default, or repeated way of working before its content is consciously described. Model interpretation makes that activity inspectable. It remains a revisable account: the same result can have more than one intelligible explanation, and new history can change which relation matters.
 
@@ -83,13 +78,13 @@ Keep the history rich enough to distinguish the alternatives. Choosing direct li
 
 Making a pattern visible changes what can be judged. A person can ask whether a preference still serves their life, which alternatives it routinely excludes, what costs its realization creates, or whether they want to cultivate another way of choosing. Revising an interface or instruction can then change the preference's practical realization; revising its purpose can change what the environment is designed to support.
 
-Suppose the reading tool is evaluated by the number of clicks needed to open a book. This measure may favor a particular arrangement while leaving the continuity of the person's thought unexamined. Returning to experience can lead to a new measure of the original purpose, another way of realizing that purpose, or a different purpose altogether. These revisions have different effects. When a revised evaluation is subsequently used to discover reading friction and judge further changes, the way preference participates in improvement has itself become an object of improvement.
+**Negative feedback must be able to change actual trade-offs.** When preferences are amplified by a model, its outputs may lead people to affirm those preferences further; if that affirmation takes the model’s accommodation as evidence for their own prior judgment, the cycle will continue to reinforce existing interpretations. Feedback must come from experiences, counterexamples, and actual outcomes capable of changing judgment. When returning to the original purpose, one can revise evaluation criteria and methods of implementation; if the consequences of the purpose itself warrant reconsideration, revision can also reach the purpose. Negative feedback corrects deviation relative to the chosen purpose, while evaluating the purpose requires returning to life itself. When a new method of evaluation enters the next round of trade-offs, the way preferences participate in improvement itself becomes an object of improvement.
 
 This gives the connection with Lacan a specific point. In “Subversion of the Subject,” later signifying connections can participate in determining earlier meaning [[1]](#source-1). Here, encountering a comparison of one's earlier choices can disclose a relation that was not previously formulated, or alter how an earlier choice is understood. The original event remains recorded while its place in the current account changes. Applying that question to model-assisted histories is this essay's development.
 
 <a id="from-conflicting-views-to-reconstructed-premises"></a>
 
-The return can also change the premise organizing the alternatives. Someone may initially frame receiving help and retaining direction as mutually exclusive. Their own collaborative work may make another question possible: how should help be organized so they can participate in shaping it? This reconstructs the question rather than simply choosing another answer under the old premise. [Speech, opposition, and self-formation](speech-opposition-and-self-formation.md#conflicting-models-and-reconstructing-the-question) develops that dialectical movement.
+**A reconstruction of the premises can change a relationship that was originally understood as oppositional.** If an ontology defines reliance on help and retaining direction as mutually exclusive, the initial tradeoff can only be resolved by choosing between them. If a person’s capacities are understood as both internalizable and reliably distributed across support relationships, we can ask whether the person can participate in shaping, evaluating, and changing that help. What changes, then, is how the problem of organization is framed, and both the earlier inference and the preferred position must be reconsidered. [Speech, Opposition, and Self-Formation](speech-opposition-and-self-formation.md#conflicting-models-and-reconstructing-the-question) develops this dialectical movement.
 
 <a id="unity-within-conflict-consistent-views-and-common-consequences"></a>
 
@@ -99,15 +94,11 @@ A conclusion can survive disagreement among existing accounts while the question
 
 Preference material asks what is selected, valued, retained, or changed, and how that selection operates through the environment. Psychological material concerns experience, emotion, cognition, relationships, and the evidence available from narratives and assessments. Personal conditions include bodily facts, habits, resources, places, and everyday constraints. These subjects interact while answering different questions.
 
-A person may prefer a mobile working arrangement, experience fatigue while remaining still, and depend on a particular device for some tasks. Keeping those contributions distinct makes their relation easier to understand and revise. An assessment result does not settle what the person values; a preference does not explain its psychological cause; a bodily condition needs its own dated evidence.
+Psychological explanations need to be grounded in experience, behavior, and other relevant evidence. What a person values is reflected in their judgments about life and their choices, while bodily conditions have their own origins, changes, and factual bases. Understanding how these different relations interact makes it possible to bring them together in the practice of a single person.
 
 Private **Personal** material can organize these subjects, retaining source records and interpretations with their grounds. The six working accounts then draw on them according to their subjects: Orientation and direction, Model of the person, Counterpart model, Interaction model, World Model, and Revision method. The person account can bring preferences, psychological material, and life conditions together without reducing the person to any one category. [Forming and revising working models](../design-and-revision.md) develops how this understanding becomes usable collaboration.
 
-In the reading example, a direct account or optional native memory can connect
-the reported friction, page changes, and revisable interpretation of a preference.
-Correct the Personal account first, then check that all six working answers
-agree about the chosen direction, wanted help, and actual conditions. Their
-agreement coordinates use; it does not add independent evidence for the preference.
+After revising the grounded account of the person, check whether the six working answers cohere with the chosen direction, the desired help, and the actual conditions. This coordination can improve joint activity; judgments about how to interpret preferences must also return to the person’s relevant expressions, changing conditions, and actual consequences.
 
 ## Finish situated tasks amid changing norms and worlds
 
@@ -130,4 +121,4 @@ the correspondence and coherence discussed in [Personal-First Humanism](personal
 
 1. <a id="source-1"></a> Jacques Lacan (1960), Subversion du sujet et dialectique du désir dans l’inconscient freudien. [Source](https://recherche-lacan.gnipl.fr/2015/07/05/les-ecrits-subversion-du-sujet-et-dialectique-du-desir-dans-linconscient-freudien-1960/). The retrospective determination of meaning through signifying relations. Revisiting a model-assisted history of choices is this essay's application, not a claim that a preference history reproduces Lacan's theory.
 
-2. <a id="source-2"></a> Git, Git glossary, DAG. [Source](https://git-scm.com/docs/gitglossary#def_DAG). The technical ancestry definition used above. The reading example and Preference Harness are developed here; the formal Brave and P-Brave distinctions are attributed in the linked semantics appendix.
+2. <a id="source-2"></a> [The directed acyclic graph in the Git Glossary](https://git-scm.com/docs/gitglossary#def_DAG) explains version ancestry. The Preference Harness is developed in this text. For the formal distinction between Brave and P-Brave, see [Inconsistency-Tolerant Semantics](inconsistency-tolerant-semantics.md).

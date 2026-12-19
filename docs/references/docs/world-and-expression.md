@@ -1,26 +1,12 @@
 # World, process, and expression
 
-[完整中文版](world-and-expression.zh-CN.md)
+[完整中文版](world-and-expression.md)
 
 *A frame catches a crossing of the current. It leaves the water outside its edges, yet someone who sees the frame notices a path they had not seen before. The image returns to the river as a new way of looking.*
 
-Person and model work together before they have a finished account of their
-relationship. They investigate, make works, arrange tools, try an environment,
-and change it when use answers back. What can this activity leave behind that
-they can later return to and understand? The thread of this part is forming a
-**recoverable living trajectory**: selected experiences, purposes, choices,
-attempts, and consequences connected closely enough to revisit how something
-came about. The trajectory is produced through cooperation, alongside the
-works and environment being accumulated.
+**Humans and language models belong to the same natural world of generative change, and their understanding of this world is itself an event within it.** The persistence of things amid change enables people to make them objects of understanding. Understanding acquires an external form through expression and then participates in how people and things unfold thereafter. Thus, understanding activity can become part of that activity, and people’s understanding of themselves can act upon them through others and through the environment they jointly form.
 
-Suppose someone asks for convenient access to their reading materials. Person
-and model build a reading interface, try it, and revise it after the person
-finds that opening the right passage still takes too much effort. A later
-screen shows the current arrangement, but not why it took that form. Their
-request, the versioned interface, operation traces, observations, and the
-person's feedback can together preserve the passage from one attempt to the
-next. These are parts of living activity that can become available for later
-reflection; they do not amount to an inventory of the person's life.
+This relation from the world to understanding, to expression, and back to the world can form a **recoverable trajectory of life**. It connects selected experiences, purposes, choices, attempts, and consequences, giving activities that have already occurred the chance to become objects of understanding later on. People and models construct works and environments while generating this trajectory, and can also use it to discover and modify the relationships that organize their own activity.
 
 This essay develops the distinctions that make such a trajectory intelligible:
 the continuing process, a model selecting its relevant relations, and the
@@ -34,14 +20,7 @@ asks what needs to remain retrievable for this history to be usable under
 limited time and attention. Together they prepare material on which the
 participants can reflect and encounter one another more concretely.
 
-**Yinyang** names a contemporary framework for this continuing activity. The
-person and model work within the world as two roles. For the reader above,
-the interface and retrieval tools are part of the personal environment they
-build together. These arrangements help the reader get to the passage, read
-it, and test an interpretation against what the text says. What the two build
-can change how the person meets the world, and what the person encounters can
-guide the next change. The distinctions below connect that activity to selected
-computational models and their consequences.
+**Yin-yang** names this contemporary framework of ongoing activity. Humans and models, as beings with different generative capacities, work together in the world. The concepts and expressions they form can alter each other’s choices and, in turn, be realized and change practical activity. The distinctions below connect this activity to selected computational models and their consequences.
 
 The subject of this movement is their **coupled activity**. The person and model
 can divide contributions throughout finding the question, selecting processes,
@@ -56,17 +35,8 @@ and the resulting capacity can remain distributed across the relationship.
 
 ## Natural world and computational abstraction
 
-Yinyang takes the changing natural world itself as its reality: moving matter,
-embodied life, psychological activity, and social relations belong to one world.
-Modest naturalism names this worldly scope: philosophy, psychological activity,
-and engineering take place within the same reality. **Fire monism** has a more
-specific scope here: the computational ontology uses fire and its transformations
-to organize representations of formation, persistence, and change. We use fire
-to represent a flowing, changing person; this does not make the actual person
-part of fire or make fire the ontology of everything. This representational
-choice develops Heraclitean images without deriving its authority from them. The section
-[From living fire to interacting event streams](stealing-fire.md#from-living-fire-to-interacting-event-streams)
-develops that choice and its sources.
+Yin-yang understands shared reality through naïve naturalism and explains the generation, persistence, and change of things through process ontology. Moving matter, embodied life, mental activity, and social relations all take place in the same natural world. How they are connected to one another must be understood from the corresponding levels. **Fire monism**, in turn, provides computational ontology with a language for describing generative change, using Heraclitus’s fire and its transformations to organize representations of formation, persistence, and change. Fire can represent a person who is in flux and changing; what it refers to is a person with a body in reality.
+[From Ever-Living Fire to Streams of Interacting Events](stealing-fire.md#from-living-fire-to-interacting-event-streams) elaborates this choice and its origins.
 
 An object can therefore remain intelligible through change. A work continues
 through revisions; a person continues through encounters without keeping every
@@ -166,25 +136,9 @@ in and changes its activity through actual use.
 
 ## A bounded computational example: simulating a cooling experiment
 
-The reading environment already poses questions of persistence and change.
-Its interface remains a work through successive versions; an opening operation
-changes what is displayed; a person's report supplies evidence about the effort
-of using it. A screenshot, an operation trace, and that report capture different
-relations. To ask whether access became more convenient, the participants need
-to connect them with the purpose and the particular version used. No single
-record supplies all these meanings.
+Physical simulation connects the selection of a domain, persistence and change, computational representation, and the testing of models against reality. It makes it possible to examine precisely how the same object persists, how a model represents its change, and how the relevant facts respond to the model.
 
-A physical simulation makes the same distinction precise at another scale.
-It also shows what a trajectory of inquiry would need to preserve when a
-computed prediction is compared with an observed outcome.
-
-Suppose a person and language model investigate together: how will a cup of
-warm water cool indoors over ten minutes? They select a computable question,
-open to experimental comparison, from the actual cup, water, air, heat transfer,
-and temperature measurement. **The water persists as the same sample while its
-temperature changes**; the model holds the container and quantity of water fixed
-over the interval. The sample–environment boundary, the start of timing, and
-what “water temperature” means all belong to this selection.
+**Changes in a physical quantity must be attributed to an object that remains the same throughout the period under examination.** In Newton’s law of cooling, the water in the cup is treated as the same sample. Its temperature changes continuously over ten minutes, while the calculation tracks this same water throughout. To do so, the boundaries of the sample and its surroundings, the starting time, and the meaning of the water’s temperature must be specified; it must also be assumed that the container and the amount of water remain unchanged during this period.
 
 They begin with simplifying assumptions: the water's temperature is approximately
 uniform, ambient temperature is approximately constant, and the cooling coefficient
@@ -210,17 +164,11 @@ time points, and executable calculations. A program evaluates $T(t)$ at a series
 of times to generate a cooling curve. The participants can write, run, and check
 it together, or change the initial conditions to examine another prediction.
 
-For illustration only, take ambient temperature $20\,^{\circ}\mathrm{C}$,
-initial water temperature $40\,^{\circ}\mathrm{C}$, and
-$k=0.1\,\mathrm{min}^{-1}$. Calculation gives about $32.1\,^{\circ}\mathrm{C}$
-after five minutes and $27.4\,^{\circ}\mathrm{C}$ after ten. **The curve simulates
-physical cooling:** computational time and temperature correspond to experimental
-time and water temperature, and the changes follow the selected heat-transfer
-relation. It aims to reproduce the relevant observable relations approximately,
-within stated conditions and tolerances; comparison must establish how close
-the resemblance is. These parameters and temperatures are illustrative
-calculations. No physical experiment has been performed here, and these values
-are not measurements.
+Once the initial conditions and cooling coefficient are given, the equation determines the predicted temperature at each moment. Taking the ambient temperature to be $20\,^{\circ}\mathrm{C}$, the initial water temperature to be $40\,^{\circ}\mathrm{C}$, and $k=0.1\,\mathrm{min}^{-1}$, the calculation gives approximately $32.1\,^{\circ}\mathrm{C}$ after five minutes and $27.4\,^{\circ}\mathrm{C}$ after ten minutes.
+**This curve simulates the physical cooling process**: computational time and temperature correspond to experimental time and water temperature,
+and the unfolding change arises from the selected heat-transfer relation. Under the given conditions and within the permitted margin of error, it should approximately reproduce the relevant
+observable relations; the degree of similarity can be determined only through comparison. The parameters and temperatures here are illustrative calculations:
+no physical experiment was conducted, and these values are not presented as measurement results.
 
 To test it, the participants can devise a measurement protocol together: record
 ambient and initial water temperatures and subsequent thermometer readings at
@@ -243,50 +191,23 @@ establish a correct understanding of the process; new measurements or conditions
 can test that account further. These differences let the world constrain the
 computational model. Calling it a simulation does not establish its fidelity.
 
-The return can also change the original question. If the participants discover
-that they care about when the water is ready to drink, they need to specify a
-target temperature, acceptable error, and relevant conditions anew. Person and
-model jointly develop the question, computational model, program, experimental
-comparison, and interpretation. Computation unfolds selected relations;
-observation tests that unfolding against reality. This example connects process,
-persisting objects, computation, and feedback within one world without requiring
-the whole world to fit inside a computer.
+Returning to the problem can also change the original question. If both parties discover that what they really care about is when the water is suitable to drink, they need to restate the target temperature, acceptable margin of error, and relevant conditions. Humans and models jointly develop the problem, computational model, program, and experimental comparison, and interpret the results; computation unfolds the selected relation, while observation lets reality test this unfolding.
+This connects processes, persisting objects, computation, and feedback within the same world.
 
 ## A process exceeds its available model
 
-A history of activity can be organized as an event stream: occurrences connected
-through temporal, causal, and interpretive relations. Perception, interpretation,
-remembering, expression, and action can overlap, depend on earlier occurrences,
-or become explicit at different times. Available records preserve some of this
-history; other activity may never have been recorded. From that history and
-other relevant material, participants form a conceptual model of a person
-or counterpart. Explanations of actual capabilities, experiences, and activities
-need support from that material; the collaboration they want, and the purposes
-and methods they adopt, also involve choice and construction. A shared
-description can therefore help understand existing practice and generate a
-subsequent arrangement. Participants, their histories, and their descriptions
-have different functions. A local model makes selected objects, roles, dependencies,
-and transformations available for a particular inquiry. Giving it a computer
-representation enables selected uses of those relations; it does not contain
-the entire process that generated it. The cooling example selects the temperature
-relation between sample and environment without calculating every water molecule's
-motion. Likewise, the reading interface's version history preserves changes to
-the work, while the person's experience of using it needs its own expression.
-Connecting these sources can recover part of the activity without turning the
-record into the process itself.
+The history of activity can be organized as a stream of events: what happens is connected through temporal, causal, and interpretive relations.
+Perception, interpretation, memory, expression, and action can overlap, depend on prior occurrences, or become explicit at different moments.
+Available records preserve part of this history; other activities may never have been recorded. From these histories and other
+relevant materials, the parties form conceptual models of themselves or their partners. Interpretations of actual capacities, experiences, and activities require evidential support;
+what kind of collaboration they want, and what purposes and methods to adopt, also involve the participants’ choices and constructions. Writing these things as a shared description
+can help both to understand existing practices and to generate the next arrangement. Participants, their histories,
+and descriptions of them each have their own roles.
+A local model makes selected objects, roles, dependencies, and transformations available for a specific inquiry. The cooling example selects the temperature relation between a sample and its environment; likewise, a historical record connects selected relations from life to an inquiry that can be pursued later.
 
-Consider returning to the reading interface after a repair. The current
-external situation may be that the passages now open together. The reader
-may retain a hesitation acquired through earlier failures, and the model may
-still describe the old interface using its records. All three are present
-in a particular sense. The actual interface determines which operations are
-available now. The hesitation is an actual bodily experience whose cause can
-be investigated. The working account establishes what the model currently
-represents. Treating their differences as disagreements about one fact would
-obscure a temporal relation. A reliable record date establishes when it was made.
-Its content can refer to earlier events, and finding a sequence of events
-helps constrain explanations of why the hesitation persisted. Establishing
-the cause also requires examining how those events affect one another.
+The passage from the world to experience, and then to an account of experience, can give rise to three temporal relations at once. A real-world situation has already changed, while the body can carry forward an experience formed in an earlier situation; a working model may also make a judgment about the present based on even earlier records. Each has its own present. The actual conditions of the external situation, the way experience is carried forward by the body, and what the working model represents at this moment each have their own referents. Temporal order constrains how their relations are interpreted; causal judgments must also examine how they affect one another.
+
+This distinction allows self-knowledge to attend both to a person and to their relation to descriptions of themselves. A description may accord with a fact that once existed, or, once it enters a person’s life, it may participate in changing them. The truth of a description, the grounds for adopting it, and the effects it subsequently has must each be considered in relation to the corresponding time and real-world conditions.
 
 Distinguish that model from its expression. A sentence, diagram, paper, or
 program gives a relation a form that can be encountered. Producing and reading
@@ -306,12 +227,6 @@ is selected. Neither construction nor consequence makes every assertion drawn
 from that image true.
 
 ## Screenshot and front end
-
-In the reading example, the first screenshot might show a tidy shelf, while
-the revised interface opens the last-read passage directly. Both are visible
-forms; the difference in available action is what the trajectory must make
-recoverable. Retaining the request and use feedback alongside the two versions
-lets a later reader see why a visually successful arrangement was changed.
 
 A **screenshot** selects a moment and a frame from an activity that continues beyond it. A **front end** makes some of that activity perceptible and available for participation. As images of expression, they pose different questions: what has been selected, and what can a reader or participant now do through that selection? A diagram, prototype, or paragraph can show a relation without displaying every occurrence that produced it. An actual computer interface adds an operational correspondence: a cooling-curve interface can show predictions and measured points, and let the participants change parameters and recalculate. What appears and what an operation changes must be understood together; changing the predicted curve does not change measurements already made.
 
@@ -450,15 +365,7 @@ claims. The sections [Sun, Moon, and Earth](yinyang-and-taiji.md#sun-moon-and-ea
 
 ## Following the trajectory
 
-The distinctions connecting these scientific and philosophical accounts are
-Yinyang's contemporary argument.
-The process premise, jointly formed computational model, and return from actual
-use carry that argument's continuity. Applied to the reading environment, they
-distinguish the work being changed, the record of its changes, and the
-participants' changing understanding. The next question is how earlier
-occurrences remain available without confusing an old report with a present
-condition. [Forming a life trajectory](flow-and-time.md) develops this temporal body
-of the trajectory.
+The processes by which people and models come to know the world become new events in that same world through expression. The relations established here allow the formation of a judgment, the object it refers to, the form taken by its expression, and its later consequences to enter into shared inquiry. The knower persists through change, and knowledge of oneself can likewise persist through externalization, encounter, and revision. [The formation of a life trajectory](flow-and-time.md) continues to develop the specific shape this process takes over time.
 
 ## Sources and their contributions
 

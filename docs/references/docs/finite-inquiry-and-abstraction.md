@@ -2,21 +2,7 @@
 
 [Home](../../README.md) · [简体中文](finite-inquiry-and-abstraction.zh-CN.md)
 
-The shared trajectory has now acquired several connected forms: versions and
-operation traces, expressions of experience, questions and alternatives,
-choices and their grounds. How much of this must be represented and brought
-back into attention for the participants to continue or reflect? Limited
-time, partial access, conflicting material, and costly representations make
-that choice consequential. A history too thin to reconnect a conclusion with
-its sources loses its usefulness; an indiscriminate accumulation can make the
-relevant passage impossible to find.
-
-In the reading environment, the current interface and a summary of the latest
-decision may suffice to resume work. Asking why the layout changed calls for
-the earlier version, the interruption reported during reading, the alternatives
-considered, and the feedback on the revision. These questions need different
-amounts of the same trajectory. Economy concerns what must be recoverable
-for a warranted answer, rather than how small an account can be made.
+**Abstraction is restrained when it preserves the relations on which an answer to a problem depends, at a limited cost in representation and reasoning.** People inhabit a natural world that is constantly changing, and the limits of time, perception, and attention make understanding selective. Yet selection must still answer to what is being studied; omitted relations can enter inquiry through new experience. Abstraction gives these relations a graspable structure, while restraint concerns which structures are worth the cost of understanding, computation, and revision.
 
 A concrete question is: how can one get from the house
 to the windmill? The detailed town and its simple map share the same endpoints,
@@ -37,35 +23,9 @@ Professor Feng Ye's 2023 monograph, §§1.1 and 6.5, examines the distance betwe
 
 ## A retrievable trajectory under finite attention
 
-A useful account can give the present purpose, current understanding, result,
-and unresolved question a compact expression, while links lead back to the
-versions, operations, or feedback that support it. Retrieving one relevant
-episode need not load every episode into the active context. What is left
-outside attention can remain available at its source; what was never recorded
-remains a gap rather than a detail that a fluent summary may invent.
+Describing things as they are now and explaining the history of how they came to be require relations of different scope. Similarly, self-understanding requires being able to reconsider how a judgment arose and how it changed; the content of a current judgment alone is not enough to explain that history. External memory makes it possible to recover, in response to new questions, some material that has temporarily fallen out of attention. It is therefore valuable to preserve relations among materials, while also distinguishing material that can be revisited from activity that was never recorded in the first place.
 
-For the reading case, “direct passage access replaced the shelf” is too thin
-if reflection concerns why the first design seemed sufficient. Retaining that
-it passed an opening test, yet interrupted actual reading, preserves a
-consequential relation between an operational check and the person's purpose.
-Individual rendering details may be irrelevant to that question. If a later
-problem concerns a broken layout, some of those details become relevant again.
-Sufficiency follows the inquiry and can change with it.
-
-The map comparison above specifies the same discipline: retain the crossing
-on which the route depends. The following discussion develops
-its limits. A manageable description does not establish that omitted
-relationships are absent. Selective retention remains answerable to the
-question and the actual episode it is meant to explain.
-
-What must be retained can include a temporal relation. If the bridge closed
-after the traveler crossed it, a map that now shows the closure may help plan
-tomorrow's journey but would mislead if read as a map of yesterday's conditions.
-The traveler may still rely on the memory of that crossing, and the current
-map may be out of date. The condition of the bridge, the traveler's recollection,
-and the map's representation each bear differently on the inquiry. A finite
-account needs to preserve their temporal distinctions wherever the judgment
-depends on them.
+Sufficiency may also depend on temporal relations. The current state of the external situation, the experience retained in memory, and the state described by a representation may each refer to different moments. If the relations among them affect explanation or prediction, they are part of the structure that this abstraction needs to preserve. Understanding of earlier activity and judgment of the current situation can also each draw on different parts of the same history.
 
 <a id="computational-articulation-and-physical-reduction"></a>
 
@@ -89,14 +49,7 @@ representations, and operations. Abstraction preserves the relations that matter
 while setting aside detail whose cost does not help answer the question; its
 adequacy remains open to evidence and use.
 
-A private sinthome can describe in natural language what counts as a current
-question, unfinished work, or useful continuation, for the model to understand
-and act on. A functional description explains what the relevant parts do and
-how their transformations connect. In the reading example, opening the intended
-passage, retaining the current question, and recovering a reason for revision
-are meaningful relations at the level of activity. A claim about the bodily or
-technical mechanisms supporting them needs evidence of those mechanisms.
-The practical account can develop while that investigation remains incomplete.
+A personal sinthome can be described in natural language in terms of what counts as the current problem, unfinished work, or a useful continuation, enabling a model to understand and act accordingly. Functional descriptions explain what the relevant parts do and how their transformations are connected. The concrete relations that sustain an activity can be examined through practical participation. Explanations of the bodily or technical mechanisms that implement these functions, in turn, must be grounded in the mechanisms in question. Different levels of explanation can change one another through understanding and use, or develop independently.
 
 The economy of a representation can be considered at several points in its
 use. Can a reader or a program recover the intended distinctions? What follows
@@ -124,7 +77,7 @@ When sources conflict, an inquirer can distinguish the grounds provisionally acc
 
 Limited time and attention make selection necessary, but do not settle which selection is justified. The current question, the significance of an error, and available evidence determine what deserves investigation. Retain important alternatives in the trajectory while selecting a usable present account. Evidence can later reopen the selection or change the question itself.
 
-Ontological restraint concerns what kinds of relations one commits to; restraint in judgment concerns what the available grounds warrant; economy of representation concerns how much structure helps answer the question. These can support one another without becoming the same mathematical relation. A smaller representation may omit something decisive, while a richer one may add no explanatory gain.
+Ontological restraint concerns which entities and relations one commits to; judgmental restraint concerns how much the available grounds permit one to assert; representational restraint concerns how much structure helps answer the question. Each has its own conditions of judgment. Choices of representation are constrained by the evidence currently available, yet can also change what evidence will be available in the future; the knower’s process of choice therefore has a history of its own. Bringing this process of choice into the inquiry may reveal how earlier abstractions constrained understanding of oneself and the world.
 
 ## Abstraction, premises, and explanatory gain
 
@@ -144,12 +97,7 @@ with a final account of reality.
 
 ## A trajectory ready for shared reflection
 
-The reading environment can now be encountered through an intelligible passage:
-a purpose prompted a construction, operation and use revealed different
-results, candidates were compared, and a revision was tried and judged. Its
-current account can be brief because the relevant history remains retrievable.
-Unresolved explanations and the limits of the records remain part of what
-the participants know about this passage.
+The objects of abstraction also include human beings’ own cognitive activities. The results of an inquiry can be connected to the questions, materials, alternative interpretations, and practical consequences that produced them. The present account can therefore be concise, while reflection can return to it in light of new questions and reorganize the relations within it. For concision to achieve genuine economy, the original process must also be sufficiently accessible for renewed examination. The more the grounds for past choices can be reused or revised in new circumstances, the more history can continue to participate in the knower’s development.
 
 This is the result toward which this part has worked: enough connected living
 material to revisit shared activity, rather than a complete biography or a

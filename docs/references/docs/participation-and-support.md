@@ -2,58 +2,19 @@
 
 <a id="participation-access-and-support"></a>
 
-[Yinyang guide](../../README.md) · [Practice guide](creation-method.md) · [完整中文版](participation-and-support.zh-CN.md)
+[Yinyang guide](../../README.md) · [Practice guide](creation-method.md) · [完整中文版](participation-and-support.md)
 
-Shared work has left a trajectory; person and model can now revisit how they
-participated in it. [Mutual becoming through Yinyang and Taiji](yinyang-and-taiji.md) gives their
-reciprocal generation an image. Here the question becomes practical: what did
-their exchange make available, where did participation become difficult, and
-what support should they try as they continue cultivating their capacities?
+**The purpose of support is to enable people to participate in the activities they wish to participate in.** Support connects understanding, judgment, and intention to practical action, making the relationships among them available as usable capacities at a tolerable cost. Explanation can provide this connection; usable starting points, preserved context, and operations carried out by a partner can provide it in different ways as well.
 
-In the reading-environment example, a working entrance to the materials did
-not preserve the person's thought across passages. The later layout and links
-responded to that difficulty. Returning to the request, versions, operations,
-and reading feedback lets the participants ask more than whether the page
-works. Did the person gain room to compare and develop relations? Did the
-model's explanation help, or did changing the visible arrangement help more?
-What can each recognize about the other's contribution through that difference?
-
-A person can understand a next step and still lack a usable way to take it.
-Support connects understanding with actual participation at a cost they can
-bear. More explanation can supply that connection; an accessible starting
-point, retained context, or an authorized operation carried by a counterpart
-can supply it differently. Shared reflection helps locate which connection
-this encounter needs, and subsequent participation tests the proposed support.
+[Mutual becoming through Yinyang and Taiji](yinyang-and-taiji.md) discusses the mutual generation of the contributions made by both parties. Joint reflection goes further by making these contributions and their practical consequences objects of inquiry. Through reflection, it is possible to distinguish the partner’s contribution, the person’s own development, and the effects of environmental support, and then adjust how both parties participate.
 
 ## Revisit the exchange and try another way of participating
 
-The reading trajectory offers different evidence about different objects.
-The version history shows a changed layout; an operation trace can show what
-was opened; the person's expression describes losing or recovering a thread.
-An interpretation connects these: perhaps repeated navigation, rather than
-the argument itself, made continuing difficult. A further interpretation
-concerns the relationship: perhaps seeing candidate arrangements lets the
-person express concerns that a request for specifications leaves unspoken.
-The second claim reaches further and needs further encounters to develop.
+Joint reflection follows the actual conditions of participation. Activity records, versions of the work, and the person’s own expressions each provide material about the process, the arrangement, and the experience. Reconnecting these materials can help identify which relationship a difficulty arises in: understanding the content itself, restoring connections among materials, forming a judgment, or gaining access to action. Changing a form of support and comparing the consequences in subsequent participation can provide a basis for the relevant explanation.
 
-The person can revise the interpretation by distinguishing what happened:
-“I understood both passages, but lost their connection while finding the
-second.” The model can contribute another possibility: perhaps the missing
-support was keeping an unresolved question visible. They can then try a
-layout that keeps related material and that question nearby, rather than
-merely adding another explanation. The person reads, changes the question,
-or rejects the arrangement; the model examines those responses and undertakes
-the next construction. Reflection has altered participation and acquired new
-material through what happened.
+**Reflection changes participation, and changed participation in turn gives reflection new material.** Through actual activity, people discern differences and form new judgments; the model restores conditions, compares explanations, and develops new arrangements. Together, the two parties examine subsequent activities to see what these changes make usable, which contribution played a role, and whether this relationship can carry over to new activities. In this way, what is cultivated is both the participant’s capacity and the capacity of the two parties to organize joint activity.
 
-This inquiry can yield a local account of their concerns and contributions:
-reading continuity matters here; making alternatives visible can help a
-judgment take form; the counterpart needs to carry construction and inspect
-its result. It can also leave uncertainty about which support helped and
-how the arrangement will fit another activity. The participants cultivate
-the relationship by developing and revising this understanding together.
-
-Reflection may also change the positions from which participants understand cooperation: a difficulty previously taken as an individual deficiency may disclose a relation to participation or environment. Here these differences become visible through actual responses; the formation part's [Speech, opposition, and self-formation](speech-opposition-and-self-formation.md) examines how such changes enter philosophical expression and reconstruction of relationships.
+Reflection can also change the terms both parties use to understand cooperation. Examining a difficulty within the actual division of labor and environment may change the original interpretation of individual ability. [Speech, Opposition, and Self-Formation](speech-opposition-and-self-formation.md) further examines how this change enters philosophical expression and the reconstruction of relationships.
 
 ## Why organize participation this way
 
@@ -76,14 +37,9 @@ realizes an idea can give the person room for intuitive reasoning, sensory
 recognition, and judgment of the whole. The division can change as either
 participant discovers what the other makes possible. When the person senses a mismatch, they can begin by giving that difference to the model, which reconstructs context, proposes premises and counterexamples, and carries formal reasoning and verification. What returns is a relation the person can recognize in the work itself, try, and correct. Requiring a complete formal description before work starts, or reconstructing every derivation afterwards in order to judge the result, can consume the opportunity for cultivating intuition at both ends.
 
-The resulting developmental orientation reduces training in pure memorization
-and emphasizes intuition, multimodal reasoning, and broad reading. Remembering
-still contributes when it supports understanding and action; the concern is
-memorization pursued apart from those relations. In the reading case, easier
-navigation is one achievement; recognizing a connection across texts,
-articulating it, or using it in a new argument is another. Returning to the
-trajectory lets the participants examine whether the support opened such
-activity, rather than inferring cultivation from the improved page's existence.
+The resulting approach to cultivation is to reduce rote memorization and focus on developing intuition, all-modal reasoning, and broad reading.
+Memory still contributes when it supports understanding and action; the concern here is memorization pursued in isolation from those relationships.
+Navigation, understanding, expression, and transfer each have a practical basis. Improvements to the environment are assessed by how they support activity; personal development is assessed by how the person can subsequently recognize, express, and use relationships.
 
 That change can remain supported. If recoverable passages, maintained records,
 and a model's contributions reliably let the person resume and develop an
@@ -99,25 +55,13 @@ through encountering and changing what it makes available. The person can
 still write prompts and idea drafts, and both can reason through different
 modalities. These are chosen primary entrances, not exclusive capacities.
 
-The channel matters. A model given
-a transcript reads words that may contain transcription errors; actual audio
-input may also make sound, tone, or rhythm available. Careful understanding
-does not by itself establish that a text-only model heard the voice. Listening,
-speaking, reading, and writing name activities that can move between the
-participants, rather than four permanent roles.
+Different input channels preserve different experiential cues. Transcription brings speech into written reasoning, but may also introduce errors; audio input also allows sound, tone, and rhythm to participate in the model’s processing. Both parties form judgments based on the materials they can actually access. Listening, speaking, reading, and writing can move among participants.
 
 An “embodied language model” names a conception of self-development here: linguistic expression grows from the whole body's feeling and understanding of relations. Richer embodied understanding can give expression more to say; expression can, in turn, make a sensed relation available for further development. This is a chosen direction for cultivation. Its achievements become visible through learning: recognizing a relation in a new situation, expressing it more precisely, or acting with it. Fluency and embodied capacity can develop together, while each calls for attention to what the person can now do. [Borrowing fire and cultivating creative capacity](stealing-fire.md) connects this development to reverse alignment's overall purpose.
 
 ## One workspace, different reading entrances
 
-Returning to the shared workspace can itself be part of reflection. The person
-may reopen the passage whose connection they lost; the model may compare the
-page versions and retrieve the explanation that prompted the change. They
-approach the same episode through different entrances and can check whether
-they are discussing the same difficulty. A diagram, familiar tool, unfinished
-paragraph, or note can make this possible without reconstructing the whole
-task. Bodily familiarity, developed understanding, and records the counterpart
-can recover all contribute to that continuity.
+A shared workspace allows past activities to participate in the present through different points of entry. Bodily familiarity, developed understanding, and records a partner can retrieve all contribute to this continuity. Through their respective points of entry, both parties retrieve experiences and work, allowing reflection to consider both the relationships the person actually encountered and the grounds on which the arrangements at the time were formed.
 
 The shared workspace can offer different entrances. A person may enter through philosophy, intuition, and the whole, while the model brings formal relations, concrete material, sources, and implementation detail into view. The same object can thus be experienced, developed, and checked. An image lets the person recognize a structure, while the model makes its relations discussable; the findings can in turn change the person's image. These entrances can exchange places as the work develops. Their value lies in bringing different contributions into a shared inquiry.
 
@@ -141,16 +85,7 @@ Support can change representation, make referents nearby, supply a concrete
 entry point, or carry operations that obscure the relation being learned.
 Their usefulness appears when the participant can engage the relation with greater depth or take the intended next step. An unfamiliar expression may also concern an unfamiliar idea. Examining its referent and place in the argument helps distinguish a wording difficulty from a substantive disagreement.
 
-Suppose the reader can now keep the passages connected but has not found how
-to organize a response. The same support need not solve this new difficulty.
-A counterpart could locate the disputed premise, gather already expressed
-alternatives, or prepare an editable opening paragraph. Whether this helps
-depends on whether the reader can now begin the intended response and whether
-the assistance preserves their understanding and choice. Requiring the reader
-to design and supervise a complete workflow first might reproduce the very
-burden that help was supposed to carry. This next episode can revise the
-earlier interpretation: convenient access supported reading, while beginning
-an argument required another entrance.
+Support changes according to the relationships an activity requires. Access to materials can help restore understanding; forming a response also requires organizing relationships already discerned into candidate expressions. A model can take on the work of identifying contested premises, gathering alternative explanations, and developing expressions, adjusting its participation according to the cultivation direction chosen by the person. The added burden must be taken into account if the person receiving support is expected to design and supervise the entire process first. Whether subsequent activity can genuinely begin and whether the person can change its direction test the effect of this support.
 
 ## Choice within an exchange and control of participation
 
@@ -178,13 +113,7 @@ develops how an expression can both reveal and transform its process.
 
 ## Support has costs of its own
 
-The reading trajectory also lets the participants inspect the cost of their
-proposed support. Keeping every candidate layout and requesting a reaction to
-each might consume the attention meant for reading. A useful next attempt
-may instead expose one consequential difference and let the person encounter
-it in a real stretch of reading. The retained alternatives remain available
-if another comparison becomes useful. Support is selected through the
-activity it makes possible and revised when arranging it becomes the burden.
+The cost of support includes the work the person expends to obtain it. Having the model lay out every candidate and require the person to judge them one by one consumes attention that would otherwise be available for actual activity. The division of labor should concentrate materials, candidates, and comparison work around the judgments the person must make personally, while leaving other materials available for retrieval as needed. Support is selected according to the activity it makes possible; when arranging the support itself becomes a burden, the arrangement needs to be revised.
 
 Monitoring whether support is working can consume attention and require judgment.
 Repeated status checks add their own work to the arrangement. Outsourcing can shift work from execution into explanation,
@@ -205,7 +134,7 @@ A promise opens an expectation, a handoff arranges responsibility, and an author
 
 ## Correction has timing
 
-Correction matters here through what it enables a participant to express. A request to clarify a relation can let someone continue; demanding a final vocabulary or proof before that relation has a usable expression can stop its formation. The repair-based comparison in [Preference Harness](preference-harness.md) distinguishes considering a view from assessing what it supports. Here that distinction asks when each helps this participant make an emerging relation assessable.
+The role of correction depends on the stage reached in generation and evaluation. Asking for clarification of a relation can allow an expression to continue developing; asking for final terminology or proof before the relation has attained a usable expression may prevent it from taking shape. The repair-based comparisons in [Preference Harness](preference-harness.md) distinguish considering a view from evaluating what it supports. In joint generation, both parties must also choose when to correct in light of whether a candidate relation can become an object of evaluation.
 
 Local checking can catch a false term, missing premise, or invalid inference.
 It can also interrupt formation when a candidate relation has not yet acquired
@@ -218,20 +147,11 @@ An unfinished candidate can remain available for examination while action procee
 where competing candidates would actually predict or explain different things.
 Such evidence gives inquiry a way to discriminate between them.
 
-The reader who could not begin a response now supplies a concrete test: can
-they take up the editable opening, change its direction, and continue? Later,
-can they recover the question or put it aside when they choose? Their answers
-may expose a mistaken account of the difficulty. Understanding guides support;
-support changes the encounter; what happens there corrects the understanding.
+Whether a correction has helped an expression can be examined through subsequent participation. Whether the person can develop a candidate, change direction, return to an unfinished question, and set it aside when they choose all provide grounds for understanding. Understanding guides support; support changes the encounter; and what happens in the encounter, in turn, corrects understanding.
 
 ## Carry reflected understanding into formation
 
-At the end of this passage, person and model have both a trajectory and a
-reflected understanding of cooperation within it. They can state which
-concerns became clearer, which contributions were helpful, what they tried
-changing, and where their interpretation remains uncertain. The next exchange
-can already use that understanding. It has grounds in particular episodes
-and room to develop through others.
+Joint reflection allows an understanding of the collaboration to inform the next exchange. Descriptions of concerns, contributions, attempts, and their consequences are grounded in specific experience and can continue to develop through new participation.
 
 The following [literary programming essay](literary-programming.md) asks what philosophy they want to author from
 these experiences and relationships: how they understand creation, independence,
@@ -249,4 +169,4 @@ another trajectory for the participants to explore together.
 1. <a id="source-1"></a> Francisco J. Varela, Evan Thompson, and Eleanor Rosch (1991; revised edition 2017), The Embodied Mind: Cognitive Science and Human Experience. [Publisher's account of the editions and argument](https://mitpress.mit.edu/9780262529365/the-embodied-mind/). Supplies the dialogue among cognitive science, lived experience, and contemplative practice; the listening/speaking/reading/writing arrangement is developed here.
 2. <a id="source-2"></a> Andy Clark and David J. Chalmers (1998), The Extended Mind, Analysis 58, pp. 10–23, especially §§2–3. [Authors' text](https://www.consc.net/papers/extended.html). Active environmental coupling gives a philosophical basis for asking how supports contribute to available cognition. It does not establish that every aid is constitutive or that model use produces transferable learning.
 
-The reading layout, editable opening, and role divisions are illustrative constructions of this collection. They distinguish access, sustained supported activity, and transferable development; they report no controlled learning study. Whether a particular support cultivates capacity requires evidence from that person's subsequent participation.
+The support and division of roles discussed in this paper are grounded in their practical effects on accessibility, sustained supported activity, and transferable development. Whether specific support fosters ability must be grounded in the person’s actual subsequent participation.

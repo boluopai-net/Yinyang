@@ -1,12 +1,12 @@
 # Personal recursive self-improvement in economic reality
 
-[中文](economic-personal-rsi.zh-CN.md)
+[中文](economic-personal-rsi.md)
 
 As borrowed fire grows stronger, where should a finite person invest their time? [Personal recursive self-improvement](literary-recursive-improvement.md) makes the methods producing improvement themselves improvable; economic reality also calls for choosing which capabilities are worth developing. Learning takes time, bodies need practice, and tools need maintenance. Even a learnable capability competes with other uses of those resources: mastering it personally, accessing it through a model, or cultivating a complementary capability can produce different returns.
 
 ## The body connects forms of understanding within one action
 
-Human embodied reasoning connects vision, sound, touch, movement, affect, memory, and language. Picking up a cup involves weight, posture, and purpose together; listening involves words, tone, relationship history, and the immediate situation. Participants actively change their viewpoint, try an action, and adjust to the response. Multimodality here is coordination between perception and action within a continuing encounter between body and environment.
+Human embodied reasoning runs through vision, sound, touch, movement, emotion, memory, and language. Perception and action jointly organize multimodal experience: by changing their vantage point, trying out actions, and adjusting in response to feedback, participants can discover relations that were not initially apparent. The body’s ongoing encounters with the real world are a condition for this understanding to take shape.
 
 Robotics research already connects vision-language models to action and whole-body control. DeepMind's 2026 Gemini Robotics 2 report presents progress alongside continuing work on movement speed and manipulation precision and speed [[3]](#source-3). This makes the essay's near-term judgment concrete: sustaining broad, reliable embodied participation affordably in changing real environments remains a capability to realize and test task by task.
 
@@ -45,13 +45,7 @@ institutions, and infrastructure change the available combinations.
 Transferring supervision and maintenance to others also changes the overall
 cost. The division of work can thus alter the opportunities available later.
 
-These perspectives meet in one activity. Having a model implement something
-may reduce immediate linguistic and control demands, making continued design
-more inviting; added expense or verification work for collaborators changes
-the overall benefit. Experience identifies differences needing explanation,
-research and results test that explanation, and social conditions shape
-sustainable combinations. Allocation thereby concerns understanding,
-relationships, recovery, and freely available life as well as output.
+Three forms of inquiry converge around the same activity. The allocation of workload and cognitive control affects the opportunities for participation that people actually have, as well as the costs and work borne by others. Human experience helps identify differences that need explaining; research and practical outcomes test explanations; and social conditions determine which arrangements can be sustained. This means that resource allocation attends simultaneously to outputs, understanding, relationships, recovery, and discretionary time.
 
 ### Society responds to models of itself
 
@@ -83,14 +77,8 @@ the person wants and the activities that are actually feasible.
 | Bodily energy and recovery | Which postural, sensory, and movement conditions sustain participation? | Bodily experience, actual persistence, and recovery. |
 | Money and accessible resources | Can tools, equipment, services, and maintenance remain available? | Actual expenditure, service conditions, and accessible opportunities. |
 
-These conditions have different units, functions, and timescales. Another
-service may save operating time while adding selection and supervision; an
-hour of rest may alter participation over the next several hours. Comparison
-first preserves these differences, then makes a purpose-specific tradeoff.
-The figure's arrows express relations between investments and consequences;
-the paths can be combined. Personal RSI further asks whether later practice
-better identifies worthwhile activities, selects support, and enables
-completion, recovery, or stopping.
+These conditions each have their own units, effects, and time scales. Buying one more service may save operating time, but it may also add choices and oversight; an hour of rest may alter the conditions for participation over the following hours. Comparison first preserves the differences among these items, then makes trade-offs in light of specific purposes. Multiple inputs can support one another and jointly alter the conditions for subsequent activity.
+Personal RSI involves a further comparison: whether, in the next round, one will be better at recognizing worthwhile activities to invest in, choosing support, and completing, recovering from, or ending them.
 
 ### Give a research plan several independent grounds
 
@@ -103,13 +91,13 @@ A research plan can connect what someone wants to investigate with what they can
 | Ability | What can the person currently understand, judge, or produce, with which support? | Work samples and performance on the relevant task. |
 | Economic opportunity | Which contribution has accessible demand and support? | Actual requirements, resources, prospective exchange, and costs. |
 
-Suppose someone is interested in a research question, has a reliable writing habit, and needs more practice evaluating evidence. A model can organize sources and build a comparison while the person examines the decisive cases. The plan can set a bounded piece of writing, the support it needs, and an occasion to reconsider the allocation. Whether that work has an economic use requires its own inquiry into available opportunities. The next attempt then tests both the work and how well the plan distinguished these conditions. This is a practical use of the distinctions, with evidence still needed for explanations of why a particular person persists or stops.
+Planning brings four kinds of grounds back into actual activity: choosing which abilities to cultivate personally, which research tasks to assign to models, and what conditions are needed to sustain the work. Subsequent work can test what this division of labor has achieved; the trajectory of participation can help explain how interests, habits, and abilities change; and actual social needs and accessible resources provide independent grounds for economic use.
 
 ### Make complementarity a testable division of work
 
-Consider someone designing an interface for use while moving. They walk, hold the device, and notice environmental sound and visual interference, discovering an interaction difficulty absent from a static screenshot. A model develops that observation into candidate layouts, working prototypes, and checks. Actual use then determines which changes help. Situated participation and design judgment contribute on the human side; model support makes alternatives easier to generate and realize.
+Complementarity takes shape when one party’s contribution enables the other to attain a relation that was previously unavailable. People personally perceive, manipulate, and judge real-world conditions, providing models with material that can alter their prior assumptions; models elaborate these findings into candidates that can be compared, tested, and implemented. Only when the work returns to the activities of the person and other users is there an opportunity to test whether the earlier observations and division of labor truly contributed.
 
-This arrangement can fail. Intuition can misjudge, models can omit conditions, and practice can cost much while yielding little. Compare the complete activity: its result, what the person can subsequently do, the recovery, supervision, and maintenance that support requires, and costs borne by others.
+The object of comparison should be the activity as a whole. The value of a division of labor is jointly affected by what results it achieves, what the person can subsequently do, how much recovery, oversight, and maintenance the support requires, and what costs others bear. Since the purpose of participating personally is to develop selected abilities, this should also be assessed through the person’s subsequent participation.
 
 Local cultivation and cooperation with others can also proceed at different rhythms. Keeping questions, context, and corrections continuous with the model lets a person develop a useful arrangement without translating every intermediate step into an institutional form. Actual dependencies, commitments, and consequences determine when coordination with others is necessary. For a shared assessment, temporarily align the task, time, tools, and assistance to its conditions. Performance under those conditions and performance with one's ordinary support answer different questions about capability. Both matter economically, as do the costs of keeping that support available and the work it may create for other people.
 
@@ -162,7 +150,7 @@ From the standpoint of continual learning, the return on practice becomes clear 
 
 The same hour can be spent practicing the distinctions and judgments that have a chance to **transfer**. Several situations may look different and still share a relationship that helps explain them. The person practices recognizing it, saying in ordinary language what makes it apply, and judging a similar-looking case whose conditions call for a different conclusion. The comparison can develop intuition for where the relationship holds and where it breaks. Later use on unfamiliar material tests whether the distinction carries over, and feedback can reveal a condition the person overlooked. See [how a life trajectory supports continual learning](flow-and-time.md#how-continual-learning-happens).
 
-To cultivate broadly useful judgment, the person can spend a short period of focused practice on a difficult judgment that recurs across tasks. A person can, for example, practice noticing when a result follows from its premises but a premise misrepresents the situation, then put that discrepancy into words. They then return to ordinary activity, where that distinction can become an intuitive guide to asking questions and assessing a model's answers. Later feedback and new cases can refine the intuition even as the tools change. The person can draw on the model's specialized formal skills where it supplies them reliably and train for lasting proficiency in the skills they need to exercise themselves.
+To learn “the most general things” is to prioritize cultivating relations and distinctions that can shape judgment across different tasks. The validity of formal derivations and the degree to which their premises fit actual circumstances each require testing. Models take on the formal work needed for the former, while the person practices the latter through natural language and embodied activity. Later feedback and new cases can revise this intuition, and performance on unfamiliar problems can help determine how far it transfers. Reliably calling on specialized formal abilities means that more of the investment required for long-term practice can go toward abilities the person chooses to develop personally.
 
 **The direction chosen here is to develop embodied, multimodal reasoning in real situations, use capabilities that models can already provide reliably as tools, and revise the division of work as technology and society change.** This personal RSI measures its gains in actual life, turning finite investment into understanding, judgment, and action that remain available for further use.
 

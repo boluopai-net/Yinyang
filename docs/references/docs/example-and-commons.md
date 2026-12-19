@@ -1,22 +1,22 @@
 # From adoption and combination to creating your own work
 
-[Home](../../README.md) · [Skill entrypoint](https://github.com/boluopai-net/Yinyang/blob/main/skills/yinyang-empty/SKILL.md) · [简体中文](example-and-commons.zh-CN.md)
+[Home](../../README.md) · [Skill entrypoint](https://github.com/boluopai-net/Yinyang/blob/main/skills/yinyang-empty/SKILL.md) · [简体中文](example-and-commons.md)
 
-The preceding path has moved through borrowing capabilities, jointly accumulating a trajectory, reflecting on relationships, authoring philosophy, distilling models, and forming and testing a personal arrangement. Works and methods left along the way can become resources for others. The next question is what deserves sharing and how another creator can continue from their own life.
+**One person’s creation can become a condition for another person’s creation.** The works and methods left along the way—borrowing capacities, traces of shared accumulation, reflecting on relationships, writing philosophy, refining models, and forming and testing personal arrangements—can enable others to begin their practice from a different starting point. This is also where shared value lies: another creator can bring these things into their own life, form relationships the original author had not yet imagined, and let new gains return to their lives together.
 
 Everyone arrives with experiences, questions, loved works, and intellectual resources of their own. This collection can be one reference among them: examine how a concrete example gives understanding a form, select useful parts, or follow it toward other materials, other people's practices, and one's own life. The sources and direction of creation can extend far beyond this example.
 
-[The division of cognitive labor and negative feedback](cognitive-complexity.md) carries the preceding allocation question into this choice: what do you want to understand and practise yourself, what can remain available through retrieval, and what can a model carry? A shared work can support any of these uses; the reader's later participation shows what it makes possible.
+[Cognitive complexity](cognitive-complexity.md) carries the preceding allocation question into this choice: what do you want to understand and practise yourself, what can remain available through retrieval, and what can a model carry? A shared work can support any of these uses; the reader's later participation shows what it makes possible.
 
 Model companies and humanity continue the Promethean work of acquiring fire; individuals can already make things with the fire available to them. The essays, diagrams, methods, and Skills here are some among many available resources. Yinyang gives an understanding of a person, a model counterpart, and their relationship a developed philosophical and literary form, then gives it practical effect. It offers an attempt already made for readers to examine alongside the other resources they bring.
 
 ## A form that can be rewritten
 
-You can first select relevant [Core views](core-views.md) and use them to configure
-a fitting personal environment. Writing an
-original philosophy or article is a choice of interest, rather than the required
-destination of that use. The [use statement](https://github.com/boluopai-net/Yinyang/blob/main/README.en.md#intended-use-and-mental-health)
-distinguishes this work from psychological self-help.
+Philosophical expression gives practical arrangements direction; the understanding adopted may come from one’s own creations or from selecting among existing ideas.
+You can start by selecting relevant parts of [Core Views](core-views.md) to configure a personal environment suited to you.
+Whether to write original philosophy or essays is a matter of interest, not a necessary endpoint of using these materials.
+[Use and Mental Health Notice](https://github.com/boluopai-net/Yinyang/blob/main/README.md#用途与心理健康说明)
+Distinguish this work from self-help.
 
 If you choose to write your own philosophy, your trajectory and shared reflection can supply material. Philosophical concepts, literary images, argument, and dialogue develop an understanding of the world and relationships worth sustaining. Distill that philosophy together with living material into working models and bring them into the actual environment. Once formed, a clearer philosophical expression can revise an existing model, while private reflection and actual use can supply questions for the next essay. Formation's dependencies and subsequent reciprocal revision thereby retain their distinct contributions.
 
@@ -28,16 +28,11 @@ environment. Both routes preserve the six functions and require reading their
 complete answers together. Person, counterpart, and interaction remain distinct
 subjects, with direction, realization, and revision connecting their use.
 
-Sources retain their authorship and evidence owners. Derived Personal accounts
-can use native consolidation and maintained pages without a complete manual
-summary stage. Personal's four groups retain substantive, readable topic
-articles; observations work backstage. A writing-help model, for example, can retain useful cooperation
-implications while the original episode and unresolved explanations remain
-reachable at their private owners. Each adopted version forms its own content;
-a copied portrait does not supply actual understanding. The
-[revision method](../formation/revision-method.md) connects native formation, result
-checking and environmental changes. Public distribution contains no private
-accounts or supporting originals.
+Sources retain their authors and evidence stewards. Derived Personal descriptions can use pages that are integrated natively and maintained over time; there is no requirement to first write a complete summary by hand.
+The four Personal theme groups retain readable articles with substantive content, while Observations work in the background.
+Work descriptions draw on these private materials for the understanding needed for collaboration; the materials and unresolved interpretations remain with their original owners for further inquiry.
+Each adopted version forms its own practical content; copying a profile cannot provide understanding. [Revision Method](../formation/revision-method.md)
+Connect native formation, outcome checks, and changes in the environment. Public distribution does not include private descriptions or supporting originals.
 
 A person can make a website for their philosophy while keeping the complete
 personal model private. Public philosophy is an authored work and a selected,
@@ -73,13 +68,11 @@ Yinyang does not.
 
 ## Adopt, combine, or author anew
 
-Adoption grounds Yinyang's maintained form in your actual circumstances and
-revises its accounts through your use. Combination takes selected resources
-into another arrangement: borrow an essay, recombine methods, or replace an
-image. Independent authorship can begin with a question encountered here and
-follow it into other authors, traditions, research, and experience, leaving
-this example behind. These possibilities can overlap as questions develop.
-Let the relation you want to express determine what you carry forward.
+**A work’s form can be inherited, but its direction must still develop from the person who adopts it and their circumstances.**
+Adoption means grounding the forms currently maintained by Yinyang in one’s own practical circumstances, revising descriptions through use. Composition
+means bringing selected resources into another arrangement: drawing on an essay, recombining methods, or replacing imagery. Independent creation can
+begin with questions encountered here and move toward other authors, traditions, research, and experience, leaving this example behind.
+As questions develop, these possibilities can overlap. Let the relationships you actually want to express determine what you carry forward.
 
 A model can find material, compare interpretations, and construct works; the
 person contributes perception, expression, and judgment. Neither needs to
@@ -99,11 +92,9 @@ traceable. Creative authorship can find another organization. Personal source ma
 
 ## Independent works in conversation
 
-This is a personal collection maintained by its author. Readers can write their
-own philosophy or other kinds of articles in their own publishing space, then
-mention or link this repository and the particular work they are answering.
-A reading response, criticism, technical account, or differently organized work
-can enter this conversation without being incorporated into the author's collection.
+The independence of personal creation and the possibility of sharing arise from the same relationship: once a work enters another person’s practice, they can take it toward new questions and bring new gains back. This is an author-maintained personal collection. Readers can write philosophy or other kinds of essays in their own publishing spaces,
+then mention, cite, or link to this repository and the works they respond to. Responses, critiques, technical explanations, or creations organized differently
+can meet here without being merged into the author’s collection.
 
 Use an [Issue](https://github.com/boluopai-net/Yinyang/issues)
 to ask a question, discuss a correction or suggestion, or share a relevant work.
@@ -112,13 +103,7 @@ documents, and recordings. The author maintains its changes and publication [[2]
 The [conversation guide](https://github.com/boluopai-net/Yinyang/blob/main/README.en.md#feedback-and-license)
 explains these entrances.
 
-“Knowledge communism” names the aspiration to shared creative capacity here:
-make intellectual means available and support others in making their own
-works. The fellowship can include different commitments. A contribution may
-add a use, expose a failed premise, or develop a form its first author did not
-imagine. Sharing can connect independently maintained works through discussion,
-citations, links, and reusable methods without merging them into one philosophy.
-Public discussion and attribution make these connections traceable. Rapid revisions to one's own method can require friends who adopted it to repeatedly migrate their work and learn new interfaces. The timing of sharing among friends should account for both the capacities it makes available and the costs it asks them to bear. Each can cultivate their own practice, coordinate according to actual commitments and dependencies, and exchange sufficiently reliable works when their purposes meet. Local innovation can then continue while the encounter itself becomes an opportunity for joint cultivation.
+“Knowledge communism” here expresses a desire to share the capacity to create: to make intellectual resources available and support others in making their own works. One person’s development thereby enters into the conditions for another’s development, and a shared capacity to create can grow from lives each person maintains for themselves. People pursuing similar aims can hold different positions. A contribution may open up a new use, point out an untenable assumption, or develop a form the original author had never imagined. Sharing can take place among works that each person maintains, with connections established through discussion, citation, links, and reusable methods, without requiring them to be merged into a single philosophy. Public discussion and source attribution make these connections traceable. When someone rapidly updates their methods, friends who have adopted those methods may have to migrate their work repeatedly and rethink their interfaces. In deciding when to share among friends, one should consider both the capabilities this gives the other person and the costs it asks them to bear. Each cultivates their own work, coordinates with others according to actual commitments and dependencies, and, when there is a shared purpose, exchanges works reliable enough to sustain local innovation while making the encounter itself an opportunity for shared cultivation.
 
 This commons has concrete terms of reuse. The public repository can be read
 and downloaded without approval. Yinyang's [Personal and Internal Use License

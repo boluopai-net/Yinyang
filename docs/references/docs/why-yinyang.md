@@ -1,15 +1,10 @@
 # Why write a personal philosophy
 
-[简体中文](why-yinyang.zh-CN.md)
+[简体中文](why-yinyang.md)
 
 ## A complex Harness needs a shared direction
 
-Personal philosophical writing develops a broader practice here: people express,
-develop, and revise their understanding of world and life through their own
-works. Essays, stories, music, designs, and programs can all carry this activity.
-Philosophical reflection articulates relevant meanings, values, and reasons,
-making the relations among works, a writing partner, and an environment
-available for understanding and change.
+This essay develops, from personal philosophical writing, a broader practice: people express, develop, and revise their understanding of the world and of life through their own work. Essays, stories, music, design, and programs can all carry this activity. Philosophical reflection articulates the relevant meanings, values, and reasons, making it possible to understand and change the connections among the work, writing partners, and environment. People, partners, and these works all exist in the same changing world. A person writes down an understanding of themselves, then uses that understanding to organize their life; the experience that results can, in turn, change their self-understanding. Personal philosophy both expresses a person’s life and participates in generating it.
 
 A computer environment takes up activities from the life someone is living. What to buy, how to consume and invest, whom to talk with, what to learn and create, and which relationships to sustain involve needs, pleasures, hopes, and choices. A person brings some of these into conversation; a model helps understand them, find information, and shape tools and instructions through which they can act. What happens in use returns to life and can change both the arrangement and the understanding that guided it. A personal computer environment condenses selected relations from that life.
 
@@ -30,22 +25,9 @@ for organizing work. A person and model can participate in that description
 at relevant levels while retaining their bodily conditions, mechanisms,
 capacities, and responsibilities.
 
-The person enters the later argument already as such an agent. Borrowed
-capacities broaden existing participation: they can understand and revise
-purposes, enlist models, records, tools, and relationships, turn conceptions
-into action, and adjust through consequences. What forms here is a personal
-philosophy: an expressed worldview and direction for living whose practice
-reaches across the environment.
+People are already such agents. Borrowed capabilities broaden existing participation: a person can understand and revise their aims, draw on models, records, tools, and relationships to turn ideas into action, and adjust in light of the consequences. What is to be formed here is a personal philosophy: expressing one’s worldview and direction in life, and letting them run through one’s environment in practice.
 
-“Becoming fire” is the broader generative image of the series: through
-participation, borrowed intelligence enters one's understanding, judgment,
-creation, and life, allowing further initiation and generation. Existing
-agency is this direction's starting point; developing enjoyment, understanding,
-and creation also takes becoming fire beyond execution. A shared direction
-therefore asks both how the environment helps someone complete the present
-work and what capacities for further understanding, judgment, and creation
-that work leaves them. The latter question gives this site's “reverse
-alignment” its direction.
+“Becoming fire” is the broader generative image of the series as a whole: through participation, borrowed intelligence enters one’s own understanding, judgment, creation, and life, enabling a person to continue initiating and generating. Existing agency is the starting point for this direction; the growth of enjoyment, understanding, and creation also makes becoming fire more than the capacity to execute. A shared direction must therefore answer two questions at once: How can the environment help people complete the task at hand, and what capacities for further understanding, judgment, and creation does this work leave them with? The latter question points toward what this site calls “reverse alignment.” The model takes on the reasoning and implementation it excels at, giving people the opportunity to begin from their own perception, intuition, and expression, and then to enter the next activity with the resulting elaboration and correction. Both the capacity for judgment that a person gradually develops for themselves and the capacity for action sustained by a reliable environment belong to this kind of cultivation; a person may also choose to delegate the entire task and receive a finished work or free up time for life.
 
 This direction also calls for examining the pictures that organize it. If
 “becoming fire” means always pursuing the newest model or continually increasing
@@ -61,9 +43,9 @@ surrounding life as well as develop capacities already selected.
 
 Assigning a role to a model is a convenient way to organize behavior. “You are a professor” calls on the knowledge, language, and ways of teaching the actual model can bring to that role. How the professor participates also depends on whom they face and what is happening.
 
-Two people come to the same professor. One is new to the subject and needs examples to form basic distinctions; the other knows the theory and wants to discuss a counterexample. Even if both ask the same sentence, suitable answers may be entirely different. The first may need a situation they can work with; the second may need to examine a hidden premise. The role organizes a stance and the use of available capacities; the relationship determines how those capacities enter the work at hand.
+Roles organize stance and the use of existing capabilities; relationships determine how those capabilities enter the work at hand. In teaching, the learner’s developing understanding and the capabilities they are seeking to build determine whether the teacher should clarify basic concepts, unfold an implicit argument, or help test a counterexample. The same question can have different meanings depending on a person’s stage of learning and aims.
 
-If the model knows only its own role, it can fill out the conversation only with an imagined student. The actual person may then feel: the answer is professional, but it has not responded to what I really want to do. So the other participant must also be written in: what they already understand, what they want to develop, how they participate, what confuses them, and how the present request carries their purpose forward.
+If a model knows only its own role, it can only fill in the conversation using its understanding of learners in general and the immediate wording. Even an answer that draws fully on the teacher’s knowledge may miss what the learner is actually trying to understand. So another participant must also be brought into the picture: what they already understand, what they want to develop, how they participate, what confuses them, and how the request at hand connects with their aims.
 
 This is also why giving the model an agent identity alone is insufficient. **A role capable of working together needs to understand both whom it encounters and what relationship the two participants are forming.**
 
@@ -85,7 +67,7 @@ Reading psychological literature or collecting self-reports does not produce an 
 
 Philosophy and engineering here contribute together to understanding the person's experience and intentional orientation: what matters to them, what their wishes are directed toward, and how they understand events. Event history, philosophy, and personal material are condensed into personal models suited to the collaboration. The aim is a better-grounded initial environment design with less blind trial and error, calibrated through actual use. [A personal account adequate to its use](metaphor-and-self-revision.md#a-personal-account-adequate-to-its-use) develops this connection.
 
-A model of the person allows their experiences, preferences, and direction of development to enter the collaboration. For example, if someone is good at noticing that a whole arrangement does not fit but is unwilling to organize operational details one by one, that way of participating should affect the division of work. An understanding of the model helps arrange the contributions it is suited to make: unfolding relationships, investigating sources, making prototypes, completing implementation, or raising an objection at a real point of disagreement.
+A model of the person allows their experience, preferences, and direction of development to enter into collaboration. The division of labor can begin at a scale where the person can make well-grounded judgments: a mismatch sensed at the level of the whole can be located in its details by the model, which then brings the results back into actual activity for the person to judge. An understanding of the model, in turn, helps arrange the contributions it is suited to make: unfolding relationships, investigating sources, making prototypes, completing implementations, or raising objections where genuine disagreements arise.
 
 The two descriptions become effective within the relationship. The user offers an intuition that has not yet been clearly expressed, and the model tries to organize it; the user sees the resulting picture and points out where it has gone astray; the model revises its interpretation and approach accordingly. The user may also change their view through new relationships the model proposes. The two gradually come to know one another, and through that understanding become two agents better able to work together.
 
@@ -176,11 +158,11 @@ does not establish psychological truth.
 
 This exchange is recursive: philosophy organizes methods, methods change the environment, and the changed environment makes some information easier to obtain and some actions possible, bringing new experiences and questions. These results can revise the premises of subsequent work, including how one understands oneself, judges evidence, and revises the methods themselves. Interpretive dependence within a task can coexist with reciprocal revision across continuing practice.
 
-Suppose a research method treats agreement among several models as corroboration, then discovers that all of them repeat the same article. Revising the method can introduce source relationships and checks of evidential independence, giving the environment records that make those relationships visible. Further use can refine the epistemology by distinguishing agreement from independent support, and the ontology by distinguishing original sources, derivative accounts, and observations. More than one answer has changed: the concepts and working conditions used to form the next judgment have changed too.
+Epistemic revision can enter the conditions on which the next judgment depends through changes in method. When several models all paraphrase the same article, their consistent answers do not add independent evidence. Having models retain source relationships and check whether evidence is independent makes it possible to realize the distinction between “consistent answers” and “independent support” in working conditions. Repeated use of these records may also reveal objects that need further differentiation, such as primary sources, paraphrases, and observations. Philosophical stipulations are thus unfolded in practice and can acquire new content.
 
 Such recursive development includes generation, selection, retention, replacement, and deletion. It needs evidence and objections that can put resistance in the way of current understanding; an environment retaining only results that fit its existing picture can reinforce a mistake. Better results can also follow a stronger model or an easier task, so the chronological order of edits alone cannot establish philosophical progress. Personal assets are therefore assessed by their actual contribution to understanding, judgment, and creation. Simplifying an ineffective method can also be development.
 
-In the research example, correcting an answer is a gain in the work. When the new process identifies shared sources early, before a conclusion has been adopted, subsequent investigations can produce better judgments through a changed method. Capacity further develops if the person can recognize why another case needs independent evidence and make the distinction operative through familiar tools and counterparts. These gains require evidence from different moments of the activity. The revision method itself is described in the sixth working account, and the [methods of recursive improvement](literary-recursive-improvement.md) become part of what a later revision can address. When a change is realized in the next inquiry, that method can itself bring better evidence back to the understanding that organized it.
+Revision can change the work, the method by which the work is produced, and the capacities of the actual participants. Correcting an earlier research conclusion is a gain at the level of the work. Discovering, before adopting a conclusion, that several answers share a source is a development in the method of inquiry. If the person’s own judgment also changes, they may recognize, when they encounter new materials, why independent evidence is needed, and pursue inquiry with the help of familiar tools and collaborators. The method of revision itself is set out in the sixth working model, so [the method of recursive improvement](literary-recursive-improvement.md) also becomes an object that another revision can examine. When the revised method actually works in the next inquiry, it can in turn provide new evidence for the understanding that originally organized that method.
 
 Through these exchanges, the text, relationship, and environment change together. The understanding the participants form today becomes tomorrow's starting point for collaboration; tomorrow's new experience can rewrite today's description. Yinyang is therefore both a work and a practice of maintaining a relationship. It preserves ongoing mutual understanding in a form that can be read, carried forward, and realized.
 
@@ -196,9 +178,7 @@ Writing first turns toward relations that allow such exchange. A readable websit
 
 Yinyang is a philosophical Skill, and its spirit is **literary programming**. Many Harnesses arrange model behavior through large numbers of instructions resembling formal language: under what conditions to perform what steps, what is permitted, and where to stop. Literary programming begins with characters, imagery, and relationships. Person and model develop these from partial understanding and lived encounters: how this person sees the world, what they seek, and how a partner can contribute. The writing gives subsequent understanding an overall form that remains open to revision.
 
-For example, “the user supplies complete requirements, and the model executes them” forms one division of work; a narrative of the sun, moon, and earth accommodates intuition, unfolding, independent contribution, and the return of works. The user can bring a relationship that has not yet been clearly expressed, the model can continue its construction, and both can change their understanding. Such writing affects whether a question is necessary, who carries a task forward, and how an unfinished idea is treated. It organizes behavior through meaningful relationships, then lets concrete instructions and tools take up that organization.
-
-This writing also intervenes in the model's existing role assumptions. Where a default arrangement lets the user supply requirements and the model wait to execute them, characters and narrative can make another way of participating intelligible. [Literary Programming](literary-programming.md) develops how this “reverse prompt injection” brings condensation, layered meaning, and open interpretation into actual interaction.
+Literary programming can change the premises on which a model decides how to act by stipulating characters and relationships. The narrative of the sun, the moon, and the earth accommodates intuition, unfolding, independent contribution, and the return of the work. Relationships not yet clearly articulated can take form through encounters between a person and a model, and both can change their understanding in the process of formation. Specific prompts and tools carry this organization forward, bringing stipulations about characters and relationships into actual work. [Writing a personal philosophy through literary programming](literary-programming.md) further develops how this “reverse prompt injection” operates in actual interaction through compression, layered meaning, and open interpretation.
 
 We borrow fire from an existing source of generative capability, then cultivate it through shared practice into our own capacities for understanding, judgment, generation, and action. Literature supplies rich, interpretable relationships; philosophy unfolds their objects, ways of knowing, and practical direction; Skills and the environment allow those relationships to keep working. An act of writing can thus pass through many local arrangements and reorganize them around this person's purposes.
 

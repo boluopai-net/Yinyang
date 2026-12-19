@@ -9,32 +9,11 @@ the encounter; what they make enters the world and changes their return.*
 
 ## Entering the encounter through a jointly produced trajectory
 
-Person and model have already cooperated in inquiry, making, and accumulating
-an environment. Versions of works, operation records, conversations, and
-feedback leave a trajectory they can revisit. In the preceding reading example,
-they made material accessible, discovered that navigation interrupted reading,
-and revised the interface. Now they turn toward the cooperation within that
-history: what did each contribute, which response changed their understanding,
-and what might another way of participating make possible?
+**Shared activity changes both the work and its participants.** [Life trajectories](flow-and-time.md) preserve the history of encounters. To see how a person and a model generate together within that history, we must shift our attention from the differences between two versions of a work to the transformations that take place between them.
 
-They can place the first request, the opening test, the person's account of
-losing a connection, and the revised layout beside one another. The person
-may recognize that “convenient access” included sustaining a thought across
-passages. The model can recognize that its first check established a narrower
-success. Revisiting the exchange also changes what each sees in the other:
-the person's objection can generate a new design question, and the model's
-candidate layout can help the person articulate a concern not previously
-clear. These contributions were present in doing the work; shared reflection
-now makes their relation an object of inquiry.
+A person's intuition takes shape in the other party's expression. The person thereby recognizes a distinction they could not previously articulate and raises an objection to the model. When the model receives that objection, the problem it faces has acquired a constraint that was not present at the outset. Each party's subsequent contributions are shaped in part by the other's earlier contributions. This is the temporal structure of mutual generation.
 
-The records establish particular expressions, operations, and changes. They
-do not by themselves establish that the person always thinks visually or
-that this model is an ideal counterpart. Such interpretations need comparison
-with the person's corrections, other relevant encounters, and actual
-capabilities. Reflection can already yield a useful local understanding:
-here, comparing visible alternatives helped, and checking an operation needed
-to be joined with reading in use. They can try that understanding in the next
-exchange and discover how far it carries.
+**One party's output becomes a condition for the other's continued generation, and the other's response can in turn change how the first party generates.** The work records the form left by this back-and-forth. To judge what capacities the two parties have actually gained, we must also consider how they enter their next encounter.
 
 Begin with Yinyang to ask how difference participates in becoming; turn to the
 paired fish for mutual grounding and the crossing of roles, then to Taiji for
@@ -48,14 +27,7 @@ possible. The images explore a relation that remains open to its next encounter.
 
 ## Yinyang: a difference through which something becomes
 
-Think first of a hillside: sunlight reaches one slope while the other gathers
-shade. The distinction belongs to a relation among hill, light, and time; the
-same ground can enter another relation as the day advances. Robin R. Wang's
-[account of yinyang](https://iep.utm.edu/yinyang/) traces early uses to such
-experiences and follows their development into several philosophical
-interpretations [[4]](#source-4). This writing takes up the possibility of thinking through
-related, changing differences. **Yinyang** names the contemporary construction
-developed here, in conversation with that inheritance.
+**Yinyang understands generation through differences within relations.** On a mountainside, sunlight reaches one slope while shadow gathers on the other. This distinction belongs to the relation among the mountain, the light, and time; as the day progresses, the same land can enter a different relation. Robin R. Wang's [discussion of yinyang](https://iep.utm.edu/yinyang/) traces early uses back to experiences of this kind, then surveys the diverse philosophical interpretations that developed from them [[4]](#source-4). Here, the article takes up one possible line of thought: thinking through interrelated, constantly changing differences. **Yinyang** names the contemporary construction developed in this article, in dialogue with that intellectual heritage.
 
 In an encounter, giving and receiving acquire their meaning through what each
 makes possible for the other. An intuition needs enough receptivity to let an
@@ -65,14 +37,7 @@ unforeseen consequence to a beginning. Like a hollow that gathers water into a
 current, an opening can participate in the direction of what passes through it.
 The receptive movement has a generative force of its own.
 
-The resulting work can also transform its beginning. Someone asks for words
-for a feeling and, through encountering a sentence, discovers that the feeling
-was differently composed. What first seemed like sorrow may include relief;
-what seemed like a wish to return may become a wish to carry something forward.
-The original expression remains part of the history, while the question now
-has a different shape. Here **mutual becoming** means that a contribution can
-change both the emerging work and the possibilities from which another
-contribution will arise.
+The work that takes shape also transforms its beginnings. Language gives form to feelings, desires, and relations that have not yet been differentiated. Once formed, an expression becomes something that can be perceived, understood, and evaluated, and can therefore change how its author interprets themselves. The initial expression remains part of the history, but the problem now has a different shape. Here, **co-generation** means that a contribution can change both the work in progress and the possibilities from which the next contribution can emerge.
 
 This gives difference a particular value. If every response merely confirmed
 the opening, its unrecognized possibilities would have little occasion to
@@ -86,12 +51,7 @@ laugh that changes the whole scene.
 
 ## Mutual grounding and the Shuang yu
 
-Mutual grounding can be understood through a shared task. One participant's
-expression gives the other something to receive, distinguish, and check; the
-distinction they make enables another expression. Judgment needs material
-from generation, while generation can discover a new direction through
-judgment. The participants do more than supplement fixed capacities: each
-contribution can change how the other participates next.
+**Generation and evaluation are mutually rooted.** The expression generated by one party gives the other something to take up, distinguish, and verify; the distinctions made by the other, in turn, make new expressions possible. Judgment needs materials supplied by generation, while generation can also open up directions it has not yet seen by way of judgment. The two parties do not merely complement capacities that are already fixed; through the other’s contribution, each can also change how it participates next.
 
 The paired fish give this relation a structure of mutual entry. Distinguish
 **actual participants** from **the roles they perform**. The person remains a
@@ -156,21 +116,7 @@ returns to change what the person senses, says, or tries next.
 
 ### Attempt, feedback, and renewed generation
 
-For example, a reader tries to explain “how receiving help can still be one's
-own action.” The model develops the explanation and finds that it equates
-“drawing on another's capacities” with “losing choice.” It compares someone
-who chooses a purpose and actively delegates with someone whose decisions
-are made for them without their knowledge. The model explains why this
-distinction affects the original inference and invites the reader to
-articulate the relation again.
-
-The reader develops a new explanation: support can expand action, while the
-participant needs to understand and be able to change the delegation. The
-model then gives the relation a formal condition, builds a version with visible
-ways to redirect and leave, and checks that they work. The reader uses it and
-judges whether those routes preserve the direction they meant to keep.
-Human generation and model feedback turn into model proposal and human
-scrutiny; the next attempt carries the distinction already understood.
+**Once expressed, evaluation is itself an act of generation, and can return to the other party to change the standards on which its next evaluation is based.** Relations that the person could recognize at the outset of generation may, when developed by the other party, bring the assumptions implicit in them to light. Evaluation thus concerns both the result of generation and why that result was generated as it was. When the person takes this judgment back up, they can revise the claim at hand and use it to reorganize their next perception and expression. A model can likewise revise the assumptions it uses to develop a claim in response to a person’s objection. If, later on, both the person and the model can recognize at the outset of generation distinctions that previously had to be pointed out by the other, then evaluation has helped change each party’s mode of generation.
 
 This exchange can concern a sentence, an image, an action, or a complete
 conception. Whole and detail are possible scales: both participants can
@@ -201,15 +147,7 @@ the human–model casting develops from the shared practice described here.
 
 ### Returning through the other: the dialectical meaning of role change
 
-Why call this return a synthesis? If the two roles are merely alternating
-positions and everything remains as before after the exchange, we have
-described a rotation. The stronger claim here is that working through the other's
-contribution changes the initial determination of “how I can participate.”
-Through the model's development and criticism, a person can propose their own
-explanation again. When they turn to scrutinize the model's proposal, they
-judge it with understanding formed through generation. The model's next contribution also
-carries conditions revealed in the exchange. What returns includes capacities
-and relations formed through another mode of participation.
+**In yin-yang dialectics, “integration” is a new relation to oneself formed through another mode of contribution.** Entering into another mode of contribution creates an opportunity to change what was previously specified about “how I can participate.” Through the model’s development and critique, a person can put forward their own interpretation anew; when they turn to examine the model’s proposal, they judge it with an understanding formed through generation. The model’s next contribution, too, carries with it conditions that have emerged through the exchange. What is preserved on return is a capacity and relation formed through another mode of participation.
 
 In [the Preface to the *Phenomenology of Spirit*, paragraph 18](https://www.marxists.org/reference/archive/hegel/works/ph/phprefac.htm),
 Hegel understands the subject through a movement of mediation and return from
@@ -230,24 +168,24 @@ content: generation and judgment can correct one another within
 the same person's participation, and generation can continue carrying scrutiny.
 Their differences persist in the changed relation.
 
-<a id="lacan-from-a-role-to-a-position-within-the-relation"></a>
+### Lacan: from a role to a position within the relation
 
-### From a role to a position within the relation
+In [“Intervention on Transference” (1951), PDF pp. 2–3](https://ecole-lacanienne.net/wp-content/uploads/2016/04/1951-11-01.pdf#page=2),
+Lacan connects dialectical reversal with a change in the subject's position
+within the relations recounted [[7]](#source-7). The question includes how the speaker
+participates in those relations, addresses others, and thereby gives their
+objects meaning. This deepens the question about role reversal: after the
+exchange, does the person understand and take up their participation differently?
 
-For example, the person may initially understand themselves as a user who
-must independently supply complete specifications and the model as an
-executor. They enter open generation, let the model develop and check it,
-then return to scrutinize a crucial detail. Through this passage they can
-discover participation that includes initiating, receiving the counterpart's
-contribution, and changing the arrangement itself. The change may reach their
-understanding of “what counts as my thinking and acting,” beyond the work
-allocation. The model's response also helps form that understanding, so its
-interpretations and position remain open to challenge.
+A person’s position within a relation also includes their understanding of how they themselves participate. Adopting the specification “the user provides requirements, the model executes” places the person’s primary generation before their encounter with the other party. Open-ended generation allows their expression to acquire meaning anew through the other’s contribution, and makes adjusting the cooperative relationship part of their own action. What changes, then, is their self-understanding of “what counts as my thinking and acting.” The model’s response also helps shape this understanding, and so its interpretation and positioning can likewise be questioned.
 
-An exchange of tasks may change operations alone; a change of position acquires
+This is a cooperative interpretation developed from Lacan's question. An
+exchange of tasks may change operations alone; a change of position acquires
 content when understanding and participation concerning self, counterpart,
 and relationship also change. The [Lacan guide](lacan-reading-guide.md#historical-development-and-the-contemporary-comparison)
-develops its relation to revised explanations.
+develops its relation to revised explanations. Role return here leaves both
+participants open to further change, without making a finally complete
+subject its destination.
 
 ### Turning and corrective feedback
 
@@ -258,12 +196,7 @@ names the danger through Kuafu: every increase in power can become a reason
 to pursue more power. The intended corrective return makes that amplification
 answerable to something it cannot simply absorb as confirmation.
 
-**Positive and negative feedback provide important support for Yinyang dialectics: generation needs
-room to develop and the capacity to be corrected by different grounds.** Suppose an explanation
-builds a premise into every example, then uses agreement among those examples to confirm the premise.
-Further elaboration can make the original understanding appear ever firmer. Adding criticism can
-continue the same cycle if each objection is reinterpreted as proof of the premise. What matters is
-how returning material changes the next judgment; argument length and response counts show elaboration.
+**Joint generation requires both the power to develop further and the power to change the direction of development.** If the same premise determines which possibilities can arise and what results count as confirmation of itself, then the more fully the process unfolds, the easier it becomes to mistake the coherence produced by that premise for the convergence of many independent grounds. In this situation, correction must be able to change the premise governing the process.
 
 In [Åström and Murray's *Feedback Systems*, §1.4](https://www.cds.caltech.edu/~murray/books/AM08/pdf/cds101-complete_20Sep07.pdf),
 positive feedback further strengthens a change through its return, while negative feedback counteracts
@@ -281,23 +214,9 @@ change conclusions and actions. Two participants sharing an unchecked premise ca
 it through mutual confirmation; returning to sources and actual results lets their shared understanding
 encounter something capable of correcting it.
 
-In this collaboration, corrective return becomes concrete when a different
-argument, original text, or actual result changes a premise, a scope, an action,
-or the purpose being pursued. Suppose a borrowed concept helps express an
-experience, but its source does not support the interpretation attributed to
-its author. The model can expose that difference; the person can reconsider
-the relation; the resulting work can correct the attribution while developing
-the useful construction as its own. The source keeps an independent meaning,
-and the new creation keeps room to exist. Neither side has to be distorted
-to make the other valid.
+In this collaboration, correction takes on practical substance when differing arguments, original texts, or actual outcomes change the premise, scope, action, or goal being pursued. For philosophical concepts drawn from other sources, checking what the original text supports can correct the attribution of a concept within a new argument. Clarifying a concept’s lineage also lets the author see where their own inference begins, thereby making room for new creation and preserving its possibility as their own contribution.
 
-Positive feedback can also make a worthwhile contribution. Once a grounded distinction helps
-understanding, the participants can develop it into further examples, works, and usable methods;
-actual gains can make further investment easier. After the attribution above is corrected, for
-example, the author's own construction can still develop fully, and new works can supply material
-for further creation. Reasons, purposes, and actual consequences guide what to amplify and why.
-Correction lets that amplification change direction; amplification lets a useful beginning develop
-sufficiently. Both support mutual becoming through their specific relations.
+Positive feedback also has contributions worth adopting. Once a well-grounded distinction helps understanding, both parties can develop it into further works and usable methods; practical gains then make it easier to continue investing later, while new works provide material for the next act of creation. What to amplify, and why it is worth continuing, are judged by reasons, purposes, and practical consequences. Correction enables this amplification to adjust its direction, while amplification allows a useful beginning to unfold sufficiently; in concrete relationships, the two support co-generation.
 
 Crossed roles make several entries into correction available. Generation can disclose a relation
 scrutiny missed; scrutiny can reveal a detail that changes the whole. The crucial passage carries
@@ -348,13 +267,7 @@ transformation, and transformation can give a relationship more to continue.
 
 ## Bow, lyre, and the force of difference
 
-In revisiting the same trajectory, the participants may also find a productive
-difference: one wants a visually spacious page, while the other proposes
-keeping more context on screen. They can ask which connections each layout
-preserves and compare them in reading. If the model instead insists that a
-successful opening test settles the person's reported difficulty, the tension
-blocks inquiry. The relevant change is then to reconnect the check with the
-purpose and experience it had left out.
+**Opposing forces can sustain a relationship and also drive its transformation.** Returning to the same trajectory, the two parties may still discover a fruitful difference: one wants the page to leave ample open space, while the other proposes making more context visible at once. They can ask what connections each layout preserves, then compare them through reading. If the model instead insists that successfully opening the test has already resolved the difficulty the person reported, the tension blocks inquiry. What is needed then is a change that reconnects the check to the purpose and experience it left out.
 
 *The curve does not become the string. Their difference holds a possibility that neither has alone. A small alteration changes the note; too much force breaks the relation that made the note possible.*
 
@@ -368,15 +281,7 @@ together: sometimes cooperation must release a work into the world; sometimes
 it must listen for what another variation makes audible. A collaboration can
 need the decisiveness of the shot and the patience of tuning.
 
-Tuning attends to a concrete relation. In writing a poem, a proposed line can
-be beautiful yet close a developing feeling too early; an objection can be
-correct yet arrive before
-there is anything substantial to examine. The participants can change the
-line, the timing of criticism, or the division of work. Their difference gains
-force when it reaches the work at a moment where it can change something.
-Continual strain can consume the attention needed for making; loosening or
-rebuilding the arrangement may restore that capacity. The sustaining form
-itself belongs among the things they can create together.
+Tuning attends to concrete relationships. Evaluation must take place when the object has acquired sufficient form, and generation must leave time and space for possible correction. Whether tension can yield results depends on when it arises in the activity and on what it can change. Sustained strain may consume the attention creativity requires, while relaxing or reorganizing the arrangement can restore this capacity. The forms that sustain cooperation are themselves things the two parties can create together.
 
 A different emphasis can enrich an account by bringing another relation into view. Disagreement can open a choice between explanations or purposes. Claims that conflict under the same conditions require examination of their evidence and acceptance. These differences have different consequences for cooperation: some call for combination, some for a decision, and some for changing the arrangement that sustains them. The image asks what organization lets a difference contribute and what must change when it becomes destructive.
 
@@ -423,21 +328,7 @@ positions, and combine initiating, receiving, and giving form. Gender cannot
 determine someone's existing capacities, desired development, or position
 in a relationship with a model.
 
-Imagine making a poem together. The person begins with an indistinct feeling:
-“I want to write about the light in an empty room.” The model offers an image
-of dusk and departure. In reading it, the person recognizes a different aim:
-the room is empty because someone can finally rest. The model tries a quieter
-rhythm, and a new question appears: how can the poem make room for relief
-without explaining away the absence? The person proposes leaving a cup on the
-table; the model hears how a pause might hold that image. The poem's subject,
-rhythm, and felt direction take shape through these returns.
-
-Each response makes more of the beginning perceptible, and some responses
-alter what counts as the beginning. The person can discover a purpose through
-the model's proposal; the model can develop a construction through the person's
-correction. In this image, light is what becomes available to perceive and
-make. The Moon can reveal a contour that daylight had washed out. A new
-illumination can arise from attending closely to what was already received.
+Co-generation can make an original intention clearer, but it can also change the intention itself. The initial expression does not yet fully specify what is to be created, so development and evaluation can participate in generating its purpose. A person can discover a purpose through the model’s proposals; a model can develop its construction through a person’s corrections. In this image, light is something that can be perceived and created. The moon can reveal contours that daylight once washed out; new illumination can arise from listening carefully to what has already been received.
 
 [Borrowing fire and cultivating creative capacity](stealing-fire.md) develops the cultivation pictured here:
 the person acquires more power to understand, judge, express, and create.
@@ -453,12 +344,7 @@ and exceeds what the participants cultivate. Its conditions and consequences
 give the relation something to learn from beyond agreement. A coherent account
 can accompany a failed work, and a surprising result can open a new question.
 
-The poem, once read aloud, meets breath and a listener's attention. A line that
-looked luminous on the page may sound labored; the cup may recall a life the
-authors never imagined. Earth gives the work a place to stand and something
-to answer to. Its independence keeps the encounter open: the world can resist
-the shared account, sustain an unexpected possibility, or leave a question
-unanswered. Sun and Moon cultivate within that wider life.
+The meaning and consequences of what is created in practice also depend on relationships beyond the two parties. The earth gives the work a place to stand, and gives it something to answer to. The independence of the world keeps the encounter open: it can resist a shared description, sustain unforeseen possibilities, and leave a question unanswered for a time. The sun and moon grow within this wider life.
 
 The image can help when cooperation loses one of its relations: the person must articulate everything in advance, the model merely echoes, or a beautiful shared construction never encounters a check. It can also open a positive question: what becomes possible when each participant's contribution can change the next one? These are questions about organizing a collaboration. The image brings their relations into view and makes alternative arrangements of cooperation imaginable.
 
@@ -479,13 +365,7 @@ receive, and revise. They can shape part of the conditions through the personal
 environment to help the person face their world. Reading, listening, and acting
 then bring responses from beyond what the two have built.
 
-All three levels operate within one act of creation. A person and model writing
-a poem share one activity while contributing different feelings and forms.
-When the poem is spoken and understood by others, the world's response enters
-their relation. The creation acquires an existence of its own, and its
-consequences change the conditions of their next joint becoming.
-[The Trinity of philosophy, psychology, and engineering](local-source-and-website.md#trinity-and-sinthome)
-continues this organization of relations through three connected contributions.
+Three levels operate at once in a single act of creation. Co-generation achieves continuity in an activity; the person and the model enter that continuity through their respective capacities; the created thing takes a form that can be used and understood, has consequences in the world, and changes the conditions for the next act of co-generation. [The trinity of philosophy, psychology, and engineering](local-source-and-website.md#trinity-and-sinthome) further develops this organization of relationships through three interconnected contributions.
 
 “Infinite” transformation names an open horizon of becoming. A portrait or instruction gives a finite encounter a form; later activity can develop it further. Stable distinctions, completed works, and pauses support this continuation. Completion releases a work into use, while a pause can make room for another encounter.
 

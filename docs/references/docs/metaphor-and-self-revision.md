@@ -2,22 +2,18 @@
 
 <a id="from-personal-philosophy-to-personal-models"></a>
 
-[Home](../../README.md) · [简体中文](metaphor-and-self-revision.zh-CN.md)
+[Home](../../README.md) · [简体中文](metaphor-and-self-revision.md)
 
 *An image gives an unfinished relation a shape. A counterpart takes up that
 shape and makes something through it. What happens can reveal a relation the
 image had concealed. The next expression carries that discovery.*
 
-Before a personal philosophy is written, person and model have already worked
-together, accumulated an environment, and left traces of experiences, choices,
-inquiries, and revisions. Git/GitHub version history and ChatGPT’s Computer History
-are two main entrances for gathering complementary parts of this collaboratively produced trajectory.
-[Forming a life trajectory](flow-and-time.md#external-memory-and-event-traces) develops
-its recoverability. Reflecting on this trajectory, the participants can explore
-how each has taken part, where a response has fitted or missed, and what can be
-cultivated further. [Participation, access, and support](participation-and-support.md)
-examines this more explicit encounter. These materials preserve selected
-passages through a life, with gaps and unresolved interpretations.
+**A working model brings a person’s understanding of themselves and the world into activity, while also allowing activity to correct that understanding.** Before the personal philosophy was written, the person and the model had already worked together and built up an environment, leaving traces of experiences, choices, inquiries,
+and their revisions. Git/GitHub’s version history and ChatGPT’s Computer History are two main entry points for gathering this shared trajectory, and can preserve complementary
+parts of it. [The formation of a life trajectory](flow-and-time.md#external-memory-and-event-traces) elaborates on how it can
+be retrieved. By reflecting on this trajectory, both parties can explore how each has participated, where their responses have aligned or missed the mark,
+and what can still be nurtured. [Shared reflection and continued cultivation](participation-and-support.md) examines
+this more explicit encounter. These materials preserve selected fragments of life, while also bearing gaps and unresolved interpretations.
 
 The preceding essays have authored philosophy from trajectories and shared reflection, then examined returning expression and the reconstruction of premises and relationships in [Speech, opposition, and self-formation](speech-opposition-and-self-formation.md). This essay receives that developing understanding and asks what is warranted about the actual person, counterpart, and cooperation.
 
@@ -31,23 +27,13 @@ works, while also using philosophy as a reflective perspective running through
 personal creation: examine relevant meanings and reasons through a work and
 its formation, then distill grounded implications into working accounts.
 
-This essay follows the next passage: **distilling that philosophy together with
-the living material into the Model of the person, Counterpart model, and Interaction model**.
-The models make selected understanding usable across work. Their realization
-in an environment is developed in [From working models to a sinthome](writing-a-sinthome.md).
-Once in use, the arrangement returns new material that can change its models
-and philosophy. That feedback enriches the formation rather than erasing what
-it has drawn on.
+The next section develops this text along the following line: **to distill this philosophy together with the materials of life into a person’s orientation, a personal model, a partner model, an interaction model, a world model, and a mode of revision**. Together, these are self-models of coupled practice, enabling participants to reorganize activity in light of their understanding of it. How they are realized in the environment
+is developed further in [From Working Model to Sinthome](writing-a-sinthome.md). Once put into use,
+new materials can in turn change the models and the philosophy; this feedback enriches the process of formation while preserving the path on which it depends.
 
 ## What an image makes available
 
-An image can gather several relations before they have separate instructions.
-Calling a collaboration a workshop may bring making, shared materials,
-experimentation, repair, and unfinished work into view. Calling the same
-collaboration an examination makes other contributions salient: testing,
-grading, and demonstrating an individual's mastery. Each image invites an
-organization of attention and conduct. Which invitation helps depends on the
-actual purpose.
+An image gathers relations that have not yet been separated, and thereby helps determine which relations are readily brought into knowledge and action. The workshop brings making, shared materials, experimentation, repair, and unfinished work into view; an inquiry into the purpose of collaboration must begin from the actual contributions these relations can make possible.
 
 Metaphor can therefore participate in designing the relationship. A person
 writing a counterpart as a fellow maker is expressing a desired contribution;
@@ -71,12 +57,7 @@ rather than transferring every attribute of the compared objects [[1]](#source-1
 gives a useful discipline to our own construction: identify the connection
 being carried and the candidate inference it opens.
 
-The workshop image, for instance, suggests that a failed prototype can be
-material for another attempt. Applied to collaboration, it opens a practical
-question: can the counterpart inspect the failure, revise the construction,
-and continue? The answer depends on available capabilities and actual evidence.
-The image helps discover the question; inspection determines whether the
-proposed continuation works.
+Knowledge returns to itself through practice, taking a particular form in the image of the workshop: the work reveals relations omitted by the original conception, and this difference can inform the next act of making. To apply this relation to collaboration, one must examine the actual conditions for understanding failure, revising a construction, and carrying on the work. The image gives shape to the relations under study; actual results make the inference open to testing.
 
 An analogy carries selected relations and defeasible implications. Sun and
 Moon can illuminate reciprocal contribution without assigning astronomical
@@ -90,13 +71,7 @@ developed, tested, or abandoned.
 
 <a id="a-personal-account-adequate-to-its-use"></a>
 
-Distillation brings two kinds of material together. The authored philosophy
-articulates concepts, commitments, and possibilities for living; recoverable
-experiences and actual cooperation show where those interpretations come from,
-what they illuminate, and where they meet resistance. Neither can stand in for
-the other. Valuing creation does not by itself tell a counterpart how someone
-begins an unfinished idea; an isolated interaction does not establish why that
-way of working matters to them.
+**The function of a self-model is to explain how activity takes place and what consequences a given change is expected to produce.** Synthesis brings together materials from both sides. A written philosophical account clarifies concepts, commitments, and possibilities for living; retrievable experiences and actual collaboration, in turn, enable one to examine where these interpretations come from, what they illuminate, and where they encounter resistance. Each makes its own contribution. Valuing creativity does not, by itself, tell a partner how someone begins an idea that has not yet taken shape; nor can a single isolated interaction establish why this way of working matters to that person.
 
 The model of the person selects the relations needed for a counterpart to contribute.
 Relevant habits can give an abstract preference a setting:
@@ -107,12 +82,7 @@ is easier to interpret across changing tasks. Distillation preserves the
 connections that make the account intelligible while reducing the amount that
 must be reconstructed on each occasion.
 
-The same work forms a **counterpart model**: the contributions wanted from a
-partner, the capacities the available model actually has, and the tools or
-conditions those contributions require. An **interaction model** connects the
-two: who can initiate, question, carry work forward, judge a result, or change
-the arrangement. Person and counterpart models develop together through these
-relations; a portrait of the person alone cannot specify the collaboration.
+The same work also forms a **partner model**: what contributions one hopes a partner will make, what capabilities the current model actually has, and what tools and conditions those contributions still require. The **interaction model** connects the two: who can initiate, inquire, advance the work, assess results, or change the arrangements. The self-model and partner model develop together through these relations; in shared activity, the person chooses directions worth developing, both parties’ contributions are constrained by actual conditions, and an understanding of those conditions and possible consequences is organized by the world model. The revision method also incorporates into the description the methods for forming, comparing, and changing arrangements. The six questions form, around the same activity, a self-model capable of participating in that activity.
 
 This project [condenses personal models from event history, philosophy, and personal material](../formation/person.md#condense-personal-models-from-event-history-philosophy-and-personal-material). Long-term conversation history and everyday life materials ground a natural-language account, with understanding of one's own and others' psychology contributing its content. Philosophy supplies concepts and interpretive frameworks for experience, desire, intentional orientation, and relationships. Engineering organizes conversations, records, language models, and tools so the participants can examine these connections and use the resulting account in subsequent work. The personal model keeps this work connected to the actual person: how they experience situations, what their experiences and wishes are directed toward, how they want to act, and what affects realization.
 
@@ -140,64 +110,35 @@ that meaning can become a reusable work.
 
 ## Condensing revisable relations
 
-Condensing a long history into a usable account selects what to retain and
-interprets how the material connects. Summarizing several collaborations as
-“preferring independence” already selects a reading. It may lead a later
-counterpart to offer less help, or be unfolded as “wanting participation in
-direction and the ability to change delegation.” The difference enters the
-next actual collaboration. Condensation preserves understanding and participates
-in later relationships.
+How a knower defines independence changes how they interpret material about themselves and their partner. Understanding independence through the labor an individual undertakes produces a different model of collaboration from understanding it through the individual’s ability to determine direction, change what has been delegated, and revise support relations. A description of the work selects material according to different concepts, and the model in turn reshapes actual collaboration. Thus, the philosophical definitions used to synthesize a history enter into subsequent relations; the consequences of practice can also make those definitions questions again.
 
 ### Compact expression and material one can return to
 
-Personal references and working models have connected but different purposes.
-`references/personal/` holds psychological and life material together with
-maintained interpretations, available for the person to read or understand with
-a language model's help. Its four subject groups remain substantive, readable
-topic articles; native maintained pages can carry them, with observations doing
-the consolidation backstage when this optional mechanism is used. Six files
-under `references/situated/`, or their optional native realization, condense what
-the model needs for collaboration and for adapting the person's environment.
-Even the person file is a working understanding of how to participate with this
-person. A description of useful support during writing can belong there, while
-the experiences and competing interpretations behind a recurring fear remain
-with the personal references. Originals and longer histories remain reachable
-through those references. An image can organize the working understanding,
-while consequential wording or an accurate example constrains its ambiguity.
+The economy of synthesis depends on whether a compact description can entrust important relations to the interpreter while preserving the conditions for examining them. Personal reference materials and the work model have related but distinct purposes. `references/personal/` stores material about psychological life and everyday life, along with interpretations maintained over time; the person can read it or ask a language model to help understand it. The four thematic groups still retain substantive, readable articles; when the optional native mechanism is used, maintained pages can hold the articles, while Observations integrates understanding in the background. The six files in `references/situated/`, or their optional native implementation, synthesize the understanding needed to collaborate with a model and adjust the person’s environment. The personal files are also an account of how to work with this person: what kinds of support are useful when writing can be included here; the experiences behind a recurring fear and competing interpretations of it belong in the personal reference materials. Original expressions and longer histories remain accessible through the reference materials. An image can organize an understanding of the work; key wording and a precise example can limit its ambiguity.
 
 Condensation therefore remains answerable to material beyond its compact prose.
 A new formulation can change the counterpart's response, while a new encounter
 can expose what that formulation omitted. The [revision guide](../formation/revision-method.md)
 owns the method for maintaining these connected accounts.
 
-Compact expression can establish new relations. Retain a word when its wording
-or relations matter to current understanding.
+The [guide's account of metaphor, metonymy, and condensation](lacan-reading-guide.md#metaphor-metonymy-and-condensation)
+draws attention to how compact expression can establish new relations rather
+than merely remove redundancy. This is a writing proposal, not an equation
+of psychoanalytic condensation with information compression. Retain a word when
+its wording or relations matter to current understanding. Frequency alone
+establishes neither a central signifier nor an enduring personal trait.
 
 ### Preserve differences that change the response
 
-Suppose an artist says during a review, “Finish this painting before discussing
-the next one.” Recording “dislikes exploring new directions” loses the fact
-that the utterance concerns work order. Retaining the unfinished object, the
-new work already proposed by the counterpart, and this adjustment supports a
-more fitting account: “In this review, the artist wanted the current work
-completed before beginning the next.” Later material may support a broader
-preference or show that another arrangement is equally useful.
-
-Compression should therefore preserve differences that change understanding,
-action, or subsequent revision: what the utterance answers, its task and
-conditions, who reported experience and who proposed an explanation, and a
-material counterexample or unresolved alternative. Original wording can remain
-complete at its source. Quote it in the working account when that wording
-carries meaning; otherwise write its relations explicitly. This avoids both
-loading the whole archive and smoothing away differences not yet understood.
+**The scope of revision depends on the relation the new expression actually points to.** If a requirement about work order is written as a permanent personal preference, it loses the practical premise on which it rests and changes how a partner acts on other tasks. When condensing, preserve the differences that would change understanding, action, or subsequent revision: what the utterance responds to; the tasks and
+conditions to which it applies; who reported an experience and who offered an interpretation; and any important counterexample or unresolved alternative reading. The source’s original words
+can be preserved in full; quote a working description only when its specific wording itself carries meaning, and otherwise explain the relevant relation explicitly. This avoids cramming the entire archive into the context without erasing unresolved disagreement for the sake of fluency.
 
 ### Later understanding can reorganize the account
 
-New expression does more than add a trait. It may show that an earlier reading
-was mistaken, circumstances changed, or two requirements concern different
-activities. Revision can qualify, withdraw, or reorganize an interpretation
-while preserving the original event and the time the interpretation formed.
-Whether later speech changes earlier understanding depends on what it answers.
+**Later expressions can redefine the relation between earlier expressions.** What changes may be a particular assertion, a preference, the conditions for accepting a conclusion, or even the ontology that organizes the entire problem. Revision should be able to qualify, withdraw, or reorganize an existing interpretation while preserving the timing of the original event and of the interpretation’s formation. [Punctuation and quilting points: how meaning is provisionally fixed](lacan-reading-guide.md#punctuation-and-quilting-how-meaning-becomes-provisionally-settled)
+This makes clearer the problem of provisionally fixing a reading. Whether a later statement changes an earlier understanding still depends on what it responds to;
+it cannot override all the material merely by being later in time.
 
 An attractive image can obscure relations too. When feedback challenges it,
 return to relevant originals and actual use instead of merely paraphrasing an
@@ -210,12 +151,20 @@ recognize what needs reconsideration when new material appears?
 
 ### Borrowing distinctions from human–machine research
 
+[Exploratory formalization and interaction research](lacan-reading-guide.md#from-formalization-to-humanmachine-interaction-exploratory-contributions)
+offers useful comparisons. Computational models require a mapping from
+concepts to variables and update rules. Interaction research brings human
+interpretation, machine response, and subsequent reception into view together.
+TSJ's memory design distinguishes interaction records from separately generated
+psychological states. These works have not validated this personal-model method,
+but can make its choices more inspectable.
+
 Here a model response interprets material and becomes part of later events.
 Retaining that return makes it possible to examine how an account is used,
 rejected, or changed without treating later responses as prior proof of the
 portrait. Factual sources, current interpretations, and actual consequences
-can connect within one coherent account. See [exploratory interaction research](lacan-reading-guide.md#from-formalization-to-humanmachine-interaction-exploratory-contributions)
-for related studies. The [revision guide](../formation/revision-method.md#condensation-and-reopening)
+can connect within one coherent account, without copying simulation studies'
+psychological scores or state equations. The [revision guide](../formation/revision-method.md#condensation-and-reopening)
 connects these relations to maintenance.
 
 <a id="conceptual-modeling-and-philosophical-clarification"></a>
@@ -259,7 +208,7 @@ give a method repeatable effects. Externalization creates representations that
 other participants can encounter and transform. The developing practice also
 includes how those representations are used and what their use changes.
 
-A note can preserve the exact words of an objection for years. That is continuity of memory. On encountering a similar manuscript, the model can retrieve the objection together with the revision it prompted and show that the new case differs by just one premise, the very premise that defeats the old objection. Earlier experience has now entered a new judgment. The person may also learn to recognize that premise. **A history can remain exact while its bearing on a current judgment reverses.** This is why [external memory](flow-and-time.md#working-memory-and-revisitable-history) and [continual learning](continual-learning.md) belong in the same inquiry.
+**Preserving a record and having it participate in present reasoning are distinct achievements.** The basis for an earlier objection may become a basis for a later judgment, or it may lose its force as its premises change. A model can compare the dependencies of two judgments and make the change visible to a person; in the process, the person develops the ability to recognize premises. **The same history can be preserved with great precision even as its role in present judgment is reversed.** This is also why [external memory](flow-and-time.md#working-memory-and-revisitable-history) needs to be considered alongside [continual learning](continual-learning.md).
 
 When the account describes a method of revision, rewriting it makes a new method available for interpretation. Its practical change appears as people and models organize later selection, comparison, judgment, and action differently. Their reasons and the consequences of use can also show whether a check was merely an incomplete proxy for an existing goal or whether the goal itself has changed. [Recursive improvement](literary-recursive-improvement.md#how-evaluation-continues-to-develop) develops this continuity.
 
@@ -281,13 +230,7 @@ conditions. **Actual coupled activity** is what happens as participants use,
 interpret, and alter those representations together. A rich account can guide
 allocation, while actual activity reveals whether the arrangement helps.
 
-For example, a person developing an argument can express an unfinished
-connection to one model, ask another to examine public sources, and use a
-capable implementation counterpart to build a diagram or working example.
-A later critic can compare the argument with its sources and results. Different
-contexts may call for different models; one capable model may also carry
-several roles. Assignment follows the task, available context, and actual
-capabilities. Model identity alone does not determine contribution.
+Distributed activity also enables people and models to exchange the roles of generating and evaluating. A person proposes a connection that is not yet complete; the model elaborates its grounds and consequences; the person forms a new judgment in response; and the model can then examine the premises of that judgment. Roles are determined by the contributions made, while discursive positions are determined by the grounds for evaluation and by the power to change the activity. Together, these shape how questions, objections, and authority to judge are handed off between stages.
 
 A handoff must carry the question, relevant evidence, accepted interpretation,
 and unresolved alternatives needed for the next contribution. Source provenance
@@ -345,13 +288,7 @@ cues [[8]](#source-12), making the cost of returning another object of inquiry.
 This essay uses those studies to propose a cooperative design whose fit is
 calibrated through actual participation, outcomes, and costs.
 
-For example, a person points out an uncomfortable spatial relation in a sketch.
-The model compares layouts and builds a usable version; the next human
-contribution can be viewing, operating, and identifying a new difference. When
-the chosen purpose is drawing practice, composition and mark-making remain the
-person's attempts, with materials, explanation, and feedback from the model.
-Purpose, current capability, and total cost jointly shape the allocation;
-multimodal capacities develop through encounters worth participating in.
+The division of cognitive labor also allocates the work of understanding the results. If the model takes on construction and implementation, a person’s perceptual judgment can still become the starting point of the next round of generation. The key to the back-and-forth between a person and a partner is to let the person’s experience and intuition change the problem and the criteria, while the model elaborates the complex relations that support judgment. The abilities a person chooses to cultivate personally must grow through practical participation and feedback. The division of labor takes shape through the purpose of the activity, current capabilities, and total cost.
 
 Listening, speaking, reading, and writing give this practice four familiar
 entries. Listening receives situated expression, including spoken intention
@@ -474,29 +411,9 @@ the organizing apparatus. The personal proposal uses interpretation, judgment,
 and observed consequences; it implements neither the formal proof search nor
 the optimality guarantee of the technical machine.
 
-Suppose the workshop image leads to a counterpart that proposes experiments
-freely, but actual use reveals that it leaves each experiment unfinished. The
-problem might lie in a tool, the interpretation of experimentation, or the
-division of responsibility. Revising the relationship to include bringing a
-chosen experiment to a usable result can change its instructions and actions.
-Readback then asks whether the result was achieved and whether the new
-arrangement still leaves room for discovery. The participants can also revise
-how they assess future experiments: examine the activity a trial should make
-possible, and check whether the chosen trial reaches a usable result. If this
-revised method helps later experiments produce fitting arrangements, those
-later cases give grounds for an improvement in how improvement is pursued.
-Completing the first experiment supports a narrower claim about that work.
+**Recursive improvement requires revised descriptions to become methods for subsequent activity as well.** Self-description explains the original division of labor and its conditions; self-simulation develops candidate arrangements and their consequences; self-evaluation compares these arrangements on the basis of actual use; and self-modification implements a choice in the environment, in habits, and in new descriptions. If evaluation looks only at whether the work is complete, one must additionally examine whether the ways of discovering key problems, forming candidates, and testing changes have improved. Only when participants actually interpret and implement a method can it potentially change their capacity to improve in the next round.
 
-Revising the practice can also change the account of the person. Suppose repeated
-requests to make something new suggest two candidate interpretations: seeking
-novelty or understanding through making. They could support different
-arrangements: offering fresh alternatives, or helping revise one object to
-explore how it works. Continued interest in the same object after its novelty
-fades, together with a changed explanation of its workings or a choice that
-uses that understanding elsewhere, would support the second interpretation.
-A single response would not settle the person's motives; both candidates
-remain answerable to their corrections and later use. The model can contribute
-an interpretation the person did not supply while helping examine its grounds.
+Self-reflection must also bring under examination the standards used to select candidate choices and assess their effectiveness. If preferences determine both which options are worth simulating and what counts as success, the model may repeatedly generate and reinforce the same self-explanations. Analysis can become corrective negative feedback only if the person’s own experience, sources of different kinds, and the actual consequences of activities can change those standards. The later ability to detect problems that were previously imperceptible provides further grounds for developing analytical capacity.
 
 ## Coherence across six questions
 
@@ -544,7 +461,7 @@ contrary evidence, and actual use remain able to challenge them.
 
 The philosophical development explored here can be expressed as:
 
-`collaboratively produced trajectories → reflection on the trajectory and cooperation → authored personal philosophy → philosophy together with living material → Model of the person, Counterpart model, and Interaction model → realization and use`
+`Jointly produced trajectory → reflection on the trajectory and collaboration → writing a personal philosophy → philosophy together with materials from life → six working models → implementation and use`
 
 The arrow into the models marks distillation: the philosophy and the material
 remain available as grounds for a compact, usable account. Realization and use

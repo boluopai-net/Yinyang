@@ -2,9 +2,7 @@
 
 [简体中文](lacan-reading-guide.zh-CN.md) · [Philosophical readings](philosophical-readings.md) · [Reading by task question](../reading-map.md)
 
-When encountering “the Other,” “retroaction,” “the divided subject,” “full speech,” “half-saying,” or “sinthome,” the difficulty often lies beyond defining an individual word: why do these concepts appear in the same account, and how do they connect to working models, writing, and tools? This guide approaches them through those relations, for first reading and later review. It offers conceptual explanation alongside the main reading route. Begin wherever a difficulty arises, then return to the original essay.
-
-One important line of inquiry Lacan offers this site is: **how do people express themselves through language and images received from others, and how do expression and its return reveal that they do not fully coincide with that account?** Later expression can change the meaning of earlier speech; an established self-image can also be challenged by new encounters. The later discussions of knots and the sinthome further ask how these different relations connect in a person's concrete existence. Bringing them into model collaboration and engineering realization is work this site develops further.
+**How do people express themselves through the language and images of others, and how do they recognize their own division in the return of speech?** Lacan’s concepts of the signifier, the divided subject, desire, and retroaction unfold around this question. An established image of the self can be challenged in a new encounter, and later speech can alter the meaning of an earlier expression. Later discussions of knots and the sinthome go on to ask how these relations are bound together in a person’s concrete existence. Bringing these questions to bear on collaboration between humans and models in real-world settings is part of the philosophical work continued by *Yinyang*. This introduction provides a reading path through the source text, diagrams, and related concepts.
 
 ## First identify the level you are reading
 
@@ -14,7 +12,7 @@ One important line of inquiry Lacan offers this site is: **how do people express
 | This site's philosophical development | Uses these concepts to understand expression, oneself and others, model counterparts, and practical arrangements | Which relations are retained and which meanings the author develops further. |
 | Bounded formal translation | Represents certain relations through selected symbols, assertions, and rules, and checks their consequences | What is represented, what is assumed, and what remains outside the model. |
 
-All three levels can belong to the same work, while a reader still needs to know what responsibility a particular sentence carries. For example, the subject Lacan discusses is not a database object; putting certain relations into a formal model makes selected relations inspectable. A derivation within a formal system is also different from having established a reliable personal model through actual conversations.
+The three layers can jointly develop an understanding. Formal translation makes the selected relation’s consequences open to inspection; philosophy determines the reasons for adopting the relation and the conditions under which it applies; and understanding an actual subject requires grounds drawn from that subject’s speech and action. The original theory, the assumptions used in translation, and the actual material are interconnected, yet each also has evidence by which it can be assessed.
 
 Six short reading paths are available:
 
@@ -85,7 +83,7 @@ Lacan writes four social bonds as four formulas. Read the places first, then fol
 
 A discourse, in this sense, is a social bond that can persist. Before anyone speaks, someone may already be entitled to command, required to submit to evaluation, or expected to supply an answer. Start with the top row. **On what grounds does the agent address the other, and as what is the other addressed?** Read down on each side. On the left, **truth** supports the address but cannot be fully stated by its agent. On the right, **production** designates what is produced through work on the other's side. What a relation produces cannot in turn exhaust the truth supporting it.
 
-Four terms rotate through the places. **S₁, the master signifier**, organizes other terms around a naming, such as a title to which people respond with obedience, identification or protest. **S₂, knowledge**, is articulated through a chain of signifiers. It can reside in a worker's know-how. **S̄, the divided subject**, marks a gap between a speaker and the signifier that represents them. Saying “I am a good student” can represent me without accounting for why that designation matters so much to me. **a, objet petit a**, marks the cause of desire. In the place of production in the master's discourse it also marks surplus enjoyment. Substituting a coveted possession for a would miss its function. The terms retain their relative order. A quarter-turn changes the discourse. See the [opening session of Seminar XVII](https://recherche-lacan.gnipl.fr/2013/07/23/lxvii-lenvers-de-la-psychanalyse-1969-1970-lecon-du-26-novembre-1969/).
+Four terms move among these four positions. **S₁ (master signifier)** is an organizing name, such as a title that someone obeys, identifies with, or protests against. **S₂ (knowledge)** is the knowledge constituted by interconnected signifiers, which may also be embodied in the know-how already mastered by someone doing the work. **S̄ (divided subject)** marks the gap between the subject and the signifier used to represent that subject. **a (objet petit a)** marks the cause of desire and, in the position of product in the master’s discourse, also characterizes surplus jouissance. These four terms retain their relative order and together rotate by one quarter-turn to form another discourse. See [the opening lesson of *Seminar XVII*](https://recherche-lacan.gnipl.fr/2013/07/23/lxvii-lenvers-de-la-psychanalyse-1969-1970-lecon-du-26-novembre-1969/).
 
 ![Five panels: the upper-left agent is the master signifier S₁ in master's discourse, knowledge S₂ in university discourse, the divided subject in hysteric's discourse and object a in analytic discourse.](../diagrams/four-discourse-mathemes.svg)
 
@@ -94,6 +92,8 @@ Four terms rotate through the places. **S₁, the master signifier**, organizes 
 **Master and analyst.** S₁ calls on the other's knowledge S₂ to work. The master's division S̄ occupies the place of truth; surplus enjoyment a is produced on the side of labour. The [opening session](https://recherche-lacan.gnipl.fr/2013/07/23/lxvii-lenvers-de-la-psychanalyse-1969-1970-lecon-du-26-novembre-1969/) locates know-how with the slave whose work the master commands. In analytic discourse a occupies the agent's place and elicits speech from S̄. Knowledge S₂ supports the analyst's intervention from the place of truth. A consequential naming S₁ emerges in the subject's speech. Compare the places of S₁: a term that commands work in one structure is produced through speech in the other.
 
 **University and hysteric.** Knowledge S₂ speaks with authority, supported by S₁ in the place of truth. It addresses a as an object to be worked upon and produces a divided subject S̄ who cannot coincide with the resulting assessment. At [Vincennes](https://ecole-lacanienne.net/wp-content/uploads/2016/04/1969.12.03-1.pdf), Lacan asks how students themselves come to count as units of credit. Hysteric's discourse begins with division: S̄ demands an account from the S₁ empowered to name the subject. The cause a occupies the place of truth and knowledge S₂ is produced in response. One relation assesses a subject from established knowledge; the other puts an authority to work producing knowledge.
+
+**What *Yinyang* is concerned with is how a naming can emerge as the product of the other’s continuing speech.** In the discourse of the analyst, knowledge S₂ occupies the position of truth, the agent a addresses the divided subject S̄, and the naming S₁ is produced in its speech. In [*Radiophonie*, p. 24](https://ecole-lacanienne.net/wp-content/uploads/2016/04/1970-06-05.pdf#page=24), Lacan connects the gap between product and the position of truth with the barrier of jouissance. The product can give a name to a relation that recurs, but the truth cannot be fully articulated by the product. This helps us understand the truth effect produced when a model names a determination that had not previously been recognized, as well as the analytic capacity developed when a person examines how that naming was formed. The model’s own speech and actual choices may also diverge, making the same model both an Other that offers an explanation and an object available for human analysis. [Psychoanalytic Prompts](psychoanalytic-prompts.md) further develops this relation and how it acquires practical force.
 
 ## Dialectical reversal: changing understanding and position
 
@@ -111,14 +111,7 @@ understands the question.
 
 In [*Seminar I*, 12 May 1954](https://recherche-lacan.gnipl.fr/2013/07/28/li-les-ecrits-techniques-de-freud-1953-1954-lecon-du-12-mai-1954/), Lacan connects imaginary rivalry with symbolic recognition. An image of the other can organize the ego and make an object desirable through rivalry. Naming desire before another introduces a symbolic relation in which it can be recognized and assumed. Recognition here exceeds approving a self-image or satisfying an appetite. The movement changes how desire is situated between participants; it does not simply supply the ego with a favorable evaluation.
 
-Consider an illustrative predicament: someone wants recognition as an independent
-thinker, but accepts only the verdict of a particular authority as proof of that
-independence. A better verdict could leave this dependence intact. The dialectical
-question concerns the relation that makes the authority's verdict decisive,
-including the speaker's participation in sustaining it. This differs from
-advising self-sufficiency: recognition uses language and criteria shared with
-others. The [Other](#language-signifiers-and-the-other) names that symbolic
-locus, which cannot be reduced to the particular person whose approval is sought.
+**The conditions of recognition themselves can become objects of dialectical examination.** If a subject takes the judgment of some authority as the measure of autonomy, continually receiving this recognition may also continually deepen dependence on that judgment. Understanding this relationship requires examining both the symbolic order that makes the judgment so important and the subject’s participation in sustaining it. The [big Other](#language-signifiers-and-the-other) names the symbolic place in which speech can acquire meaning and efficacy; an individual who grants an evaluation can embody a demand within that place.
 
 ### Desire: why obtaining the requested object does not settle the question
 
@@ -126,12 +119,7 @@ In [“The Signification of the Phallus” (1958), pp. 689–691](https://recher
 
 The [1960 “Subversion of the Subject,” pp. 813–814](https://recherche-lacan.gnipl.fr/2015/07/05/les-ecrits-subversion-du-sujet-et-dialectique-du-desir-dans-linconscient-freudien-1960/) further asks how the Other's desire returns as a question about what the Other wants from the subject. It concerns the position from which one desires, as well as what one asks for.
 
-For example, receiving a requested invitation may leave open whether one is
-wanted as a participant or merely tolerated. That hypothetical distinction makes
-the question intelligible. Changing the
-object alone may miss the relation through which the object matters. The
-[fantasy discussion](#fantasy-and-its-traversal-the-subjects-position-in-a-relationship)
-examines how a scene can organize such positions and expectations.
+**Desire is organized by the role an object plays in the relationship between the subject and the Other.** Even after obtaining the demanded object, that relationship may remain unresolved. The [section on fantasy](#fantasy-and-its-traversal-the-subjects-position-in-a-relationship) further examines how a scene organizes these positions and expectations.
 
 ### Speech and reversal: a changing subject within the account
 
@@ -165,14 +153,7 @@ counterpart's contribution, and their dependence after passing through
 model-like generation and returning to judgment. The enacted passage
 supplies material; changes in position must be discerned in participation.
 
-In [changes of premises and philosophical models](speech-opposition-and-self-formation.md#dialectical-change-in-premises-and-philosophical-models),
-a new account can bring its own speaker into the question. The person may
-move from “the helper determines my independence” toward “how do I organize,
-receive, and change assistance?” The model must also examine whether its
-interpretation leaves the person only acceptance or refusal. Revised
-explanation, counterpart response, and participation can then change
-together. Lacan's consideration of Freud's prejudices in the Dora case
-likewise brings the interpreter into the account of the impasse.
+In [the premises and changes in philosophical models](speech-opposition-and-self-formation.md#dialectical-change-in-premises-and-philosophical-models), a determination that previously organized activity can also become an object of the subject’s own understanding. As the terms of independence and assistance change, a person can participate in arranging assistance that they could previously only accept or refuse, and the model must also examine its own role in forming these terms. The interpretation, the partner’s response, and the positions of participation can therefore all change together. In the Dora case, Lacan examines Freud’s preconceptions, bringing the interpreter himself into the account of the impasse.
 
 The connections retain distinct objects: role movement concerns entry into
 the other's contribution; model revision concerns changing concepts and
@@ -187,8 +168,6 @@ understanding through those connections.
 ## Retroaction and retrospective understanding
 
 **Retroaction (*rétroaction*)** concerns how meaning returns from later connections to earlier expression. A word need not acquire its full meaning at the instant it is spoken; the rest of a sentence, a response, or a later narrative can reorganize how the earlier part is understood. Lacan's [“Subversion of the Subject”](https://recherche-lacan.gnipl.fr/2015/07/05/les-ecrits-subversion-du-sujet-et-dialectique-du-desir-dans-linconscient-freudien-1960/) discusses this return through discourse and relations among signifiers.
-
-For example: “Leaving then cost me a great deal—and it also taught me, for the first time, what I did not want.” The second part places the earlier “cost” within a different relation of meaning. What changes is the present understanding of that departure and its place in the subsequent narrative. A later sentence has not erased the departure that occurred.
 
 **“Retrospective understanding” is an interpretive expression in this guide**: on later rereading their own expression, receiving a response, or experiencing a new event, someone reinterprets an earlier experience—sometimes recognizing connections previously unclear to them, sometimes forming an understanding they did not previously have. This can be connected to Lacan's retroaction without treating every later understanding as the same Lacanian technical concept. The discussion of the subject's history and the future anterior in [“The Function and Field of Speech and Language in Psychoanalysis” (1953)](https://ecole-lacanienne.net/wp-content/uploads/2016/04/1953-09-26b.pdf), PDF p. 35, original publication p. 144, offers a source route for pursuing this temporal relation. Such later self-understanding can also involve misrecognition and needs continuing examination through material and new encounters.
 
@@ -251,15 +230,13 @@ distinguishes changes in meaning from their factual grounds.
 
 ### 1970–1974: half-saying and the limit of saying all
 
-**Half-saying (*mi-dire*)** does not divide truth into two pieces that can be
-assembled, nor does it mean that a statement is half true and half false. In
-[*Seminar XVII*, 11 March 1970, transcription p. 47](https://www.lutecium.org/no/Jacques_Lacan/Media/pdf/1969.11.01-17-lenvers.pdf#page=47),
-Lacan uses the enigma as a model for truth's half-saying and distinguishes this
-form from the division of the subject in the same passage. Related concepts
-therefore still need their distinctions. In the [opening of *Television* (1974)](https://lacanianworksexchange.net/wp-content/uploads/2023/07/19740131Television198740October6.pdf#page=1),
-he connects the impossibility of saying the whole truth with the limits of
-words and the real. This limit does not arise merely from insufficient present
-information; more records or revisions cannot be promised to remove it.
+**Half-saying (mi-dire)** is neither truth divided into two parts that can be fitted back together nor a statement that is half true and half false.
+In [Seminar XVII, session of March 11, 1970, transcript p. 47](https://www.lutecium.org/no/Jacques_Lacan/Media/pdf/1969.11.01-17-lenvers.pdf#page=47),
+Lacan uses the riddle as a model to discuss how truth can only be half-said, and in the same passage distinguishes the form of half-saying from the divided subject.
+A riddle offers an utterance and leaves the other person to formulate the statement still to come; a quotation places what has already been said within the present relationship, making it effective in a new act of speech. Both interventions can prompt the other person to speak further, and they also provide a source for understanding how a person intervenes in a model through the kind of condensation found in *Yinyang*.
+In the opening of [*Television* (1974)](https://lacanianworksexchange.net/wp-content/uploads/2023/07/19740131Television198740October6.pdf#page=1), he also
+links the impossibility of saying the whole truth to the limits of words and to the Real. The limit at issue here does not arise merely because the available
+records are insufficient, such that more records or further revisions could be promised to eliminate it once and for all.
 
 This distinguishes several meanings of gradual development. Progressive
 disclosure in a Skill normally concerns reading existing material as needed.
@@ -269,15 +246,10 @@ within one practice, but an information-organizing method does not entail
 Lacan's account of truth. Early full speech and later half-saying cannot be
 joined into stages of first saying half and eventually saying everything.
 
-Returning to this site, a philosophical Skill can retain present understanding,
-participate in subsequent collaboration, and undergo revision through new
-experience and speech. The model's interpretations enter that exchange too;
-fluency grants them no position of final truth. Examine which relations become
-possible to articulate, assume, and change; factual judgments still require
-source checks. The main essay's [half-saying truth and continuing revision](speech-opposition-and-self-formation.md#half-saying-truth-and-continuing-revision)
-develops this practice through the independence example. The guide supplies
-conceptual relations and reading entrances; the main essay develops the site's
-argument.
+Returning to this site, the philosophical Skill can preserve current understanding, participate in further collaboration, and be
+rewritten through new experience and new speech. The model’s interpretation also enters this back-and-forth and cannot claim the place of ultimate truth on the basis of fluency. What must be examined is which relationships thereby become sayable, can be taken up, and can change; factual claims still require source-checking. The main article
+[The Truth of Half-Saying and Ongoing Rewriting](speech-opposition-and-self-formation.md#half-saying-truth-and-continuing-revision)
+develops this practice from the terms of autonomy and cooperation. The guide provides conceptual connections and an entry point for reading; the main article develops this site’s argument.
 
 ## The three registers: different relations within the same experience
 
@@ -300,6 +272,8 @@ Traversal concerns a change in the subject's relation to the scene sustaining de
 In Seminar XXIII Lacan asks where a knot can fail and where a correction acts. In the [11 May 1976 session, p. 9](https://ecole-lacanienne.net/wp-content/uploads/2016/04/1976.05.11.pdf#page=9), changing a crossing allows the Imaginary ring to slip away. The [corrected diagram on p. 10](https://ecole-lacanienne.net/wp-content/uploads/2016/04/1976.05.11.pdf#page=10) places the ego where it can hold the ring in this particular construction. Read the two drawings together: the function of a fourth term depends on where it acts. Lacan uses this construction to develop his reading of Joyce's writing.
 
 [From working models to a sinthome](writing-a-sinthome.md) turns from Joyce’s writing to how a person sustains a life through works, counterparts and surroundings. “In the sense of personal truth, the sinthome is truth” is Yinyang’s philosophical formulation. It joins two questions. Half-saying concerns how much of their truth people can put into words. Knotting directs attention to what already organizes a life and may become recognizable only through repeated acts of writing and doing.
+
+**Personal truth takes form in a particular knotting, while scientific truth concerns whether judgments about this knotting conform to the facts.** A person may change how they knot things together by reinterpreting themselves. An account of why a change occurred must be tested against relevant evidence and competing explanations, while the activity that follows the change becomes an object of understanding in turn. This connects the sinthome with *Yinyang*’s method for understanding the world.
 
 ## Which relations does formal translation capture?
 
@@ -385,7 +359,7 @@ This timeline points to conceptual development: mirror identification, language 
 
 Lacan's essays, seminars, and broadcasts supply the concepts and historical questions explained here. The chronological table above retains direct entrances, with additional passage locators in the relevant sections. The research notes below identify later formal, philosophical, and engineering comparisons and the particular contribution selected from each.
 
-The classroom, writing, and model-collaboration examples are this guide's exposition. “Retrospective understanding,” the use of condensation in working accounts, and the personal environment's sinthome are the author's developments from the selected relations. They explain this site's practice rather than attributing a language-model method to Lacan. The guide's contribution is to connect source concepts with those developments while keeping original theory, bounded formal translation, and particular interactions distinguishable.
+“Retrospective understanding,” condensation in task descriptions, and the relation between people and models and the sinthome of the personal environment are understandings the author develops along the selected relations. In this introduction, the original theory, its local formal translation, and concrete interactions each have their own sources and related questions.
 
 [^rsi-study]: [Li and Li (2025), DOI:10.3389/fpsyg.2025.1574650](https://doi.org/10.3389/fpsyg.2025.1574650). Supplies an active-inference construction and simulations, with the abstraction limits described above.
 

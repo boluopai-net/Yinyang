@@ -1,6 +1,6 @@
 # Personal-First Humanism
 
-[Home](../../README.md) · [简体中文](personal-first-humanism.zh-CN.md)
+[Home](../../README.md) · [简体中文](personal-first-humanism.md)
 
 *A person encounters an arrangement made for people in general. Something
 important in their life has no place in it. Making that difference intelligible
@@ -28,23 +28,16 @@ that continue beyond the description. A model of someone can be inadequate
 even when it is internally coherent. Their correction can disclose that
 inadequacy; subsequent experience can disclose another.
 
-The framework adopts **modest naturalism**: persons, psychological activity, machines, and
-engineering occur in the same natural world. Within computational ontology,
-**fire monism** organizes representations of becoming and transformation; fire
-can represent a changing person without making that person part of fire. Process ontology asks how
-things form, persist, and change. A domain ontology expresses that understanding
-for a particular question through events, states, objects, relations, and
-transitions, making human activity and change available for description,
-reasoning, and use. A computational ontology explicitly expresses these
-distinctions for computational use.
-This naturalist orientation places the activity in a shared world; computational representation
-articulates what we select and how we understand it. [Natural world and computational abstraction](world-and-expression.md#physical-ground-and-computational-abstraction)
+The framework adopts **naive naturalism**: people, mental activity, machines, and engineering
+all take place in the same natural world. **Fire Monism** organizes representations of generation and transformation within computational ontology;
+what Fire represents here is the ongoing change that actually takes place in people’s lives.
+Process ontology further concerns how things come into being, persist, and change. Domain ontologies oriented toward specific problems express this
+understanding in terms of events, states, objects, relations, and transitions, so that human activity and its changes can be described, reasoned about, and
+used. Computational ontology gives these distinctions an explicit form suited to computational purposes. This naturalistic stance situates activity
+in a shared world, while computational representations make clear what we select and how we understand it. [The Natural World and Computational Abstraction](world-and-expression.md#physical-ground-and-computational-abstraction)
 develops this connection.
 
-“The person is real” therefore has a practical force here. A category, metric,
-or story does not exhaust the one who lives through its application. Its
-consequences belong in the assessment. The same force applies to other people;
-the encounter has more than one center of concern.
+Thus, “the person is real” has practical force here. The specific person exists prior to the categories, metrics, or stories that this practice uses on their behalf; how these representations are understood and changed depends on their relation to the person and on their consequences in that person’s life. Making the person’s understanding and agency the aims of practice means allowing the consequences of its application to return to the person in their actual life. The same ethical concern extends to others; an encounter has more than one center of concern.
 
 ## Construction, nominalism, and fiction
 
@@ -76,10 +69,7 @@ serve administration, efficiency, conformity, discovery, or an individual's
 development. Choosing among these directions requires reasons about what
 should matter.
 
-The personal-first premise supplies such a reason: concepts and arrangements
-should support actual persons' understanding and agency, and remain open to
-their corrections. Constructibility gives revision room; the ethical premise
-gives revision a direction. The two contributions should remain distinguishable.
+The personal-priority premise provides this reason: concepts and arrangements should support actual people’s understanding and agency, while remaining open to their revision. Concepts participate in arranging human activity, so choosing which concepts to use is also choosing how people encounter the world. Constructibility makes room for revision; the ethical premise gives revision direction.
 
 <a id="four-connected-axes"></a>
 
@@ -110,12 +100,7 @@ practical priority. Other persons remain bearers of purposes and consequences
 within the same concern. This is the connection between the essay's title, its
 value argument, and the goal-setting that follows.
 
-An engineering criterion expresses this position in a particular task. For a
-reading interface, the goal might be to let someone follow a thought across
-related passages with less navigation effort. That criterion is a selected
-operational expression of the value position. The reader's experience can reveal
-whether the arrangement supports understanding, and can lead both participants
-to revise the criterion or the account that suggested it.
+**Value commitments can serve as standards for practical evaluation only when interpreted in relation to concrete circumstances.** Personal-priority humanism takes as its starting point a life that the person herself can pursue. If independence is understood as completing every step alone, receiving help means a decline in independence. If independence is understood as being able to decide one’s own ends, choose support, and change the division of labor, reliable help may instead expand the scope of independent action. The disagreement between these evaluations must be resolved by asking which kind of freedom the person values, and what the support relationship actually enables or deprives them of.
 
 <a id="physical-and-computational-levels"></a>
 
@@ -207,32 +192,15 @@ arrangement: when work happens, how decisions are shared, or what others need
 to receive. Others call for different software or an interface. A person can
 also choose to learn, practice, or change a habit for an end they recognize.
 
-Within the bounds of applicable laws and regulations, first change social arrangements, then change the software, and only then consider changing the person. Asking someone to change calls for an explanation of why the difficulty persists and what the change would help them achieve. Examining arrangements and tools first opens alternatives that a fixed
-environment might conceal. Actual dependencies can require another order;
-the question is which change serves the purpose under the circumstances.
+The usual order of change is to adjust social arrangements first, change software next, and consider personal adaptation only afterward. Social arrangements determine how work and responsibility are distributed; software can change the specific conditions under which people participate in work. When both can be changed, a person’s difficulties need not always be resolved by requiring the person to change. This priority also needs to respect the other people who participate in shared arrangements; how it is put into practice in a particular situation depends on actual dependencies, the costs of change, and the person’s aims. The person’s pursuit of growth can also make learning and practice intentionally chosen paths.
 
-For instance, an explanatory assistant might send every investigative detail
-to the reader. Instead of treating the reader's overload as a defect to train
-away, the collaborators can redesign the explanation around the judgment the
-reader needs to make. The model can carry retrieval and implementation while
-making reasons, alternatives, and material uncertainty intelligible. The
-person participates through recognition, questioning, and decisions that matter.
-If the purpose is learning the investigative method, the allocation can change.
+A personal-priority division of cognitive labor starts from a person’s aims and actual abilities, distinguishing abilities the person wishes to develop from abilities that can be borrowed. When developing understanding and judgment, a model can take on retrieval and implementation, bringing relevant reasons, alternative relationships, and differences that affect choices within a range the person can perceive and assess. When developing the ability to investigate itself, the activity of actual inquiry is where participation and feedback need to enter.
 
 The improvement should be assessed through actual work: can the person
 understand the choice, influence its direction, and use what is produced?
 Output volume and the model's reassurance are different observations.
 
-For the reader who used to lose the thread between passages, a reported
-feeling of relief is already evidence about the life at stake. Whether the
-relief comes from finding passages faster, seeing their relation, or being
-freed from an unnecessary responsibility is a further question. The answer
-can change both the proposed design and the kind of understanding it should
-cultivate. A person who can recognize the relation in a new text, with
-support that remains available in ordinary life, has gained something beyond
-the success of this particular reading session. Assessing that gain involves
-the conditions under which it persists, including the attention and
-maintenance demanded of others.
+Reducing burdens and developing abilities are connected objects of evaluation in personal-priority design. A person’s report of ease provides experiential evidence for judging burden reduction; one must also examine which conditions of participation have changed and how that change responds to the person’s aims. The development of abilities can be assessed by examining how the person enters the next activity: support that is reliably available in daily life is also one of the conditions for such ability. Evaluating what has been gained also requires examining the conditions that sustain it, including the attention and maintenance work it requires of others.
 
 ## Society is an encounter among persons
 

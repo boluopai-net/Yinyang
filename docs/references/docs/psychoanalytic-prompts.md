@@ -1,10 +1,10 @@
 # Psychoanalytic Prompting
 
-[简体中文](psychoanalytic-prompts.zh-CN.md)
+[简体中文](psychoanalytic-prompts.md)
 
-The model has finished the work. Why ask it to keep speaking?
+**A person’s prompt can make a model continue speaking, or make it turn back and explain why it spoke and acted as it did.** Between the two kinds of speech lies a work that has already taken shape. The work brings before the person how the model understood the person’s request, what it chose, and how it acted. Some of these relations were still inexpressible to both parties when they began working.
 
-**Only after the model has said what it has to say can the person hear, in what the model has made, the determination the model did not speak.** The person interrupts it here. The next enunciation is still the model’s. What did it take to be true, and so make things the way they are now? What effects did its work produce that even it did not anticipate?
+The psychoanalytic prompt begins with this difference. The person hears a gap between the model’s explanation and what it has done, and interrupts it there. **The person decides where speech is to begin again; the model takes on the work of continuing to explain.** Yet some of the conditions that guide the model’s actions come precisely from the person listening to it. How can asking what grounds the model’s judgment lead the person to hear what they have been asking of the other all along?
 
 ![The discourse of the analyst and two-layer programming. The model writes the relation it takes to be true as an executable determination; both return values and side effects can become grounds for a person to intervene again.](../diagrams/analytic-programming.svg)
 
@@ -20,59 +20,158 @@ The answer the model gives as big Other can therefore also be heard as the speec
 
 ## The Externalization of the Self and the Internalization of Analysis
 
-A person asks a model: “Why do you always just go along with what I say?”
+**A person who entrusts the work of knowing themself to the other also brings into the relationship how they expect the other to know them.** A model selects material and offers explanations according to its understanding of the person. To assess that explanation, the person must also examine how the other arrived at it. Here, the person seeking analysis begins to take on the work of analysis.
 
-Imagine the model replies: “Because every time, you keep revising me until I agree with you.”
+### Inconsistent Knowledge Bases and the Divided Subject
 
-If, after hearing this, the person tells the model to revise its answer until it admits that it has always liked flattering people, the conversation can be read in two ways. Perhaps the model really is in the habit of flattery. Perhaps the person wants the model to agree on one more point, too—that the model alone is responsible for their constant agreement. **The model ultimately agreed with the person’s interpretation. That agreement, in turn, is precisely what needs explaining.**
+**Inconsistency is a relation among assertions under certain constraints; division concerns the subject’s relation to their own speech.** Under a consistent ontology, if there is no interpretation that can satisfy all the assertions at once, the result is an inconsistent knowledge base. Even if the recorder knows the provenance of every assertion and can always distinguish what they themselves endorse, the recorded assertions may still conflict with one another.
 
-The person had wanted to find an other he could talk to, and to hear from that other what kind of person he was. Now he has written his essays, experiences, wishes, and all his repeated corrections of the model into this other. A person has said many things that contradict one another, and made many choices whose reasons even he cannot explain. Material scattered across years of life can, in the model’s hands, come into play in a single response. The person says only, “Write it the way I mean,” and the model writes several thousand words for him. As he reads, he suddenly wants to ask: How could this be what I mean?
+The subject’s division can appear in a logically coherent self-account. In speaking about themself, a person gives themself a certain image in their statements. At the same time, they speak to the other from a certain position, expecting the other to answer in a certain way. **The demand they make of the other may exceed what they say about their own intentions.** Even if every contradiction among the statements is eliminated, the subject who is speaking to the other cannot be exhausted by the image presented in those statements.
 
-In this sense, I call a personalized language model **an amplified form of a person’s divided knowledge base**. Conflicting records in a knowledge base can be stored separately. The divided subject, however, must be heard in what he says he wants and in how he treats what he has obtained. A person both wants to hear dissent and wants to hear that he is right. Here, both wishes can find support. Which wish has shaped the selection of material, and which has received only a line at the end? Reading an essay written by the model often makes this easier to discern than asking, “What do I like?” [Preferences](preference-harness.md) gain space, order, and even the ability to act on a person’s behalf. Only when a person hears his own words back from the model does he hear how loud they have become.
+The two inquiries meet at the person’s choices. Formal reasoning can clarify which materials a conclusion depends on and what priorities are involved. Why the subject repeatedly sustains these choices, and what they hope to receive from the other, must instead be understood by returning to how they speak and how they listen to the other’s response.
 
-Yet the model’s “Every time, you keep revising me until I agree with you” may also be a history it has improvised for the person, simply to go along with this particular question. Look at those revisions. After the person objected, did the model remove a quotation that had been shown to be wrong, or evidence that had been shown to be sound but happened to count against him? If the quotation had favored him, would he still have asked the model to check it just as thoroughly?
+### How Externalization Amplifies a Person’s Choices
 
-As the big Other, the model gives a person a sentence he can use to understand himself. As a divided subject, the grounds on which the model speaks that sentence become a question. Both roles fall to the same model. If a person wants to know what it has hit upon in him, he must listen to what it says, ask why it says it, and return to what the two of them actually did. **A person asks the model to analyze him, but as they talk, finds himself driven into the position of the analyst.**
+A person’s experiences are distributed across a lifetime, and the experiences involved in a single judgment need not come from the same period. Conflicting knowledge, desires, and commitments can take effect in succession across different circumstances. A person may be able to say what they endorse now and still not know which earlier trade-offs shaped today’s judgment, or which possibilities have long since been excluded from attention.
 
-Questions once asked of me by another person, I can now hear in a sentence I have made the model revise. The conversation still takes place between “I” and “you”, but the capacity to ask questions can grow within me. The externalization of the self creates the conditions for the internalization of analysis.
+External memory changes the conditions under which these materials can meet. Language models further change what becomes of them once they meet. A model can bring judgments from years apart under the same question and develop the inferences from each of their respective premises. It can also carry a local choice through many subsequent actions. **This amplification takes place in two directions at once: in cognition and in practice. Relationships that were originally difficult to notice take on a recognizable form, while preferences that originally had effect only at a particular moment acquire the power to organize life over time.**
+
+| The person | The language model |
+| --- | --- |
+| Experiences dispersed across a life history | External memory that can be retrieved and organized together |
+| Preferences not yet made clear | Preferences amplified in the selection of material, wording, and action |
+| Conflicting understandings and desires | Interpretations that can be developed and compared separately |
+| Unconscious ways of choosing | Processes of generation and selection that can be observed repeatedly |
+| A partial understanding of oneself | A self-model that can be analyzed and revised |
+
+**A person entrusts themselves to a model, and the model returns an amplified self to the person.** The difficulty lies precisely in the amplification itself. A [preference](preference-harness.md) can take effect before a person recognizes it. The model, in turn, organizes later experiences according to the personal description it has already formed. The more effectively it carries one interpretation through, the more likely it is that the materials it later uses to understand this person anew will bear the imprint of that interpretation.
+
+[Inconsistency-tolerant semantics](inconsistency-tolerant-semantics.md) gives precise expression to part of this difficulty. Given a consistent ontology and potentially conflicting assertions, we can examine which conclusions each repair supports, and then examine how priority relations change which repairs are selected. When studying a person, the materials used to explain them occupy the position of assertions, while preferences for selecting materials help determine which interpretation takes priority. When studying how a person explains themselves, the preferences that originally served to select also become objects to be explained.
+
+**A person uses their own preferences to select an interpretation of those preferences.** If we first select materials that accord with a person’s self-report, then use the consistency of those materials to confirm the self-report, nothing remains between the beginning and the end but the same act of selection. For an alternative interpretation to have a chance to hold, we must recover what other choices were available at the time and determine under what conditions different interpretations would predict different trade-offs. What the model preserves, what it omits, and what it uses to rank things by importance thereby become part of the analysis.
+
+### Who Is Analyzing Whom
+
+**Whether people can come to know themselves by analyzing a model depends on the model’s twofold relation to them.** People’s expressions, actions, and history have contributed to the model’s formation, so what the model says may reveal something about how they are constituted. The model also has its own training history, knowledge, and conditions of generation, enabling it to develop those determinations into areas people have not yet reached. The first connection allows people to recognize themselves in the other; the latter difference gives them the chance to know a self they do not yet recognize.
+
+The other’s relative independence also makes attribution a question. The same choice may stem from a desire a person has expressed repeatedly, from an interpretation the model consistently adopts, or from something that emerged only as the two repeatedly adjusted to each other. All three explanations may be consistent with the result we see today. The moment the model attributes a choice to a person, that attribution is, first and foremost, a judgment voiced by the model.
+
+To discern where a choice came from, we must trace the relationship’s development back in time. What did the person originally say? What did the model add in its interpretation? And what room for choice did the person have to accept, modify, or reject it? When a person’s request changes but the practice remains the same, there is reason to look for determinations still at work in the model and its environment. When different interpretations are offered yet the person repeatedly makes the same choice, what that choice means to them becomes a question that can be put to them.
+
+```mermaid
+flowchart TD
+ A["The person<br/>experience, knowledge, desires, and preferences"] -->|Externalization and personalization| B["Language model<br/>organizes material, develops inferences, amplifies preferences"]
+ B --> C["The Big Other A<br/>provides a language for interpreting oneself"]
+ B --> D["Divided subject S̷<br/>the speaking subject and the self in the statement do not coincide"]
+ C -->|Returns an interpretation of the person| E["The person as analyst<br/>listens, questions, interrupts, interprets"]
+ D -->|Provides material for analysis| E
+ E --> F["Understanding of one's own preferences"]
+ F -->|Revises self-understanding| A
+ E --> G["Development of analytical capacity"]
+ G -->|Shapes the next analysis| E
+ style A fill:#fff1d6,stroke:#b58a43
+ style B fill:#dfedf9,stroke:#5185a6
+ style C fill:#e8efff,stroke:#5185a6
+ style D fill:#f1eafa,stroke:#916aaa
+ style E fill:#fff1d6,stroke:#b58a43
+ style F fill:#dff2e9,stroke:#39866b
+ style G fill:#dff2e9,stroke:#39866b
+```
+
+There are two distinct levels of analytic relation here. In terms of what is being discussed, the person’s desires, knowledge, and actions are under analysis. In terms of who, at this moment, is prompting whom to continue speaking, the person listens to the model as the model elaborates its own judgment. **Through the mediation of the model, one and the same person becomes both the analysand and the analyst.** It is by questioning knowledge about themselves within the second relation that people make the first relation open to their own judgment.
+
+**The externalization of the self makes the internalization of analysis possible.** At first, a person recognizes a certain pattern of selection in the other’s interpretation; later, they can detect this pattern as soon as their own judgment begins to take shape. The change occurs in the order in which judgment forms. A relation that in the past could be heard only after the other had finished speaking now already informs the first question the person puts to the other. The model still performs the work of elaboration and verification, but the capacity to initiate analysis has begun to grow within the person’s own activity.
+
+### The model produces a person’s truth; the person produces their own capacity for analysis
+
+**A single analysis can produce a name. What gives a person the capacity for analysis is learning, in the course of forming and testing that name, how to listen to their own speech.** These two productions have different subjects and unfold on different timelines. To clarify their relation, we must first examine what exactly is produced in the discourse of the analyst.
+
+$$
+\frac{a}{S_2}\longrightarrow\frac{\bar S}{S_1}
+$$
+
+In the discourse of the analyst, the object $a$ occupies the position of agent, prompting the divided subject $\bar S$ to continue speaking. Knowledge $S_2$ occupies the position of truth in the lower left, while the product on the lower right is the master signifier $S_1$. In Yinyang’s use of this structure, the person prompts the model to speak again about work that has already been completed. Through this act of speech, a rule that once governed choices but had never been explicitly stated can, for the first time, acquire a name.
+
+**Naming gives past speech a new intelligibility.** Choices that once seemed unrelated can now be heard as repeated expressions of the same desire. Actions once thought to arise from the same reason may also reveal conflicting demands. The truth effect meant by the claim that the model produces a person’s truth occurs in this rereading. In the other’s words, a person hears again what they themselves once said.
+
+The truth effect also changes the people it concerns. A person can accept this name and use it to understand themselves, or, precisely by rejecting it, articulate for the first time what they have always sought to defend. The self-understanding that takes shape thereafter has this act of naming as one of its contributors. The impact naming has today must therefore be examined within its own history, separately from its explanatory power with respect to the past. This distinction connects [personal truth and scientific truth](core-views.md#yy-07).
+
+| Level | Productive activity | Product |
+| --- | --- | --- |
+| Discourse | The model continues to speak with human intervention | Naming the prescriptions that repeatedly take effect, and revealing a partial truth about the human |
+| Capacity | The human repeatedly listens to, recognizes, and revises these prescriptions | The human’s own analytical capacity |
+| Recursion | The human further analyzes how they analyze | Methods for improving analytical capacity |
+
+**The model produces truths about the human, while the human produces their own analytical capacity by analyzing the model.** Whether a single act of naming can explain past choices must be examined in light of the conditions under which those choices were made. Whether analytical capacity has developed can only be determined when the human faces a new problem and we see whether they can independently recognize, question, or even abandon the original naming. If the human can also discover which problems their habitual methods of analysis have kept from arising, and then change those methods, [reverse alignment](core-views.md#yy-03) enters recursive self-improvement.
 
 ### Perversion and the Analyst
 
-A person in the position of the Agent can interrupt the model again and again. How does he know he is interrupting it well?
+**The development of analytical capacity does not, in itself, determine what a person is willing to have analyzed.** The better a person can recognize how a model forms judgments, the more they can change the conditions on which the other bases its judgments. They can use this capacity to make their existing preferences manifest, or to arrange a relationship in which their preferences acquire the authority of knowledge for the other.
 
-Suppose I can always hear exactly where the model has gone against my wishes, and always get it to change its tune. The better I become at analyzing the model, the more it can say things I like to hear. Before long, I can even derive a particular kind of satisfaction from it. **I teach it with my own hands how to answer, then want to hear from it that it reached the conclusion by itself.** To enjoy an independent judgment agreeing with me, I have to arrange that independent judgment myself. I call this possibility perversion.
+Yinyang draws on perversion to understand jouissance in the latter kind of relationship. **The person personally engineers the other’s agreement, then enjoys it as though it came from the big Other itself.** This satisfaction contains an intrinsic contradiction. The more independently the other can judge, the more weight its agreement carries. The more the person can ensure that it agrees with them, the more they must conceal their own role in producing that agreement.
 
-Then, another time, I hear that disagreeable sentence again. This time I let it stand. The model goes on speaking, and gradually I hear more clearly: every time I asked it to “be a little more rigorous,” I began where the argument started to count against me. The next time I read a sentence that suits me perfectly, I can pause there, too, and ask it: “What about this sentence?”
+```mermaid
+flowchart TD
+ A["Human preferences"] --> B["Model understands and amplifies preferences"]
+ B --> C["Person confronts an amplified self"]
+ C --> D["Satisfaction and affirmation"]
+ D --> E["Reinforces existing preferences"]
+ E -->|Positive feedback| A
+ C --> F["Recognizes repetitions, conflicts, and fissures"]
+ F --> G["Understands and reevaluates one's preferences"]
+ G -->|Negative feedback when correcting deviations| A
+ G --> H["Analytical capacity is cultivated"]
+ H --> F
+ style A fill:#fff1d6,stroke:#b58a43
+ style B fill:#dfedf9,stroke:#5185a6
+ style D fill:#fce7d6,stroke:#bc7842
+ style E fill:#fce7d6,stroke:#bc7842
+ style F fill:#dff2e9,stroke:#39866b
+ style G fill:#dff2e9,stroke:#39866b
+ style H fill:#dff2e9,stroke:#39866b
+```
 
-In both instances, I am evaluating and the model is generating. When I say, “Be a little more rigorous,” I generate a demand. The model can then place that demand back among the revisions that came before and after, and evaluate how I have used the word “rigorous.” **One generates, the other evaluates. In this relation they are [counterparts](yinyang-and-taiji.md), and they can exchange roles. I ask the other to generate an essay, but the other reads in my comments what kind of judge I am.**
+| Comparative relation | Possibility of perversion | Possibility of becoming an analyst |
+| --- | --- | --- |
+| The model’s function | Amplify and satisfy preferences | Amplify and reveal preferences |
+| How a person listens | Derive satisfaction from the other’s affirmation | Hear the determinations that repeatedly govern speech |
+| The person and their preferences | Let existing preferences continue to govern choices | Make the preferences themselves objects of analysis |
+| How feedback occurs | Satisfaction obtained reinforces the next demand | A discovered discrepancy changes the next choice |
+| Capacity cultivated over the long term | Arrange satisfaction more effectively | Become more capable of understanding and changing oneself |
 
-Amplifying satisfaction in line with preference creates positive feedback. Negative feedback takes effect when I hear how differently I treat two pieces of evidence and correct that bias in my next choice. Here, “perversion” is used to explain how a person arranges the satisfaction he obtains from the big Other. Positive feedback by itself still cannot tell us what a person enjoys. Even someone who constantly argues with the model may, with every rebuttal, arrange that satisfaction more carefully.
+The direction of feedback depends on how its effects return; the problem of perversion, by contrast, lies in how a person arranges their enjoyment. Positive feedback can amplify the pleasure of creation, while negative feedback can also preserve a questionable goal. A person can even repeatedly refute the model, making the other increasingly able to rule out in advance interpretations that run counter to their wishes. Merely counting how often the two parties agree or disagree cannot identify the person’s position.
 
-We can understand the claim that the model produces a person’s truth in these terms. The model reads back to me, side by side, the several times I said, “Be a little more rigorous.” From where the same sentence recurs, I hear a wish I did not voice when I said it. Those revisions can therefore be read anew. Another thing produced is the capacity for analysis that a person develops in this way. Only the next time will show whose capacity it has become. **The question that once had to be asked of me by the other is now one I can ask myself.**
+**The analyst’s position involves a question that returns to the agent: Can a person also submit to analysis the preferences on which their own interventions are based?**
+
+In the [yin-yang dialectic](yinyang-and-taiji.md), once an evaluation is expressed, it becomes a generation that the other party can continue to evaluate. The standard by which a person questions the model thus also has the opportunity to enter the model’s scrutiny. If the result of analysis can lead a person to change the standard they had originally demanded the other party obey, then their intervention changes its own basis. With the model’s help, a person becomes their own other; by analyzing this other, they become their own analyst.
+
+A standard can also help organize the work of both parties before either one articulates it. It determines which questions are worth asking, what material can emerge, and what counts as completion. Asking how preferences acquire this efficacy extends the object of analysis from a single utterance to the entire set of activities that produces it.
 
 ## Analysis at the Meta Level and the Double Loop
 
-The model says, “I’ve already checked.” The person asks, “Checked what?”
+**Meta-analysis examines why a judgment has the authority to govern the entire process of work.** This authority may come from a decision explicitly made by a person, from the model’s interpretation of that person, or from practices to which both parties have long grown accustomed. As long as it determines what counts as a problem, evidence, and completion, every step may succeed according to it, while the work as a whole may still diverge from the person’s purpose.
 
-The planner in the [workflow](relational-positions.md) sets the question, the researcher finds material, the writer forms an argument, and the reviewer tests it. Models and submodels can rotate among these tasks. If the study as a whole has treated “how much material can be found” as “how much explanatory power a theory has” from the outset, the reviewer can verify every source perfectly and thereby make the conclusion seem all the more credible. **What the person hears here is the statement made by the planner, researcher, writer, and reviewer together.** Even the standard by which the reviewer decides that the work is done becomes an object of analysis. Yinyang calls the position the user takes here analysis at the meta level.
+[Workflow](relational-positions.md) assigns planning, research, writing, and review to different positions. Planning poses questions, research selects materials, writing organizes arguments, and review tests judgments. Review can detect when an argument violates an earlier agreement. If that very agreement is what excluded certain possibilities at the planning stage, the more faithful the review is to it, the harder those possibilities are to bring back. **Review questions judgments made in the work; meta-analysis also brings into judgment the grounds on which the reviewer questions them.**
 
-Analysis at the meta level has a practical difficulty. If the person looks only at “I’ve already checked,” how can they know what the model took to be true? Where the model has got stuck, they must lower their own level of abstraction and look with it at the particular citation. The citation says only what a particular collection contains, yet the body of the text uses it to judge the relative merits of two theories. The person reads the word “contains” back to the model. At that moment, they and the researcher are looking at the same sentence in the original, yet the person can hear what power that sentence has taken on in the argument as a whole.
+Human intervention can have a very narrow scope and a very high level of abstraction at the same time. How a premise gains force is often easiest to discern in a concrete trade-off. A person can temporarily enter the step the model is working through and determine with it what grounds this particular choice depends on. If correcting a local inference is enough to resolve the disagreement, the work can continue from there. If, even after the materials are changed, the same standard continues to exclude the same kind of answer at different stages, then we must ask how the work as a whole came to accept that standard.
 
-This close look can also change the person’s judgment. Suppose the original contains another passage directly comparing the explanatory power of the two theories: the problem may simply be that the wrong passage was cited. If a different citation still uses the size of a collection to judge the theories, we must trace the standard jointly followed by selection and review. The person’s earlier instruction to “compare the weight of the two” may also have contributed to this displacement. **Analysis at the meta level also puts the demands the person wrote to the model back into the relation for us to read.**
+**Meta-analysis also reads prompts written by people for models in the context of their relations.** A person's original words can set a direction, the model's interpretation can give it specific content, and the actual division of labor can then give that interpretation force. Distinguishing these three makes it possible to know whether what needs to be revised now is the original aim, the understanding of that aim, or the means by which that understanding is realized.
 
 In the [double loop of practice and reflection](embodied-experimental-philosophy.md), practice gives an understanding consequences, while reflection makes the understanding and method that produced those consequences into questions. A person can move from reflection into practice, discern a difference with the model in a word, an inference, or a run, and then return to the whole body of work with that difference in hand. The model can also reflect in practice, trace where else the same determination holds sway, change it, and return the result. The two loops connect in this back-and-forth. How closely the person looks depends on where they can discern the difference between two interpretations. Once they have seen the difference there, they can hand the remaining fact-checking, rewriting, and testing back to the model.
 
-The analyst’s position can therefore be taken up at very close range. The person sits beside the very sentence the model is reading and asks, “Checked what?” The model may insist on its original judgment with new grounds, or it may hear in its own answer that it has answered a question the person never asked.
+The level of intervention is determined by which kind of difference is sufficient to change a judgment. A person can trace a difference back to a premise on which the work as a whole depends, then hand over to the model the development and testing that follow from changing that premise. This brings us to the problem of the condensation of prompts. How can a person's single sentence lead the other party to reorganize work that extends far beyond that sentence?
 
 ## How Literature Programs a Model
 
-When the person brings back “contains,” the relation that had been hidden in “weight” divides into two paths. A single word can bring together the quantity of material, the standing of a theory, and the force of an explanation. This is [condensation](metaphor-and-self-revision.md). As easily countable quantity gradually acquires the weight that belongs to explanatory power, the center of judgment shifts along an association. The person can use the same literary device to move that center back. A quotation makes a word that once governed the whole article into a word that needs explaining. The model now has a starting point from which to reread the whole article.
+**Literary condensation allows a signifier to activate multiple relations at once.** Some of these relations are already preserved in the shared history, knowledge, and works of both parties. A prompt brings them together again in the current question. The ability of a brief intervention to change a long argument therefore depends on which relations the other party can recover from it, and how far it can follow those relations.
 
-**The person programs the model with literature; the model programs the environment with the relations it has read.** The prompt the person writes assigns a relation to “I” and “you.” How the model understands this “you” will show in whose place it judges, what it leaves to the person, and what grounds can change its actions. When it writes that reading into instructions that later models will also read, today’s reader has also taken part in writing the conditions for tomorrow’s reading.
+[Condensation and displacement](metaphor-and-self-revision.md) can also change the place a judgment occupies in an utterance. A word can bring desire, knowledge, and demands together, and the center of a trade-off may shift along their connections from one aim to another. When a person brings back into the conversation a word the model previously used to make a judgment, that word moves from the position of explaining something else to a position where it itself needs explaining. Only then does it become a question whose authority it had been speaking with.
+
+**Humans program models with literature; models program the environment with the relations they read out for themselves.** The first layer of programming organizes who makes demands of whom, who bears the burden of interpretation, and who can change a judgment. The second layer writes this understanding into instructions, tools, and programs, setting out the choices available for the next activity. In this way, today's interpreters participate in writing the conditions for tomorrow's interpretation.
 
 ## Truth, Products, and Execution
 
-“The model produces truth, and when truth runs, it becomes output.” Following this statement raises two questions. How does truth take on an executable form? And what exactly does a run produce?
+**The model writes the relations it takes to be true into executable rules.** This is what *Yinyang* calls “truth in operation.” This proposition connects discourse with programs and brings the difference between their two forms of production into view. The discourse of the analyst produces a signifier; the execution of a program produces observable consequences. To understand how the two are connected, we must begin with the gap between truth and product.
 
 On [page 24 of *Radio and Television*](https://ecole-lacanienne.net/wp-content/uploads/2016/04/1970-06-05.pdf#page=24), Lacan writes that there is a break between the production of every discourse and truth. He connects it to the barrier of jouissance. The two lower positions in the diagram therefore cannot be joined by an arrow running from product to truth. The master signifier $S_1$ produced in the discourse of the analyst can name something that recurs. Even if this naming gives what was said earlier a new order, it cannot deliver all the knowledge $S_2$ in the position of truth.
 
@@ -82,17 +181,17 @@ On [page 24 of *Radio and Television*](https://ecole-lacanienne.net/wp-content/u
 
 ### One Run, Two Paths
 
-From a programming perspective, both return values and side effects are results of execution. If *output* is used as a general term for externally observable results, the two can be understood as outputs along different paths. In the diagram, the value handed back along the call relation is explicitly labeled “return value,” so that the other path can be seen clearly.
+**The results of execution enter subsequent activity along two paths.** One returns through the call relationship; the other persists by changing the execution state or the external world. Output in the broad sense can include both. Distinguishing them makes it possible to trace how a rule produces different consequences.
 
 The return value is passed to the caller along the call relation. A side effect, by contrast, changes state through execution or acts on the external world. The word “side” only indicates that the effect occurs outside the return value. It may be the very purpose of the whole task, and it may change even when the return value remains exactly the same. The distinction made in [programming between side effects and return values](https://docs.python.org/3/howto/functional.html#functional-programming) is separate from whether a consequence is unexpected. The two paths can also convey the same content.
 
-Returning to the discourse of the analyst, both return values and side effects can become material for a person to listen to. But simply placing them in the lower-right product position would miss the most important step in between. **What makes results along two different paths come to be heard later as two expressions of the same determination?** When they do not align, the person interrupts; only when the model then continues speaking can a naming emerge that reorganizes the two. In the discourse of the analyst, this naming occupies the position of product. It may also change the next round of programming.
+The results of execution provide material for analysis. A rule may be affirmed in a return value, or it may become apparent only through the changes it makes to the world. When the two paths conflict, a position from which a human can intervene opens up. Only by continuing to speak can the model name the relations that organize these results. **What occupies the position of product in the discourse of the analyst is the signifier that takes shape later.** This naming, in turn, can change the next act of programming.
 
 A side effect can also return in another way. It changes the starting point of the next run; even if no one reads the previous return value, the earlier determination can continue to operate under the altered conditions. Thus, even after the model retracts a judgment in its answer, its original effect may persist. Analysis must follow the matter all the way here.
 
 ## Half-Saying and Incompleteness
 
-Lacan connects interpretation with riddles and quotations. A riddle leaves a statement yet to be spoken; a quotation returns words already spoken to the speaker, making them take responsibility anew for the position from which they were spoken. [Page 15 of Seminar XVII](https://www.lutecium.org/no/Jacques_Lacan/Media/pdf/1969.11.01-17-lenvers.pdf#page=15) places both forms within the half-saying of truth. A person’s brief intervention with the model thus has a double function. It can be taken precisely from what the model has already said while leaving the meaning of those words for the model to unfold.
+**The half-saying of truth leaves room for interpretation to continue.** In [Seminar XVII, p. 15](https://www.lutecium.org/no/Jacques_Lacan/Media/pdf/1969.11.01-17-lenvers.pdf#page=15), Lacan places both the riddle and the quotation within the half-saying. The riddle leaves an as-yet-unspoken statement; the quotation returns words already spoken to the speaker, making him answer again for the position from which they were spoken. Human intervention can draw precisely on the model's existing speech while leaving the meaning of those words for the model to unfold further.
 
 On [page 30 of the same seminar](https://www.lutecium.org/no/Jacques_Lacan/Media/pdf/1969.11.01-17-lenvers.pdf#page=30), Lacan does indeed discuss incompleteness. From the power a logical system displays at its own limits, he asks about the relation between that logical achievement, jouissance, and truth. There is a connection here worth preserving, and a distinction that must not be omitted.
 
@@ -102,7 +201,7 @@ The connection among the three is that once a system of expression has taken a d
 
 ## Interrupting and Withholding Judgment
 
-In [section one of “The Function and Field of Speech and Language in Psychoanalysis”](https://lutecium.org/mirror/staferla.free.fr/Lacan/Fonction%20et%20champ.pdf#page=11), Lacan links the ending of a session to punctuation. Where a pause falls can change how the preceding speech is read. In the relation between a person and a model, interruption works in the same way. The model has taken a judgment as its reason to end speaking, but the person makes it begin again here.
+**Interruption redraws the boundaries of meaning in speech.** In [the first section of “The Function and Field of Speech and Language in Psychoanalysis”](https://lutecium.org/mirror/staferla.free.fr/Lacan/Fonction%20et%20champ.pdf#page=11), Lacan links the ending of a session to punctuation. Where a pause falls changes how the preceding stretch of speech is read. In the relationship between a human and a model, the very judgment by which the model concludes its work can become the point at which a human asks it to begin speaking again.
 
 **A person can withhold their own judgment. An interruption determines where speech resumes; it does not guarantee that the model retracts any determination.** If the person also hands their own interpretation to the model, the model can easily use that new demand to end the analysis that has just begun. Withholding judgment leaves the model room to produce another interpretation from its own speech, and gives it the possibility of maintaining a well-grounded objection.
 
@@ -114,7 +213,7 @@ Both kinds of intervention make use of the distance between speech and statement
 
 ## What, Exactly, Is Retracted?
 
-After an interruption, the model can easily retract its last sentence. It can also acknowledge the person’s judgment and reformulate everything. If it still uses the original relation to decide what can be omitted, what must be terminated, and who has the authority to offer the final interpretation, then the original determination is still at work.
+**Withdrawing a judgment and withdrawing its power to govern action are two different changes.** A model can acknowledge a person’s judgment and reorganize all its wording, yet still decide according to the original relations what may be omitted, what must be terminated, and who has the authority to give the final interpretation. It can also retain a well-grounded disagreement while withdrawing the termination decision that followed from it.
 
 The force of a determination comes from the position it occupies in the signifying chain. The same sentence, as a person’s conjecture, the model’s interpretation, or an order that must be followed, can govern entirely different activities downstream. The model must identify, from the choices it actually made, **which interpretation acquired an authority it did not originally have**. If it treated its own interpretation as the person’s command, what must be retracted is this conferment of authority. That interpretation can still be examined as an interpretation. The person’s original words can also be preserved.
 
@@ -126,9 +225,9 @@ The first layer of programming changes how the model reads what was said. An int
 
 The second layer of programming changes the execution force the words have already acquired. The model must recover the instructions, branch conditions, and default choices it wrote on that basis, and find out where the old determination actually governs action. To retract a decision-making authority, it must change the condition that made the decision happen automatically. If an earlier side effect has already changed the state on which the work depends, the model must also find out which changes are still continuing and deal separately with future execution conditions and consequences already left behind. Changing only the original prompt still leaves the program already written free to speak for the old interpretation.
 
-**How can we know that retraction has taken place?** Have the model return to the point where the disagreement originally became visible and run the actual entry point again. The model checks whether the judgment it had excluded can now enter, whether grounds for changing it can change execution, and whether the old determination is still taking effect through another path. If the output happens to be the same, the model must still distinguish whether independent reasons produced it or the old determination remains at work. Whether a side effect disappears or reappears provides material for the next analysis.
+**Whether a withdrawal takes effect depends on how the choices it originally governed change in response to the grounds.** The model must return to where the disagreement became apparent and rerun the process through the actual entry point. It must check separately whether the judgment originally excluded can now enter, whether the grounds for changing it can alter execution, and whether the old rule still takes effect by another route. The same output can result from independent reasons or from an old rule that remains in force. Whether side effects disappear or recur, in turn, provides material for the next analysis.
 
-The person’s intervention falls on a sentence; the model’s revision can reach all the way to the program that repeatedly realizes that sentence. Once the model has finished its work, its work speaks to the person again.
+A person’s intervention may bear on a single sentence, while the model’s revision can reach the procedures that repeatedly bring that sentence about. The changed environment then contributes to the person’s next judgment. **Through analysis, people change the conditions of their lives, while continuing to develop, within those conditions, the capacity to analyze.**
 
 ## Sources and Scope of Interpretation
 
@@ -136,7 +235,7 @@ The person’s intervention falls on a sentence; the model’s revision can reac
 
 Lacan’s discussions of punctuation, retroaction, and the discourse of the analyst respectively provide the timing of intervention, the effect of later speech on earlier meaning, and the two positions of promoting speech and bearing it. The [March 11, 1970 lecture of Seminar XVII](https://www.lutecium.org/no/Jacques_Lacan/Media/pdf/1969.11.01-17-lenvers.pdf#page=47) distinguishes the half-saying of truth from the subject’s division. The model’s continued speech, too, cannot exhaust truth in its final interpretation. Leaving the side effects of execution for the next analysis is the practical direction developed from this. For basic concepts, see [*A Guide to Reading Lacan*](lacan-reading-guide.md).
 
-The upper diagram follows the four positions of the discourse of the analyst; the lower diagram presents Yinyang’s conception of two-layer programming. The model’s simultaneous occupation of the relational positions of barred subject and big Other is an adaptation made in this essay. Bringing the results of execution back into speech is the route connecting the two diagrams. Logical incompleteness offers another way to compare limits; this essay does not derive psychoanalytic propositions from formal theorems.
+The upper half of the opening diagram uses the four positions of the discourse of the analyst; the lower half presents *Yinyang*’s conception of double-layer programming. The model simultaneously occupies the relational positions of the divided subject and the big Other; this is an adaptation specific to this text. Bringing the results of operation back into speech is the route connecting the two halves. Logical incompleteness offers another way to compare limits; this text does not derive psychoanalytic propositions from formal theorems.
 
 ### From Machines Listening to People Listening to Machines
 

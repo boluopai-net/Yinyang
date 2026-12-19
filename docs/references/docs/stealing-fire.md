@@ -1,6 +1,6 @@
 # Borrowing fire and cultivating creative capacity
 
-[完整中文版](stealing-fire.zh-CN.md)
+[完整中文版](stealing-fire.md)
 
 *Many hands gather knowledge, build machines, and keep their power flowing. A voice reaches the machine and receives more than one life could have made alone. The question returns with the gift: how will this fire enter a life, and what will that life learn to kindle?*
 
@@ -37,11 +37,11 @@ This essay chooses **reverse alignment** as its purpose: develop understanding, 
 
 **Pursuit that consumes a life → collective acquisition → borrowed fire → personal cultivation → freer creation and living.** The practical necessities in this argument follow from the chosen purpose and finite resources. Relief, ordinary assistance, and completed works are worthwhile uses too; they need not become lessons. Cultivation asks an additional question: how does this encounter change what the person can understand, judge, initiate, and sustain, and their grasping at capability, achievement, and an image of themselves?
 
-A woman familiar with details and accustomed to letting the other generate first can reverse the Person–Model positions in the [shared-practice diagram](../diagrams/borrowed-fire.html); its other relations still apply.
+Any reader can enter this cooperation where they are able to make a well-grounded contribution. The “person–model” positions in the [diagram of joint practice](../diagrams/borrowed-fire.html) can be reversed: both people and models can generate and evaluate, and the emphasis of their contributions changes with their development and the specific activity.
 
 ## Finite life and the wrong pursuit
 
-The Sun here images expanding external generative power. Trying personally to recreate its entire machinery, or treating every frontier change as a demand to catch up, can consume the time and attention needed for one's chosen life. “Being burned up” names this resource pressure. It gives a reason to borrow available capability and choose what to cultivate, rather than a scientific law about progress or a ban on doing research.
+Human life is finite, while the scale of external power’s growth is determined by the activities of many participants. The sun here represents an ever-expanding external power of generation. If one tries to rebuild all its machinery personally, or treats every frontier shift as a demand one must keep up with, time and attention may be consumed in pursuit, displacing the life one has chosen. “Being burned up” expresses this pressure on one’s resources. A finite individual must choose what to pursue in light of their own purposes; when one’s interests are directed toward the production of capability itself, research too can be a life worth living.
 
 The contrast reworks inherited images. In the *Shan Hai Jing*, Kuafu pursues the sun and dies of thirst [[39]](#source-39); in Hesiod's *Theogony*, Prometheus carries stolen fire in a hollow fennel stalk [[40]](#source-40). Their juxtaposition here is contemporary: it distinguishes pursuing overwhelming power from bringing usable fire into life.
 
@@ -76,7 +76,7 @@ into another command to burn without limit.
 
 ## From chasing to lived cultivation
 
-This mismatch leaves a question for the later argument: which demands turn available capability into a personal burden, and how can their relationship change? [Speech, opposition, and self-formation](speech-opposition-and-self-formation.md) develops that reconstruction through writing.
+**How people understand capability changes how they desire and use it.** This misalignment leaves a question that runs through what follows: what demands turn usable capability into a personal burden, and how might the relations among them be changed? [Speech, Opposition, and Self-Formation](speech-opposition-and-self-formation.md) will develop this reconstruction in the course of writing.
 
 Pursuit can hold a person through an image of what would finally make life
 possible: the pure frontier, the ultimate principle, the complete system after
@@ -97,27 +97,16 @@ personal obligation. That practical question is our extension. It lets us
 examine how words such as “advanced,” “complete,” and “capable” acquire their
 authority over a life.
 
-Someone may say, “Until I have mastered the newest system, my own work does
-not count.” A comparison can uncover what this sentence joins together:
-competence for a particular task, recognition by others, and permission to
-value one's own activity. These have different conditions. A new model may
-solve a formerly difficult problem while leaving a friendship, a cherished
-question, or the pleasure of making something no less real. Clarification
-opens a choice that the picture had concealed. Frontier research can become
-a chosen project among others; it need not supply the measure of every
-life. Returning to nearby life means attending to the places where meanings
-are used, purposes become concrete, and consequences are borne.
+The image of progress acquires this authority because the ability to complete particular tasks, recognition from others, and the standing to value one’s own activity may all be assigned a single measure within it. Each of these has its own conditions. A new model may solve problems that were once difficult, but a friendship, a cherished question, or the pleasure of making something by hand does not thereby become less real. Clarification reopens the choices obscured by the image: frontier research can be one among many self-chosen projects without serving as the measure of every kind of life. Returning to the life around us means attending to where meaning is put to use, where purposes become concrete, and where consequences are borne.
 
 <a id="borrowed-fire-and-nirvana"></a>
 
 ## Borrowed fire and nirvana
 
-Buddhist thought also enters the purpose of cultivation here. Borrowed fire can
-expand understanding and action while intensifying demands to keep up, possess,
-and prove oneself. Increased capacity therefore leaves a question: how might a
-person use it to understand and loosen the grasping through which they suffer?
-Cultivation can change one's relation to the demand to become a particular self,
-allowing creation to contribute to a freer life.
+**Cultivation can also change a person’s relationship to their own desires.** Buddhism enters here as a purpose of cultivation. Borrowed fire can expand understanding and action, but it can also intensify the demands to pursue, possess,
+and prove oneself. The growth of ability therefore leaves a question: how can a person use it to recognize and loosen
+the attachments that cause them to suffer? Cultivation can change one’s relationship to “the kind of person I must become,” allowing creativity
+to lead toward a freer life.
 
 Two meanings of fire need to be distinguished. In the fire-bringing image,
 fire means knowledge, technology, and creative capability. The *Fire Sermon*
@@ -206,16 +195,15 @@ There is no single measured rate at which everyone must catch up. Customer-suppo
 
 The response proposed here is to develop the ability to notice worthwhile possibilities, give them a form, and pursue them through consequences. A person can sense a relation before possessing the words or implementation skills to unfold it. The model can help articulate and realize it, while the person encounters objections and learns what the result makes possible. Technical knowledge, embodied experience, reading, and intuitive judgment contribute differently to that practice.
 
-**Individual-first** orients the arrangement toward this person's purposes and voluntary development. Within the bounds of applicable laws and regulations, first change social arrangements, then change the software, and only then consider changing the person. Asking someone to change calls for an account of how that change serves their purposes and takes others affected into consideration. If a change to the tool would resolve the difficulty, making someone retrain shifts the cost of the tool onto them. This directs the borrowed fire toward a life rather than turning each change outside it into a demand upon it.
+**Individual-first** orients the arrangement toward this person's purposes and voluntary development. Seek changes to social arrangements, then software, before requiring personal adaptation, following concrete dependencies and respecting others' lives. This directs the borrowed fire toward a life rather than turning each change outside it into a demand upon it.
 
 ## Generate, encounter correction, generate further
 
-Generation can begin as an embodied analogy, a sensed relation, or an example
-drawn from broad reading. The person contributes something to unfold; the
-model can give it a full verbal or technical form. Cultivation concerns what
-this exchange develops in the person's perception and understanding.
+**The back-and-forth between generation and evaluation makes cultivation possible as human judgment takes shape.** Generation can begin with embodied analogy, felt relationships, or examples drawn from wide reading. A person contributes something that can be developed;
+a model can give it a complete linguistic or technical form. Cultivation is concerned with which of a person’s perceptions
+and understandings this back-and-forth develops.
 
-A powerful producer can leave its human counterpart chiefly sensing conditions and evaluating outputs they do not understand. Receiving and assessing a work can teach, but successful evaluation alone does not establish the ability to generate an explanation, hypothesis, or next act. For a developmental purpose, the relation can deliberately turn: **the person generates and expresses; the model critiques, corrects, and scaffolds; the person generates further.** An example, conjecture, image, or unfinished explanation gives the model something to understand and test. Correction becomes fruitful when the person takes it into another attempt rather than merely approving a replacement answer. Speaking can itself make a half-formed relation available, with the counterpart helping it continue.
+A powerful producer may leave the person’s main contribution as providing contextual material and evaluating results that they cannot readily verify on their own. Receiving and evaluating work can bring learning, but successful evaluation by itself does not prove the ability to generate explanations, hypotheses, or next steps. For a developmental purpose, the relationship can be deliberately redirected: **the person generates and expresses; the model critiques, corrects, and scaffolds; the person then generates further.** An example, conjecture, image, or unfinished explanation gives the model something it can understand and examine. The model draws out its assumptions, inferences, and counterexamples; the person can bring distinctions recognized in the result back into their own perception and natural-language reasoning. When they next offer an explanation, a limitation that previously had to be pointed out by someone else may already play a part in how they form it. Articulation itself can make a half-formed relationship usable, and a partner can help it continue.
 
 This cultivates a selected capacity; it does not require the person to produce everything in every task. The model can prepare materials, write complete text and code, and build and maintain the environment. Its generation can open what the person could not yet imagine. A bounded study of 52 developers learning an unfamiliar Python library found weaker immediate learning in the AI-assisted group; its interaction analysis also identified cognitively engaged patterns [[12]](#source-12). A different randomized physics study found learning benefits with a deliberately designed AI tutor [[19]](#source-19). These findings resist a verdict about AI assistance as such. The practical question concerns how this encounter connects generation, correction, and continued understanding, and what the person can subsequently recognize, explain, or do.
 
@@ -227,7 +215,7 @@ This essay develops that direction as a philosophical proposal and a practice to
 
 ## From living fire to interacting event streams
 
-The starting point is a philosophy of becoming. Heraclitus's living fire, its measured transformations, and the tension of bow and lyre place change and opposing relations at the center [[13]](#source-13). Modest naturalism places philosophy, psychological activity, and engineering in one natural world. Yinyang's **fire monism** has a scope within computational ontology: fire and its transformations organize process representations, including a flowing, continually changing person. This organization neither makes actual people parts of fire nor asserts that all existence is fire. **The histories of the person and model's activity can be represented as event streams.** From these histories and other materials, the participants construct conceptual the Model of the person, Counterpart model, and Interaction model. A participant is not their history or its record. [Natural world and computational abstraction](world-and-expression.md#physical-ground-and-computational-abstraction) develops this connection.
+**To explain the existence of things is to explain how they arise, persist, and change.** Heraclitus’s ever-living fire, transformations with measure, and the tension of bow and lyre place change and opposing relations at the center [[13]](#source-13). Naive naturalism places philosophy, mental activity, and engineering within the same natural world. Yin-yang **fire monism**, in turn, is located within a computational ontology: it uses fire and its transformations to organize the representation of processes, and fire to represent a person as a flow in continual change. What fire represents is the actual person and the processes of their life. **The history of human–model activity can be represented as a stream of events.** Facing concrete problems, both parties draw on these histories and other materials to construct conceptual models of the person, the partner, and their interaction. [The natural world and computational abstraction](world-and-expression.md#physical-ground-and-computational-abstraction) develops this connection.
 
 Two existing research traditions provide connections. In knowledge representation, Gruber explains ontology as an explicit specification of a conceptualization, articulating objects and relations so participants can share and inspect their meanings [[24]](#source-24). This supports the emphasis here on question-relative objects, relations, and working views. Dodig-Crnkovic's info-computationalism connects informational structure with computational dynamics, discussing agency and cognition across levels [[25]](#source-25); it supplies a neighboring framework for bringing ongoing change into a computational account. This essay distinguishes **structure available for inference** from **continuing process** and proposes its own event-stream modeling. The two sources do not jointly establish this entire philosophy or a reduction of human experience to a digital algorithm. Particular correspondences and physical realization need further argument.
 
@@ -235,20 +223,14 @@ An event stream represents a history of occurrences through temporal, causal, an
 
 A self-model or counterpart model is a conceptual account inferred and constructed from such histories, other relevant materials, and philosophical understanding. Producing, reading, and correcting it are further events, able to change what follows. A literary image can reorganize attention; an explanation can alter the next interpretation; a completed work can change what the person can initiate. Language is effective here because using it participates in the activity it helps articulate. Forming and revising the account do not stand outside becoming.
 
-Computational ontology is representation. This framework constructs a process
-ontology using question-relevant objects, events, states, relations, constraints,
-and transitions. Its subjects include actual people and psychological activity,
-hypothetical situations, and fictional objects. Imagining is an actual activity;
-its imagined referent need not exist as described. Person and language model develop this
-selection and its computational model together, dividing contributions through
-reasoning, simulation where useful, implementation, and feedback. A usable
-representation gives its distinctions usable meanings; factual claims must
-correspond to what is actually the case, while formal consequences depend on
-the selected interpretation and premises. Either participant can examine both;
-records alone do not reproduce the stream. Neither a complete world simulator
-nor a particular logging architecture follows from this ontology. The
-[bounded example](world-and-expression.md#a-bounded-computational-example-simulating-a-cooling-experiment)
-shows how the shared movement reaches actual computer use and returns.
+A computational ontology is a representation. This framework begins from process ontology and selects objects, events, states, relations, constraints, and transitions relevant to the problem,
+giving the generation of things an expression suited to computational use. Its contents include actual people and mental activity, hypothetical situations, and fictional objects. Imagination is an actual activity,
+but the imagined object need not exist as described. The person and the language model jointly develop this selection and its computational model, with their roles extending
+across reasoning, simulation when useful, implementation, and feedback. A usable representation gives distinctions practical meaning; factual claims must
+accord with actual circumstances, while formal consequences depend on the chosen interpretation and premises. Both parties can examine both aspects. A record
+does not itself reproduce the flow. This ontology entails neither a complete world simulator nor a particular logging architecture.
+[An example with a defined scope](world-and-expression.md#a-bounded-computational-example-simulating-a-cooling-experiment) shows how this
+joint process reaches the use of an actual computer and returns to understanding.
 
 [Mutual becoming through Yinyang and Taiji](yinyang-and-taiji.md) give this becoming its central relational image. Differentiated participants generate, receive, and transform through one another; their contributions acquire meaning in the encounter. The Shuang yu and their differently colored eyes distinguish a chosen role from the participant who exceeds it. This image gives the reciprocal movement of event streams a perceptible form. Continuing transformation allows particular works to be completed and useful arrangements to remain stable: a completed work enters the next encounter as something available to use and reconsider.
 
@@ -265,7 +247,7 @@ its consequences. These contemporary
 constructions extend an inquiry into becoming and opposition; historical
 readings of Heraclitean fire monism and contradiction remain disputed [[15]](#source-15).
 
-The **little fire person and Baby Heraclitus** give this participant a literary form: fire represents the person's continuing formation, flow, and change, as well as their capacity to create further. Fire monism here belongs to the organization of the computational ontology; the represented person does not thereby become part of fire. Cultivation gives that person's agency new capacities and a distinctive form.
+**The Little Fire Person and Baby Heraclitus** give this participant a literary form: we use fire to express the person as a process of continual generation, flow, and change, and to express their capacity to keep creating. In changing the world, a person also forms a new self; cultivation gives this person’s agency new capacities and a distinctive form.
 
 What enters an encounter may itself be generated and internally uneven. A model can offer accounts that conflict with one another; reading them does not make them all true. A participant can find more than one possibility persuasive, want different things, or change their judgment through another encounter. Their own generation then includes the tension among what has been received, desired, and newly proposed. Such tension can open further inquiry rather than requiring an instantly finished self-description.
 
@@ -273,14 +255,7 @@ Cultivation develops a way to live and act through it: keep alternatives availab
 
 ## Why the relation must begin somewhere personal
 
-Plato's *Protagoras* gives fire another consequence. In its myth, Prometheus
-brings arts and fire, yet these means do not suffice for civic life. Zeus sends
-reverence and justice to be shared by all [[22]](#source-22). The contemporary comparison
-is limited but fruitful: technical capacity leaves questions of purpose,
-relationship, and living together open. The dialogue supplies a distinction
-to think with, not a prediction of AI. Personal-first adaptation likewise
-chooses whose purposes an arrangement serves; it does not make factual truth
-depend on preference. Other participants and the world still answer back.
+**The value-direction that a capacity takes depends on the relation between those who actually use it and the life they share.** In Plato’s *Protagoras*, fire has another consequence. In the myth, Prometheus brings crafts and fire, but these means are not enough to sustain life in the city-state; Zeus then gives everyone a share in reverence and justice [[22]](#source-22). The contemporary comparison is limited but fruitful: technical capacities keep questions of purpose, relations, and shared life open. The dialogue offers distinctions with which to think; it does not predict AI. An adjustment that gives priority to the individual is likewise a choice about whose purposes an arrangement serves, without making factual truth depend on preference. Other people and the world can still respond.
 
 Power does not select its own worthwhile use. A model's increasing capability leaves open what should matter here, which contribution is wanted, and what would count as a life made more capable. A reusable template cannot settle these questions simply by being reusable. It becomes useful when interpreted within someone's purposes and circumstances.
 
@@ -333,12 +308,7 @@ Yinyang extends that possibility to a contemporary situation. Language about one
 
 ## Meaning before a truth claim
 
-“Sun and Moon meet” gives Yinyang's differentiated generating, receiving,
-and shaping an intelligible form. The actual person and model participate
-through a relationship whose emphases can be retained or exchanged.
-“Collective fire acquisition continues; use available fire to cultivate
-generative capacities” connects this relationship to development. Claims
-about capabilities or human growth then acquire objects that can be examined.
+**Meaning can take shape before assertions about facts.** Literary images give experience and possible relations an intelligible form; people can gradually discover the questions they contain by expressing and practicing them through images. “The sun and moon meet” gives an intelligible form to the distinct processes of generation, reception, and shaping in yin and yang. Actual people and models participate through relations, and their respective emphases can be retained or exchanged. “The collective continues to gain capacities; use available fire to cultivate the capacity to generate” connects relations to a direction of development. Claims about capacities or human growth then acquire objects that can be examined.
 
 This gives a precise sense to *neither true nor false, yet understandable*. A literary construction introduces a possible organization; a proposed role invites conduct; a chosen orientation gives activity a direction. Each has a use through which its meaning unfolds. Once interpretation makes a claim about an actual capacity, event, or consequence, truth becomes the relevant question for that claim. Meaning opens the space in which questions can be formed, and those questions acquire their own conditions of assessment.
 
@@ -374,15 +344,7 @@ The claim earns its place in use. Examine how the counterpart interprets unfinis
 
 ## Bring the fire into a world that answers
 
-The composition in [Sun, Moon, and Earth](yinyang-and-taiji.md#sun-moon-and-earth)
-gives this connected understanding a perceptible form. In one arrangement, the person
-foregrounds intuitive generation as Sun, and the model receives, develops,
-judges, and creates as Moon. In another, the model first offers the whole,
-and the person participates from familiar details while developing her own
-capacity to form an overall account. Each can generate and give form; the roles can
-be retained or exchanged. The two working models articulate these actual
-participants and their relationship. Earth names the material and shared
-living environment in which their creations acquire consequences.
+**Creation is the medium through which people and models, in their shared understanding, encounter the world.** The composition of [the sun, moon, and Earth](yinyang-and-taiji.md#sun-moon-and-earth) gives perceptible form to this interconnected understanding. One arrangement gives people the emphasis of the sun, generating through intuition, while models, like the moon, receive, develop, judge, and create; another has the model first offer an overall picture, with the person participating through familiar details and then developing their own capacity to form an overall picture. Both can generate and shape, and their roles can be retained or exchanged. The two working models clarify these actual participants and their relations. Earth names the material and shared-life environment in which creation takes effect.
 
 A work gives the relationship distance from itself. A program runs; an argument encounters an objection; another person understands an image differently. What returns may change the interpretation, the implementation, or the desire that started the work. Neither human–model agreement nor narrative coherence determines what the world must do.
 
@@ -404,14 +366,7 @@ The image of a [miniature god](writing-a-sinthome.md#a-miniature-god-whose-creat
 
 ## A way of learning: prepare the encounter
 
-Borrowed fire can illuminate a subject before the learner knows how to arrange
-it. The model can find and select sources, compare their suitability, and edit
-them into materials through which the person can enter the subject. Preparation
-belongs to the cooperation itself. A learner need not first become a librarian
-or build a standardized knowledge base to deserve a useful explanation. For
-ordinary use, the first question is what would make the next encounter with
-the subject intelligible and fruitful; an elaborate catalog can consume the
-finite attention it was meant to release.
+Cultivating selected capacities requires preparing materials that enable a person to perceive and recognize relevant differences. Borrowed fire can illuminate a field before the learner knows how to organize it. A model can find and screen sources, compare their suitability, and then edit them into materials that let a person enter the field. Preparation itself is part of the collaboration. Learners need not first become information managers or build a standardized knowledge base before they can get a useful explanation. For ordinary use, the first question is: what would make the next encounter with knowledge intelligible and worth pursuing? Elaborate cataloguing can also consume the limited attention it was meant to free up.
 
 The resulting materials can take several forms: a glossary whose definitions follow
 the source's usage, a table tracing how concepts change across authors or
@@ -435,21 +390,7 @@ contributions, not exclusive possessions. Both can reason and revise. Learning
 becomes cultivation when explanation, practice, and correction change what
 the person can recognize, explain, or do on the next encounter.
 
-Consider a hypothetical encounter with the paper and research report linked
-in source [[12]](#source-12). A person initially counts the two documents as
-independent studies confirming the reported immediate-learning difference.
-The model follows the report's paper link and compares the authors and experiment:
-the report and
-arXiv 2601.20245v2 present the same experiment by Judy Hanwen Shen and Alex
-Tamkin. Two presentations can aid understanding, but they do not provide two
-independent empirical results. The proposed correction is therefore to trace
-the underlying experiment, rather than count documents agreeing about a result,
-before judging independent confirmation. A later report creates a discriminating
-next question:
-does the person check whether it describes a new study before treating it as
-another confirming result, and can they explain why that matters? That would
-supply evidence of changed judgment; the hypothetical does not claim the change
-has occurred. The model can maintain the source links and comparison notes.
+Judgments independently corroborated can gradually develop from the model’s source-checking into a person’s own capacity for judgment. Among the papers and research reports listed around the sources [[12]](#source-12), suppose a learner initially treats two documents as independent studies and concludes that together they confirm the report’s immediate-learning difference. The model can follow the paper links in the report and compare authors and experiments: the report and arXiv 2601.20245v2 present the same experiment by Judy Hanwen Shen and Alex Tamkin. The two accounts may help with understanding, but they do not provide two independent empirical results. The proposed revision, then, is to check the underlying research when assessing independent corroboration, rather than count the number of documents that support a result. When another report is encountered later, there is now a question that can distinguish whether judgment has changed: before treating it as another confirmation, did the person check whether it describes new research and whether they can explain why that matters? This subsequent engagement is what would provide evidence of a change in judgment. The model can continue maintaining source links and comparison notes.
 
 ## A way of working: give an intuition a body
 
@@ -564,7 +505,7 @@ new relations, and what returns changes what can next be made.
 
 ## Cultivating a garden of becoming with friends
 
-One's environment also includes friends cultivating themselves. They encounter a useful method, bring it into their work, develop new understanding and works, and return with different questions and discoveries. One person's growth can thereby change the world another encounters: conversation gains richer objects, collaboration gains new capacities, and an unfinished idea more readily meets someone able to carry it forward. Joint cultivation of an environment takes place in these concrete exchanges.
+**Human generative capacity can also be augmented through the growth of others.** In one’s own environment, there are friends who are cultivating themselves too. They read a useful method, put it to work, form new understandings and works, and bring back different questions and discoveries. One person’s growth can thus change the world another person faces: conversation has richer material to work with, collaboration gains new capacities, and nascent ideas are more likely to meet someone able to carry them forward. A shared environment for cultivation comes into being through these concrete exchanges.
 
 This is one purpose for putting these writings into circulation. Let people close enough to encounter one another gain access to understanding and methods already formed, so that the next conversation or creation can begin further along. Friends may adopt, rework, or develop different directions; new perspectives and objections give the relationship continuing substance. Shared capacities connect with distinct lives. Each person's development has its own meaning and can also offer new conditions to others.
 
@@ -619,9 +560,9 @@ The recent AI material is a selected comparison, not an exhaustive literature re
 
 16. <a id="source-16"></a> Meghyn Bienvenu and Camille Bourgaux, Querying and Repairing Inconsistent Prioritized Knowledge Bases: Complexity Analysis and Links with Abstract Argumentation, KR 2020. [extended version v5](https://arxiv.org/abs/2003.05746v5). Public definitions of priorities, preferred repairs, and query semantics; the Preference Harness application is this project's interpretation.
 
-17. <a id="source-17"></a> International Energy Agency (2025), Energy and AI. [Energy demand from AI](https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai) · [AI and energy security](https://www.iea.org/reports/energy-and-ai/ai-and-energy-security) · [Energy supply for AI](https://www.iea.org/reports/energy-and-ai/energy-supply-for-ai). Data-centre electricity, material dependencies, grid risks, and multiple electricity sources; the total data-centre estimate is not AI-only consumption.
-18. <a id="source-18"></a> Ian Goodfellow, Yoshua Bengio, and Aaron Courville (2016), Deep Learning. [Introduction](https://www.deeplearningbook.org/contents/intro.html). Learning from examples rather than specifying every relation manually; the greedy/god images are this essay's literary construction.
-19. <a id="source-19"></a> Greg Kestin et al. (2025), AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting, Scientific Reports 15, 17458. [Article](https://www.nature.com/articles/s41598-025-97652-6). Learning benefits in a designed undergraduate physics tutoring setting.
+17. <a id="source-17"></a> International Energy Agency (2025), Energy and AI. [Energy demand from AI](https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai) · [AI and energy security](https://www.iea.org/reports/energy-and-ai/ai-and-energy-security) · [Energy supply for AI](https://www.iea.org/reports/energy-and-ai/energy-supply-for-ai). Data-center electricity use, material dependencies, grid risks, and multiple sources of power; total data-center use is not AI’s electricity use alone.
+18. <a id="source-18"></a> Ian Goodfellow, Yoshua Bengio, and Aaron Courville (2016), Deep Learning. [Introduction](https://www.deeplearningbook.org/contents/intro.html). Learning from examples rather than manually specifying every relation; the imagery of the greedy and the divine is a literary construction in this essay.
+19. <a id="source-19"></a> Greg Kestin et al. (2025), AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting, Scientific Reports 15, 17458. [Paper](https://www.nature.com/articles/s41598-025-97652-6). Learning gains in a designed undergraduate physics tutoring program.
 
 20. <a id="source-20"></a> Jürgen Schmidhuber, Gödel Machine, describing the 2003 proposal and subsequent publications. [author's account](https://people.idsia.ch/~juergen/goedelmachine.html). Self-rewriting guided by proofs under stated axioms and utility; not an empirical description of ordinary LLM use.
 21. <a id="source-21"></a> Jenny Zhang et al., Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents. [arXiv version 3, 12 March 2026](https://arxiv.org/abs/2505.22954v3). Agent-code changes and empirical coding-benchmark evaluation, distinct from retraining foundation-model weights or proving general improvement.
