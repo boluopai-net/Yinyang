@@ -1,6 +1,6 @@
 # World, process, and expression
 
-[完整中文版](world-and-expression.md)
+[完整中文版](world-and-expression.zh-CN.md)
 
 *A frame catches a crossing of the current. It leaves the water outside its edges, yet someone who sees the frame notices a path they had not seen before. The image returns to the river as a new way of looking.*
 

@@ -1,6 +1,6 @@
 # Psychoanalytic Prompting
 
-[简体中文](psychoanalytic-prompts.md)
+[简体中文](psychoanalytic-prompts.zh-CN.md)
 
 **A person’s prompt can make a model continue speaking, or make it turn back and explain why it spoke and acted as it did.** Between the two kinds of speech lies a work that has already taken shape. The work brings before the person how the model understood the person’s request, what it chose, and how it acted. Some of these relations were still inexpressible to both parties when they began working.
 

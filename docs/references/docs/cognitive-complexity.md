@@ -10,7 +10,7 @@
 
 **Minimize the cognitive complexity of the text users must process, so that they can focus their attention on choosing which abilities to develop themselves.** Cognitive complexity concerns how many relationships an activity requires a person to grasp at once. The cognitive division of labor between a person and a model concerns which of those relationships are worth practicing and judging personally, and which can be delegated to the model. Give people enough clear text to make a judgment, and delegate searching, translation, reorganization, and formal derivation to the model.
 
-[中文](cognitive-complexity.md)
+[中文](cognitive-complexity.zh-CN.md)
 
 [Personal recursive self-improvement in economic reality](economic-personal-rsi.md#how-amortization-reverses-the-priorities-of-personal-cultivation) establishes the grounds for this division of work. When formal reasoning is cheaply available through a model, embodied observation and reasoning in ordinary language become more valuable to cultivate. In reading and writing, that means saving the work of locating, restating, and reassembling grounds so the reader can directly judge the relations that could change the conclusion.
 

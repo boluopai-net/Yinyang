@@ -1,6 +1,6 @@
 # Borrowing fire and cultivating creative capacity
 
-[完整中文版](stealing-fire.md)
+[完整中文版](stealing-fire.zh-CN.md)
 
 *Many hands gather knowledge, build machines, and keep their power flowing. A voice reaches the machine and receives more than one life could have made alone. The question returns with the gift: how will this fire enter a life, and what will that life learn to kindle?*
 

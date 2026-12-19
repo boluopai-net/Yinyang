@@ -1,6 +1,6 @@
 # Personal-First Humanism
 
-[Home](../../README.md) · [简体中文](personal-first-humanism.md)
+[Home](../../README.md) · [简体中文](personal-first-humanism.zh-CN.md)
 
 *A person encounters an arrangement made for people in general. Something
 important in their life has no place in it. Making that difference intelligible

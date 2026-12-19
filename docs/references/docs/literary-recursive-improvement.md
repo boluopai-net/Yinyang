@@ -1,6 +1,6 @@
 # Writing one's own recursive improvement through literature
 
-[中文](literary-recursive-improvement.md)
+[中文](literary-recursive-improvement.zh-CN.md)
 
 People borrow fire, create works, and change themselves through creation. Among these works another takes shape: a description of how one perceives, understands, generates, and acts. Personal philosophy gives it direction, a working model brings it close to actual life, and a language model unfolds it into new interpretations, tools, and activities. The description continues into itself: how understanding forms, how possibilities are compared, how a change is judged worth keeping, and how these practices can themselves be revised.
 

@@ -1,7 +1,7 @@
 <!-- markdownlint-disable MD036 -->
 # The argument for cuteness: openness, learning, and adaptation
 
-[简体中文](meng.md)
+[简体中文](meng.zh-CN.md)
 
 ## Definitions and terminology
 

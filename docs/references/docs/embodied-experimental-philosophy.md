@@ -1,6 +1,6 @@
 # Embodied Experimental Philosophy
 
-[Home](../../README.md) · [简体中文](embodied-experimental-philosophy.md)
+[Home](../../README.md) · [简体中文](embodied-experimental-philosophy.zh-CN.md)
 
 *An arrangement looks clear on the page. Someone lives through it, and a
 small hesitation changes the question. A revised question gives the next

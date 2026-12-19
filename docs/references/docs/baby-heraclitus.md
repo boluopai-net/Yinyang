@@ -1,6 +1,6 @@
 # What kind of person do we want to cultivate? — Baby Heraclitus
 
-[简体中文](baby-heraclitus.md)
+[简体中文](baby-heraclitus.zh-CN.md)
 
 ## What kind of person do we want to cultivate?
 

@@ -1,6 +1,6 @@
 # Why write a personal philosophy
 
-[简体中文](why-yinyang.md)
+[简体中文](why-yinyang.zh-CN.md)
 
 ## A complex Harness needs a shared direction
 

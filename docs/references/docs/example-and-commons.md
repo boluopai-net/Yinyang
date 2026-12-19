@@ -1,6 +1,6 @@
 # From adoption and combination to creating your own work
 
-[Home](../../README.md) · [Skill entrypoint](https://github.com/boluopai-net/Yinyang/blob/main/skills/yinyang-empty/SKILL.md) · [简体中文](example-and-commons.md)
+[Home](../../README.md) · [Skill entrypoint](https://github.com/boluopai-net/Yinyang/blob/main/skills/yinyang-empty/SKILL.md) · [简体中文](example-and-commons.zh-CN.md)
 
 **One person’s creation can become a condition for another person’s creation.** The works and methods left along the way—borrowing capacities, traces of shared accumulation, reflecting on relationships, writing philosophy, refining models, and forming and testing personal arrangements—can enable others to begin their practice from a different starting point. This is also where shared value lies: another creator can bring these things into their own life, form relationships the original author had not yet imagined, and let new gains return to their lives together.
 

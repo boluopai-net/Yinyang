@@ -2,7 +2,7 @@
 
 <a id="from-personal-philosophy-to-personal-models"></a>
 
-[Home](../../README.md) · [简体中文](metaphor-and-self-revision.md)
+[Home](../../README.md) · [简体中文](metaphor-and-self-revision.zh-CN.md)
 
 *An image gives an unfinished relation a shape. A counterpart takes up that
 shape and makes something through it. What happens can reveal a relation the

@@ -1,6 +1,6 @@
 # Personal recursive self-improvement in economic reality
 
-[中文](economic-personal-rsi.md)
+[中文](economic-personal-rsi.zh-CN.md)
 
 As borrowed fire grows stronger, where should a finite person invest their time? [Personal recursive self-improvement](literary-recursive-improvement.md) makes the methods producing improvement themselves improvable; economic reality also calls for choosing which capabilities are worth developing. Learning takes time, bodies need practice, and tools need maintenance. Even a learnable capability competes with other uses of those resources: mastering it personally, accessing it through a model, or cultivating a complementary capability can produce different returns.
 

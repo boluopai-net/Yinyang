@@ -1,6 +1,6 @@
 # Writing a personal philosophy through literary programming
 
-[简体中文](literary-programming.md)
+[简体中文](literary-programming.zh-CN.md)
 
 **Literary programming makes people’s and models’ understanding of their shared activity a condition for further activity.** Through creating together, people and models develop experience, make choices, interpret, and produce works. Git/GitHub version history and ChatGPT’s Computer History make it possible to connect changes to works with their actual use. In reflection, each comes to understand, through the other’s expression, how they participate and which relations are worth maintaining. These understandings can take shape through literature and be developed by the model into the next round of practice; new activity, in turn, provides material for understanding and writing.
 

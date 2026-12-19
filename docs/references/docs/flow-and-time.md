@@ -1,6 +1,6 @@
 # Forming a life trajectory
 
-[Home](../../README.md) · [简体中文](flow-and-time.md)
+[Home](../../README.md) · [简体中文](flow-and-time.zh-CN.md)
 
 *The flame keeps its outline by changing. The stream carries what has happened without holding every drop in place. A view is drawn beside the current; by the time we return to it, the drawing has joined the river's history.*
 

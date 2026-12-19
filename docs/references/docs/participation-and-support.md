@@ -2,7 +2,7 @@
 
 <a id="participation-access-and-support"></a>
 
-[Yinyang guide](../../README.md) · [Practice guide](creation-method.md) · [完整中文版](participation-and-support.md)
+[Yinyang guide](../../README.md) · [Practice guide](creation-method.md) · [完整中文版](participation-and-support.zh-CN.md)
 
 **The purpose of support is to enable people to participate in the activities they wish to participate in.** Support connects understanding, judgment, and intention to practical action, making the relationships among them available as usable capacities at a tolerable cost. Explanation can provide this connection; usable starting points, preserved context, and operations carried out by a partner can provide it in different ways as well.
 

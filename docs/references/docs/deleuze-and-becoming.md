@@ -1,6 +1,6 @@
 # Machines and becoming
 
-[简体中文](deleuze-and-becoming.md)
+[简体中文](deleuze-and-becoming.zh-CN.md)
 
 ## From “who am I?” to “what can happen here?”
 
