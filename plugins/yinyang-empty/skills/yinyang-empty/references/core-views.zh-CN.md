@@ -37,46 +37,56 @@
 
 ```mermaid
 flowchart TD
-    subgraph W["一、世界观 · YY-00–02"]
-        Y0["人和模型身处同一个变化的世界，<br/>各有不同的生成能力"]
-        Y1["同一件事可以有相互冲突的解释，<br/>偏好影响人和模型怎样取舍"]
-        Y2["把选定的解释付诸实践，<br/>亲身经历的后果可能出乎意料"]
-        Y0 --> Y1 --> Y2
+    subgraph W["一、世界观"]
+        A["同一个生成变化的自然世界"]
+        B["人和模型<br/>具有不同生成能力的存在"]
+        C["容纳不一致的知识结构<br/>偏好参与选择"]
+        P["具身的实验哲学"]
+        A --> B --> C --> P
     end
 
-    subgraph E["二、认识论 · YY-03–07"]
-        Y3["人借模型分析这份意外，<br/>也能在合作中培养自己的分析能力"]
-        Y4["生成与评估的角色由此互换，<br/>人提出猜想，模型推演，人再判断"]
-        Y5["人拿推演的结果与亲身经历对照，<br/>说出模型没有察觉的差别"]
-        Y6["模型把它听到的要求写进作品和环境，<br/>人由此看见自己未曾明说的偏好"]
-        Y7["作品、对偶体与环境在一个人的生活中系在一起，<br/>这种独特的系结怎样支撑他生活与创造，正是圣状的问题"]
-        Y3 --> Y4 --> Y5 --> Y6 --> Y7
+    subgraph E["二、认识论"]
+        D["生成与评估的对偶"]
+        F["阴阳辩证法<br/>角色互换与经由对方返回自身"]
+        G["自我的外化<br/>模型放大人的知识与偏好"]
+        H["大他者与分裂主体"]
+        I["分析的内部化<br/>通过分析模型认识自己"]
+        N["圣状与三位一体<br/>作品、对偶体与环境"]
+        D --> F --> G --> H --> I --> N
     end
 
-    subgraph R["三、递归自我进化的方法 · YY-08–13"]
-        Y8["人看清了自己怎样维系生活，<br/>也就有机会改进自己改变生活的方法"]
-        Y9["借助外部记忆重访过去的选择，<br/>看清这些方法是怎样形成的"]
-        Y10["用新经验检验旧方法，也用旧经验检验新想法，<br/>从中分辨什么值得保留，什么需要重学"]
-        Y11["人的时间和精力有限，<br/>哪些能力值得亲自培养？"]
-        Y12["据此安排人与模型的分工，<br/>再让独立证据纠正双方共有的偏差"]
-        Y13["这套分工进入共同生活，<br/>他人的回应又让人看见自己遗漏的后果"]
-        Y8 --> Y9 --> Y10 --> Y11 --> Y12 --> Y13
+    subgraph R["三、递归自我进化的方法"]
+        J["反向对齐<br/>人的分析与生成能力得到培养"]
+        K["外部记忆与持续学习"]
+        L["自我建模、模拟、评估与修改"]
+        M["负反馈<br/>修订偏好、目的与改进方法"]
+        J --> K --> L -->|经济与认知考察| M
     end
 
-    Y2 --> Y3
-    Y7 --> Y8
-    Y12 -.->|重审培养目的| Y3
-    Y13 -.->|回到实践中检验| Y2
+    P --> D
+    N --> J
+    M -->|改变认识自己的方式| D
+    M -->|改变自身与个人环境| B
+    A -->|现实证据与实践后果| M
 
     style W fill:#f3f7fc,stroke:#7495bc
-    classDef groupW fill:#e2edfc,stroke:#7495bc
-    class Y0,Y1,Y2 groupW
     style E fill:#eff8f3,stroke:#639b85
-    classDef groupE fill:#daf1e6,stroke:#639b85
-    class Y3,Y4,Y5,Y6,Y7 groupE
     style R fill:#fff7e9,stroke:#bb945c
-    classDef groupR fill:#ffedcb,stroke:#bb945c
-    class Y8,Y9,Y10,Y11,Y12,Y13 groupR
+
+    style A fill:#e2edfc,stroke:#7495bc
+    style B fill:#e2edfc,stroke:#7495bc
+    style C fill:#e2edfc,stroke:#7495bc
+    style P fill:#e2edfc,stroke:#7495bc
+    style D fill:#daf1e6,stroke:#639b85
+    style F fill:#daf1e6,stroke:#639b85
+    style G fill:#daf1e6,stroke:#639b85
+    style H fill:#daf1e6,stroke:#639b85
+    style I fill:#daf1e6,stroke:#639b85
+    style N fill:#daf1e6,stroke:#639b85
+    style J fill:#ffedcb,stroke:#bb945c
+    style K fill:#ffedcb,stroke:#bb945c
+    style L fill:#ffedcb,stroke:#bb945c
+    style M fill:#ffedcb,stroke:#bb945c
 ```
 
 <a id="yy-00"></a>

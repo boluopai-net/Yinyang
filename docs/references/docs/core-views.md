@@ -37,46 +37,56 @@ Yinyang starts from [Heraclitus’s fire (B30)](https://en.wikisource.org/wiki/F
 
 ```mermaid
 flowchart TD
-    subgraph W["I. Worldview · YY-00–02"]
-        Y0["People and models generate in different ways<br/>within one changing world"]
-        Y1["The same event can invite conflicting accounts.<br/>Preferences shape which ones people and models adopt."]
-        Y2["When people act on an explanation,<br/>the consequences can take them by surprise."]
-        Y0 --> Y1 --> Y2
+    subgraph W["I. Worldview"]
+        A["The same generative, changing natural world"]
+        B["Humans and models<br/>beings with distinct generative capacities"]
+        C["Knowledge structures that accommodate inconsistency<br/>preferences participate in selection"]
+        P["Embodied experimental philosophy"]
+        A --> B --> C --> P
     end
 
-    subgraph E["II. Epistemology · YY-03–07"]
-        Y3["People can draw on a model to understand the surprise<br/>and develop their own powers of analysis in the process."]
-        Y4["Generation and evaluation change hands.<br/>People conjecture, models reason, people judge again."]
-        Y5["People compare the result with their experience<br/>and put into words a difference the model missed."]
-        Y6["The model gives what it heard form in works and surroundings.<br/>People recognize preferences they had never voiced."]
-        Y7["Work, counterpart and environment become knotted in a life.<br/>How this singular knot sustains living and creating<br/>is the question of the sinthome."]
-        Y3 --> Y4 --> Y5 --> Y6 --> Y7
+    subgraph E["II. Epistemology"]
+        D["The duality of generation and evaluation"]
+        F["Yin-yang dialectics<br/>role reversal and returning to oneself through the other"]
+        G["Externalization of the self<br/>models amplify human knowledge and preferences"]
+        H["The Big Other and the divided subject"]
+        I["Internalizing analysis<br/>knowing oneself through analyzing the model"]
+        N["Sinthome and Trinity<br/>work, counterpart and environment"]
+        D --> F --> G --> H --> I --> N
     end
 
-    subgraph R["III. Methods of recursive self-improvement · YY-08–13"]
-        Y8["Seeing how they sustain a way of life gives people<br/>a chance to improve how they change it."]
-        Y9["External memory recovers earlier choices<br/>and shows how those methods took shape"]
-        Y10["Past and new experience correct each other,<br/>revealing what to retain and what to relearn"]
-        Y11["With limited time and energy, which capacities<br/>are worth cultivating personally?"]
-        Y12["The answer guides the division of work.<br/>Independent evidence can expose shared errors."]
-        Y13["When this division of work affects others,<br/>their responses can reveal consequences both parties missed."]
-        Y8 --> Y9 --> Y10 --> Y11 --> Y12 --> Y13
+    subgraph R["III. Method of recursive self-improvement"]
+        J["Reverse alignment<br/>cultivating human analytical and generative capacities"]
+        K["External memory and continual learning"]
+        L["Self-modeling, simulation, evaluation, and revision"]
+        M["Negative feedback<br/>revising preferences, aims, and methods of improvement"]
+        J --> K --> L -->|Economic and cognitive considerations| M
     end
 
-    Y2 --> Y3
-    Y7 --> Y8
-    Y12 -.->|Reconsider aims| Y3
-    Y13 -.->|Test again in practice| Y2
+    P --> D
+    N --> J
+    M -->|Changes how one understands oneself| D
+    M -->|Changes the person and their personal environment| B
+    A -->|Evidence from reality and practical consequences| M
 
     style W fill:#f3f7fc,stroke:#7495bc
-    classDef groupW fill:#e2edfc,stroke:#7495bc
-    class Y0,Y1,Y2 groupW
     style E fill:#eff8f3,stroke:#639b85
-    classDef groupE fill:#daf1e6,stroke:#639b85
-    class Y3,Y4,Y5,Y6,Y7 groupE
     style R fill:#fff7e9,stroke:#bb945c
-    classDef groupR fill:#ffedcb,stroke:#bb945c
-    class Y8,Y9,Y10,Y11,Y12,Y13 groupR
+
+    style A fill:#e2edfc,stroke:#7495bc
+    style B fill:#e2edfc,stroke:#7495bc
+    style C fill:#e2edfc,stroke:#7495bc
+    style P fill:#e2edfc,stroke:#7495bc
+    style D fill:#daf1e6,stroke:#639b85
+    style F fill:#daf1e6,stroke:#639b85
+    style G fill:#daf1e6,stroke:#639b85
+    style H fill:#daf1e6,stroke:#639b85
+    style I fill:#daf1e6,stroke:#639b85
+    style N fill:#daf1e6,stroke:#639b85
+    style J fill:#ffedcb,stroke:#bb945c
+    style K fill:#ffedcb,stroke:#bb945c
+    style L fill:#ffedcb,stroke:#bb945c
+    style M fill:#ffedcb,stroke:#bb945c
 ```
 
 <a id="yy-00"></a>
