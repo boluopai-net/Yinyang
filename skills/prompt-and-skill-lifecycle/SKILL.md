@@ -19,6 +19,8 @@ create a Plan for every change. Preserve the enclosing workflow's authority,
 authentication, consent, and explicit stopping boundaries; this Skill creates
 no new approval ceremony.
 
+For methods that guide judgment, derive the rule from the [theory and its grounds](references/semantic-authoring.md#explanatory-priority-and-strength). Develop the argument directly and verify its consequences in use.
+
 ## Read for the current action
 
 | Work | Resource |
