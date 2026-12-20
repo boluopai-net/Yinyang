@@ -222,7 +222,7 @@ flowchart TD
 
 **对一个人的理解越深入，越有可能替他完成判断，也越有可能使他看清判断是怎样形成的。** 两者的差别在于，模型从历次合作中学到的东西，后来由谁在什么条件下运用。若只有模型能辨认关键差异，能力就依赖这段支持关系。若人后来也能在陌生问题中主动辨认这种差异，这份理解便进入了他自己的判断能力。
 
-工具扩大了选择的范围，人也有权选择何时停下。完成、保存有用的安排、休息和放下，同样参与培养。[个人优先的人本主义](https://boluopai.net/repositories/prometheus/source/skills/yinyang/references/docs/personal-first-humanism.zh-CN.html)把个人的目的与自愿发展作为安排的起点。适当条件下优先改变社会安排，再改变软件，再考虑个人的适应，尊重每个参与者的目的与选择。他人的判断与世界的事实有自己的根据。
+工具扩大了选择的范围，人也有权选择何时停下。完成、保存有用的安排、休息和放下，同样参与培养。[个人优先的人本主义](https://boluopai.net/repositories/prometheus/source/skills/yinyang/references/docs/personal-first-humanism.zh-CN.html)把个人的目的与自愿发展作为安排的起点。在遵守法律法规的前提下，优先考虑调整社会安排，其次改变软件，再考虑个人的适应。作出取舍时，尊重每个参与者的目的与选择。他人的判断与世界的事实有自己的根据。
 
 <a id="yy-04"></a>
 

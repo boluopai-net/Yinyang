@@ -94,11 +94,13 @@ Cultivating this openness into agent-like capacities requires several qualities 
 
 Together, these qualities constitute the “lion cub”: the strength to raise objections while retaining openness to generating new possibilities.
 
-## The person is the end; society is the condition to change first
+<a id="the-person-is-the-end-society-is-the-condition-to-change-first"></a>
 
-We adopt a **person-first orientation**: evaluating social arrangements and tools by how they serve concrete people's lives, freedom, purposes, and needs. When a person and an existing arrangement do not fit, we give priority to examining and changing the arrangement; its mere existence does not give it a prior claim to demand personal adaptation.
+## The person is the end. How should we share responsibility for adaptation?
 
-The priority in assigning adaptation responsibility is: **seek changes to social arrangements first, then software; requiring personal change needs justification from the actual conditions.**
+Our **person-first orientation** takes the lives, freedom, purposes and needs of concrete individuals as the basis for evaluating social arrangements and tools.
+
+When a person and an existing arrangement do not fit, **subject to applicable laws and regulations, we first consider adjusting social arrangements, then software.** Requiring the person to change calls for an explanation of why that change is necessary in the circumstances. The fact that an arrangement has been in use for some time cannot by itself establish that necessity.
 
 “Cultivating the baby” therefore also makes demands on the environment. Raising objections depends on room to speak and decide within a relationship; repeated trials depend on time, resources, and tools. Merely requiring more self-discipline may cultivate only the ability to endure obstacles. [Personal-first humanism](personal-first-humanism.md) develops this responsibility for adaptation; here it gives openness an opportunity to become capacity. Environmental improvement and voluntary learning can proceed together, without making personal growth the price of accommodating existing arrangements.
 
@@ -116,7 +118,7 @@ This proposal for cultivation can be divided into purpose, conditions, and infer
 
 **Condition three: growth depends on social conditions.** Opportunities to practice, reliable feedback, resources, and room for decision-making affect whether someone can turn openness into capacities. Cultivating a person therefore also requires improving the relationships and institutions that support them.
 
-**The direction of cultivation that follows:** first improve social conditions supporting the person's life, then make software and tools fit their purposes and ways of participating. Give the environment priority in bearing the costs of adaptation it can take on; on that basis, the person can develop capacities for modeling, judgment, collaboration, and iteration as they choose. In intervening, observe actual obstacles: adjust relationships when decision-making authority is insufficient, improve tools when operational burdens are too heavy, and arrange exchange and practice when the person has understanding and capacities they want to develop.
+**The direction of cultivation that follows:** Subject to applicable laws and regulations, first improve social conditions supporting the person's life, then make software and tools fit their purposes and ways of participating. Give the environment priority in bearing the costs of adaptation it can take on; on that basis, the person can develop capacities for modeling, judgment, collaboration, and iteration as they choose. In intervening, observe actual obstacles: adjust relationships when decision-making authority is insufficient, improve tools when operational burdens are too heavy, and arrange exchange and practice when the person has understanding and capacities they want to develop.
 
 **Social conditions supporting growth + openness + reliable feedback and practice → development of capacities for judgment, generation, and action → greater ability to pursue and revise one's purposes amid change.**
 
