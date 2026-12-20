@@ -57,6 +57,8 @@ change the task understanding, selected direction, and chosen arrangement.
 Preserve compatible earlier purposes when a later correction changes only one
 part; recency alone does not establish a wholly new relation.
 
+When the same judgment is repeatedly carried across different stages, make explicit how it acquires the power to organize the entire work. The person can enter the specific stage where a disagreement arises, ask why the model made that tradeoff, and use the answer to reexamine the premises both parties share. Have the model return independent reasons while identifying which interpretation has been given authority it did not previously have; when correcting this authority, track how it changes in subsequent contributions and actual execution. For details, see [Meta-Analysis and Double-Loop Learning](../docs/psychoanalytic-prompts.md#analysis-at-the-meta-level-and-the-double-loop) and [What Exactly Is Being Withdrawn](../docs/psychoanalytic-prompts.md#what-exactly-is-retracted).
+
 Develop what continuation and completion mean here. A conversational correction
 can steer ongoing authorized work; an actual pause or withdrawn authorization
 changes its boundary. Express the relation needed for this collaboration while

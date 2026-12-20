@@ -229,7 +229,7 @@ The second layer of programming changes the execution force the words have alrea
 
 A person’s intervention may bear on a single sentence, while the model’s revision can reach the procedures that repeatedly bring that sentence about. The changed environment then contributes to the person’s next judgment. **Through analysis, people change the conditions of their lives, while continuing to develop, within those conditions, the capacity to analyze.**
 
-For ways to intervene as the analyst during a conversation, see [A Practical Reference for Psychoanalytic Prompting in Conversation](psychoanalytic-interaction.md).
+A person can also carry the results of the analysis into another interaction. The premises originally traced from the model’s actions, once identified and rewritten by the person, become the conditions under which another model begins to work. [A Practical Reference for Psychoanalytic Prompting in Conversation](psychoanalytic-interaction.md) develops this process of reverse injection from the analyst’s position.
 
 ## Sources and Scope of Interpretation
 

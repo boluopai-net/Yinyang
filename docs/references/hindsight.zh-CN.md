@@ -93,7 +93,7 @@ Hindsight 原生 `world` 事实类型仍是六个问题共用的一类来源。�
 
 ## 使用原生接口
 
-[英文版接口段落](hindsight.md#use-the-native-interfaces)给出从 Hindsight 1.1.0 已安装 Python 客户端与
+英文版的接口说明（[English](hindsight.md#use-the-native-interfaces)）给出从 Hindsight 1.1.0 已安装 Python 客户端与
 API 实现核对的完整示例、字段和路由；代码标识保持原文。换主机时重新核对安装版本。
 [上游项目](https://github.com/vectorize-io/hindsight)维护安装和变化中的提供方、服务说明。
 

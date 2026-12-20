@@ -65,6 +65,8 @@ different possible achievements. Actual participation and consequences can
 revise the criteria as well as the means. Keep those reasons here; the revision
 account explains how the comparison changes subsequent practice.
 
+Starting from the person’s limited time, attention, and physical energy, explain which capabilities he wants to cultivate personally and why, and which capabilities can be obtained with reliable support. When the model takes over a task, consider what he hopes to use the freed-up effort for; when other people sharing his life are involved, also include their own aims, choices, and the costs they bear. See [The Economic Conditions of Recursive Self-Improvement](../docs/core-views.md#yy-11) and [Local Cultivation, Social Coordination, and Evaluation](../docs/core-views.md#yy-13).
+
 A completed output, relief, improved collaboration, and developing personal
 capacity support different claims. Judge the purpose actually chosen. Work
 may expose a poor realization, a mistaken account of the person, or a reason to

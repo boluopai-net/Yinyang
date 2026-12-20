@@ -36,6 +36,8 @@
 | [GitHub 入门文档](https://docs.github.com/en/get-started) | 仓库页面、协作和托管的入口；GitHub 是围绕 Git 的平台，两者各有职责。 |
 | [GitHub Pull Requests 文档](https://docs.github.com/en/pull-requests) | 比较修改、提出评审、处理分支与合并。包含变更的理由、结果与操作说明。 |
 
+[Git 术语表](https://git-scm.com/docs/gitglossary)中的提交、父提交与有向无环图说明了一个容易混淆的关系。人可以反复回到同一份描述，修改其中规定的修订方法。每一次修改形成的新提交仍有它自己的前后关系。[递归改进](literary-recursive-improvement.zh-CN.md)所说的递归发生在方法以自身为对象时。[生活轨迹的形成](flow-and-time.zh-CN.md)则追问，除了版本之间的关系，还需要什么记录才能理解当时为什么这样改。
+
 ## 软件设计与计算机系统
 
 ### 程序设计与抽象：CS 61A 和 SICP
@@ -93,6 +95,14 @@
 | Thomas R. Gruber（1993），[A Translation Approach to Portable Ontology Specifications](https://tomgruber.org/writing/ontolingua-kaj-1993.pdf)，第 1–2 节 | 知识表示中的对象、关系与共享概念化。可对照[借火与创造能力的培养](stealing-fire.zh-CN.md)发展的工程本体阅读；后者进一步提出自己的解释。 |
 | Donald E. Knuth，[Literate Programming](https://www-cs-faculty.stanford.edu/~knuth/lp.html) | 把解释与程序代码组织在一起的既有实践。比较它的技术用途与本文集更广义的文学自然语言编程。 |
 
+Knuth 的文学式编程从人理解程序的次序组织源文，将程序片段及其相互关系保留在富于解释的叙述里，再经处理产生可供编译的程序和可供阅读的文档。[用文学式编程写出个人哲学](literary-programming.zh-CN.md)沿描述与实现的关系进一步追问，自然语言写成的哲学怎样借模型参与软件与环境的构造，实际运行的后果又怎样返回原来的描述。这项延伸所依据的，是模型和实现环境在现实中能够承担的解释及核验工作。
+
+### 容纳不一致的知识表示
+
+Bienvenu 与 Bourgaux 的[《Querying and Repairing Inconsistent Prioritized Knowledge Bases》，第 2–3 节](https://arxiv.org/html/2003.05746v5#S3)，以本体中的约束和可能相互冲突的断言为出发点。修复以极大一致的断言集保留信息，优先关系进一步决定采用哪些修复。给定采用的修复族以后，查询可以要求某个修复蕴涵答案（Brave）、每个修复都蕴涵答案（AR），也可以要求共同的断言蕴涵答案（IAR）。选择修复族和选择答案的接受方式因而是两个不同的形式决定。Bienvenu 与 Rosati（2013）的[Tractable Approximations of Consistent Query Answering for Robust Ontology-Based Data Access](https://ijcai.org/proceedings/2013/121)又从有界的支撑和击败集考察查询的近似语义及复杂性。
+
+[容纳不一致语义](inconsistency-tolerant-semantics.zh-CN.md)说明作者论文对这些框架的扩展及比较结果；[推理篇](reasoning.zh-CN.md#来源候选与当前工作区)和[偏好篇](preference-harness.zh-CN.md)则借这些区别说明共同探究中根据的选择与结论的评价。形式结论依赖明确的知识库、约束、优先关系及蕴涵规则；日常推理还要考察用哪些概念辨认冲突、材料怎样取得以及什么理由支持一项优先关系。
+
 ## 自改进研究
 
 | 文档或论文 | 内容 |
@@ -109,6 +119,23 @@
 描述与解释器的论证。沿构造考察后继取得什么、怎样继续评价和修改自身，
 再比较形式保证与人—模型安排能够取得的实践根据。
 
+### 自指、构造与改进的延续
+
+冯·诺伊曼的构造同时处理描述的两种作用：构造者解释描述并形成机器，复制者则按符号复制描述，使后继也具备关于自身构造的资料。Kleene 的第二递归定理给出一种有效自指的形式根据，在适当的可计算函数编号体系中，使程序使用关于自身编号的构造成为可能。阅读时可联系两项工作所处理的不同对象，一项涉及部件、环境与后继组织，另一项涉及程序的可计算构造。
+
+施密德胡贝的哥德尔机以形式证明来选择怎样改写整个系统。证明搜索本身是可改写的程序，评价修改也包括继续搜索的机会成本。其保证依赖指定的公理、效用及证明条件。Zhang、Yuan 与 Zhang 对自指式自省的研究把重点放在系统读取描述、模拟、评价与修改自身的能力上，并在 §3.4.3 以有条件的猜想讨论自省的临界阈值。由此可以进一步问，这些能力能否在自修改后继续生效，而一次局部修改是否改善这些能力，又需要哪种证据。[YY-08](core-views.zh-CN.md#yy-08)与[文学递归改进专章](literary-recursive-improvement.zh-CN.md)把这项问题发展到人、模型和解释运行环境的接续；方法在现实中的改进要考察后继活动实际取得的能力与结果。
+
+## 持续学习的工程机制
+
+[持续学习附录](continual-learning.zh-CN.md)从顺序训练的几何关系说明灾难性遗忘：即使有能够同时完成新旧任务的参数，单独使用新任务训练也会沿它的梯度改变旧预测。表征共享为知识泛化提供通路，也可能使新任务的更新干扰旧任务。以下原始研究帮助理解这种取舍及相应的学习安排。
+
+- Goldfarb 等（2024），[The Joint Effect of Task Similarity and Overparameterization on Catastrophic Forgetting — An Analytical Model](https://proceedings.iclr.cc/paper_files/paper/2024/file/6cb00ce1a21a090a3dae04cebebd8341-Paper-Conference.pdf)，§§2.1–2.4。在两任务顺序线性回归的设定下，任务相似性和参数冗余共同决定预期遗忘的程度。在高度过参数化的条件下，居中的任务相似性可能导致最大的遗忘，接近插值阈值时则有另一种关系。Jacot、Gabriel 与 Hongler（2018）的[神经正切核](https://arxiv.org/abs/1806.07572)给出了用输出关于参数的梯度内积分析神经网络训练的工具。附录借核的耦合说明更新如何在输入之间传播，一步更新的推导是局部近似。
+- Farajtabar 等（2020），[Orthogonal Gradient Descent for Continual Learning](https://proceedings.mlr.press/v108/farajtabar20a/farajtabar20a.pdf)，以旧任务的输出梯度划定更新上的限制，使新的梯度投影到对旧输出的一阶影响较小的方向。Kirkpatrick 等（2017）的[弹性权重巩固](https://doi.org/10.1073/pnas.1611835114)则通过参数重要性的近似来惩罚对旧参数的偏离。附录对照完整曲率和只保存对角信息的情形，说明保留共同工作的参数关系与保留各参数独立信息的差别。随着旧约束占用更多方向，严格保护旧输出会减少更新的自由度。
+- Shin 等（2017），[Continual Learning with Deep Generative Replay](https://proceedings.neurips.cc/paper/2017/hash/0efbe98067c6c73dba1250d2beaa81f9-Abstract.html)，把生成的旧任务样本与新数据一起用于训练，使先前的经验继续约束新的更新。其效果受生成材料再现原分布的能力影响。Knoblauch、Husain 与 Diethe（2020），[Optimal Continual Learning has Perfect Memory and is NP-hard](https://proceedings.mlr.press/v119/knoblauch20a.html)，在其形式框架下说明寻找最优持续学习解的计算困难与保留充分旧信息的要求。附录由此区分共同解是否存在、能否找到以及以后能否准确查回旧信息。
+- Dohare 等（2024），[Loss of plasticity in deep continual learning](https://doi.org/10.1038/s41586-024-07711-7)，考察网络经历连续任务后学习新任务的能力。研究中观察到长期训练伴随可塑性丧失，持续反向传播通过逐渐重新初始化少量低贡献单元来维持网络可用的表征。这提供了独立于旧任务遗忘的评价问题：网络还能否在此后相当的训练量下学到新的知识。其经验结论受训练任务、网络结构和算法条件约束。
+
+[思考流](flow-and-time.zh-CN.md#持续学习怎样发生)和[YY-10](core-views.zh-CN.md#yy-10)将表征分离、交错回放、持续再生三个功能关系发展到共同学习中。环境使可归属的记录能够查回，模型负责比较新旧材料并修订综合解释，本人在实际参与中形成和更新能够迁移的判断。关于人的学习机制及学习所得的研究，另见[心理阅读中的互补学习系统](psychological-readings.zh-CN.md#互补学习系统与语义认知)。
+
 ## 物理条件、测量与反馈
 
 [Åström 与 Murray 的《反馈系统》§1.4](https://www.cds.caltech.edu/~murray/books/AM08/pdf/cds101-complete_20Sep07.pdf)
@@ -117,6 +144,8 @@
 回路作用的方向、支持它的实际根据，以及这种返回怎样进入下一次活动。
 
 对于工程中的反馈回路，先明确相关变量、条件、观察和返回行动的效果，再判断它的反馈作用。[认知分工与负反馈](cognitive-complexity.zh-CN.md#为自己设计负反馈)把问题展开到人和模型的安排。在这里，双方还可以修订所测量的对象、取得证据的方式、各自承担的工作以及目标本身，再用后续生活中的实际效果考察这些改变。控制理论提供反馈作用的区分，这些更广泛的修订则需要各自的根据。
+
+Ashby（1956），[An Introduction to Cybernetics](https://ashby.info/Ashby-Introduction-to-Cybernetics.pdf)，第四章尤其第 4/11 节，从动态系统中的耦合关系理解反馈。两个系统相互影响时，需要把双方的状态及其变化规则一起纳入考察，才能说明共同活动怎样演变。[具身实验哲学](embodied-experimental-philosophy.zh-CN.md)借这种关系进一步考察人、模型与共同环境如何参与彼此的改变；实践中的状态、变化方向和评价条件都须根据各自的材料与实际结果确定。
 
 [经济现实中的个人 RSI](economic-personal-rsi.zh-CN.md)还用以下来源连接能力、资源和变化的条件：
 
@@ -146,12 +175,20 @@
 | [Hugging Face Agents Course](https://huggingface.co/learn/agents-course/en/unit1/introduction) | 在线课程，介绍模型、消息、工具及行动后的观察。 |
 | [Agent Skills 概览](https://agentskills.io/home) · [规范](https://agentskills.io/specification) | 用于组织指令、脚本和参考资源的开放格式。 |
 
+### 模型的言说、解释和运行效果
+
+Turpin 等（2023），[Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting](https://proceedings.neurips.cc/paper_files/paper/2023/hash/ed3fea9033a80fea1376299fa7863f4a-Abstract.html)，研究提示中影响答案的因素怎样可能被模型给出的解释遗漏。因而，即使解释具有完整的论证形式，也还需要其他证据来辨认它实际依据的条件。这项研究检验的是特定提示安排下的模型表现，其结果为评价解释的忠实性提出问题。
+
+Bonomo（2026）的三篇预印本依次以[《控制论无意识》](https://www.preprints.org/manuscript/202606.1503)中的话语位置组织模型的工作、在[《机器的倾听》](https://www.preprints.org/manuscript/202606.1658)中处理修订反复产生的影响，并在[《谁倾听那个倾听的装置？》](https://www.preprints.org/manuscript/202606.1803)中将事后的回读、运行观察和记忆连接起来。这组材料属于同一项理论与架构研究计划。[人的分析与模型言说](psychoanalytic-prompts.zh-CN.md)与[YY-06](core-views.zh-CN.md#yy-06)把言说的位置、模型的解释以及执行的改变接到人机合作；这项实践还必须根据实际记录与重新运行的差异来检验。
+
+[Python 函数式编程指南中关于副作用的讨论](https://docs.python.org/3/howto/functional.html#functional-programming)提供了这项检验的技术区分。程序可以沿调用关系返回值，也可以通过运行改变状态，而状态的改变又能影响随后调用的条件。判断同一项规定是否依然支配工作，要考察程序如何执行以及产生了哪些实际效果。修订解释、修订程序和了解生成某次回答的原因，各有相应的证据要求。
+
 | 工具或项目 | 一般用途与官方入口 |
 | --- | --- |
 | [SQLite](https://www.sqlite.org/docs.html) | 嵌入式关系数据库，提供 SQL 查询与事务。 |
 | [sqlite-utils](https://sqlite-utils.datasette.io/) · [Datasette](https://datasette.io/) | 前者提供 SQLite 数据导入与操作的命令行／Python 接口；后者提供数据库浏览、查询与 JSON 接口。 |
 | [PostgreSQL](https://www.postgresql.org/docs/) · [pgvector](https://github.com/pgvector/pgvector) | 关系数据库及向量相似度检索扩展。 |
-| [Hindsight](https://github.com/vectorize-io/hindsight) | Agent 记忆系统，提供保留、检索、可修订的 Observations 与按问题定义的 Mental Models／Knowledge Pages。阴阳的[原生形成方法](../hindsight.zh-CN.md)把这些能力接到可读的 Personal 文章与相互协调的工作答案。 |
+| [Hindsight](https://github.com/hindsightai/hindsight) | Agent 记忆系统，提供保留、检索、可修订的 Observations 与按问题定义的 Mental Models／Knowledge Pages。阴阳的[原生形成方法](../hindsight.zh-CN.md)把这些能力接到可读的 Personal 文章与相互协调的工作答案。 |
 | [Graphiti](https://github.com/getzep/graphiti) | 面向 Agent 的时序知识图谱。 |
 | [Mem0](https://github.com/mem0ai/mem0) | 为 Agent 与应用提供持久记忆的组件。 |
 | [Letta](https://github.com/letta-ai/letta) | 带有持久状态和记忆管理的 Agent 平台。 |

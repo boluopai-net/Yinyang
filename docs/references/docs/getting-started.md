@@ -60,7 +60,7 @@ For changes around Codex, follow the community radar [Codex Radar](https://codex
 
 Among candidates with adequate reliability and capabilities, **assess local and Web use together and use the corresponding models' API prices as a reference for subscription value**:
 
-1. **List capabilities you will actually use.** Check the models, modes, tools, limits, and reset periods available locally and on the Web. Count shared allowances once.
+1. **List capabilities you will actually use.** Check the models, modes, tools, limits, and reset periods available locally and on the Web. Count shared allowances once. ChatGPT account holders can first check Usage in Settings to see their remaining quota and reset time.
 2. **Estimate the API alternative for comparable work.** Where a comparable API exists, estimate monthly input, cached input, output, and necessary tool usage against the provider's current rates. The [OpenAI API pricing page](https://developers.openai.com/api/docs/pricing), for example, identifies billable categories. Compare Web-only capabilities and hard-to-estimate usage separately by their actual contribution.
 3. **Compare the actual monthly fee with work you can reliably complete.** Account for local plus Web demand, quality, speed, allowances, renewal cost, and the time spent configuring, waiting, supervising, and repairing. API replacement cost is a hypothetical comparison for equivalent work; it does not establish the subscription's included task count or a saving on work you would never otherwise purchase. Check actual allowances and use in the [subscription pricing and usage guidance](https://learn.chatgpt.com/docs/pricing).
 
@@ -196,6 +196,8 @@ To understand how a tool actually behaves now, **prioritize recent community Iss
 
 A best-practice repository supplies methods to compare and adapt. Let the model read the parts relevant to the current task, check dependencies, versions, and actual effects, then choose what to adopt or change. Community reports can also be outdated or conditional; retain evidence you can revisit.
 
+If you already have a preferred approach, ask the model to specifically look for materials that could change this choice. For example, when preparing to switch tools, ask it to find problems the old tool has solved in its current version, difficulties encountered in actually using the new tool, and compare the two on the same task. When several models agree on one approach, continue by checking whether they cite the same introduction or rely on the same assumption. Present conflicting results and the conditions under which each applies, then weigh them according to your actual needs. [Cognitive Division of Labor and Negative Feedback](core-views.md#yy-12) explains why this comparison matters.
+
 <a id="resource-access"></a>
 
 ### 4.2 Access and terms of use
@@ -269,7 +271,7 @@ To turn an instruction into an action, a setting, direct link, or short script m
 - **MCP:** use [Model Context Protocol](https://modelcontextprotocol.io/docs/getting-started/intro) when a model needs a stable interface to a data source or operation. Examples include querying a reading catalog, reading selected notes, or calling an existing conversion program. Configure the needed service connections and read/write capabilities.
 - **Plugin:** where the selected client supports it, package related Skills, tool connections, and resources for installation, discovery, and updates. Packaging depends on the client.
 
-In the [unified ChatGPT and Codex plugin directory](https://learn.chatgpt.com/docs/plugins), install a needed capability through **Plugins**, connect the corresponding service when needed, and use it in a new chat. Installation makes a package available; a service connection gives the account access to its materials and operations. Check in the actual conversation that the required tools are present. The Google Drive plugin covers Drive, Docs, Sheets, and Slides. A GitHub connection can provide repository, Issue, and PR tools, with actual reading and writing determined by service authorization and the current interface.
+In the [unified plugin directory](https://learn.chatgpt.com/docs/plugins) for ChatGPT and Codex, you can install the capabilities you need from **Plugins** on desktop or `/plugins` in the Codex CLI, connect the corresponding services as needed, and then use them in a new conversation. A plugin may work only with a particular client; when access to local materials or applications is needed, be especially sure to check the actual execution entry point. Installation makes a package available, while connecting a service allows the current account to access the corresponding materials and operations; you must also confirm through an actual conversation that the required tools are provided. The Google Drive plugin covers Drive, Docs, Sheets, and Slides; the GitHub connection can provide tools for repositories, Issues, and PRs, while the actual scope of reading and writing depends on service authorization and the current interface.
 
 <a id="adapt-skills"></a>
 
@@ -400,13 +402,7 @@ Begin with a short maintained account in the existing project: its purpose, deci
 
 Linking “earlier evidence or action → later revision or result,” at a suitable granularity with edges moving forward in occurrence order, can form a directed acyclic provenance graph: initial need → proposal → commit → use feedback → later revision. [Git commit objects](https://git-scm.com/book/en/v2/Git-Internals-Git-Objects) also retain parent relationships. Let the model recover background along relevant traces and assess which memories still apply to the present task. [Forming a life trajectory](flow-and-time.md) develops this relationship between retention and correction.
 
-For a concrete optional memory example, tell the model: “Keep why these direct
-reading links helped, and revisit the interpretation if later reading differs.”
-It can retain the attributed feedback and page changes, update the readable
-Personal article about reading, and use that corrected understanding in all six
-working answers. Hindsight can assist that retention and maintenance when a
-larger history warrants it. You should still be able to read the article and
-return to originals; configuring an API is not the first task.
+For example, you can tell the model: “Preserve why I chose these direct reading links, the other entry points available at the time, and the feedback from later trials.” When revisions are needed, ask the model to retrieve both the new and old materials, explain what has changed and which original judgments still apply, and then update the reading plan and current description. When there is a long history, [Hindsight](https://github.com/hindsightai/hindsight) can connect sources for integrated retention, retrieval, and revision; when fully adopting Yinyang, you can further maintain readable personal materials and six working answers according to the [native formation method](../hindsight.md). The ability to return to the originals, identify the conditions at the time, and continue changing one’s understanding is what makes this memory genuinely useful. See [External Memory and Continuity of Activity](core-views.md#yy-09).
 
 <a id="first-loop"></a>
 
@@ -437,7 +433,7 @@ The first execution inner loop can address an actual need: connect translation, 
 1. **You give the purpose; the model develops the task.** “Make this English material comfortable to read.” The model investigates the material, reading entrance, and translation conditions, then implements a suitable arrangement.
 2. **The model completes the internal work to a usable result.** Translation must produce a real passage and the reading entrance must locate the original. Failed checks lead to repair. When your experience, authorization, or personal verification is required, the model returns that concrete question.
 3. **The model preserves resumable results.** Relevant material, configuration, and versions stay in their proper places, ready for subsequent work.
-4. **You use, try, and judge; the model revises.** Look, listen, operate the work, or try it in its actual setting, identifying friction, omissions, and misunderstandings for the next iteration. When cultivating a capacity, bring your own attempts into feedback while the model handles recording and preparation. Your feedback can also redirect work already underway.
+4. **You use, try, and judge; the model revises.** Look, listen, operate the work, or try it in its actual setting, identifying friction, omissions, and misunderstandings for the next iteration. When cultivating a capacity, bring your own attempts into feedback while the model handles recording and preparation. If the actual consequences also make the result originally pursued lose its value, choose the purpose anew with the model and bring this change into subsequent work. Your feedback can also redirect work already underway.
 
 Through these loops, working preferences, environment, works, GitHub repositories, model settings, Skills, and custom tools can evolve together. Purposes guide configuration, configuration supports practice, and practical effects revise both understanding and implementation. The model follows the parts actually affected by a change and keeps them coherent. A particular task can finish while the wider way of living and working continues to develop.
 
@@ -511,7 +507,7 @@ develops the relation between forward evolution and historical compatibility.
 
 Entrust collection, software maintenance, and reminders that can wait to verified background tasks, returning results at suitable times. Arrange people and matters needing immediate response according to their actual relationships. Asynchronous work lets different parts of life keep their rhythms and reduces attention continually pulled by unrelated progress.
 
-Being “in sync” with a model primarily means continuity in what you are understanding and creating: the same question has readable background, the same work has editable source, and feedback enters the next action. This can happen in a brief conversation, side-by-side reading, or a revision. Let the environment carry memory and chores, freeing attention for reading, creation, physical activity, and relationships worth sustaining. Adjust how closely daily life and models connect through actual living.
+When delivering work to others or doing something together, let their actual use, objections, and choices enter the feedback as well; during exams, joint reviews, or other activities that require performance comparisons, temporarily align with the conditions agreed upon at the time, while retaining the everyday ways of using models and the environment separately. Continue adjusting the balance between everyday life and the model as real life develops. See [Local Cultivation, Social Coordination, and Evaluation](core-views.zh-CN.md#yy-13).
 
 <a id="personal-environment"></a>
 

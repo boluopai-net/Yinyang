@@ -4,12 +4,6 @@
 
 [简体中文](README.zh-CN.md) · [Daily collaboration](SKILL.md) · [Philosophy](https://boluopai.net/yinyang/en/)
 
-Empty includes an overview, shared and account-specific writing guides, a
-practical revision method, Core views as attributed suggestions,
-the practice overview, formation and revision, daily collaboration, and guidance
-for organizing Personal. It does not contain `docs/` or `diagrams/`. The author's
-developed essays and diagrams remain on the website for optional reading.
-
 Reverse alignment and crossed participation with dialectical return are shared
 core commitments of this method. Other suggestions do not become your adopted
 philosophy merely because you installed the package. Your actual philosophy,
@@ -29,14 +23,9 @@ and implementation; you need not do it unaided.
 | Organize private evidence and understanding | [Organizing Personal](references/personal-material.md) |
 | Install and update without replacing your own content | [Files and updates](references/package.md) |
 
-This package is **Empty**, the recursive self-improvement method for your own practice. The [method overview](references/creation-method.md#choose-2x2) explains direct and assisted condensation. The author's essays remain optional reading.
-Its six `status: unfilled` starters, four empty Personal areas, and source index provide places
-for you and the model to form your content; see [Files and updates](references/package.md).
+The package contains six starter files with `status: unfilled`, four empty Personal sections, and a source index. The [practice overview](references/creation-method.md#choose-2x2) explains two approaches: direct and assisted condensation.
 
-The [Codex installation guide](https://github.com/boluopai-net/Yinyang/blob/main/docs/codex.md)
-offers `yinyang-empty@boluopai`, the method package for your own practice.
-Keep personal additions outside replaceable plugin caches. Public method
-updates retain your own content; the author's philosophical corpus remains separate reading.
+Install `yinyang-empty@boluopai` using the [Codex installation instructions](https://github.com/boluopai-net/Yinyang/blob/main/docs/codex.md). Keep personal content outside the plugin cache so it is preserved when updating.
 
 This is an edition of Yinyang by boluopai, adapted by selecting its method
 resources and retaining developed essays as optional external reading.

@@ -31,6 +31,8 @@ coherence check](formation/revision-method.md#check-the-coherence-of-the-six-acc
 helps locate the underlying source or synthesis instruction that needs
 correction and lets you reread the affected accounts within the whole.
 
+Use relevant new and old materials together to test generalizations, allowing well-founded prior judgments to continue to serve while new evidence revises the conditions under which they apply. Compare the inferences affected, preserve distinctions that help differentiate explanations, and carry new understanding into subsequent activities. See [Continual Learning](core-views.md#yy-10).
+
 <a id="choose-the-implementation-keep-the-same-understanding"></a>
 <a id="use-and-continue-the-formed-understanding"></a>
 <a id="maintain-the-private-material-through-use"></a>

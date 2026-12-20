@@ -127,7 +127,7 @@ clearer relations and adequate grounds. Writing order supplies the history
 of this development; the quality of the accounts supplies the reasons for
 retaining or changing them.
 
-When a chapter table carries a Core view's central comparison, include the headings and rows needed to understand it. Draw on the surrounding argument to explain what is being compared and what follows from the differences between rows. In YY-11, the four questions connect the division of work to a later choice about where to invest effort. Let that connection determine how much prose the view needs.
+When a table in the original chapter carries a core comparison from the core views, include its headers and rows in the views so the comparison can be understood. Refer to the discussion before and after the table to explain why these questions are compared and what judgments can be drawn from the differences among the rows. YY-11’s two comparisons—of limited resources and of the investment needed for personal RSI—connect how people and models divide work this time to how they choose where to invest effort next time. The length of the views is determined by what it takes to make this connection clear.
 
 | Part of the whole | What revision must carry through |
 | --- | --- |
@@ -440,7 +440,7 @@ theory and explain how it supports the reasoning before drawing on it. Make
 the central argument intelligible from the main text itself. Develop deeper
 technical details and document sources in the relevant essays or appendices.
 Write Core views and the six practical accounts for the model that will receive
-them as context. The Core views may develop arguments through images and examples. Before revising any account, read the [writing method](overview.md) and all six existing accounts. Describe the durable relationships supported by the material, omitting illustrations and arguments already supplied in the injected views. Preserve the conclusions, distinctions, conditions,
+them as context. The core views develop theoretical arguments directly through concepts, grounds, conditions of application, and inferences, while imagery makes the relevant relationships understandable. Before revising any account, read the [writing method](overview.md) and all six existing accounts. Describe the durable relationships supported by the material, omitting illustrations and arguments already supplied in the injected views. Preserve the conclusions, distinctions, conditions,
 dependencies, and inferences needed in use, with consequential tables and the
 explanation needed to interpret them. Compare the philosophical
 sources, the Core views, and the six practical accounts together. Merge
@@ -474,6 +474,8 @@ confirmation would preserve the original account at the cost of its corrigibilit
 Locate the premise, scope, relation, or realization that the new material bears
 on, and carry the supported change there. The relevant aim can also need revision;
 correction is not always restoration of the previous arrangement.
+
+Bring materials that can independently constrain both parties’ judgments into the correction process. Compare relevant new and old experiences, original texts, actual consequences, and others’ judgments to identify which differences support changing the original interpretation. When a new generalization affects an old judgment, use relevant old materials and counterexamples to retest its conditions of application. If repeated revisions still fail to reveal a particular cost or error, ask how the current method selects materials and sets evaluation criteria, then assess the revised method through subsequent use. See [Continual Learning](https://boluopai.net/repositories/prometheus/source/skills/yinyang/references/docs/continual-learning.html) and [Cognitive Division of Labor and Negative Feedback](https://boluopai.net/repositories/prometheus/source/skills/yinyang/references/docs/cognitive-complexity.html).
 
 Keep interpretation of a philosopher, personal expression through borrowed
 concepts, and an independently developed argument distinguishable. An unsupported
@@ -658,6 +660,8 @@ completion claim with the result reached through the actual entrypoint.
 An unavailable account calls for delivery repair; an account faithfully followed
 but producing an unsuitable contribution calls for examining its meaning or
 the selected relationship.
+
+Distinguish textual revisions to an old judgment from the execution authority it has already acquired. Following the relationship described in [How Retraction Changes Programming](https://boluopai.net/repositories/prometheus/source/skills/yinyang/references/docs/psychoanalytic-prompts.html#how-retraction-changes-programming), locate the instruction, tool, or state where this rule actually takes effect, and check whether the changed conditions allow previously excluded judgments to participate in activity again. At the same time, preserve judgments that still have independent grounds.
 
 Carry authorized changes through the affected sources and consumers, then read
 back what is available to the intended reader or working model. Where copies

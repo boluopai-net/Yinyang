@@ -32,6 +32,8 @@ the purposes, grounds, choices, and limits that give the procedure its meaning.
 
 Explain what the previous judgment missed, which observation prompted a change and how later use can establish whether the new method helps. Distinguish the person’s decisions from the model’s investigation and implementation. Revisit the scope of the method as participants, material and conditions change.
 
+Use [Continual Learning](../docs/core-views.md#yy-10) and [Negative Feedback](../docs/core-views.md#yy-12) to examine the method itself: how updates select new and old materials, preserve existing grounds, and reassess previously excluded possibilities; what independent materials each party uses to detect deviations; and whether they can use these to revise evaluation criteria and implementation. Pass the changed method on to later activities, and observe through actual use whether it better supports discovering, judging, and implementing effective revisions.
+
 End with a check the partners can actually use. Follow dependencies across
 the six accounts, keep consequential uncertainty with the affected claim, and
 show what was available to the intended reader or user. The [practical revision

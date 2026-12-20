@@ -14,7 +14,7 @@
 [认知分工与负反馈论述](cognitive-complexity.zh-CN.md#认知复杂度与表达范围)使用以下研究，
 比较理解、表达、操作、监督和中断后返回所构成的整项活动。
 
-| 文章已采用的研究 | 阅读时考察什么 |
+| 正文来源与相关研究 | 阅读时考察什么 |
 | --- | --- |
 | Kieras 与 Polson（1985），[An approach to the formal analysis of user complexity](https://doi.org/10.1016/S0020-7373(85)80045-6) | 操作系统需要的知识、规则与认知加工。 |
 | Sweller、van Merriënboer 与 Paas（2019），[Cognitive Architecture and Instructional Design: 20 Years Later](https://doi.org/10.1007/s10648-019-09465-5) | 元素交互、已有知识与工作记忆要求。 |
@@ -24,7 +24,21 @@
 | Tankelevitch 等（2024），[The Metacognitive Demands and Opportunities of Generative AI](https://doi.org/10.1145/3613904.3642902) | 提示、评价模型产出、组织工作流与设计支持。 |
 | Altmann 与 Trafton（2002），[Memory for goals: an activation-based model](https://doi.org/10.1207/S15516709COG2601_2) | 目标挂起、提取线索与恢复。 |
 
-比较辅助方式时，可结合[认知外包与模型辅助学习的研究](cognitive-complexity.zh-CN.md#人发展什么模型承担什么)，分别考察具体条件下当时的辅助表现、延后的记忆以及迁移到另一项任务的表现。为培养选定能力，本人需要经历什么活动，是需要调查的问题。可靠支持也可以成为本人日常能力的一部分，其维持条件和所占用的注意都应纳入比较。
+### 认知外包与学习所得
+
+[认知外包与模型辅助学习的论述](cognitive-complexity.zh-CN.md#人发展什么模型承担什么)区分辅助条件下当时的表现、延后的记忆保持以及迁移到新任务的表现。为培养选定能力，本人需要经历哪些活动，要由对相应学习所得的检验来回答。可靠支持也可以成为本人日常能力的一部分，其维持条件和所占用的注意都应纳入比较。
+
+- Risko 与 Gilbert（2016），[Cognitive Offloading](https://samgilbert.net/pubs/Risko2016TiCS.pdf)。这篇综述将认知外包理解为通过身体行动改变任务的信息加工要求，以减少内部认知工作。人对自身记忆和能力的判断也会影响外包的选择。它为考察人与环境的分工提供心理学概念，其效果随任务、支持方式及支持失效时的后果而变。
+- Grinschgl、Papenmeier 与 Meyerhoff（2021），[Consequences of cognitive offloading: Boosting performance but diminishing memory](https://pmc.ncbi.nlm.nih.gov/articles/PMC8358584/)，和 Roediger 与 Karpicke（2006），[Test-enhanced learning: Taking memory tests improves long-term retention](https://doi.org/10.1111/j.1467-9280.2006.01693.x)。前者研究外包怎样改变当时的表现与后续记忆，后者通过延后测验说明从记忆中提取的活动本身可以促进保持。两项研究为安排学习活动提供了相互补充的根据，结论取决于实验的材料、任务和测验条件。
+- Bastani 等（2025），[Generative AI without guardrails can harm learning](https://doi.org/10.1073/pnas.2422633122)，比较两种生成式 AI 辅导安排在高中数学练习和随后独立考试中的效果。取得答案的支持与引导学生形成自己的解题过程，对之后学习所得的影响可能不同。[Wiles 等的顾问实验](https://doi.org/10.1038/s41562-026-02566-6)也区分了模型辅助下的任务表现与参与者之后独立回答技术问题的能力。这些特定任务的结果支持分别评价共同工作与个人学习。[YY-12](core-views.zh-CN.md#yy-12)据此发展选择本人值得培养的能力与安排模型支持的方法。
+
+### 互补学习系统与语义认知
+
+- McClelland、McNaughton 与 O’Reilly（1995），[Why There Are Complementary Learning Systems in the Hippocampus and Neocortex](https://stanford.edu/~jlmcc/papers/McCMcNaughtonOReilly95.pdf)，尤其第 423–427、432–435 页。联结主义模型中，同一组连接随经验改变，快速学习新的配对可能破坏旧知识。海马系统快速形成可区分的情节痕迹，再激活这些痕迹，使皮层学习能够将新旧经验交错整合，正是互补学习系统理论（CLS）对这种干扰提出的解释。阅读时将计算模型的结果与支持这个解释的神经心理学材料联系起来。
+- Kumaran、Hassabis 与 McClelland（2016），[What Learning Systems Do Intelligent Agents Need? Complementary Learning Systems Theory Updated](https://doi.org/10.1016/j.tics.2016.05.004)，尤其第 518–521、524–527 页。更新后的理论说明，当新信息与已有的知识结构相容时，皮层也能较快整合新的知识；海马相关的再激活亦可支持某些形式的泛化，回放所涉及的经验还可以随当前目的而有所侧重。因此，学习速度与泛化须联系表征已经具有的结构及回放的选择来考察。
+- Rogers 与 McClelland（2004），[Semantic Cognition: A Parallel Distributed Processing Approach](https://doi.org/10.7551/mitpress/6161.001.0001)，第 2–3、7 章。语义知识中的相似性来自分布式表征从历次经验中形成的关系。学习新的关系能够改变原有的相似性组织，从而改变对其他对象的归纳和推断。Flesch 等（2023）的[人类持续学习计算模型](https://doi.org/10.1371/journal.pcbi.1010808)则说明，经由情境线索形成相互分离的任务表征，可以帮助减少顺序学习中的干扰；其模型还比较了任务切换和交错练习的成本。两项工作的主张各受模型假设和相应经验材料约束。
+
+[持续学习附录](continual-learning.zh-CN.md#人类的互补学习系统)结合上述研究，把情节记忆、语义关系的整合及形成新能力联系起来。[思考流的持续学习论述](flow-and-time.zh-CN.md#持续学习怎样发生)进一步发展人、模型和环境之间的分工。可回查的原始记录帮助双方保留条件差异，模型综合跨情境的共同关系，本人则在自己的活动里培养能够迁移并得到修正的直觉。这里采用的是学习机制的功能关系，关于人的实际学习所得仍需要在相应活动中检验。
 
 ### 价值与努力分配
 
@@ -40,6 +54,8 @@
 主观费力、认知控制与代谢支出各有相应测量。[工程阅读](engineering-readings.zh-CN.md#物理条件测量与反馈)
 定位能耗与预测反馈的来源；[哲学阅读](philosophical-readings.zh-CN.md#目的选择与方法改变)
 返回目的与评价尺度。这些路径共同支持对具体活动及其实际成本的调查。
+
+预期控制价值理论以控制的预期收益及其代价解释控制资源的分配；主观努力的机会成本模型进一步提出，当有限的加工机制可以参与其他有价值的活动时，持续占用它们所感到的费力可能反映这种竞争关系。[经济篇](economic-personal-rsi.zh-CN.md#两种练习的机会成本)据此将注意分配与本人选择发展的能力结合起来。这两项解释各有自己的假设和测量问题，实际投入的价值还取决于本人所处的条件及可以选择的其他活动。
 
 ## 心理冲突、关系与改变
 
@@ -109,9 +125,21 @@
 
 考察人和模型的互动时，还要看互动关系本身怎样参与形成双方的判断。[负反馈论述](cognitive-complexity.zh-CN.md#为自己设计负反馈)比较了模型迎合本人观点的情形与独立证据改变共同判断的情形，其中已有关于迎合与智能体影响专业分析决策的研究。双方的赞同是互动的一个结果，可能来自共同前提或相互影响。需要考察解释怎样回应独立材料，以及由此形成的改变怎样进入后来的活动。
 
+[OpenAI 对模型迎合行为的复盘](https://openai.com/index/expanding-on-sycophancy/)讨论了用户反馈、模型行为的评估和部署后的表现之间的张力。[Anthropic 的智能体影响专业判断研究](https://www.anthropic.com/research/agents-judgment-calls)通过随机改变智能体的分析倾向，考察这种倾向对专业人员决策的影响。两份团队研究提供了不同尺度的观察，前者涉及一个具体模型更新过程，后者涉及特定专业判断任务。[YY-12](core-views.zh-CN.md#yy-12)把这一认识问题接到个人生活中的负反馈：判断关于实际情形的主张是否成立，需要能独立于双方相互影响、又能改变共同判断的证据。
+
+### 模型的角色怎样影响人的参与
+
+[《借火与创造能力的培养》](stealing-fire.zh-CN.md#source-6)把几个常被合在一起的问题分开。人怎样赋予模型一个角色？这个角色在多大程度上改变了模型的表现？在这样的交互中，人又学到了什么？
+
+- Reynolds 与 McDonell 的 [Prompt Programming](https://arxiv.org/abs/2102.07350) 讨论自然语言怎样唤起模型从文化材料中学到的表达方式。Anthropic 的[人格选择模型](https://alignment.anthropic.com/2026/psm/)进一步提出一种解释，考察助手的行为怎样与训练中形成、在具体语境里被选中的角色有关。这里要区分可观察的行为与解释它的假说。
+- Araujo 等的 [Principled Personas](https://aclanthology.org/2025.emnlp-main.1364/) 将角色提示预期产生的效果与实际任务表现相比较。不同任务中的收益并不一致，提示中无关的细节也可能改变结果。要判断一个角色是否适合某项工作，仍需明确究竟希望它改变哪项能力或行为。
+- Shen 与 Tamkin 的 [How AI Impacts Skill Formation](https://arxiv.org/abs/2601.20245v2) 把编程任务中的辅助与随后的技能测验联系起来。论文与[研究报道](https://www.anthropic.com/research/AI-assistance-coding-skills)呈现同一研究。实验分组可以回答辅助条件带来的差异，参与者自己选择怎样与模型交互所呈现的差异，还可能与他们原有的能力或策略有关。
+
 ## 心理学研究与专业方法
 
 这里收录个案概念化、经验材料与语言模型相关研究的专业参考。
+
+阴阳中关于心理与精神分析的哲学解释用于理解人、模型与他们的关系，实际心理支持的途径见独立的[心理页](psychological-support.zh-CN.md#scope)，其中说明材料、测量、理解变化及专业照护各自的作用。
 
 ### 个案概念化与精神动力学
 

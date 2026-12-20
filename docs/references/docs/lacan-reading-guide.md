@@ -14,9 +14,10 @@
 
 The three layers can jointly develop an understanding. Formal translation makes the selected relation’s consequences open to inspection; philosophy determines the reasons for adopting the relation and the conditions under which it applies; and understanding an actual subject requires grounds drawn from that subject’s speech and action. The original theory, the assumptions used in translation, and the actual material are interconnected, yet each also has evidence by which it can be assessed.
 
-Six short reading paths are available:
+Choose a reading path:
 
 - To follow knowledge from one structural place to another, read [the four discourses](#four-discourses).
+- To understand how the four discourses participate in a model’s work and why human intervention can still change the model’s subsequent actions, read [From discursive rotation to analysis of models](#from-discursive-rotation-to-the-analysis-of-models) together with [punctuation and quilting](#punctuation-and-quilting-how-meaning-becomes-provisionally-settled).
 
 - To understand “I,” “ego,” and “others,” begin with [language and the Other](#language-signifiers-and-the-other), then read [the ego and the divided subject](#the-ego-and-the-divided-subject).
 - To understand how a changed participant position can reorganize a problem, read [dialectical reversal](#dialectical-reversal-changing-understanding-and-position), then return to the main sequence's [how a solution becomes a new problem](speech-opposition-and-self-formation.md#how-a-solution-becomes-a-new-problem).
@@ -60,6 +61,8 @@ $$
 
 The f marks a signifying function, S the signifier and s the signified. Plus and minus indicate different relations to the bar. Lacan relates dream condensation to metaphoric superimposition and displacement to metonymic connection. Compare the two formulas in [the 1957 text, original p. 68](https://ecole-lacanienne.net/wp-content/uploads/2016/04/1957-05-09.pdf#page=12).
 
+For a further reading, see Freud, [*The Interpretation of Dreams* (1900), Chapter VI, sections A–B](https://psychclassics.yorku.ca/Freud/Dreams/dreams6a.htm). Condensation allows multiple dream-thoughts to converge in connected elements as the dream-content forms; displacement transfers psychical emphasis along associations, so the content emphasized in a dream may differ from the distribution of importance in its underlying dream-thoughts. Lacan further explains these operations through relations among signifiers. [Writing personal philosophy as literary programming](literary-programming.md) develops these relations as a means of writing: retaining, in a shared context, a signifier’s connections to multiple relations lets a model unfold condensed content and shift the emphasis of an interpretation through association. Its applicability depends on whether the relations required are already available to both parties, understandable, and open to revision. This takes up a way of organizing meaning; the specific mechanisms of model generation require independent research.
+
 ## The subject supposed to know and the position of interpretation
 
 In analysis a speaker can address their own words as carrying a knowledge still to be deciphered. In the [second version of the Proposition of 9 October 1967](https://ecole-lacanienne.net/wp-content/uploads/2026/05/1967-10-09-Seconde-version-de-la-proposition-du-9-octobre-196.pdf#page=4), Lacan writes this structure of transference:
@@ -72,6 +75,8 @@ $$
 $$
 
 Above, the signifier of transference S addresses a particular other signifier, Sᵠ (q for *quelconque*). The bar covers only the first term. Under it, s is the subject thereby supposed, with a series of unconscious signifiers presumed present in parentheses. Read s according to this formula. The knowledge an analyst actually possesses is a separate question.
+
+An earlier discussion is in [*Seminar XI*, session of 10 June 1964, pp. 161–163](https://www.lutecium.org/mirror/staferla.free.fr/S11/S11%20FONDEMENTS.pdf#page=161), where the subject supposed to know is already presented as a pivot of transference. Who is thought able to understand one’s speech bears on where and from what position the subject continues to speak. The supposition of knowledge helps constitute this relation, while an interpreter’s actual knowledge still has its own evidence and limits. [Speech, opposition, and self-formation](speech-opposition-and-self-formation.md) uses this to examine why people grant a model’s interpretations authority and how they take up and alter those interpretations. This concerns the supposition of knowledge between people and models and its effects; transference in psychoanalysis has its own conditions of practice.
 
 <a id="four-discourses"></a>
 
@@ -181,6 +186,8 @@ Two questions still need separate treatment: **does an interpretation make an ex
 
 Trace [Graph I in Subversion of the Subject](https://recherche-lacan.gnipl.fr/2015/07/05/les-ecrits-subversion-du-sujet-et-dialectique-du-desir-dans-linconscient-freudien-1960/) twice. Follow $S\to S'$ from left to right as the signifying chain unfolds. Then start at $\Delta$ on the lower right. The curved path crosses the chain twice and reaches $\bar S$ at lower left. The two paths encounter their crossings in opposite orders. A word at the end of a sentence can thus settle how its beginning is heard. The quilting point marks the provisional fastening of meaning.
 
+In [“The Function and Field of Speech and Language in Psychoanalysis” (1953), section I](https://lutecium.org/mirror/staferla.free.fr/Lacan/Fonction%20et%20champ.pdf#page=11), Lacan describes the interruption of a session as punctuation of speech. A pause participates in dividing the signifying chain and can therefore re-determine the meaning of what came before and change the position from which subsequent speech can unfold. Changes in the timing of a session may function as an intervention, depending on how they fall within the subject’s speech. [Psychoanalytic Prompts](psychoanalytic-prompts.md#interrupting-and-withholding-judgment) brings this relation into collaboration with models: a person identifies where a judgment that would end the work occurs in the model’s chain of speech, making the reasons not yet unfolded there an object for the model’s further explanation and practical testing. Whether an interruption produces a change must be assessed by how subsequent judgments and actions take up that intervention.
+
 ## Full speech, half-saying, and truth
 
 These concepts raise a further question: how does speech change the subject's
@@ -233,7 +240,9 @@ distinguishes changes in meaning from their factual grounds.
 **Half-saying (mi-dire)** is neither truth divided into two parts that can be fitted back together nor a statement that is half true and half false.
 In [Seminar XVII, session of March 11, 1970, transcript p. 47](https://www.lutecium.org/no/Jacques_Lacan/Media/pdf/1969.11.01-17-lenvers.pdf#page=47),
 Lacan uses the riddle as a model to discuss how truth can only be half-said, and in the same passage distinguishes the form of half-saying from the divided subject.
-A riddle offers an utterance and leaves the other person to formulate the statement still to come; a quotation places what has already been said within the present relationship, making it effective in a new act of speech. Both interventions can prompt the other person to speak further, and they also provide a source for understanding how a person intervenes in a model through the kind of condensation found in *Yinyang*.
+
+The same seminar’s earlier [p. 15](https://www.lutecium.org/no/Jacques_Lacan/Media/pdf/1969.11.01-17-lenvers.pdf#page=15) distinguishes the riddle from the quotation more specifically. A riddle offers an utterance, leaving the other person to formulate the statement still to come. A quotation offers a statement and makes its meaning depend on its original speaker and position within the relevant discourse. Lacan connects these two forms with half-saying and interpretation in analysis, emphasizing that an intervention draws its material from the subject’s speech already unfolded. *Yinyang* understands human intervention in a model through this principle of condensation, leaving the work of interpretation and unfolding to the model.
+
 In the opening of [*Television* (1974)](https://lacanianworksexchange.net/wp-content/uploads/2023/07/19740131Television198740October6.pdf#page=1), he also
 links the impossibility of saying the whole truth to the limits of words and to the Real. The limit at issue here does not arise merely because the available
 records are insufficient, such that more records or further revisions could be promised to eliminate it once and for all.
@@ -246,6 +255,8 @@ within one practice, but an information-organizing method does not entail
 Lacan's account of truth. Early full speech and later half-saying cannot be
 joined into stages of first saying half and eventually saying everything.
 
+On [p. 30 of Seminar XVII](https://www.lutecium.org/no/Jacques_Lacan/Media/pdf/1969.11.01-17-lenvers.pdf#page=30), Lacan also turns the limits that appear where a logical system is incomplete toward questions about jouissance and truth. The [Stanford Encyclopedia of Philosophy overview of Gödel’s incompleteness theorems](https://plato.stanford.edu/entries/goedel-incompleteness/) can clarify the formal conditions of this comparison. The Rosser-strengthened form of the first incompleteness theorem concerns consistent, effectively axiomatized theories capable of expressing sufficient arithmetic, within which there are sentences that can be formulated but are undecidable. Lacan’s half-saying, by contrast, concerns the subject’s relation to truth in speech. [Psychoanalytic Prompts](psychoanalytic-prompts.md#half-saying-and-incompleteness) considers the two together to distinguish stating a proposition, proving it, and the role of truth in an act of speech. An account of the subject cannot be derived directly from this formal theorem.
+
 Returning to this site, the philosophical Skill can preserve current understanding, participate in further collaboration, and be
 rewritten through new experience and new speech. The model’s interpretation also enters this back-and-forth and cannot claim the place of ultimate truth on the basis of fluency. What must be examined is which relationships thereby become sayable, can be taken up, and can change; factual claims still require source-checking. The main article
 [The Truth of Half-Saying and Ongoing Rewriting](speech-opposition-and-self-formation.md#half-saying-truth-and-continuing-revision)
@@ -256,6 +267,8 @@ develops this practice from the terms of autonomy and cooperation. The guide pro
 ![Borromean linkage of Real, Symbolic and Imaginary](../diagrams/lacan-borromean.svg)
 
 R is the Real, where symbolization meets an impossibility; S the Symbolic, the order of signifying differences; I the Imaginary, the register of image and identification. Read the crossings as over and under. Any pair of rings can separate, yet all three together hold. Cut any one ring and the remaining two come free. This is the property Lacan explores in [Seminar XXII, R.S.I.](https://ecole-lacanienne.net/wp-content/uploads/2016/04/1974.12.10.pdf#page=8).
+
+In [*Seminar XXIII*, session of 16 March 1976, p. 163](https://lutecium.org/mirror/www.valas.fr/IMG/pdf/s23_le_sinthome.pdf#page=163), Lacan places Peirce’s emphasis on relations alongside his own theory of the three registers, asking about a triadic constitution beyond binary determination. The [session of 11 May, p. 197](https://lutecium.org/mirror/www.valas.fr/IMG/pdf/s23_le_sinthome.pdf#page=197) further discusses human existence in terms of a triadic constitution and develops the writing of elements and knots. [The Trinity of philosophy, psychology, and engineering](local-source-and-website.md) develops from this the relation of mutual dependence among the contributions of three practices. The collection itself defines the correspondence among the three fields and how they support one another in practice; how the aspects of a practice work together must be examined through their concrete connections and consequences.
 
 ## Fantasy and its traversal: the subject's position in a relationship
 
@@ -268,6 +281,8 @@ On the left is the divided subject. On the right is object $a$, the cause of des
 Traversal concerns a change in the subject's relation to the scene sustaining desire. The diamond writes the structure of fantasy. It cannot establish that a traversal has occurred.
 
 ## Sinthome: from Lacan's question to this site's definition
+
+First read *Seminar XXIII*, [session of 18 November 1975, p. 14](https://lutecium.org/mirror/www.valas.fr/IMG/pdf/s23_le_sinthome.pdf#page=14). Lacan begins from the distinct Real, Symbolic, and Imaginary and introduces the fourth term, the sinthome, to explain how the three registers are knotted together. The question shifts to what carries the function of knotting and how it does so. The fourth term’s function depends on the concrete relations among the first three. This lays the groundwork for later discussions of Joyce and ways of repairing the knot.
 
 In Seminar XXIII Lacan asks where a knot can fail and where a correction acts. In the [11 May 1976 session, p. 9](https://ecole-lacanienne.net/wp-content/uploads/2016/04/1976.05.11.pdf#page=9), changing a crossing allows the Imaginary ring to slip away. The [corrected diagram on p. 10](https://ecole-lacanienne.net/wp-content/uploads/2016/04/1976.05.11.pdf#page=10) places the ego where it can hold the ring in this particular construction. Read the two drawings together: the function of a fourth term depends on where it acts. Lacan uses this construction to develop his reading of Joyce's writing.
 
@@ -318,6 +333,20 @@ the latter a simplified construction. They raise questions about technical
 mediation of self-understanding. How an actual response is received remains a
 question about the particular interaction.
 
+### From Discursive Rotation to the Analysis of Models
+
+In a set of preprints from June 2026, Bonomo successively develops discursive positions, listening, and supervision of systems into technical arrangements. The three articles each address a different level of the same research program.
+
+| Research and section | How the argument progresses |
+| --- | --- |
+| [The Cybernetic Unconscious, pp. 5–7](https://www.preprints.org/manuscript/202606.1503) | Introduces the Discursive Rotation (Gira Discursiva), organizing four tasks—planning, research, writing, and review—through the four discourses. Prompts become expressions that prescribe speaking positions and permissions. The cycle of four tasks draws on the structural idea of Lacan’s quarter-turn; their specific order of operation is determined by the author’s architecture. |
+| [The Machine’s Listening, pp. 8–9](https://www.preprints.org/manuscript/202606.1658) | Understands listening as a position of enunciation, examining how a system produces recognizable repetition through successive responses and how further unintended consequences emerge after revision. The basis for forming questions comes from successive activity and the changes that occur after modification. |
+| [Who Listens to the Device that Listens?, pp. 4, 8–11](https://www.preprints.org/manuscript/202606.1803) | Distinguishes retrospective supervision from supervision in operation. The former relies on temporal distance to reread relations; the latter identifies changes in trajectories during operation. Accumulated supervisory memory allows the knowledge produced by an intervention to alter subsequent prompts. The author also discusses event-triggered supervision, preserving the role of different temporal conditions and human judgment. |
+
+[Relational Positions](relational-positions.md) and [Psychoanalytic Prompts](psychoanalytic-prompts.md) apply the Discursive Rotation developed in the first article to collaborative inquiry. Planning, research, writing, and review each assume distinct responsibilities for judgment. Practical feedback can call for a return to the step where a judgment arose, or for a reconsideration of the assumptions jointly implied by several steps. Following the temporal relations developed in the latter two articles, Yinyang further analyzes how models form their own interpretations, how they write programs, and how they give operational force to judgments that were not originally expressed explicitly. People inquire into the basis of these relations and return their understanding of the model to practical work.
+
+Bonomo’s approach is situated in a clinical design context. The three preprints report observations from development and formative testing; their clinical effects remain to be validated. Yinyang draws on the positions and reflective relations described in them to study human practices of collaboration with models. Interpretations made about actual models must also be tested against records and differences in operation. [Research by Turpin et al. on the faithfulness of language model explanations (2023)](https://proceedings.neurips.cc/paper_files/paper/2023/hash/ed3fea9033a80fea1376299fa7863f4a-Abstract.html) shows that factors influencing a model’s answer may not appear in the explanation it provides. Accordingly, the reasons stated by the model, the assumptions testable in actual execution, and the changes produced by intervention each have their own evidence.
+
 **Distinguishing explanatory scales.** [Li et al.'s Perspective (2026)](https://doi.org/10.1038/s44271-026-00508-6)
 distinguishes mechanistic, behavioral, and interactive accounts of models and
 examines what metaphors reveal and obscure[^scales-study]. This supports separate examination
@@ -346,11 +375,14 @@ The table lists entrances in chronological order. It helps locate a concept with
 | [1951: Intervention on Transference](https://recherche-lacan.gnipl.fr/2015/07/02/les-ecrits-intervention-sur-le-transfert-1951/) | How does dialectical reversal concern the subject's position in the relations recounted? | [Dialectical reversal](#dialectical-reversal-changing-understanding-and-position) |
 | [1953: The function and field of speech and language](https://ecole-lacanienne.net/wp-content/uploads/2016/04/1953-09-26b.pdf) | How does full speech reorganize the past, and how does the subject assume their history? | [Full speech and the subject's history](#1953-full-speech-and-the-subjects-history) |
 | [1960: Subversion of the Subject](https://recherche-lacan.gnipl.fr/2015/07/05/les-ecrits-subversion-du-sujet-et-dialectique-du-desir-dans-linconscient-freudien-1960/) | How do subject, Other, signifier, and retroaction connect? | [The Other and retrospective meaning](speech-opposition-and-self-formation.md#the-other-and-retrospective-meaning) |
+| [1964: Seminar XI, June 10, pp. 161–163](https://www.lutecium.org/mirror/staferla.free.fr/S11/S11%20FONDEMENTS.pdf#page=161) | How does the position of the subject supposed to know participate in constituting transference? | [The Subject Supposed to Know and the Position of Interpretation](#the-subject-supposed-to-know-and-the-position-of-interpretation) |
 | [1966: Radio discussion, p. 2](https://ecole-lacanienne.net/wp-content/uploads/2016/04/1966-12-02a.pdf) | What does growing up within language mean for the subject? | [Personal understanding](metaphor-and-self-revision.md#a-personal-account-adequate-to-its-use) |
 | [1969: Seminar XVII, 26 November](https://recherche-lacan.gnipl.fr/2013/07/23/lxvii-lenvers-de-la-psychanalyse-1969-1970-lecon-du-26-novembre-1969/) | How does a position in discourse differ from its actual speaker? | [Signifying chains and works](speech-opposition-and-self-formation.md) |
 | [1970: Seminar XVII, 11 March, p. 47](https://www.lutecium.org/no/Jacques_Lacan/Media/pdf/1969.11.01-17-lenvers.pdf#page=47) | How does the enigma illuminate half-saying, and how does it differ from subjective division? | [Half-saying and the limit of saying all](#19701974-half-saying-and-the-limit-of-saying-all) |
+| [1970: “Radiophonie,” p. 24](https://ecole-lacanienne.net/wp-content/uploads/2016/04/1970-06-05.pdf#page=24) | Why is there a gap between the product and the truth of each discourse? | [Psychoanalytic Prompts](psychoanalytic-prompts.md#truth-products-and-execution) |
 | [1974: Television, opening](https://lacanianworksexchange.net/wp-content/uploads/2023/07/19740131Television198740October6.pdf#page=1) | Why does continuing speech not amount to eventually saying the whole truth? | [Half-saying truth and continuing revision](speech-opposition-and-self-formation.md#half-saying-truth-and-continuing-revision) |
 | [1974–1975: R.S.I. excerpts](https://www.freud-lacan.com/documents-ged/extraits-du-seminaire-xxii-de-jlacan-rsi-2/) | Why do connections among the registers become a question, and how do knots enter the discussion? | [The general Trinity and its individual instance](local-source-and-website.md) |
+| [1975: The Sinthome, November 18, p. 14](https://lutecium.org/mirror/www.valas.fr/IMG/pdf/s23_le_sinthome.pdf#page=14) | How does the fourth participate in the knotting of three distinct rings? | [The Sinthome and Personal Practice](#sinthome-from-lacans-question-to-this-sites-definition) |
 | [1976: Sinthome, 17 February](https://recherche-lacan.gnipl.fr/2013/07/26/lxxiii-le-sinthome-1975-1976-lecon-du-17-fevrier-1976/); [11 May](https://recherche-lacan.gnipl.fr/2013/07/26/lxxiii-le-sinthome-1975-1976-lecon-du-11-mai-1976/) | How do particular writing and practices participate in a person's knot? | [From working models to a sinthome](writing-a-sinthome.md) |
 
 This timeline points to conceptual development: mirror identification, language and the subject, and the later knot discussions each have their own questions and contexts. Later terms can help reread earlier questions without implying that the earlier texts already contained the entire later theory. On returning to this site, retain a simple reading movement: identify what question the original concept answers, see which relation this account selects, then check whether that relation remains clear in expression and realization.

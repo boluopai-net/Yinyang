@@ -22,6 +22,8 @@ world](https://boluopai.net/repositories/prometheus/source/skills/yinyang/refere
 | [World Model](world.md) | What do both participants encounter and change together, how does the world respond, and how does the personal environment help the person face the world they share? |
 | [Revision method](revision.md) | How do new grounds or actual consequences change the understanding, arrangement, or method of revision? |
 
+From the perspective of the [Trinity](../core-views.md#yy-07), the accounts of orientation and the world emphasize philosophy; the person, counterpart, and interaction models emphasize psychology; and the revision method emphasizes engineering. Together, the six accounts form a personal working model, which connects to other parts of the generative description through the views adopted, the actual division of labor, and user-authored Skills.
+
 <a id="begin-with-a-real-activity"></a>
 
 ## Write from attributable evidence
@@ -52,7 +54,7 @@ when it reveals a condition or consequence that matters in practice.
 
 Write the accounts in the third person. Identify whose wishes, experiences, judgments and interpretations are being described. Reserve the first person for attributable quotations.
 
-**The six existing accounts are the examples of this writing method.** Read them together to see how the same material grounds different judgments and how the accounts connect. Check those judgments against the original statements, works and activities of the people involved.
+**The six existing accounts are examples of this writing method.** Read all six together in authorized private materials, and see how the same material supports different judgments and how the descriptions build on one another. To verify these judgments, return to the person’s original expressions, works, and actual activities. Readers starting from Empty can make this comparison after forming their own six accounts.
 
 ## Read the six together
 

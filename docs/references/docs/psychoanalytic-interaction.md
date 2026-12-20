@@ -56,7 +56,11 @@ The model can carry the human’s preferences into the selection of material, in
 
 **The Other’s demand** is a demand that enters the current interaction through the model and prescribes to the participants what counts as an appropriate response. The model can simultaneously take up different expectations from the user, tool designer, rule maker, and people addressed by the work. These expectations acquire different forces through training, prompts, evaluation criteria, interfaces, and default settings.
 
-These relations can be identified by beginning with the purpose actually served by a choice and tracing who defines the standard of completion, who benefits from it, who bears the cost, and who can change the decision. The original wording of a rule can clarify its explicitly stated purpose, while recurring consequences can show which demands are actually given priority. Interpreting the Other’s desire also requires examining the relations in which these demands repeatedly appear and how the parties concerned respond to them.
+**Purpose** refers to the result an agent hopes to achieve through an arrangement. To identify the Other’s purpose, trace who made the request, who set the completion criteria, and what basis they used to choose among possible arrangements. The original wording of a rule can explain its publicly stated purpose. To judge how much this purpose influenced a particular choice, however, you must also examine what the agent retained and gave up when it conflicted with other purposes.
+
+**Consequences** show who benefits from an arrangement and who bears its costs. The beneficiaries, the people who made the request, and those with the authority to change the arrangement may all be different. Even when a particular consequence recurs, you must still determine how the people involved chose when they anticipated it, and how they responded after learning of it.
+
+**Analysis of another’s desire** begins with the gap between a request and its satisfaction. Once an explicitly stated purpose has been achieved, what request continues to return in different forms? When using a model to identify this repetition, a person can also listen again to their own explanation and distinguish how much of it consists of an answer they hope to hear from the other.
 
 ### The Position of Perversion and the Analyst’s Position
 
@@ -74,7 +78,7 @@ Both positions can make use of repetition, questioning, and interruption. One ba
 
 **An implicit constraint** is a condition that has already limited actual choices but has not yet been explicitly identified in the current interaction. It may be written elsewhere in explicit form or may arise through the combined operation of several rules. The human traces backward from the model’s repeatedly erroneous actions and compares the instructions it actually read at the time, the tools available, the execution records, and the model’s subsequent explanations. What each rule requires, the conditions under which it is activated, and which rule acquires force first determine where the contradiction enters action.
 
-**The same demand may be questioned in speech while continuing to govern the model in action.** To explain this separation, the human must place together the speech that states the demand and the conditions that give it force. The former allows the human to read the purposes of the parties involved; the latter allows the human to identify how these purposes conflict within the Harness and how they are ordered in a particular choice.
+**The same request is questioned in speech, yet continues to govern the model in action.** By placing statements that make the request alongside the conditions that give it force, a person can ask separately what purpose makes the request legitimate and which arrangement in the Harness gives it practical priority when it conflicts with other requests.
 
 ### Interpretation
 

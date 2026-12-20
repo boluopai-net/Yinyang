@@ -26,6 +26,17 @@ provide the wider context for logos beyond an individual speaker.
 [Daniel W. Graham's scholarly account](https://plato.stanford.edu/entries/heraclitus/),
 especially sections 3–4, explains disputed readings of fire, unity, and opposition.
 
+[B12's textual notes](https://heraclitusfragments.com/B12/notes.html) supplement
+the reading of the river. The continual replacement of its water and the
+river's continued existence hold together, prompting the question of what
+relations the identity of a thing depends on. The transmission and authenticity
+of B12, B49a, and B91 are disputed. [Forming a life trajectory](flow-and-time.md)
+and [What kind of person do we want to cultivate? — Baby Heraclitus](baby-heraclitus.md)
+develop an understanding of persistence and change along this line of thought.
+The former further proposes that past activity can participate in present
+activity through new representations and interpretations. This collection
+argues separately for this relation between records and knowing.
+
 The [stealing-fire essay](stealing-fire.md) draws on this lineage to understand
 persistence and change, organizing activity histories as event streams. It does not attribute a modern computational ontology or formal
 calculus to Heraclitus. Whether the historical Heraclitus was a fire monist
@@ -48,10 +59,17 @@ has adopted his whole system.
 In *Modes of Thought* (1938), read [Lecture I, §§3–6](https://brocku.ca/MeadProject/Whitehead/Whitehead_1938/1938_01.html)
 on importance and perspective, [Lecture II, §1](https://brocku.ca/MeadProject/Whitehead/Whitehead_1938/1938_02.html)
 on selection and expression, and [Lecture III, §§1–3 and 6–7](https://brocku.ca/MeadProject/Whitehead/Whitehead_1938/1938_03.html)
-on incomplete understanding of relations. Ask how what matters guides selection,
-how expression makes a perspective available, and how understanding can deepen
-or revise that perspective. The reasoning essay develops their connection to
-finite inquiry; the following books extend the comparison.
+on an incomplete understanding of relations. Finite intellectual activity
+depends on selection, and a perspective includes rankings of the relevance and
+importance of things to one another. Importance gives facts significance within
+a particular perspective; expression makes selected relations intelligible to
+others. Once expression enters the activity of understanding, new connections
+can also change the original perspective. The reasoning essay therefore further
+examines how preferences participate in selection, how reasons support
+judgment, and how prior selections become objects of knowing. The developing
+relations of preference, conditions of acceptance, and methods of reasoning
+are Yinyang's own specifications; Whitehead's concept of importance has a
+broader philosophical scope.
 
 | Work and passage | Reading question |
 | --- | --- |
@@ -80,6 +98,17 @@ connects movement and stillness through mutual grounding and continuing
 transformation. [*Xici*, upper](https://zh.wikisource.org/wiki/易傳/繫辭上)
 connects change with ongoing generation; [*Xici*, lower](https://zh.wikisource.org/wiki/易傳/繫辭下)
 offers the Sun and Moon producing illumination through their reciprocal movement.
+
+Robin R. Wang's [overview of Yinyang](https://iep.utm.edu/yinyang/) discusses
+the use of yin and yang for a hillside's sunlit and shaded sides and the
+development of Yinyang theory; section 4 further examines Yinyang's associations
+with society and gender. Early usage makes visible how relative determinations
+depend together on a thing and its relation to light. Historically formed
+associations, in turn, have social contexts and normative implications.
+[Mutual becoming through Yinyang and Taiji](yinyang-and-taiji.md) develops a
+relation in which people and models can exchange emphases, distinguishing
+relative determinations from actual participants. This account of roles is
+Yinyang's own proposal.
 
 [Mutual becoming through Yinyang and Taiji](yinyang-and-taiji.md) quotes and develops these Zhou Dunyi
 and *Xici* passages. [*Zhuangzi*, Tian Zifang](https://zh.wikisource.org/zh-hans/莊子/田子方)
@@ -126,6 +155,20 @@ subjective position.
 develops cessation and preservation in sublation. [Yinyang's role return](yinyang-and-taiji.md#returning-through-the-other-the-dialectical-meaning-of-role-change)
 asks what exclusive allocation ends and which possibilities of participation
 remain available in a changed relation.
+
+[Science of Logic, “The Absolute Idea,” §§1789–1802](https://www.marxists.org/reference/archive/hegel/works/hl/hlabsolu.htm)
+develops this movement further as an account of method itself. In §§1795–1797,
+determinate negation takes its basis from the content of the initial
+determination, changing and preserving it within mediation. §§1801–1802 explain
+that counting a threefold structure expresses only the external form of the
+movement; further distinctions can even yield a fourfold structure. The basis
+of dialectical movement must come from the relations among the determinations
+themselves. [Speech, opposition, and self-formation](speech-opposition-and-self-formation.md)
+accordingly asks why an original view of autonomy or cooperation encounters
+difficulties in its own practical consequences, and what a new determination
+can preserve and change. Assessing an actual reconstruction also requires
+comparing its explanatory power, conditions of feasibility, and practical
+consequences.
 
 The [Introduction to the Philosophy of History, part III](https://www.marxists.org/reference/archive/hegel/works/hi/introduction.htm)
 connects spirit's self-knowledge with freedom and world history. The
@@ -219,14 +262,33 @@ the comparison neither identifies the two nor establishes a cosmological claim.
 ## Freud: negation and acceptance
 
 Freud's [“Negation” (1925), pp. 1–3](https://lutecium.org/ftp/Freud/pdf/1925_negation.pdf)
-distinguishes intellectual recognition and acceptance in an analytic account.
-Its interpretive inversions do not license treating ordinary denial as admission.
+examines how repressed content enters consciousness through negation in an analytic setting. The content can be recognized intellectually
+while repression continues. Freud then distinguishes two functions of
+judgment: affirming or denying an attribute of a thing, and judging whether
+the thing represented actually exists.
+
+[Speech, opposition, and self-formation](speech-opposition-and-self-formation.md)
+thereby distinguishes negation in a statement, the enunciative position that
+undertakes that negation, and its actual relations. A refusal can be material
+for examining enunciation; explaining it requires grounding in continuing
+speech and activity. Negation alone is insufficient to establish a hidden
+desire.
 
 ## Lacan: enunciation, retroaction, and singular creation
 
 Lacan brings three connected questions to this collection: how people acquire a position through language and images, how later speech changes the meaning of earlier expression, and how singular practices participate in a person's mode of existence. The site develops these questions into contemporary accounts of personal understanding, model collaboration, and the sinthome.
 
-Conceptual explanations, examples, formal translations, and original-text references are gathered in [A guide to Lacanian concepts: from original texts to personal practice](lacan-reading-guide.md). Its [dialectical reading](lacan-reading-guide.md#dialectical-reversal-changing-understanding-and-position) follows recognition, desire, and speech before comparing them with model revision. The guide also develops the Other, the divided subject, retroaction, the three registers, and the sinthome, distinguishing the original concepts from this site's extensions.
+Conceptual explanations, diagrams, formal translations, and original-text
+references are gathered in [A guide to Lacanian concepts: from original texts
+to personal practice](lacan-reading-guide.md). Its
+[dialectical reading](lacan-reading-guide.md#dialectical-reversal-changing-understanding-and-position)
+first follows recognition, desire, and speech, then compares them with model
+revision. The guide also develops the Other, the divided subject, retroaction,
+the three registers, and the sinthome. [Psychoanalytic prompts](psychoanalytic-prompts.md)
+further brings the questions to how rotation among the four discourses,
+interruption of speech, and explanations generated by models change practical
+conditions through programs. The original texts and related studies on which
+these developments draw can be read in the corresponding chapters of the guide.
 
 ## Fire myths: Prometheus, Kuafu, and living together
 
@@ -278,17 +340,67 @@ orientation remains a separately argued choice.
 ## Inquiry and frameworks: Peirce, Dewey, and Carnap
 
 [Reasoning](reasoning.md) uses Peirce's [1908 manuscript MS 841](https://fromthepage.com/jeffdown1/c-s-peirce-manuscripts/ms-841-1908-a-neglected-argument-text-and-fragments?page=9)
-to distinguish explanatory hypotheses, experiential consequences, and assessment.
+to distinguish an explanatory hypothesis, its experiential consequences, and
+assessment. In [manuscript page 41](https://fromthepage.com/jeffdown1/c-s-peirce-manuscripts/ms-841-1908-a-neglected-argument-text-and-fragments/display/8414),
+Peirce particularly distinguishes forming an explanatory hypothesis from
+phenomena from deducing what experiential consequences would follow if the
+explanation were true. The latter provides conditions for the subsequent test.
+Correspondingly, the reasoning essay places conceivable explanations,
+inferences, and experiential grounds in relations of mutual constraint, further
+examining how people and models distribute this work.
+
 [Embodied experimental philosophy](embodied-experimental-philosophy.md) reads
-Dewey's [*Reconstruction in Philosophy*, chapters IV–V](https://www.gutenberg.org/files/40089/40089-h/40089-h.htm):
-experience includes acting and undergoing consequences. Together these routes
-give inquiry room to propose, act, return, and revise.
+Dewey's [*Reconstruction in Philosophy*, chapters IV–V](https://www.gutenberg.org/files/40089/40089-h/40089-h.htm).
+Experience includes both acting on reality and undergoing its consequences.
+Inquiry into their connection gives activity epistemic significance, and
+original ideas can be reconsidered through the consequences of action. Yinyang
+develops experiments in a personal environment that connect conditions of
+participation, actual experience, works, and interpretation. Consequences of
+real activity provide experiential material; judgments about how those
+consequences came about still require examining distinguishable explanations.
 
 Carnap's [*Empiricism, Semantics, and Ontology*](https://ditext.com/carnap/carnap.html)
-distinguishes questions within a framework from its practical adoption.
-Use it to separate reasoning under a chosen arrangement from reconsidering the
-arrangement itself; the collection's experimental application retains its own
-claims and evidence.
+distinguishes existence questions within a linguistic framework from practical
+questions about adopting the framework. The former are answered according to
+the framework's logical rules and empirical methods; the latter can evaluate
+whether a framework helps inquiry in light of the purposes for using the
+language. [Preference Harness](preference-harness.md) accordingly compares
+judging within a selected view, selecting a view, and redefining the concepts
+that organize a view. Carnap's linguistic frameworks and Yinyang's ontological
+constraints and preference relations have their own definitions; reasons for
+choosing a representation, like factual judgments made after adopting it,
+need to be made explicit.
+
+## From conceptualization to computational ontology: Gruber and Guarino
+
+Gruber's [“A Translation Approach to Portable Ontology Specifications” (1993),
+§§1–2](https://tomgruber.org/writing/ontolingua-kaj-1993.pdf) begins from
+knowledge sharing and reuse. It understands a conceptualization as the objects
+and relations selected for a purpose, and an ontology as an explicit
+specification of that conceptualization. Different knowledge-representation
+systems can implement the specifications of the same shared vocabulary
+separately.
+
+Guarino's [“Formal Ontology and Information Systems” (1998),
+§2](https://www.loa.istc.cnr.it/wp-content/uploads/2020/03/FOIS98.pdf) further
+observes that relations holding in a state of affairs at a given moment do not
+suffice to determine what those relations mean across different possible
+states of affairs. Conceptualization, ontological commitment assigning a
+vocabulary its intended meaning, and formal ontology axiomatizing that meaning
+need to be examined separately. Formal axioms usually only approximately
+constrain the models they are intended to characterize.
+
+[Personal-first humanism](personal-first-humanism.md), [World, process, and
+expression](world-and-expression.md), and [Core views](core-views.md) use this
+distinction to separate the things and processes under inquiry, conceptual
+models that organize understanding, and computational ontologies available to
+models and programs. Ontological constraints can thus test the compatibility
+of assertions, while changing an ontology can itself change how assertions
+should be interpreted and tested. Specifications of objects in computing and
+their formal consequences have their own conditions of validity; claims about
+actual existence, processes, and relations still need to return to the
+relevant evidence. Yinyang's naturalism and its value orientation concerning
+the purposes of choice each have their own philosophical grounds.
 
 ## Feng Ye: cognition, representation, and philosophical method
 
@@ -298,8 +410,17 @@ then follow the book for their wider philosophical setting.
 
 | Work | Reading question |
 | --- | --- |
-| [2020 article assessing conceptual analysis](https://www.xsyk021.com/article/id/3640ef3f-0bdc-4ef1-bdbc-9a17b213e2d2), *Academic Monthly* 52(5), 5–14, 38 | Is conceptual analysis uncovering an existing concept or constructing a replacement? What supports its usefulness and limits its reliability? |
+| [“Conceptual Analysis: A Physicalist Assessment” (2020)](https://www.xsyk021.com/article/id/3640ef3f-0bdc-4ef1-bdbc-9a17b213e2d2), *Academic Monthly* 52(5), 5–14, 38 | Is conceptual analysis uncovering an existing concept or constructing a replacement? What supports its usefulness and limits its reliability? |
 | [2023 monograph on cognition and philosophical method](https://link.springer.com/book/10.1007/978-981-19-8143-2), chapters 1, 3, 6, and 7 | How do cognitive subjects, conceptual representation, epistemology, methodology, and ontology connect in this account? |
+
+The 2020 article examines the nature of conceptual analysis as a cognitive
+activity within a physicalist framework. It argues that this analysis seeks an
+equivalent concept that can be specified in language and used to analyze and
+reconstruct existing theories. This work can improve a theory's clarity and
+usefulness. How the new concept relates to the existing one, and whether a
+theory organized around it accurately describes the world, still require
+assessment. This explains the practical value of conceptual analysis while
+also indicating limits to its reliability.
 
 [Finite inquiry and abstraction](finite-inquiry-and-abstraction.md) compares
 this collection's question-relative account with Professor Feng Ye's
@@ -307,8 +428,19 @@ this collection's question-relative account with Professor Feng Ye's
 especially §§1.1, 6.5, and 7.4.2. Their shared methodological questions about
 finite understanding and representation make this a useful methodological
 comparison. Yinyang develops those questions through modest naturalism and
-question-relative abstraction. Compare the actual arguments about concepts,
-intuition, and reliability while retaining each work's own philosophical context.
+question-relative abstraction. These works examine the distance between ideal explanation, ideal reasoning
+capacity, and actual inquiry; the reliability of intuition, too, must be
+assessed under actual conditions. The collection accordingly proposes that
+restraint in abstraction should consider both the relations it preserves and
+the actual cost of reaching a judgment.
+
+See also the [report on the 2021 mathematics-philosophy lecture](https://renwen.ucas.ac.cn/index.php/rczp/2015-12-09-08-37-01/55005-2021-6)
+and the [2024 logic interview](https://www.thepaper.cn/newsDetail_forward_28071984).
+The former compares fictional mathematical objects with the truth of applied
+descriptions; the latter continues inquiry into conditions of representation
+through non-linguistic cognition and explanatory models. They are respectively
+a lecture report and an interview, and can be read alongside the systematic
+arguments in the monograph.
 
 ## Will, irrationality, and self-conflict: Frankfurt, Davidson, Mele, and Holton
 
@@ -353,6 +485,20 @@ Gordana Dodig-Crnkovic's [Information, Computation, Cognition (2013)](https://ar
 For psychological processes, empirical assessment, belief, and interaction, continue to [psychological readings](psychological-readings.md). Their theories and evidence investigate how knowing actually happens; philosophy continues to ask about explanation, grounds for knowledge, and the scope of mind.
 
 Technical sources for the Gödel Machine and Darwin Gödel Machine appear in [engineering readings](engineering-readings.md#self-improvement-research). [Preference Harness](preference-harness.md) develops the philosophical comparison, while the [semantics appendix](inconsistency-tolerant-semantics.md) develops its formal sources.
+
+### The image of the Trinity
+
+The [Catechism of the Catholic Church, §§232–267](https://www.vatican.va/archive/ENG0015/__P17.HTM),
+especially §§253–255, is worth reading alongside these passages. The Father,
+the Son, and the Holy Spirit are distinct, and relations among the persons also
+help explain that distinction. [From working models to a sinthome](writing-a-sinthome.md#source-5)
+borrows this image to express how a person's life is sustained jointly by
+works, partners, and environment. Reading [A trinity of philosophy, psychology,
+and engineering](local-source-and-website.md) again, one can follow by row how
+the three participate together in a practice, and by column how the same aspect
+appears across different relations. These correspondences come from the
+author's organization of their own practice; the Catechism supplies the source
+of the image.
 
 ## Purposes, selection, and changing the method
 

@@ -51,6 +51,8 @@ contradiction, and fluent elaboration alone do not establish that scrutiny.
 The counterpart can challenge its own earlier interpretation as well as the
 person's proposal, while continuing the work the purpose calls for.
 
+Assess whether the model can retrieve materials independent of both parties’ current judgments, develop competing explanations so their grounds and differing consequences can be compared, and let valid counterevidence change its judgment. Return together the grounds and distinctions needed for the person’s judgment, so he can recognize and test these relationships in actual activity. See [Cognitive Division of Labor and Negative Feedback](../docs/core-views.md#yy-12).
+
 ## Keep the account current
 
 For recursive improvement, describe how the counterpart makes its own

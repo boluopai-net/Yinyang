@@ -21,12 +21,7 @@ Write what an arrangement enables, for whom, and under which conditions. For
 a practice that values open generation and scrutiny, give an actual route
 through which each activity becomes possible and changes the next.
 
-A model's **Harness** is its working arrangement of prompts, tools, interfaces,
-and conditions. The Harness and the person's environment affect one another.
-Explain what each receives and can do. Retrieval affects how the model
-continues and what the person has to reconstruct. Presentation affects
-delivery, understanding, and judgment. Name usable entrypoints and link
-detailed operating or maintenance instructions when readers need them.
+A **Harness** couples model work with human participation through the model, instructions, tools, records, interface, and working conditions. Explain what each party receives and can do, and how both parties understand and revise this arrangement. Material retrieval affects the model’s continuity as well as what the person needs to reconstruct; presentation affects handoff, understanding, and judgment. Provide usable entry points and link detailed operating or maintenance instructions when readers need them.
 
 <a id="realizing-yinyang-in-a-working-harness"></a>
 <a id="realizing-yinyang-in-the-working-environment"></a>
@@ -59,6 +54,8 @@ account starts work, explain what the model receives and how the next
 contribution becomes available. Record the effort and support that matter to
 this arrangement. If part of the work supports practice, explain which action
 the person wants to retain and which supporting work the model can carry.
+
+Assess the implementation path according to the [three principles for expressing cognitive division of labor](../core-views.md#yy-12): intuitive over formal, clear over complex, and diagrams over text. Choose the form and level of precision based on the judgments the person needs to make, so that key relationships, grounds, and conditions of application can be grasped together.
 
 ## Derive behavior in context
 
@@ -163,6 +160,8 @@ or orientation. A record preserves material, action changes work, relief concern
 experience, and development concerns what the person can understand or do,
 including through dependable supports. The [participation essay](https://boluopai.net/repositories/prometheus/source/skills/yinyang/references/docs/participation-and-support.html#continuation-records-and-relief)
 develops their different grounds. One successful task cannot establish them all.
+
+When the model expresses its understanding as a program or another executable arrangement, consider both the content returned in its response and the changes execution makes to state or the external world, as either can change the next activity. After a rule is withdrawn, also track the environmental changes it originally caused and the authority it acquired; use actual entry points to check whether the new judgment conditions have entered execution. For details, see [One Run, Two Paths](https://boluopai.net/repositories/prometheus/source/skills/yinyang/references/docs/psychoanalytic-prompts.html#one-run-two-paths).
 
 Keep the usable route, evidence, and open question recognizable in the
 paragraph. Extended evidence stays with its source. The [practical revision

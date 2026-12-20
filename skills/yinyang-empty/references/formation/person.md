@@ -132,6 +132,8 @@ a deficit.
 
 Explain which conditions shape participation and what changes could open up further action. Distinguish present capability, expected effects and observed changes. Preserve bodily, relational and temporal conditions and the grounds for distinguishing competing explanations.
 
+Descriptions of a person participate in subsequent activities: they may give some capabilities opportunities to be expressed and may obscure others. Compare performance before the description is put to use, the conditions changed by its intervention, and actual participation in later, different circumstances to judge which interpretations remain well-founded and which capabilities have changed. New and old materials should jointly constrain this revision. See [Embodied Experimental Philosophy](../core-views.md#yy-02) and [Continual Learning and an Updatable Personal Environment](../core-views.md#yy-10).
+
 Relate the account to the adopted [Orientation and direction](orientation.md), the actual
 [Counterpart model](counterpart.md), and the [Interaction model](relationship.md).
 Explain what contribution follows, what remains a candidate, and what use
