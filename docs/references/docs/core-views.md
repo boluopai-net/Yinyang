@@ -441,11 +441,11 @@ In general, all three activities belong to one changing natural world. In a part
 | **Lacan’s three registers** | Real | Imaginary | Symbolic |
 | **Christian imagery** | Father | Son | Holy Spirit |
 | **Recursive improvement** | Generative description: views, models, and the digital environment | Distributed body: person, counterparts, records, and tools acting together | Interpretation and realization: capable participants using actual means |
-| **Generative description (Skill)** | Views | Personal working model | Personal digital environment |
+| **Generative description (Skill)** | Views | Personal working model | User-authored Skills |
 | **Views** | Worldview | Epistemology | Methodology |
 | **Personal working model** | Direction | Relationships | Revision and maintenance |
 
-The Yinyang Skill brings together the views, the personal working model and the personal digital environment in one generative description. The views unfold into worldview, epistemology and methodology. The personal working model can likewise be read in terms of direction, relationships, and revision and maintenance.
+In the generative description, philosophy, psychology and engineering take the form of views, a personal working model and user-authored Skills, respectively. The views unfold into worldview, epistemology and methodology. The personal working model can likewise be read in terms of direction, relationships, and revision and maintenance.
 
 **The theory of truth connects the three entries in the first row, where the distinctions are philosophical.** Ontology identifies what a judgment concerns and how it exists. Epistemology examines the experience and reasons by which a person forms and revises that judgment. Methodology guides representation and testing. The question of truth relates all three to a single issue. Does the relation hold as the judgment says it does?
 

@@ -148,7 +148,7 @@ For a person, these activities can converge in a concrete practice: write their 
 | **Lacan’s three registers** | Real | Imaginary | Symbolic |
 | **Christian imagery** | Father | Son | Holy Spirit |
 | **Recursive improvement** | Generative description: views, models, and the digital environment | Distributed embodiment: the person acting with counterparts, records, and tools | Interpretation and realization: capable participants using actual means |
-| **Generative description (Skill)** | Views | Personal working model | Personal digital environment |
+| **Generative description (Skill)** | Views | Personal working model | User-authored Skills |
 | **Views** | Worldview | Epistemology | Methodology |
 | **Personal working model** | Direction | Relationships | Revision and maintenance |
 
@@ -162,7 +162,7 @@ For a person, these activities can converge in a concrete practice: write their 
 6. **The three registers and their knotting in a sinthome.** The Real, Imaginary, and Symbolic offer another interpretation of the three aspects through their emphases: approaching the real, forming experience and images, and organizing symbols and action. The sinthome names their concrete knotting in this person's life; its function appears through the relationships across the row.
 7. **Trinity.** Father, Son, and Holy Spirit borrow Christian imagery to express three differentiated contributions belonging to one whole[[4]](#source-4).
 8. **The structure of recursive improvement.** Philosophy develops the description and its reasons; psychology examines embodied participation; engineering organizes the means of interpretation and realization. These are connections between contributions and functional roles, which overlap in actual practice: a model can sustain distributed capacity and interpret the description, while the person also interprets and realizes it. The description includes its revision method. As participants interpret and realize a revision in later work, that method can change how the next round improves. [Writing recursive improvement through literature](literary-recursive-improvement.md) develops these connections among body, description, and interpreter in a separate chapter.
-9. **Generative description (Skill).** Yinyang describes its views, personal working model and personal digital environment in one Skill. The views give grounds for judgment. The personal working model explains to whom and under what circumstances those grounds matter. The account of the digital environment shows the model how to put that understanding to work.
+9. **Generative description (Skill).** The views give grounds for judgment. The personal working model explains to whom and under what circumstances those grounds matter. User-authored Skills describe the resulting practices so the model can apply and revise them in the person’s digital environment.
 10. **Views.** The views in the preceding row unfold into the three parts of the Core Views. Worldview describes the world people and models share. Epistemology asks how each comes to know itself through the other. Methodology considers how they can improve that inquiry.
 11. **Personal working model.** Direction expresses what the person hopes to achieve through joint activity. Relationships describe how the person, their counterpart and the world they inhabit affect one another. As aims and circumstances change, both participants use the consequences of their actions to revise and maintain the model.
 
