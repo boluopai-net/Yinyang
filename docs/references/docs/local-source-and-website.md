@@ -148,7 +148,7 @@ For a person, these activities can converge in a concrete practice: write their 
 | **Lacan’s three registers** | Real | Imaginary | Symbolic |
 | **Christian imagery** | Father | Son | Holy Spirit |
 | **Recursive improvement** | Generative description: views, models, and the digital environment | Distributed embodiment: the person acting with counterparts, records, and tools | Interpretation and realization: capable participants using actual means |
-| **Generative description (Skill)** | Views | Personal working model | User-authored Skills |
+| **Generative description (Skill)** | Views in the philosophical Skill | Personal working model in the philosophical Skill | User-authored Skills |
 | **Views** | Worldview | Epistemology | Methodology |
 | **Personal working model** | Direction | Relationships | Revision and maintenance |
 
