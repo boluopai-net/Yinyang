@@ -4,9 +4,11 @@
 
 **Psychoanalytic prompting in conversation** is a form of intervention in the model’s speech. The person occupies the position of analyst, listening for repetitions, contradictions and omissions in what the model asserts, infers and demands. By quoting, pausing or interpreting, the analyst changes the conditions under which the model continues to speak. The model occupies the position of analysand. It develops its judgments in response to the intervention. Its subsequent statements, choices and effects on the environment in turn become material for the person’s analysis.
 
-[**Psychoanalytic Prompting**](psychoanalytic-prompts.md) discusses the two-level relation in which the human programs the model through literature, and the model programs the environment. This article explains the interaction techniques from the human’s side.
+[**Psychoanalytic Prompting**](psychoanalytic-prompts.md) discusses the two-level relation in which the human programs the model through literature, and the model programs the environment. From the human’s side, these two levels of programming can also be traced backward. The human traces from an action that has already occurred in the environment to the speech on which the model acted, and then identifies in that speech the premise governing the action.
 
-## Intervention in Speech
+**Reverse injection** is the technique by which the human takes a relation analyzed from the model’s speech and actions, redefines it, and introduces it as a premise into another model or session for subsequent work. Originally, arrangements in the environment make demands of the human through the model. Through analysis, the human obtains grounds for redefining these demands, and then changes the environment through the model. The human can thereby also change where the next interaction begins.
+
+## Identifying Constraints in Action from Differences in Speech
 
 ### Repetition
 
@@ -38,7 +40,9 @@ Implicit constraints often first display their force in action and only later ac
 
 Punctuation also has a retrospective function. A later sentence can change the human’s understanding of the entire preceding passage. The human selects a point of continuation from a difference that becomes visible later, giving a previously skipped presupposition an opportunity to enter the next act of speech.
 
-## Analysis of Relations and Positions
+## Analysis of Relations and Positions: Whose Desire Is the Model Answering?
+
+When the human interrupts the model as it makes a demand, the human also makes a choice at that point. Why does the model make this demand of the human, and why do the human and model happen to diverge precisely here? The same interruption makes visible at once the standards by which each party makes its choice.
 
 ### Relations, Positions, and Desire
 
@@ -62,7 +66,15 @@ These relations can be identified by beginning with the purpose actually served 
 
 Both positions can make use of repetition, questioning, and interruption. One basis for distinguishing them is what the other party’s objection can change within the relation. How the human selects the material available to the model, how the human treats an unexpected answer, and whether the human can revise the original demand once the objection has acquired grounds all reveal the position occupied by the human in this interaction.
 
-## Interpretation and Paradox Analysis
+## Tracing the Premises of Judgment through Contradictions in the Harness
+
+### Identifying Implicit Constraints
+
+**Harness** is the [complete environment and arrangement](why-yinyang.md) that organizes the model’s work. Prompts, memory, Skills, tools, interfaces, and execution programs jointly determine what material the model can obtain, how it judges, and when it takes action.
+
+**An implicit constraint** is a condition that has already limited actual choices but has not yet been explicitly identified in the current interaction. It may be written elsewhere in explicit form or may arise through the combined operation of several rules. The human traces backward from the model’s repeatedly erroneous actions and compares the instructions it actually read at the time, the tools available, the execution records, and the model’s subsequent explanations. What each rule requires, the conditions under which it is activated, and which rule acquires force first determine where the contradiction enters action.
+
+**The same demand may be questioned in speech while continuing to govern the model in action.** To explain this separation, the human must place together the speech that states the demand and the conditions that give it force. The former allows the human to read the purposes of the parties involved; the latter allows the human to identify how these purposes conflict within the Harness and how they are ordered in a particular choice.
 
 ### Interpretation
 
@@ -82,7 +94,15 @@ The human can have the model reason separately along different repairs. Comparin
 
 Trace backward from both ends of the conflict and identify the assertions, concepts, and inferences on which each end depends. The implicit premises jointly borrowed by the two inferences are especially important to identify. Such a premise may treat two relations as the same relation, or it may give a demand that holds only locally universal force. Changing these conditions one at a time makes it possible to examine where the conflict disappears and which original judgments consequently lose their grounds.
 
-### Finding a Good Premise for the Model
+## Finding a Good Premise for the Model
+
+### Relevant Knowledge and Refinement of Concepts
+
+**Acquiring relevant knowledge** provides grounds for determining the conditions under which an original limitation holds. The distinction between concepts must return to the corresponding field of knowledge, the capabilities of tools must be checked against interface specifications and actual operation, and the allocation of decision-making authority must be traced through mandates, rules, and their scope of application. The human can delegate retrieval and reasoning to the model, then use the acquired knowledge to determine where a limitation originates and which conditions can change it.
+
+Tracing backward from both ends of a contradiction can reveal the point at which an inference requires a distinction. To know what difference in reality is sufficient to support this distinction, the human must also obtain grounds from the relevant knowledge. Objects originally covered by the same concept may have different conditions of validity. Writing these conditions into the concept makes it possible to specify the range within which each of the original judgments holds.
+
+### The Content of Statements and the Priority Relation
 
 **Finding a premise for the model** means giving the model a distinction or judgment reached by the human analyst as the starting point for its next inference. A good premise explains how the earlier reasoning led to a contradiction and enables the model to judge differently under conditions it had previously conflated.
 
@@ -94,26 +114,22 @@ Trace backward from both ends of the conflict and identify the assertions, conce
 
 Refining concepts can dissolve contradictions caused by conflation. Adjusting the priority relation can change the selection while the conflict remains. The former revision concerns the concepts and constraints of the knowledge base, while the latter concerns the compatible material from which reasoning begins. A reason previously set aside can participate in judgment again after the priority relation changes.
 
-## Contradictions and Revision in the Harness
+## Realizing Reverse Injection through Literature and the Environment
 
-### Identifying Implicit Constraints
+How can a premise that holds in the human’s interpretation enter another model’s action? The human must determine how much of the original limitation comes from the model’s understanding of speech and how much comes from the environment on which it acts. This distinction determines at which level the human must program.
 
-**Harness** is the [complete environment and arrangement](why-yinyang.md) that organizes the model’s work. Prompts, memory, Skills, tools, interfaces, and execution programs jointly determine what material the model can obtain, how it judges, and when it takes action.
-
-**An implicit constraint** is a condition that has already limited actual choices but has not yet been explicitly identified in the current interaction. It may be written elsewhere in explicit form or may arise through the combined operation of several rules. The human traces backward from the model’s repeatedly erroneous actions and compares the instructions it actually read at the time, the tools available, the execution records, and the model’s subsequent explanations. What each rule requires, the conditions under which it is activated, and which rule acquires force first determine where the contradiction enters action.
-
-### Knowledge, Literature, and the Environment
-
-**Acquiring relevant knowledge** provides grounds for determining the conditions under which an original limitation holds. The distinction between concepts must return to the corresponding field of knowledge, the capabilities of tools must be checked against interface specifications and actual operation, and the allocation of decision-making authority must be traced through mandates, rules, and their scope of application. The human can delegate retrieval and reasoning to the model, then use the acquired knowledge to determine where a limitation originates and which conditions can change it.
+### Literature’s Rewriting of Relations in Speech
 
 [**Literature**](literary-programming.md) changes the position and force of a sentence within an entire passage through condensation, displacement, naming, and punctuation. Condensation concentrates dispersed relations in a single signifier, while displacement shifts an emphasis originally located in one place to another. The human thereby rearranges who makes a demand of whom, who assumes responsibility for explanation, and who has the authority to revise a decision. How the model continues the passage shows what relation it reads from the new expression.
 
+### The Environment’s Reconstruction of Conditions for Action
+
 **Modifying the environment** changes the conditions under which a judgment can be put into action. The human can change when material appears together, which options can be seen, and which judgment triggers action. The model can then revise the corresponding prompts, Skills, tool configurations, and programs. Literature brings relations that previously could not be expressed into speech, while the environment makes choices that previously could not be implemented into feasible actions.
 
-### Cross-Session and Cross-Model Testing
+### Operating Across Other Models and Sessions
 
-**Cross-session testing** examines whether the force of an intervention can persist outside the dialogue in which it occurred. First repeat the affected operation in the original session, then open a new session from the ordinary entry point and allow the model to process the same issue independently while retaining the material it could normally obtain. Comparing the two choices makes it possible to trace through what means the revised understanding entered the later action.
+**An understanding obtained only at the end of one interaction can become the first premise obtained in another interaction.** In the original session, the model’s judgment is the object of the human’s analysis. The human rewrites the conditions under which that judgment holds, the reasons that conflict with it, and the relation on which the human based the choice as a prompt, and gives it to another model. The same material thereby acquires, in the new session, the force to guide reasoning and action.
 
-**Cross-model testing** examines how different models interpret the same expression and environment. Retain the task, material, and comparable operating conditions, record the instructions, tools, and permissions actually obtained by each model, and locate the earliest point at which their actions diverge. Multiple models using the same Harness may also reproduce its contradictions collectively.
+The human can also distribute analysis and modification among different models. The human can introduce the speech that originally took effect and its contradiction into another session, and use the knowledge available there to form a new distinction. The human can then give this distinction to a model capable of modifying the original environment, allowing it to change the content of speech, the priority relation, and the conditions of execution on that basis. From then on, every model that begins work from this environment can obtain the human’s distinction together with the relevant material. The punctuation of one interaction thereby changes the starting point of many interactions.
 
-**Testing the effect of a revision also requires varying the conditions that warranted the original judgment.** Does the model retain its judgment when the grounds still hold? Does it change course when the grounds change? Together, these tests help the analyst distinguish a change in the premises governing the model’s actions from an increase in the likelihood of a predetermined answer.
+**Reverse injection also brings the human’s desire back to the model.** When the human writes the conclusion they wish to obtain into a premise and then obtains the same conclusion from another model, their own wish returns to them in the form of the Other’s judgment. What the human continues to ask from the analyst’s position is precisely which sentence they have endowed with this force. The unexpected consequences that another model derives from the new premise can in turn allow the human to hear what choice they made in rewriting the premise.
