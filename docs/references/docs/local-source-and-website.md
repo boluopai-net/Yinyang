@@ -147,7 +147,7 @@ For a person, these activities can converge in a concrete practice: write their 
 | **Celestial imagery** | Sun | Moon | Earth |
 | **Lacan’s three registers** | Real | Imaginary | Symbolic |
 | **Christian imagery** | Father | Son | Holy Spirit |
-| **Recursive improvement** | Generative description: views + models + digital environment | Distributed embodiment: the person acting with counterparts, records, and tools | Interpretation and realization: capable participants using actual means |
+| **Recursive improvement** | Generative description: views, models, and the digital environment | Distributed embodiment: the person acting with counterparts, records, and tools | Interpretation and realization: capable participants using actual means |
 | **Generative description (Skill)** | Views | Model of the person | Personal digital environment |
 | **Views** | Worldview | Epistemology | Methodology |
 

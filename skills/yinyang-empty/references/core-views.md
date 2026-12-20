@@ -440,7 +440,7 @@ In general, all three activities belong to one changing natural world. In a part
 | **Celestial imagery** | Sun | Moon | Earth |
 | **Lacan’s three registers** | Real | Imaginary | Symbolic |
 | **Christian imagery** | Father | Son | Holy Spirit |
-| **Recursive improvement** | Generative description: views + models + digital environment | Distributed body: person, counterparts, records, and tools acting together | Interpretation and realization: capable participants using actual means |
+| **Recursive improvement** | Generative description: views, models, and the digital environment | Distributed body: person, counterparts, records, and tools acting together | Interpretation and realization: capable participants using actual means |
 | **Generative description (Skill)** | Views | Model of the person | Personal digital environment |
 | **Views** | Worldview | Epistemology | Methodology |
 
