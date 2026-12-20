@@ -38,7 +38,7 @@ the particular dependency easier to examine. The image can then suggest another
 connection, which the next precise passage tests and develops. Both modes can
 change what the other means.
 
-The eight rows of [the Trinity table](local-source-and-website.md#trinity-and-sinthome)
+The rows of [the Trinity table](local-source-and-website.md#trinity-and-sinthome)
 apply this method to one personal practice. Each mapping is intended to anchor
 its subject and return corrective feedback; fitting their different relations together can
 form more complete working models. The [preference essay](preference-harness.md) develops how selection enters this practice; the [semantics appendix](inconsistency-tolerant-semantics.md) supplies the formal distinctions used to examine its claims. The usefulness of a literary mapping remains a question for actual use.

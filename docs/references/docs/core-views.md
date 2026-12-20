@@ -429,18 +429,22 @@ Once a preference acquires an executable form, it can continue to organize a per
 
 **[Trinity](local-source-and-website.md)** distinguishes philosophy, psychology and engineering within this one practice. Philosophy articulates the world we inhabit, the grounds of judgment and the ends worth pursuing. Psychology concerns experience, understanding, concern and change through a counterpart. Engineering realizes an understanding in usable conditions and makes the means of changing them revisable. Experience can change a philosophical question, a changed understanding can direct engineering, and use can revise the understanding of the world and person.
 
-In general, all three activities belong to one changing natural world. In a particular life they meet in a person’s body, relationships, works and circumstances. Read across each row for a perspective on the whole and down each column to follow a contribution through its different forms. Each column selects a functional emphasis. Philosophical knowledge, psychological activity and engineering traverse these positions. Both participants can move across columns.
+In general, all three activities belong to one changing natural world. In a particular life they meet in a person’s body, relationships, works and circumstances. The row headings name the perspectives. Read across to see how the three contributions work together and down to follow one contribution through its different forms. Each column selects a functional emphasis. Philosophical knowledge, psychological activity and engineering traverse these positions. Both participants can move across columns.
 
-| Philosophy | Psychology | Engineering |
-| --- | --- | --- |
-| Emphasis on worldview and ontology: understanding the world and modes of being | Emphasis on epistemology, connected with value: understanding experience, knowing, and concern | Emphasis on methodology and practice: organizing expression, construction, and actual use |
-| Interaction design: products and experiences | Cognition and behavior: AI and human psychology | AI / computation: models and systems |
-| Website | Environment experienced in personal life | GitHub |
-| Work | Counterpart | Environment on electronic devices |
-| Sun | Moon | Earth |
-| Real | Imaginary | Symbolic |
-| Father | Son | Holy Spirit |
-| Generative description: direction, participant relations, and methods | Distributed body: person, counterparts, records, and tools acting together | Interpretation and realization: capable participants using actual means |
+| Perspective | Philosophy | Psychology | Engineering |
+| --- | --- | --- | --- |
+| **Philosophical emphasis** | Emphasis on worldview and ontology: understanding the world and modes of being | Emphasis on epistemology, connected with value: understanding experience, knowing, and concern | Emphasis on methodology and practice: organizing expression, construction, and actual use |
+| **Intelligent interaction** | Interaction design: products and experiences | Cognition and behavior: AI and human psychology | AI / computation: models and systems |
+| **Places of practice** | Website | Environment experienced in personal life | GitHub |
+| **Relations in practice** | Work | Counterpart | Environment on electronic devices |
+| **Celestial imagery** | Sun | Moon | Earth |
+| **Lacan’s three registers** | Real | Imaginary | Symbolic |
+| **Christian imagery** | Father | Son | Holy Spirit |
+| **Recursive improvement** | Generative description: direction, participant relations, and methods | Distributed body: person, counterparts, records, and tools acting together | Interpretation and realization: capable participants using actual means |
+| **Generative description (Skill)** | Views | Model of the person | Personal digital environment |
+| **Views** | Worldview | Epistemology | Methodology |
+
+The Yinyang Skill brings together the views, the model of the person and the personal digital environment in one generative description. Within the views, the same three contributions recur as the three parts of the Core Views — worldview, epistemology and methodology.
 
 **The theory of truth connects the three entries in the first row, where the distinctions are philosophical.** Ontology identifies what a judgment concerns and how it exists. Epistemology examines the experience and reasons by which a person forms and revises that judgment. Methodology guides representation and testing. The question of truth relates all three to a single issue. Does the relation hold as the judgment says it does?
 
@@ -448,7 +452,7 @@ The Real, Imaginary and Symbolic emphasize encountering the world, forming exper
 
 **The [sinthome](writing-a-sinthome.md) turns attention to a person's singular way of psychic sustenance.** In Lacan's construction of the knot in [*Le sinthome*, 18 November 1975](https://lutecium.org/mirror/www.valas.fr/IMG/pdf/s23_le_sinthome.pdf#page=14), the fourth item links Real, Imaginary and Symbolic. Here the fourth ring directs inquiry to how the person can accommodate desire, sustain tension and continue creating. A work makes judgment revisitable, a counterpart brings readings into contact, and an environment gives them consequences. The return of consequences through the counterpart to the work can allow the person to sustain an activity and sustain it through change. Assess that psychological effect through the relations actually formed in a life.
 
-These eight rows borrow the selection and acceptance pattern of [P-AR](inconsistency-tolerant-semantics.md). Preferences select the perspectives to examine. Each retained perspective must supply its own grounds for judging that the environment supports the person's activity and allows correction.
+These rows borrow the selection and acceptance pattern of [P-AR](inconsistency-tolerant-semantics.md). Preferences select the perspectives to examine. Each retained perspective must supply its own grounds for judging that the environment supports the person's activity and allows correction.
 
 #### Personal truth and scientific truth
 
