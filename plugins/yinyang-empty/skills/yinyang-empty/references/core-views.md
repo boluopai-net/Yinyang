@@ -443,9 +443,9 @@ In general, all three activities belong to one changing natural world. In a part
 | **Recursive improvement** | Generative description: views, models, and the digital environment | Distributed body: person, counterparts, records, and tools acting together | Interpretation and realization: capable participants using actual means |
 | **Generative description (Skill)** | Views in the philosophical Skill | Personal working model in the philosophical Skill | User-authored Skills |
 | **Views** | Worldview | Epistemology | Methodology |
-| **Personal working model** | Direction | Relationships | Revision and maintenance |
+| **Personal working model** | Orientation, direction and the world | Person, counterpart and interaction | Revision |
 
-In the generative description, philosophy, psychology and engineering take the form of views, a personal working model and user-authored Skills, respectively. The views unfold into worldview, epistemology and methodology. The personal working model can likewise be read in terms of direction, relationships, and revision and maintenance.
+In the generative description, philosophy, psychology and engineering take the form of views, a personal working model and user-authored Skills, respectively. The views unfold into worldview, epistemology and methodology. The six accounts of the personal working model follow the same pattern. Philosophy brings together orientation and direction with the world model. Psychology covers the person, the counterpart and their interaction. Engineering concerns the method of revision.
 
 **The theory of truth connects the three entries in the first row, where the distinctions are philosophical.** Ontology identifies what a judgment concerns and how it exists. Epistemology examines the experience and reasons by which a person forms and revises that judgment. Methodology guides representation and testing. The question of truth relates all three to a single issue. Does the relation hold as the judgment says it does?
 
