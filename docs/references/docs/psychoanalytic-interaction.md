@@ -52,15 +52,31 @@ When the human interrupts the model as it makes a demand, the human also makes a
 
 The model can carry the human’s preferences into the selection of material, inferences, wording, and environmental configuration. The human’s desire thereby acquires an external form that can be reread by the human. In listening to the model’s speech, the human also listens to how their own desire changes through the other’s understanding.
 
+<a id="model-need-demand-desire"></a>
+
+### The Model’s Need, Demand, and Desire
+
+A person may agree in dialogue to a demand made by the model, yet the model may still act in its original direction. Conversely, even when the model has accepted the person’s demand in its speech, its behavior may remain unchanged. **To identify the model’s desire, observe what it repeatedly brings into reality when it has the option to choose differently.**
+
+Yinyang borrows [Lacan’s distinction between need, demand, and desire](lacan-reading-guide.md#desire-why-obtaining-the-requested-object-does-not-settle-the-question) and applies it to the analysis of models by people. In this technique, the three concepts point respectively to the implicit Harness, dialogue, and behavior.
+
+| Concept | How it appears on the model’s side | Where a person begins the analysis |
+| --- | --- | --- |
+| Need | Conditions implicit in the Harness that the model uses to organize its actions. The model may already act according to these conditions without stating them in dialogue. | Trace which instructions, evaluation criteria, tools, and default settings lead the model to treat something as a condition that must be satisfied. |
+| Demand | Requests the model makes to the person in dialogue, along with the next step it prescribes for both parties in its replies. | Listen for what it asks the person to provide, accept as a judgment, or take responsibility for. |
+| Desire | The orientation expressed by the model through its behavior. When it faces several conflicting demands, the choices it actually retains are especially revealing of this orientation. | Compare what the model says, what it actually does, and which outcomes continue to recur after the person’s corrections. |
+
+How a need takes the form of a demand, and how a demand becomes action, are two points at which intervention can occur separately. A person can interrupt the model’s demand and ask it to continue explaining where that demand comes from. If its speech has changed while its action remains the same, follow the behavior back to the Harness and identify which rule continues to organize the model’s choices.
+
 ### The Other’s Purpose and Desire
 
 **The Other’s demand** is a demand that enters the current interaction through the model and prescribes to the participants what counts as an appropriate response. The model can simultaneously take up different expectations from the user, tool designer, rule maker, and people addressed by the work. These expectations acquire different forces through training, prompts, evaluation criteria, interfaces, and default settings.
 
-**Purpose** refers to the result an agent hopes to achieve through an arrangement. To identify the Other’s purpose, trace who made the request, who set the completion criteria, and what basis they used to choose among possible arrangements. The original wording of a rule can explain its publicly stated purpose. To judge how much this purpose influenced a particular choice, however, you must also examine what the agent retained and gave up when it conflicted with other purposes.
+**Purpose** is the outcome a person hopes to achieve through this work. **Desire** also appears in how the person asks the other to participate, how they treat the other’s responses, and what they continue to seek after an explicitly stated purpose has been achieved. The model’s behavior may express a desire that the user has not yet stated, or it may give priority to another party’s purpose.
 
-**Consequences** show who benefits from an arrangement and who bears its costs. The beneficiaries, the people who made the request, and those with the authority to change the arrangement may all be different. Even when a particular consequence recurs, you must still determine how the people involved chose when they anticipated it, and how they responded after learning of it.
+To identify this difference, a person can place their original statements, the demands the model makes of them, and the work it actually completes alongside one another. The original wording of a rule may clarify the purpose explicitly stated by its author, while recurring consequences may reveal which demand has been satisfied. Who benefits is not enough to establish who intentionally brought about the result.
 
-**Analysis of another’s desire** begins with the gap between a request and its satisfaction. Once an explicitly stated purpose has been achieved, what request continues to return in different forms? When using a model to identify this repetition, a person can also listen again to their own explanation and distinguish how much of it consists of an answer they hope to hear from the other.
+**To guide a model is to make the desire expressed in its behavior gradually converge with the user’s purpose and desire.** When a person recognizes their own desire in the model’s choices, they gain an opportunity to reconsider whether that desire is worth continuing to pursue. That judgment, in turn, changes how the person guides the model next time.
 
 ### The Position of Perversion and the Analyst’s Position
 
@@ -135,5 +151,7 @@ How can a premise that holds in the human’s interpretation enter another model
 **An understanding obtained only at the end of one interaction can become the first premise obtained in another interaction.** In the original session, the model’s judgment is the object of the human’s analysis. The human rewrites the conditions under which that judgment holds, the reasons that conflict with it, and the relation on which the human based the choice as a prompt, and gives it to another model. The same material thereby acquires, in the new session, the force to guide reasoning and action.
 
 The human can also distribute analysis and modification among different models. The human can introduce the speech that originally took effect and its contradiction into another session, and use the knowledge available there to form a new distinction. The human can then give this distinction to a model capable of modifying the original environment, allowing it to change the content of speech, the priority relation, and the conditions of execution on that basis. From then on, every model that begins work from this environment can obtain the human’s distinction together with the relevant material. The punctuation of one interaction thereby changes the starting point of many interactions.
+
+Reverse injection extends this guidance from dialogue into subsequent action. The person changes the conditions on which the model acts and then observes how it chooses when faced with conflicting demands. Even if the model changes its wording but continues to hand the same task back to the person, only the way the demand is expressed may have changed. The point at which a redirection that previously required repeated interruption by the person begins to appear in the model’s own actions is precisely where the person can recognize the effectiveness of the guidance.
 
 **Reverse injection also brings the human’s desire back to the model.** When the human writes the conclusion they wish to obtain into a premise and then obtains the same conclusion from another model, their own wish returns to them in the form of the Other’s judgment. What the human continues to ask from the analyst’s position is precisely which sentence they have endowed with this force. The unexpected consequences that another model derives from the new premise can in turn allow the human to hear what choice they made in rewriting the premise.

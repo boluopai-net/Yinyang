@@ -142,11 +142,11 @@ In person–model interaction, examine how the relation itself shapes the judgme
 - Araujo et al.'s [Principled Personas](https://aclanthology.org/2025.emnlp-main.1364/) compares the expected effects of role prompting with actual task performance. Benefits vary across tasks, and irrelevant details in prompts may also change results. Judging whether a role suits a particular task still requires specifying which capacity or behavior it is meant to change.
 - Shen and Tamkin's [How AI Impacts Skill Formation](https://arxiv.org/abs/2601.20245v2) connects assistance on programming tasks with subsequent skill assessments. The paper and [research report](https://www.anthropic.com/research/AI-assistance-coding-skills) present the same study. Experimental groups can answer questions about differences attributable to assistance conditions; differences in how participants themselves choose to interact with a model may also be related to their prior abilities or strategies.
 
-The philosophical interpretations of psychology and psychoanalysis in Yinyang are for understanding people, models, and their relationships. Routes to practical psychological support are covered in the separate [psychological-support page](psychological-support.md#scope), which explains the respective roles of materials, measurement, understanding change, and professional care.
-
 ## Psychological research and professional methods
 
 Professional references on case formulation, experiential material, and language-model research.
+
+The philosophical interpretations of psychology and psychoanalysis in Yinyang are for understanding people, models, and their relationships. Routes to practical psychological support are covered in the separate [psychological-support page](psychological-support.md#scope), which explains the respective roles of materials, measurement, understanding change, and professional care.
 
 ### Case formulation and psychodynamics
 

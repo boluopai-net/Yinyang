@@ -13,7 +13,7 @@ checks its output, and adopts the useful results.
 Resolve the installed/supported Hindsight version, deployment form, service URL,
 authentication, private bank, storage, inference and embedding providers, and
 phase-specific model settings for the actual host. Use the
-[upstream project](https://github.com/vectorize-io/hindsight) for its current
+[upstream project](https://github.com/hindsightai/hindsight) for its current
 installation route; these choices vary across environments. The native interfaces
 below were inspected in version 1.1.0, not assumed valid for every installation.
 No service or credentials are provisioned by installing the Yinyang Skill.
@@ -159,7 +159,7 @@ this judgment and application; no mandatory seventh summary document is needed.
 
 The following interfaces were inspected in Hindsight 1.1.0's installed Python
 client and API implementation. Verify them against the installed version when
-configuring another host. The [upstream project](https://github.com/vectorize-io/hindsight)
+configuring another host. The [upstream project](https://github.com/hindsightai/hindsight)
 owns installation and evolving provider/service instructions.
 
 ```python

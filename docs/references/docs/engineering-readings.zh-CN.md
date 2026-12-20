@@ -175,14 +175,6 @@ Ashby（1956），[An Introduction to Cybernetics](https://ashby.info/Ashby-Intr
 | [Hugging Face Agents Course](https://huggingface.co/learn/agents-course/en/unit1/introduction) | 在线课程，介绍模型、消息、工具及行动后的观察。 |
 | [Agent Skills 概览](https://agentskills.io/home) · [规范](https://agentskills.io/specification) | 用于组织指令、脚本和参考资源的开放格式。 |
 
-### 模型的言说、解释和运行效果
-
-Turpin 等（2023），[Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting](https://proceedings.neurips.cc/paper_files/paper/2023/hash/ed3fea9033a80fea1376299fa7863f4a-Abstract.html)，研究提示中影响答案的因素怎样可能被模型给出的解释遗漏。因而，即使解释具有完整的论证形式，也还需要其他证据来辨认它实际依据的条件。这项研究检验的是特定提示安排下的模型表现，其结果为评价解释的忠实性提出问题。
-
-Bonomo（2026）的三篇预印本依次以[《控制论无意识》](https://www.preprints.org/manuscript/202606.1503)中的话语位置组织模型的工作、在[《机器的倾听》](https://www.preprints.org/manuscript/202606.1658)中处理修订反复产生的影响，并在[《谁倾听那个倾听的装置？》](https://www.preprints.org/manuscript/202606.1803)中将事后的回读、运行观察和记忆连接起来。这组材料属于同一项理论与架构研究计划。[人的分析与模型言说](psychoanalytic-prompts.zh-CN.md)与[YY-06](core-views.zh-CN.md#yy-06)把言说的位置、模型的解释以及执行的改变接到人机合作；这项实践还必须根据实际记录与重新运行的差异来检验。
-
-[Python 函数式编程指南中关于副作用的讨论](https://docs.python.org/3/howto/functional.html#functional-programming)提供了这项检验的技术区分。程序可以沿调用关系返回值，也可以通过运行改变状态，而状态的改变又能影响随后调用的条件。判断同一项规定是否依然支配工作，要考察程序如何执行以及产生了哪些实际效果。修订解释、修订程序和了解生成某次回答的原因，各有相应的证据要求。
-
 | 工具或项目 | 一般用途与官方入口 |
 | --- | --- |
 | [SQLite](https://www.sqlite.org/docs.html) | 嵌入式关系数据库，提供 SQL 查询与事务。 |
@@ -194,3 +186,11 @@ Bonomo（2026）的三篇预印本依次以[《控制论无意识》](https://ww
 | [Letta](https://github.com/letta-ai/letta) | 带有持久状态和记忆管理的 Agent 平台。 |
 
 具体能力和运行条件见各项目文档。
+
+### 模型的言说、解释和运行效果
+
+Turpin 等（2023），[Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting](https://proceedings.neurips.cc/paper_files/paper/2023/hash/ed3fea9033a80fea1376299fa7863f4a-Abstract.html)，研究提示中影响答案的因素怎样可能被模型给出的解释遗漏。因而，即使解释具有完整的论证形式，也还需要其他证据来辨认它实际依据的条件。这项研究检验的是特定提示安排下的模型表现，其结果为评价解释的忠实性提出问题。
+
+Bonomo（2026）的三篇预印本依次以[《控制论无意识》](https://www.preprints.org/manuscript/202606.1503)中的话语位置组织模型的工作、在[《机器的倾听》](https://www.preprints.org/manuscript/202606.1658)中处理修订反复产生的影响，并在[《谁倾听那个倾听的装置？》](https://www.preprints.org/manuscript/202606.1803)中将事后的回读、运行观察和记忆连接起来。这组材料属于同一项理论与架构研究计划。[人的分析与模型言说](psychoanalytic-prompts.zh-CN.md)与[YY-06](core-views.zh-CN.md#yy-06)把言说的位置、模型的解释以及执行的改变接到人机合作；这项实践还必须根据实际记录与重新运行的差异来检验。
+
+[Python 函数式编程指南中关于副作用的讨论](https://docs.python.org/3/howto/functional.html#functional-programming)提供了这项检验的技术区分。程序可以沿调用关系返回值，也可以通过运行改变状态，而状态的改变又能影响随后调用的条件。判断同一项规定是否依然支配工作，要考察程序如何执行以及产生了哪些实际效果。修订解释、修订程序和了解生成某次回答的原因，各有相应的证据要求。

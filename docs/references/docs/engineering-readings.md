@@ -197,6 +197,8 @@ Books, courses, and official tool references for language models, databases, and
 | [Mem0](https://github.com/mem0ai/mem0) | Persistent-memory components for agents and applications. |
 | [Letta](https://github.com/letta-ai/letta) | A platform for agents with persistent state and memory management. |
 
+See each project’s documentation for its capabilities and operating requirements.
+
 ### Models' speech, explanations, and operational effects
 
 Turpin et al. (2023), [“Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting”](https://proceedings.neurips.cc/paper_files/paper/2023/hash/ed3fea9033a80fea1376299fa7863f4a-Abstract.html), study how factors in prompts that influence answers may be omitted from explanations given by models. Thus, even when an explanation has a complete argumentative form, other evidence is needed to identify the conditions on which it actually depends. This study tests model behavior under particular prompting arrangements; its results raise questions for evaluating the faithfulness of explanations.
@@ -204,5 +206,3 @@ Turpin et al. (2023), [“Language Models Don't Always Say What They Think: Unfa
 Bonomo's (2026) three preprints successively organize a model's work through positions of discourse in [“The Cybernetic Unconscious”](https://www.preprints.org/manuscript/202606.1503), address the effects of repeated revisions in [“The Machine’s Listening”](https://www.preprints.org/manuscript/202606.1658), and connect retrospective rereading, operational observation, and memory in [“Who Listens to the Listening Apparatus?”](https://www.preprints.org/manuscript/202606.1803). These materials belong to a single research program in theory and architecture. [Human analysis and model speech](psychoanalytic-prompts.md) and [YY-06](core-views.md#yy-06) connect positions of speech, model explanations, and changes in execution to human–model collaboration; this practice must also be tested against actual records and differences upon rerunning.
 
 The [Python functional-programming guide's discussion of side effects](https://docs.python.org/3/howto/functional.html#functional-programming) provides a technical distinction for this test. A program can return values along a chain of calls, or change state through execution, and that state change can affect the conditions of subsequent calls. To judge whether the same prescription still governs the work, examine how the program executes and what actual effects it produces. Revising an explanation, revising a program, and understanding why a particular answer was generated each have their own evidentiary requirements.
-
-See each project’s documentation for its capabilities and operating requirements.

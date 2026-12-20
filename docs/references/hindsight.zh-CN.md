@@ -9,7 +9,7 @@
 ## 配置所选原生实现
 
 根据实际主机确认安装或支持的 Hindsight 版本、部署方式、服务地址、认证、私人 bank、存储、推理与嵌入提供方，
-以及各阶段模型设置。[上游项目](https://github.com/vectorize-io/hindsight)维护当前安装路线；这些配置因环境而异。
+以及各阶段模型设置。[上游项目](https://github.com/hindsightai/hindsight)维护当前安装路线；这些配置因环境而异。
 下文原生接口来自已核对的 1.1.0，不假定对所有安装都有效。安装阴阳 Skill 不会配置服务或凭据。
 
 1. 选择实际原生服务或托管部署及私人来源范围，配置持久数据库与存储、推理和嵌入。凭据保留在既有秘密维护者处，
@@ -93,9 +93,9 @@ Hindsight 原生 `world` 事实类型仍是六个问题共用的一类来源。�
 
 ## 使用原生接口
 
-英文版的接口说明（[English](hindsight.md#use-the-native-interfaces)）给出从 Hindsight 1.1.0 已安装 Python 客户端与
+[英文版接口段落](hindsight.md#use-the-native-interfaces)给出从 Hindsight 1.1.0 已安装 Python 客户端与
 API 实现核对的完整示例、字段和路由；代码标识保持原文。换主机时重新核对安装版本。
-[上游项目](https://github.com/vectorize-io/hindsight)维护安装和变化中的提供方、服务说明。
+[上游项目](https://github.com/hindsightai/hindsight)维护安装和变化中的提供方、服务说明。
 
 ```python
 from hindsight_client import Hindsight

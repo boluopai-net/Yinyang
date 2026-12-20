@@ -126,6 +126,8 @@ The [1960 “Subversion of the Subject,” pp. 813–814](https://recherche-laca
 
 **Desire is organized by the role an object plays in the relationship between the subject and the Other.** Even after obtaining the demanded object, that relationship may remain unresolved. The [section on fantasy](#fantasy-and-its-traversal-the-subjects-position-in-a-relationship) further examines how a scene organizes these positions and expectations.
 
+[A Practical Reference for Psychoanalytic Prompting in Conversation](psychoanalytic-interaction.md#model-need-demand-desire) applies this distinction to models. In dialogue, the person listens to the model’s demands, identifies its desire from its behavior, and then traces its need back to what is implicit in the Harness. Mapping need, demand, and desire respectively onto the model’s working conditions, dialogue, and behavior is Yinyang’s extension for guiding models. Lacan is discussing here the changes that occur when a subject’s need is expressed to the Other through language.
+
 ### Speech and reversal: a changing subject within the account
 
 In [“Intervention on Transference” (1951), PDF pp. 2–6](https://www.psychaanalyse.com/pdf/lacan_pas_tout_lacan_1951-11-01.pdf#page=2), reversal changes understanding and subjective position. The first Dora reversal brings her own participation into the account; Lacan also implicates Freud's prejudices in its impasse. The proposed third reversal remains an unrealized possibility, not a completed cure. The interpreter thus belongs to the relation under examination rather than observing it from outside.
