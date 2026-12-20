@@ -507,7 +507,7 @@ develops the relation between forward evolution and historical compatibility.
 
 Entrust collection, software maintenance, and reminders that can wait to verified background tasks, returning results at suitable times. Arrange people and matters needing immediate response according to their actual relationships. Asynchronous work lets different parts of life keep their rhythms and reduces attention continually pulled by unrelated progress.
 
-When delivering work to others or doing something together, let their actual use, objections, and choices enter the feedback as well; during exams, joint reviews, or other activities that require performance comparisons, temporarily align with the conditions agreed upon at the time, while retaining the everyday ways of using models and the environment separately. Continue adjusting the balance between everyday life and the model as real life develops. See [Local Cultivation, Social Coordination, and Evaluation](core-views.zh-CN.md#yy-13).
+When delivering work to others or doing something together, let their actual use, objections, and choices enter the feedback as well; during exams, joint reviews, or other activities that require performance comparisons, temporarily align with the conditions agreed upon at the time, while retaining the everyday ways of using models and the environment separately. Continue adjusting the balance between everyday life and the model as real life develops. See [Local Cultivation, Social Coordination, and Evaluation](core-views.md#yy-13).
 
 <a id="personal-environment"></a>
 

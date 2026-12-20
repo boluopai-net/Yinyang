@@ -102,8 +102,6 @@
 | 一项自我描述在什么条件下会产生支持它自己的证据？ | [具身的实验哲学](docs/embodied-experimental-philosophy.zh-CN.md)与 [YY-02](docs/core-views.zh-CN.md#yy-02)把实践和反思两个循环联系起来。描述改变了参与机会，新的表现也可能由此形成。回到改变之前的材料，再比较不同安排下的参与，才能判断原来的解释能说明多少。 |
 | 写出的哲学怎样在回应与对立中改变理解？ | [言说、对立与自我形成](docs/speech-opposition-and-self-formation.zh-CN.md)是“形成”部分第二篇：从言说与回溯进入前提和关系的重构，再为工作模型准备内容。原文概念由[拉康导读](docs/lacan-reading-guide.zh-CN.md)支撑，形式比较保留在文章末尾。 |
 
-[精神分析式的提示词](docs/psychoanalytic-prompts.zh-CN.md)讨论人如何以文学给模型编程，再由模型给环境编程。怎样读出一次判断服从的尺度，何时打断，改写又怎样改变以后的交互？
-
 [精神分析式的提示词](docs/psychoanalytic-prompts.zh-CN.md)与 [YY-06](docs/core-views.zh-CN.md#yy-06)讨论人的言说怎样通过模型取得行动上的效力。[精神分析交互提示词技术参考](docs/psychoanalytic-interaction.zh-CN.md)沿相反方向，从模型做出的选择追溯支配它的要求，区分明说的目的、实际后果与人从中听出的欲望，再说明人怎样把分析所得反向注入其他模型与会话。
 
 ## 理解作者相连的哲学
