@@ -153,18 +153,18 @@
 十张图提供直观入口，与[网站图集](https://boluopai.net/repositories/prometheus/#diagrams)相接：
 
 - [阴阳与太极中的双鱼](docs/yinyang-and-taiji.zh-CN.md)展开文章顶部双鱼图所表达的实际参与者、角色与相互返回。
-- [两位精灵，三个论域](diagrams/triad-spirits.zh-CN.svg)呈现同一个世界中活动的两种角色。人与模型都可以跨越哲学、心理与工程，也能共同贡献。[English](diagrams/triad-spirits.svg)
-- [有限投入，怎样分配？](diagrams/economic-allocation.zh-CN.svg)连接有限资源、组合投入、实际后果与分配方法的修订。[English](diagrams/economic-allocation.svg)
-- [为人与 AI 的耦合系统做负反馈](diagrams/coupled-feedback.zh-CN.svg)展示多轮纠正如何积累，以及怎样根据它们对人的发展的影响，调整负反馈本身。[English](diagrams/coupled-feedback.svg)
+- [两位精灵，三个论域](diagrams/triad-spirits.zh-CN.svg)呈现同一个世界中活动的两种角色。人与模型都可以跨越哲学、心理与工程，也能共同贡献。
+- [有限投入，怎样分配？](diagrams/economic-allocation.zh-CN.svg)连接有限资源、组合投入、实际后果与分配方法的修订。
+- [为人与 AI 的耦合系统做负反馈](diagrams/coupled-feedback.zh-CN.svg)展示多轮纠正如何积累，以及怎样根据它们对人的发展的影响，调整负反馈本身。
 
-- [全书关系](diagrams/formation-path.zh-CN.html)联系生活轨迹、共同反思、个人哲学、工作模型与实际实现。[English](diagrams/formation-path.html) · [SVG](diagrams/formation-path.zh-CN.svg)
-- [借火与培养](diagrams/borrowed-fire.zh-CN.html)联系共同积累的能力、共同创造、人的能力发展与世界的回应。[English](diagrams/borrowed-fire.html) · [SVG](diagrams/borrowed-fire.zh-CN.svg)
-- [三位一体怎样成为生活中的圣状](diagrams/trinity-sinthome.zh-CN.html)用连续四格连接三种贡献、伙伴进入生活、具体的系结以及造物后的反馈。[English](diagrams/trinity-sinthome.html) · [SVG](diagrams/trinity-sinthome.zh-CN.svg)
+- [全书关系](diagrams/formation-path.zh-CN.html)联系生活轨迹、共同反思、个人哲学、工作模型与实际实现。
+- [借火与培养](diagrams/borrowed-fire.zh-CN.html)联系共同积累的能力、共同创造、人的能力发展与世界的回应。
+- [三位一体怎样成为生活中的圣状](diagrams/trinity-sinthome.zh-CN.html)用连续四格连接三种贡献、伙伴进入生活、具体的系结以及造物后的反馈。
 
-- [共同探究](diagrams/encounter.zh-CN.html)呈现参与者相连的贡献。[English](diagrams/encounter.html) · [SVG](diagrams/encounter.zh-CN.svg)
-- [六个哲学面向与共同实践](diagrams/layers.zh-CN.html)展开世界观、本体论、真理论、认识论、价值论、方法论及所采纳的立场，连接人与模型的共同实践，并说明计算本体、表达和实现怎样进入其中。[English](diagrams/layers.html) · [SVG](diagrams/layers.zh-CN.svg)
+- [共同探究](diagrams/encounter.zh-CN.html)呈现参与者相连的贡献。
+- [六个哲学面向与共同实践](diagrams/layers.zh-CN.html)展开世界观、本体论、真理论、认识论、价值论、方法论及所采纳的立场，连接人与模型的共同实践，并说明计算本体、表达和实现怎样进入其中。
 
-- [让改进改变下一次怎样改进](diagrams/literary-rsi.zh-CN.html)连接生成式描述、解释、实践与可修订的方法，证据和版本历史支持比较与返回。[English](diagrams/literary-rsi.html) · [SVG](diagrams/literary-rsi.zh-CN.svg)
+- [让改进改变下一次怎样改进](diagrams/literary-rsi.zh-CN.html)连接生成式描述、解释、实践与可修订的方法，证据和版本历史支持比较与返回。
 
 独立的 HTML 资源表达关系，而非强制顺序或权限层级。完整论证与根据留在相应文章中。
 来源、验证与再分发声明见[图示维护说明](diagrams/PROVENANCE.md)。
