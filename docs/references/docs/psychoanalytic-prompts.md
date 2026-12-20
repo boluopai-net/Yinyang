@@ -229,6 +229,8 @@ The second layer of programming changes the execution force the words have alrea
 
 A person’s intervention may bear on a single sentence, while the model’s revision can reach the procedures that repeatedly bring that sentence about. The changed environment then contributes to the person’s next judgment. **Through analysis, people change the conditions of their lives, while continuing to develop, within those conditions, the capacity to analyze.**
 
+For ways to intervene as the analyst during a conversation, see [A Practical Reference for Psychoanalytic Prompting in Conversation](psychoanalytic-interaction.md).
+
 ## Sources and Scope of Interpretation
 
 ### The Discourse of the Analyst and the Half-Saying of Truth
