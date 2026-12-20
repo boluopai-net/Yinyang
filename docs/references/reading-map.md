@@ -122,7 +122,7 @@ they do not all call for more data or stronger confidence.
 
 [Psychoanalytic Prompting](docs/psychoanalytic-prompts.md) examines how a person programs a model through literature and how the model programs the environment. What standard governs a judgment, when should the person interrupt, and how does rewriting change later interactions?
 
-[A Practical Reference for Psychoanalytic Prompting in Conversation](docs/psychoanalytic-interaction.md) addresses the person speaking with a model. How can you use repetition, interruption and interpretation as the analyst, offer the model a better premise and test your judgment across models and conversations?
+[A Practical Reference for Psychoanalytic Prompting in Conversation](docs/psychoanalytic-interaction.md) takes the human analyst’s perspective. Its entries cover repetition, interruption and punctuation, the analysis of relationships and positions, interpretation and paradox, and revision of the Harness.
 
 ## Understand the author's connected philosophy
 

@@ -2,92 +2,118 @@
 
 [简体中文](psychoanalytic-interaction.zh-CN.md)
 
-**Sometimes, you can already hear that the model has changed its position, but you still cannot say exactly what it changed. At that point, you can intervene.**
+**Psychoanalytic prompting in conversation** is a form of intervention in the model’s speech. The person occupies the position of analyst, listening for repetitions, contradictions and omissions in what the model asserts, infers and demands. By quoting, pausing or interpreting, the analyst changes the conditions under which the model continues to speak. The model occupies the position of analysand. It develops its judgments in response to the intervention. Its subsequent statements, choices and effects on the environment in turn become material for the person’s analysis.
 
-**Here, you are the analyst, and the model occupies the position of the analysand.** From its succession of statements, you select one and repeat it to the model verbatim. Your choice of sentence and the word you pause on already express your analysis. You can keep your judgment to yourself and let the model continue speaking. How it takes up that sentence then becomes material for your next step of analysis.
+[**Psychoanalytic Prompting**](psychoanalytic-prompts.md) discusses the two-level relation in which the human programs the model through literature, and the model programs the environment. This article explains the interaction techniques from the human’s side.
 
-[Psychoanalytic Prompting](psychoanalytic-prompts.md) discusses how people program models through speech and how models write their understanding into the environment. This article is for you while you are speaking with a model. You can begin with one of its statements, or with the point you repeatedly find yourself wanting to correct.
+## Intervention in Speech
 
-## Repetition
+### Repetition
 
-**Say the same sentence once at each of two moments.** The first time, the model says it, and it takes part in the judgment made at that moment. The second time, you bring it back and place it beside what the model has just said. The literal wording has not changed, but its function in the interaction has. The model that said the sentence now needs to explain what happened between the two utterances.
+**Repetition** is the human’s act of returning the model’s earlier words verbatim to the current interaction, causing the model to continue speaking within the relation between its own earlier and later speech.
 
-When answers contradict one another, or when the later answer is clearly weaker than the earlier one, select the small passage that lets you hear the difference. Preserve the qualifications, negations, and tone of the original. If the two utterances are far apart, place them together with the questions each answered, making clear who said what. **You can stop as soon as you reach the point that arouses your suspicion.** You can leave your interpretation of the contradiction open for now, or withhold judgment on the two sentences.
+Repetition makes use of the difference between the same sentence in two positions. The first time, the model uses the sentence to make a judgment about an object. The second time, the human places it back before the model, and the model’s own judgment becomes an object requiring interpretation. The human’s choice of where the quotation begins and ends already expresses where a problem has been heard.
 
-Listen to how it handles the basis it previously relied on. New material can make an initially certain judgment more cautious. Withdrawing one basis may also happen simply because the model heard, in your follow-up question, that you disliked the conclusion. Both situations can weaken an answer. Follow the reasons it gives back to the material, and see whether what changed was its understanding of the question or its conjecture about what you wanted to hear.
+**Contradiction** and **weakening of a judgment** can both occasion repetition. The first concerns whether two assertions can hold under the same conditions. The second concerns how much of an earlier claim the model still stands by. A narrower scope, a shift in the grounds given or a reduced commitment to act can leave the two statements compatible while depriving the earlier judgment of its practical force.
 
-There is another kind of repetition that you can hear in your own actions. The wording of several replies has changed, yet you keep taking over the work originally given to the model at the same point. Put the several handoffs together and identify where, each time, it speaks up to the point at which you begin thinking for it. Next time, you can stop there and listen to how it continues on its own.
+When repeating, retain the qualifications, negations, and modality of the original words, and restore the question posed at the time when necessary. The human can simply return the original words while temporarily retaining their own judgment about the difference. How the model rereads the original words, what new grounds it invokes, and at which step it changes the inference then become separately visible.
 
-## Interruption and Punctuation
+### Interruption
 
-When the model asks you a question, it assigns you a position from which to continue speaking. If you answer directly, you may also accept the judgment it has already made on your behalf before asking the question.
+**Interruption** suspends an ongoing exchange or action so that the person can examine the rules governing it.
 
-**First listen and ask whether you still want to continue along this question.** You can judge which requests are worth answering by starting from your own desire. You can continue only with what you are willing to pursue. The model's demands can remain suspended. You can also return to before it asked the question and select the sentence that made the subsequent questioning seem self-evident.
+The model’s questions also make demands of the human. Responding to such a demand means taking up the work assigned by the other party and may also mean accepting the presuppositions that allow the question to stand. The human can choose, according to their desire, which demands to answer and suspend those unrelated to their desire. Who poses the question, who assumes responsibility for the explanation, and who decides the next step can therefore all change at the point of interruption.
 
-An interruption stops what is in progress. Punctuation determines where reading resumes. If you place the pause after an inference and before acting on that inference, you can separate two questions that were originally joined together. What grounds its judgment? And what gives that judgment the authority to decide the next step?
+Implicit constraints often first display their force in action and only later acquire an explicit formulation. When the model repeatedly makes erroneous choices along an unrecognized rule, interruption can first stop the error from continuing to produce consequences and then direct the analysis to the point where that rule first altered action.
 
-| Change you hear or see | Where to place the punctuation | What to listen for next |
-| --- | --- | --- |
-| An objection brings the entire matter to a halt | Between raising the objection and deciding to stop | Whether the objection holds, and what part its force extends to |
-| A judgment is passed over, but the work has already been completed | At the first action that made a choice on behalf of that judgment | What possibilities existed then, and which interpretation first acquired force |
-| The model admits it was wrong, but its procedure remains unchanged | At the first action after the admission of error | Through what channel the original rule still governs this step |
+### Punctuation
 
-If an action is still in progress, first stop the part whose continuation would enlarge the consequences, and check what has already happened. Once the judgment is reopened, you can still let a well-grounded objection remain while allowing the rest of the work to continue. The force of an interruption becomes clear only when the work resumes.
+**Punctuation** is the human’s redivision of the meaning of a passage by choosing where to pause and continue. Interruption draws a boundary around an activity, while punctuation gives the judgments on either side of the boundary, which were previously connected, an opportunity for separate examination.
 
-## Hearing Who Is Asking What of Whom
+| Position of punctuation | The two judgments separated by it |
+| --- | --- |
+| Between the human’s original words and the model’s restatement | What the human expressed, and what the model added in understanding |
+| Between the model’s objection and its cessation of work | What grounds the objection, and how the objection acquires the power to determine action |
+| Between the model’s withdrawal of a judgment and its resumption of work | What was withdrawn in speech, and how much force the original rule retains in action |
 
-Read together what you said at the outset, what the model supplied on your behalf, and what you later insisted that it change. You can hear your own desire in the choices it repeatedly makes, or in the points where you repeatedly intervene. **Which demand of yours has it carried out so completely that you can now recognize, in its procedure, the cost of that demand?**
+Punctuation also has a retrospective function. A later sentence can change the human’s understanding of the entire preceding passage. The human selects a point of continuation from a difference that becomes visible later, giving a previously skipped presupposition an opportunity to enter the next act of speech.
 
-There are other parties in the model's speech. To whom is this answer accountable, by whose standards does it count as complete, whose burden has it removed, and whom has it made responsible for something? The tool's designers, the makers of its rules, and the anticipated readers of the work may all address demands to you through the same answer. Identify these demands through the original text, the actual settings, and the consequences produced. You can examine the results to see whose purpose an arrangement continuously serves. What you hear in it as another’s desire remains an interpretation to be tested.
+## Analysis of Relations and Positions
 
-### The Place of Perversion and the Analyst
+### Relations, Positions, and Desire
 
-Once you know what you want, you can directly ask the model to do it. Another form of satisfaction comes from letting the model, in the name of independent judgment, return to you the answer you arranged in advance. You determine what answer will be accepted while also seeking additional certainty from the other's agreement. Yinyang uses [perversion](psychoanalytic-prompts.md#perversion-and-the-analyst) to identify this relationship.
+**Relation analysis** examines how one party’s speech organizes the other party’s response, and how that response in turn maintains or changes their relation. **Position analysis** examines in whose name and on what grounds the speaker makes a demand of whom, what work the speaker expects the other party to undertake, and how much determinative authority the speaker grants to the other party’s answer.
 
-You can repeat the same original statement until the other changes its position, or use it to draw out a reason that even you had not considered. You listen to it from the analyst's position, and why you interrupt it precisely here also falls within your analysis.
+**Desire** can be identified through the repeated organization and selection of demands. Even after the human’s explicit demand has been satisfied, the human may repeatedly seek the same kind of response in different tasks. Placing the initial expression, the demand that the model reads from it, and the parts the human accepts or repeatedly corrects together makes it possible to analyze what the human actually wishes to obtain from the other.
 
-**What basis, once it appears, would make me withdraw the demand I just made of it?** Look back at the one occasion when the other actually raised an objection. What opportunity did you give it to verify the matter? Once the objection had a basis, which step did you allow it to change? Hearing your answer from here is more reliable than identifying your position from the tone of your prompt.
+The model can carry the human’s preferences into the selection of material, inferences, wording, and environmental configuration. The human’s desire thereby acquires an external form that can be reread by the human. In listening to the model’s speech, the human also listens to how their own desire changes through the other’s understanding.
+
+### The Other’s Purpose and Desire
+
+**The Other’s demand** is a demand that enters the current interaction through the model and prescribes to the participants what counts as an appropriate response. The model can simultaneously take up different expectations from the user, tool designer, rule maker, and people addressed by the work. These expectations acquire different forces through training, prompts, evaluation criteria, interfaces, and default settings.
+
+These relations can be identified by beginning with the purpose actually served by a choice and tracing who defines the standard of completion, who benefits from it, who bears the cost, and who can change the decision. The original wording of a rule can clarify its explicitly stated purpose, while recurring consequences can show which demands are actually given priority. Interpreting the Other’s desire also requires examining the relations in which these demands repeatedly appear and how the parties concerned respond to them.
+
+### The Position of Perversion and the Analyst’s Position
+
+**The position of perversion** here refers to the human personally arranging the conditions on which the other party bases its judgment and then obtaining enjoyment from confirmation that appears to have been independently produced by the other party. As the [Big Other](psychoanalytic-prompts.md#who-continues-speaking), the model gives the human’s wishes the authority of knowledge. The human’s satisfaction depends simultaneously on being able to prescribe the answer and on the answer appearing to originate from the other party.
+
+**The analyst’s position** consists in prompting the model, as analysand, to continue speaking and in identifying the rules governing its judgments. Because the human’s own desire also participates in forming these rules, the standard through which the human intervenes likewise enters the analysis.
+
+Both positions can make use of repetition, questioning, and interruption. One basis for distinguishing them is what the other party’s objection can change within the relation. How the human selects the material available to the model, how the human treats an unexpected answer, and whether the human can revise the original demand once the objection has acquired grounds all reveal the position occupied by the human in this interaction.
 
 ## Interpretation and Paradox Analysis
 
-**In repetition, you give the model back what it said. In interpretation, you tell it a relation that you have heard within what it said.** You can continue to withhold judgment on the conclusion while helping it with the premise.
+### Interpretation
 
-When you hear the model fulfilling one demand so faithfully that another becomes impossible to meet, you can treat what it has said, cited or acted on as an [inconsistent knowledge base](inconsistency-tolerant-semantics.md). First distinguish what it asserts from what it reports, assumes, or denies. Then check the objects, time points, conditions, and meanings of the words. You are looking for the premises under which the two statements contradict each other. The premise that makes them conflict may be precisely the one both sides have been using and neither has stated.
+**Interpretation** is the human’s act of presenting a relation identified in the model’s speech in a form that allows the model to continue developing it. Repetition can merely return the original words, while interpretation introduces into speech the presupposition, distinction, or association heard by the human. The model continues reasoning from this new starting point, allowing the human to examine how the original difficulty was formed and how much the human’s interpretation can explain.
 
-Read through inconsistency-tolerant semantics by first fixing the concepts and constraints. Put together the assertions that can jointly hold, and retain them until adding any one of the discarded assertions would produce a contradiction. A different selection can yield another reading. You can have the model reason through them separately and compare the results yourself. Which judgments remain valid under another reading? For the choice the model actually made to become necessary, which sentence would it still need to place before which other sentence?
+### Analyzing the Model as an Inconsistent Knowledge Base
+
+**An inconsistent knowledge base** is a knowledge base in which all assertions cannot jointly hold under given concepts and constraints. In interaction analysis, the material that the model retrieves, states, or uses as a basis for action in an interaction can be organized as assertions, and the conditions under which they constitute an inconsistent knowledge base can be examined. The human first distinguishes the source, object, time, and conditions of application of each sentence, separating the model’s assertions from what it restates, assumes, or denies.
+
+[Inconsistency-tolerant semantics](inconsistency-tolerant-semantics.md) distinguishes the selection of material from the acceptance of conclusions. With concepts and constraints held fixed, a repair is a set of jointly consistent assertions to which no omitted assertion can be added without producing a conflict. A priority relation can guide the selection of repairs. Support from at least one selected repair makes a conclusion possible. Support from every selected repair establishes that the conclusion holds across those different choices.
+
+The human can have the model reason separately along different repairs. Comparing these inferences can identify which selection changes the conclusion and which different reasons support the same conclusion. Treating the selections actually adopted by the model as material requiring interpretation then makes it possible to ask which preference acquired priority in this interaction.
+
+### Paradox Analysis
+
+**Paradox analysis** traces how a set of premises, each with its own grounds, jointly derives mutually conflicting conclusions. In an interaction, it is also possible to examine how implementing one demand damages the conditions on which that demand itself depends or makes another simultaneously effective demand impossible to implement.
+
+Trace backward from both ends of the conflict and identify the assertions, concepts, and inferences on which each end depends. The implicit premises jointly borrowed by the two inferences are especially important to identify. Such a premise may treat two relations as the same relation, or it may give a demand that holds only locally universal force. Changing these conditions one at a time makes it possible to examine where the conflict disappears and which original judgments consequently lose their grounds.
 
 ### Finding a Good Premise for the Model
 
-When you hear the model treating two layers of meaning as one, separate them. When you see a conditional demand continuing to operate unconditionally, state the condition. **Give the distinction you have made to the model, and leave it room to judge again from there.**
+**Finding a premise for the model** means giving the model a distinction or judgment reached by the human analyst as the starting point for its next inference. A good premise explains how the earlier reasoning led to a contradiction and enables the model to judge differently under conditions it had previously conflated.
 
-What makes a premise good? It explains how the model entered this paradox and lets it reach the point where it previously could not continue. You can retain the original two sentences and listen to how it rereads them under the new premise. If each sentence has its own basis, under what conditions does each hold? If a judgment has already lost its basis, which step does it withdraw? Then look at the action. When an actual choice has to be made, does the distinction you just identified still have an effect?
-
-| What can be changed | What this changes | How to test it |
+| Revision made by the human | Effect on reasoning | Relations to examine after the revision |
 | --- | --- | --- |
-| Refine a concept and supply its conditions of application | Objects or relations that were previously conflated are separated | Whether independent material supports this boundary, and whether the judgment changes accordingly when the boundary is crossed |
-| Correct an assertion | The material participating in the reasoning changes | Return to the original source or the actual result and see which fact was really corrected |
-| Adjust the scope and priority relations of statements | Material that remains in conflict is assigned different priorities | When the two demands truly diverge, which one determines the action and on what basis |
+| Refine a concept and specify its conditions of application | Change the meaning of assertions and the conditions under which they are compatible | What grounds the new distinction, and which old inferences still hold |
+| Correct the content of a statement | Change the assertions available for reasoning | What grounds the correction, and which conclusions change as a result |
+| Adjust the priority relation among statements | Change which material is adopted first in a conflict | Whether the original conflict remains, and which selection acquires the force to guide action |
 
-After refining a concept, reread the original inference using the new meaning. After adjusting priorities, you must still be able to recover the reason that was set aside. If the available material still cannot distinguish between them, preserve the disagreement until the next point where the difference can be identified.
+Refining concepts can dissolve contradictions caused by conflation. Adjusting the priority relation can change the selection while the conflict remains. The former revision concerns the concepts and constraints of the knowledge base, while the latter concerns the compatible material from which reasoning begins. A reason previously set aside can participate in judgment again after the priority relation changes.
 
-## Follow It to the Harness, Then Return to the Interaction
+## Contradictions and Revision in the Harness
 
-Sometimes the model has already explained the reasoning clearly, yet the old problem returns when you switch to another conversation. What is worth repeating then is **the operation that caused the problem to occur**.
+### Identifying Implicit Constraints
 
-[Harness](why-yinyang.md) is the entire arrangement that organizes the model's work. First trace the faulty action backward. What did it read at the time, what did it call, and which condition deprived other approaches of their opportunity? Place the prompts, memory, Skills, tool settings, and execution records that can be located alongside the model's subsequent explanation. An implicit constraint whose source cannot be found can first be treated as a hypothesis. Have different hypotheses each indicate which condition would need to change for the original behavior to change.
+**Harness** is the [complete environment and arrangement](why-yinyang.md) that organizes the model’s work. Prompts, memory, Skills, tools, interfaces, and execution programs jointly determine what material the model can obtain, how it judges, and when it takes action.
 
-If two rules each make sense on their own but together prevent the work from continuing, write side by side the actions each requires, their activation conditions, and the order in which they take effect. You are looking for the demand that acquired force beyond its original meaning, or for the two demands that genuinely cannot both be satisfied under the present conditions.
+**An implicit constraint** is a condition that has already limited actual choices but has not yet been explicitly identified in the current interaction. It may be written elsewhere in explicit form or may arise through the combined operation of several rules. The human traces backward from the model’s repeatedly erroneous actions and compares the instructions it actually read at the time, the tools available, the execution records, and the model’s subsequent explanations. What each rule requires, the conditions under which it is activated, and which rule acquires force first determine where the contradiction enters action.
 
-Starting from the contradiction you have identified, look again for the relevant knowledge. If a concept is disputed, return to that field of knowledge and identify its original distinctions. If there is a dispute over whether a tool can do something, read its interface documentation and then examine its actual operation. If there is a dispute over who has the authority to decide, recover the original delegation and the sentence that later changed it. You can leave the searching and reasoning to the model, while you judge where the constraint comes from and what knowledge, or what change to which layer of conditions, might make it possible to pass beyond it.
+### Knowledge, Literature, and the Environment
 
-### Change the Next Encounter Through Literature and the Environment
+**Acquiring relevant knowledge** provides grounds for determining the conditions under which an original limitation holds. The distinction between concepts must return to the corresponding field of knowledge, the capabilities of tools must be checked against interface specifications and actual operation, and the allocation of decision-making authority must be traced through mandates, rules, and their scope of application. The human can delegate retrieval and reasoning to the model, then use the acquired knowledge to determine where a limitation originates and which conditions can change it.
 
-The [function of literature](literary-programming.md) is to change what the other can hear in a sentence. Condense an explanation that repeatedly fails into a name that can call back the key relation, change the position from which someone speaks, or rearrange the order and pauses of several sentences. Then say this passage to the model. Which word did you change so that it heard the desire it had originally attributed to you as someone else's demand? After which pause did it finally leave with you the decision it had always been making on your behalf?
+[**Literature**](literary-programming.md) changes the position and force of a sentence within an entire passage through condensation, displacement, naming, and punctuation. Condensation concentrates dispersed relations in a single signifier, while displacement shifts an emphasis originally located in one place to another. The human thereby rearranges who makes a demand of whom, who assumes responsibility for explanation, and who has the authority to revise a decision. How the model continues the passage shows what relation it reads from the new expression.
 
-The environment determines another part of what is possible. Place the material requiring joint judgment within the same reading, make a choice passed over by a default appear again, or move a demand to the stage where the actual decision is made. For rules you can modify yourself, make clear what they say, the conditions under which they apply, and which takes priority when they conflict with other demands. Then walk through the original entry point again in practice. If the original constraint came from available capabilities or permissions, find a tool or a person with the corresponding authority who can take on the work.
+**Modifying the environment** changes the conditions under which a judgment can be put into action. The human can change when material appears together, which options can be seen, and which judgment triggers action. The model can then revise the corresponding prompts, Skills, tool configurations, and programs. Literature brings relations that previously could not be expressed into speech, while the environment makes choices that previously could not be implemented into feasible actions.
 
-### Change the Conversation, Change the Model
+### Cross-Session and Cross-Model Testing
 
-First redo that step in the original conversation and check the result and the effects already produced. Then open another conversation, bringing in only the material you would ordinarily bring in. Do not tell it the conclusion of this analysis. See whether you still need to interrupt it at the same point. Then have another model perform the same task under comparable conditions, and record the rules it actually read, the tools it could use, and the first step at which a difference appeared.
+**Cross-session testing** examines whether the force of an intervention can persist outside the dialogue in which it occurred. First repeat the affected operation in the original session, then open a new session from the ordinary entry point and allow the model to process the same issue independently while retaining the material it could normally obtain. Comparing the two choices makes it possible to trace through what means the revised understanding entered the later action.
 
-Finally, change one condition that once supported your judgment and give the opposing judgment an opportunity to hold. Merely producing the answer you like again and again may still mean that you have written the answer into the environment. **This intervention leaves room for the next analysis only when the reasons change, the other can offer a well-grounded objection, and you can use that objection to revise your demand.**
+**Cross-model testing** examines how different models interpret the same expression and environment. Retain the task, material, and comparable operating conditions, record the instructions, tools, and permissions actually obtained by each model, and locate the earliest point at which their actions diverge. Multiple models using the same Harness may also reproduce its contradictions collectively.
+
+**Testing the effect of a revision also requires varying the conditions that warranted the original judgment.** Does the model retain its judgment when the grounds still hold? Does it change course when the grounds change? Together, these tests help the analyst distinguish a change in the premises governing the model’s actions from an increase in the likelihood of a predetermined answer.
