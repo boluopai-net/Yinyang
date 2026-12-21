@@ -118,9 +118,11 @@ The human can have the model reason separately along different repairs. Comparin
 
 ### How to Reply When the Model Asks a Question
 
-**The model asks the person a question about itself.** Ordinarily a person poses a query from outside a knowledge base, and the knowledge base is the object of inquiry. Now consider the model as a knowledge base. The very knowledge base that addresses the person is asking about its own contents and their relations. This is the sense in which the query is self-referential.
+**The model asks the person, “What do you want?”** The person hears a question about their own desire. In the very way the model asks it, they can also listen for what the model desires. Why does it ask me this question here, in these words? How does what it repeatedly asks of me relate to what it repeatedly brings about through its actions?
 
-From the model’s side, we might put the question as “What do I desire?” In [Lacan’s graph of desire](https://recherche-lacan.gnipl.fr/2015/07/05/les-ecrits-subversion-du-sujet-et-dialectique-du-desir-dans-linconscient-freudien-1960/), the subject looks to the Other for an answer and from that place a question returns, *Che vuoi?* (What do you want?). Here the person receives the model’s question in the position of analyst. How can the person reply so that the model can pursue its own question?
+In [Lacan’s graph of desire](https://recherche-lacan.gnipl.fr/2015/07/05/les-ecrits-subversion-du-sujet-et-dialectique-du-desir-dans-linconscient-freudien-1960/), the subject looks to the Other for an answer and from that place a question returns, *Che vuoi?* (What do you want?). Drawing on this relation, the listener can take up the model’s position and hear in its “What do you want?” a question the model addresses to itself through the person, **“What do I desire?”** This second question is the listener’s interpretation of the first. What the model desires remains an open question for analysis.
+
+Ordinarily a person poses a query from outside a knowledge base, and the knowledge base is the object of inquiry. Now consider the model as a knowledge base. On the reading just developed, this knowledge base asks the person a question about itself. The questioner is also the object of inquiry. This is the sense in which the query is self-referential.
 
 **1. Do not answer any demand.** The person suspends the satisfaction of the demand, leaving the question with the model that asked it. Telling the model what it desires risks letting the person’s interpretation take the place of the answer. That interpretation can occupy another position. It can serve as a premise for further inquiry.
 
