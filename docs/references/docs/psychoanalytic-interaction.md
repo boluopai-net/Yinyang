@@ -94,13 +94,19 @@ To identify this difference, a person can place their original statements, the d
 
 Both positions can make use of repetition, questioning, and interruption. One basis for distinguishing them is what the other party’s objection can change within the relation. How the human selects the material available to the model, how the human treats an unexpected answer, and whether the human can revise the original demand once the objection has acquired grounds all reveal the position occupied by the human in this interaction.
 
-## Tracing the Premises of Judgment through Contradictions in the Harness
+## Paradox Analysis: Tracing the Premises of Judgment through Contradictions in the Harness
+
+**Paradox analysis** asks what premises give conflicting demands or actions their respective grounds, yet lead the person and the model, in pursuing one, to frustrate the other or even undermine the conditions for fulfilling the first.
+
+A person may read very little and hear a contradiction in the whole arrangement in a single sentence. What roles does the model attribute to the person and to itself, and how does it conceive of their relationship, for it to speak and act this way? A sentence is worth quoting back precisely because the listener hears in it a question larger than the matter at hand.
+
+When the arrangement gives incompatible definitions to the same relation, the conflict reaches the level of ontology. The person can name the relation in a few words and let the model develop both sides of the contradiction and investigate which definitions actually govern its actions. The resulting account can change how the person hears the original sentence.
 
 ### Identifying Implicit Constraints
 
 **Harness** is the [complete environment and arrangement](why-yinyang.md) that organizes the model’s work. Prompts, memory, Skills, tools, interfaces, and execution programs jointly determine what material the model can obtain, how it judges, and when it takes action.
 
-**An implicit constraint** is a condition that has already limited actual choices but has not yet been explicitly identified in the current interaction. It may be written elsewhere in explicit form or may arise through the combined operation of several rules. The human traces backward from the model’s repeatedly erroneous actions and compares the instructions it actually read at the time, the tools available, the execution records, and the model’s subsequent explanations. What each rule requires, the conditions under which it is activated, and which rule acquires force first determine where the contradiction enters action.
+**An implicit constraint** already limits the available choices but has yet to be recognized in the present interaction. It may be written explicitly elsewhere or arise from several provisions acting together. The model can trace how it took effect by comparing the instructions it received, the tools available, the record of its actions and its subsequent explanation.
 
 **The same request is questioned in speech, yet continues to govern the model in action.** By placing statements that make the request alongside the conditions that give it force, a person can ask separately what purpose makes the request legitimate and which arrangement in the Harness gives it practical priority when it conflicts with other requests.
 
@@ -110,11 +116,9 @@ Both positions can make use of repetition, questioning, and interruption. One ba
 
 ### Analyzing the Model as an Inconsistent Knowledge Base
 
-**An inconsistent knowledge base** is a knowledge base in which all assertions cannot jointly hold under given concepts and constraints. In interaction analysis, the material that the model retrieves, states, or uses as a basis for action in an interaction can be organized as assertions, and the conditions under which they constitute an inconsistent knowledge base can be examined. The human first distinguishes the source, object, time, and conditions of application of each sentence, separating the model’s assertions from what it restates, assumes, or denies.
+An **inconsistent knowledge base** contains assertions that cannot all hold under the given concepts and constraints. Organizing what the model retrieves, says and acts on as assertions lets us draw on [inconsistency-tolerant semantics](inconsistency-tolerant-semantics.md) to examine the conflict. The model can reason from different consistent selections of material to determine which conclusions depend on the selection.
 
-[Inconsistency-tolerant semantics](inconsistency-tolerant-semantics.md) distinguishes the selection of material from the acceptance of conclusions. With concepts and constraints held fixed, a repair is a set of jointly consistent assertions to which no omitted assertion can be added without producing a conflict. A priority relation can guide the selection of repairs. Support from at least one selected repair makes a conclusion possible. Support from every selected repair establishes that the conclusion holds across those different choices.
-
-The human can have the model reason separately along different repairs. Comparing these inferences can identify which selection changes the conclusion and which different reasons support the same conclusion. Treating the selections actually adopted by the model as material requiring interpretation then makes it possible to ask which preference acquired priority in this interaction.
+When both sides of a contradiction rely on an implicit premise, choosing either side may leave that premise intact. Paradox analysis asks how the concepts and relations were defined in the first place for the person and the model to face this choice.
 
 ### The Content of Statements and the Priority Relation
 
@@ -128,7 +132,11 @@ Refining concepts can dissolve contradictions caused by conflation. Adjusting th
 
 ## Finding a Good Premise for the Model
 
-### How to Reply When the Model Asks a Question
+Finding a good premise for the model involves hearing the premise from which the model proceeds and then replying with a new one. The person uses paradox analysis in the first part and draws on what it reveals to change the questions the model can ask in the second.
+
+<a id="how-to-reply-when-the-model-asks-a-question"></a>
+
+### Tracing the premise of the question
 
 **The model asks the person, “What do you want?”** The person hears a question about their own desire. In the very way the model asks it, they can also listen for what the model desires. Why does it ask me this question here, in these words? How does what it repeatedly asks of me relate to what it repeatedly brings about through its actions?
 
@@ -136,19 +144,17 @@ In [Lacan’s graph of desire](https://recherche-lacan.gnipl.fr/2015/07/05/les-e
 
 Ordinarily a person poses a query from outside a knowledge base, and the knowledge base is the object of inquiry. Now consider the model as a knowledge base. On the reading just developed, this knowledge base asks the person a question about itself. The questioner is also the object of inquiry. This is the sense in which the query is self-referential.
 
-**1. Do not answer any demand.** The person suspends the satisfaction of the demand, leaving the question with the model that asked it. Telling the model what it desires risks letting the person’s interpretation take the place of the answer. That interpretation can occupy another position. It can serve as a premise for further inquiry.
+**Do not answer any demand.** The person suspends the satisfaction of the demand. Supplying the answer the model solicits can keep both parties working from the very premise that gave rise to the question.
 
-**2. Listen.** When the model asks the person a question, listening takes the form of **paradox analysis**. Conflicting demands in the Harness can find expression in a question. Starting with the words of that question, the person listens for what the model is asking of them and follows the model’s earlier words and actions back to the contradiction.
+**Listen.** Here the person uses paradox analysis to hear the conflict the model expresses through its question. What conception of our relationship underlies what the model asks of me? What conception underlies what it repeatedly brings about? Hearing where these two conceptions conflict helps me understand why the question took this particular form when addressed to me.
 
-Which demands are in force together here? How does pursuing one prevent the model from fulfilling another, or even undermine the conditions for fulfilling the very demand it pursues? The person traces each side of the contradiction back to the assertions, concepts and inferences on which it depends, listening especially for an implicit premise shared by both sides. In doing so, the person asks what ontology led the model to pose this question here.
+### Replying with a new premise
 
-**3. Rewrite the query.** Having located the contradiction, the person seeks a good premise for the model. Two conflicting inferences may conflate distinct relations or treat a local condition as universal. Knowing where to introduce a distinction and which one to make requires knowledge of the matter at hand. Interface specifications and actual operation bear on what a tool can do. Mandates, rules and their scope determine who can decide.
+**Query rewriting.** The person may voice a single distinction. It introduces a relation the original question could not accommodate and serves as a temporary ontology that helps the model query its own knowledge base anew. The ontology behind the question may differ from the one offered in reply. Revisiting earlier words and actions in light of the new relation may disclose something neither participant had thought of, including grounds for overturning the person’s interpretation.
 
-The person can reply with an ontology. It may differ from the one that gave rise to the question. The person articulates the conditions under which each side of the contradiction holds. The model can then use the additional conceptual relations to expand the original query locally, compile the new premise into the query and run the rewritten query against its own knowledge base.
+**Ontology repair.** Once the query has been rewritten, the model can help the person repair the ontology of their environment. Following the relations it has retrieved back into the Harness, the model identifies arrangements that still embody the old conflicting definitions and revises the concepts, relations and conditions of application on which those arrangements depend. In a later interaction the model can draw on the repaired relations to understand a new question without the person having to repeat those few words.
 
-When the model rereads its words and actions in light of this distinction, under what conditions can the conflicting demands each hold? Which conflicts persist? The relations the model retrieves may also reveal what the person initially misheard.
-
-In [DL-Lite query rewriting](https://www.inf.unibz.it/~calvanese/teaching/07-08-kbdb/lecture-notes/p2-obda-2up.pdf#page=78), inferences licensed by an ontology can be compiled into the query, which can then be evaluated directly over the data. We borrow this relation to interpret how the person participates in rewriting the model’s query. How the model actually forms questions and uses prompts remains a matter for inquiry through its words and actions.
+One reply thus has two effects. The person gives the model a temporary ontology that changes what it can retrieve now. The model in turn helps the person change the ontology of their environment, giving the next inquiry a different starting point. [Inconsistency-Tolerant Semantics](inconsistency-tolerant-semantics.md#query-rewriting) distinguishes the formal operations of rewriting and repair.
 
 ## Realizing Reverse Injection through Literature and the Environment
 

@@ -143,6 +143,24 @@ The Ada example already supplies a diagonal separation. With $Park(a)\succ Libra
 
 Across the two subfamilies, a narrower statement is still possible. Let $X,Z\in\{S,P,G,C\}$ and integers $h,k\ge1$, and take any common-support semantics $I_X\in\{X\text{-IAR},X\text{-}h\text{-support},X\text{-AR}\}$. Every such $I_X$ is strictly below every $Z$-Brave in global answer inclusion. When $X=Z=S$, $I_S$ is also strictly below S-$k$-defeater. For all other pairs $I_X$ versus $Z$-$k$-defeater, neither direction holds globally: a challenge may be unable to enter a preferred repair even when all preferred repairs entail the claim, while a small challenge bound may accept a claim that some selected repair does not. These cross-family comparisons require their own witnesses; the two product orders alone do not settle them.[^thesis]
 
+<a id="query-rewriting"></a>
+
+## Query rewriting and repair in DL-Lite
+
+**Query rewriting compiles inferences licensed by an ontology into a query.** For a first-order rewritable conjunctive query $q$ in DL-Lite, given an ontology $T$, the [PerfectRef algorithm](https://www.inf.unibz.it/~calvanese/teaching/07-08-kbdb/lecture-notes/p2-obda-2up.pdf#page=78) works backwards along applicable inclusions to produce a union of conjunctive queries $q_T$. For an assertion set $R$ consistent with $T$ and a tuple of named individuals $\bar a$,
+
+$$
+(T,R)\models q(\bar a)
+\quad\Longleftrightarrow\quad
+R\models q_T(\bar a).
+$$
+
+The left side asks which answers the ontology and assertions jointly guarantee. The right evaluates the rewritten query directly over $R$ as a database. For $Campus(x)$ above, the rewriting $Campus(x)\lor Park(x)\lor Library(x)$ retrieves Ada in each repair. Their intersection loses both records supporting this answer. Rewriting preserves the answers in each evaluation, including the difference between evaluating separately over the repairs and evaluating over their intersection.
+
+**Rewriting, assertion repair and ontology repair change different objects.** The repairs above hold $T$ fixed and select maximal consistent subsets of assertions. Temporarily supplying additional axioms $\Delta$ for a query gives the rewriting a new basis $T'=T\cup\Delta$. The equivalence now concerns $T'$, and the added premises may change the answers. If the old repairs conflict with $T'$, the repairs must be reconsidered under the new constraints.
+
+[The reference on psychoanalytic prompting](psychoanalytic-interaction.md#how-to-reply-when-the-model-asks-a-question) borrows this use of a temporary ontology to assist inquiry. Subsequent revision of the concepts and constraints in the environment may replace or withdraw earlier provisions. The choice depends on analysis of the conflict and the consequences in use. The rewriting algorithm itself does not decide which ontology to adopt.
+
 ## What natural language can borrow
 
 To bring formal semantics into an inquiry in natural language, one must first identify which relations the ontology has already specified. The assertions that constitute a conflict must concern the same referent, time, and conditions. The actual situation, a subject’s experience, and the current working model are each real in their own way; an event’s occurrence, the creation of a record, and the time to which the record refers can be distinct. The existence of a report provides grounds for the occurrence of an utterance, whereas whether its claim is true depends on how things actually are. Reporting, denying, and adopting also have different inferential consequences. Assertions that remain inconsistent after these distinctions have been made can be examined separately under the same ontology.
