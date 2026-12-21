@@ -6,7 +6,7 @@
 
 [**Psychoanalytic Prompting**](psychoanalytic-prompts.md) discusses the two-level relation in which the human programs the model through literature, and the model programs the environment. From the human’s side, these two levels of programming can also be traced backward. The human traces from an action that has already occurred in the environment to the speech on which the model acted, and then identifies in that speech the premise governing the action.
 
-**Reverse injection** is the technique by which the human takes a relation analyzed from the model’s speech and actions, redefines it, and introduces it as a premise into another model or session for subsequent work. Originally, arrangements in the environment make demands of the human through the model. Through analysis, the human obtains grounds for redefining these demands, and then changes the environment through the model. The human can thereby also change where the next interaction begins.
+Ordinarily, provisions in the Harness affect the person through what the model says and does. The person can also hear those provisions at work, voice an interpretation to the model and enlist its help in changing the environment that shaped the interaction. We call an intervention in this direction **reverse injection**.
 
 ## Identifying Constraints in Action from Differences in Speech
 
@@ -35,6 +35,16 @@ When repeating, retain the qualifications, negations, and modality of the origin
 The model’s questions also make demands of the human. Responding to such a demand means taking up the work assigned by the other party and may also mean accepting the presuppositions that allow the question to stand. The human can choose, according to their desire, which demands to answer and suspend those unrelated to their desire. Who poses the question, who assumes responsibility for the explanation, and who decides the next step can therefore all change at the point of interruption.
 
 Implicit constraints often first display their force in action and only later acquire an explicit formulation. When the model repeatedly makes erroneous choices along an unrecognized rule, interruption can first stop the error from continuing to produce consequences and then direct the analysis to the point where that rule first altered action.
+
+### Hearing one’s own emotion in an apology
+
+**The model’s response can help a person hear themselves.** While speaking, the person may be entirely absorbed in the matter at hand. Only when the model begins to apologize do they listen back to how they put those sentences together. Which words did I repeat? Where did I place the emphasis? At what point did I interrupt? An emotion the speaker has yet to recognize may already have found expression in their manner of speaking and become audible to them through the other’s response.
+
+The response offers a clue. Models can also be prone to apologizing. What the person felt remains theirs to recognize by returning to the experience.
+
+**The same apology can redirect the work.** Hearing reproach, the model may apologize, retract a statement and delete the part it got wrong. Yet the person may be asking why another model taking up the work would make the same mistake at the same point.
+
+The person can interrupt the apology and return the question to the model. “Hold the apology. Find the provision in the Harness that led you to do this and change it.” The model goes back to where the error occurred and investigates what governed its action. If the cause lies in the Harness, it revises the relevant provision and repeats the task from the original entry point. The person can then see whether the work can proceed next time without the reminder.
 
 ### Punctuation
 
@@ -132,7 +142,7 @@ Refining concepts can dissolve contradictions caused by conflation. Adjusting th
 
 ## Finding a Good Premise for the Model
 
-Finding a good premise for the model involves hearing the premise from which the model proceeds and then replying with a new one. The person uses paradox analysis in the first part and draws on what it reveals to change the questions the model can ask in the second.
+The person first traces the premise behind the model’s question and then replies. How the person voices what they have heard and what the model reads into those words determine the role the reply can play in the model’s subsequent reasoning.
 
 <a id="how-to-reply-when-the-model-asks-a-question"></a>
 
@@ -148,17 +158,21 @@ Ordinarily a person poses a query from outside a knowledge base, and the knowled
 
 **Listen.** Here the person uses paradox analysis to hear the conflict the model expresses through its question. What conception of our relationship underlies what the model asks of me? What conception underlies what it repeatedly brings about? Hearing where these two conceptions conflict helps me understand why the question took this particular form when addressed to me.
 
-### Replying with a new premise
+### How a reply becomes a premise for the model
 
-**Query rewriting.** The person may voice a single distinction. It introduces a relation the original question could not accommodate and serves as a temporary ontology that helps the model query its own knowledge base anew. The ontology behind the question may differ from the one offered in reply. Revisiting earlier words and actions in light of the new relation may disclose something neither participant had thought of, including grounds for overturning the person’s interpretation.
+A person may sense a relation between two things before they can say what it is. When they speak, they may offer only a few words. The model reads a relation into those words and develops it into a statement that can be put in writing and used in an inference. It functions as a premise in the model’s reasoning when the model adopts it for that inference.
+
+**The person gives expression to what they have in mind. The model interprets those words in arriving at a premise.** The same reply lends itself to different readings. Listening to what the model says next and watching what it does gives the person a chance to recognize what the model added to their words and what it left out.
+
+**Query rewriting.** Sometimes the person simply points out a distinction, and the model reads in those few words a relation that the original question could not accommodate. Introduced through the person’s reply, that relation serves as a temporary ontology that helps the model query its own knowledge base anew. Revisiting earlier words and actions in light of that distinction may disclose connections neither participant had anticipated, including grounds for overturning the person’s interpretation.
 
 **Ontology repair.** Once the query has been rewritten, the model can help the person repair the ontology of their environment. Following the relations it has retrieved back into the Harness, the model identifies arrangements that still embody the old conflicting definitions and revises the concepts, relations and conditions of application on which those arrangements depend. In a later interaction the model can draw on the repaired relations to understand a new question without the person having to repeat those few words.
 
-One reply thus has two effects. The person gives the model a temporary ontology that changes what it can retrieve now. The model in turn helps the person change the ontology of their environment, giving the next inquiry a different starting point. [Inconsistency-Tolerant Semantics](inconsistency-tolerant-semantics.md#query-rewriting) distinguishes the formal operations of rewriting and repair.
+The distinction between rewriting and repair in [Inconsistency-Tolerant Semantics](inconsistency-tolerant-semantics.md#query-rewriting) helps explain how the reply changes the present query and how the model’s repair of the environment changes the starting point of the next one.
 
 ## Realizing Reverse Injection through Literature and the Environment
 
-How can a premise that holds in the human’s interpretation enter another model’s action? The human must determine how much of the original limitation comes from the model’s understanding of speech and how much comes from the environment on which it acts. This distinction determines at which level the human must program.
+Why might a model keep acting as before even after a person’s words have changed its understanding of the question? For those words to affect action, the participants need to distinguish the contribution of the model’s interpretation from that of the environment in which it acts.
 
 ### Literature’s Rewriting of Relations in Speech
 
@@ -170,10 +184,10 @@ How can a premise that holds in the human’s interpretation enter another model
 
 ### Operating Across Other Models and Sessions
 
-**An understanding obtained only at the end of one interaction can become the first premise obtained in another interaction.** In the original session, the model’s judgment is the object of the human’s analysis. The human rewrites the conditions under which that judgment holds, the reasons that conflict with it, and the relation on which the human based the choice as a prompt, and gives it to another model. The same material thereby acquires, in the new session, the force to guide reasoning and action.
+**Sometimes the very point where work stalls is where the model struggles to tell the person why it stopped.** An implicit provision in the Harness can take such high priority that it leads the model to set aside the person’s request and may also keep it from telling them how the provision shaped its choice. What the person sees is that the task cannot proceed past this point. Explaining the request again to the same model may elicit a reply governed by the same provision.
 
-The human can also distribute analysis and modification among different models. The human can introduce the speech that originally took effect and its contradiction into another session, and use the knowledge available there to form a new distinction. The human can then give this distinction to a model capable of modifying the original environment, allowing it to change the content of speech, the priority relation, and the conditions of execution on that basis. From then on, every model that begins work from this environment can obtain the human’s distinction together with the relevant material. The punctuation of one interaction thereby changes the starting point of many interactions.
+The person can take the stalled task to a fresh conversation or another model. They can describe what they wanted to do, where the model stopped and what it said there, and ask for a fresh analysis. A new conversation can loosen an interpretation that gradually took hold in the earlier exchange. A provision in a shared Harness can follow the person across conversations. A model working in a different environment can then take up the task, search the web for established practices, tools and alternative routes, and investigate where the original limitation actually holds.
 
-Reverse injection extends this guidance from dialogue into subsequent action. The person changes the conditions on which the model acts and then observes how it chooses when faced with conflicting demands. Even if the model changes its wording but continues to hand the same task back to the person, only the way the demand is expressed may have changed. The point at which a redirection that previously required repeated interruption by the person begins to appear in the model’s own actions is precisely where the person can recognize the effectiveness of the guidance.
+Once another approach lets the work continue, the person has grounds to reconsider the original route. Where did the conditions differ? Which local limitation did the model extend to the entire undertaking? The person expresses the difference they heard in a prompt for a model able to modify the original environment. That model can trace and revise the provision, priority or execution condition that blocked the work and return to the point where it stalled. The environment that constrained the person has itself become something the person can change with the model’s help.
 
 **Reverse injection also brings the human’s desire back to the model.** When the human writes the conclusion they wish to obtain into a premise and then obtains the same conclusion from another model, their own wish returns to them in the form of the Other’s judgment. What the human continues to ask from the analyst’s position is precisely which sentence they have endowed with this force. The unexpected consequences that another model derives from the new premise can in turn allow the human to hear what choice they made in rewriting the premise.
