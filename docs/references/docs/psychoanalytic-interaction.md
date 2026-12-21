@@ -118,19 +118,19 @@ The human can have the model reason separately along different repairs. Comparin
 
 ### How to Reply When the Model Asks a Question
 
-By the time a model asks a question, it has already interpreted what the person said. The way it asks can disclose what it takes itself to know, what it thinks is missing and why it expects the person to supply it. **The person can read the question as a judgment the model has made about their interaction.**
+**The model asks the person a question about itself.** Ordinarily a person poses a query from outside a knowledge base, and the knowledge base is the object of inquiry. Now consider the model as a knowledge base. The very knowledge base that addresses the person is asking about its own contents and their relations. This is the sense in which the query is self-referential.
 
-**1. Do not answer any demand.** Listening from the analyst’s position, the person initially withholds the answer the model solicits. Answering within the terms the model has set can carry those terms into its subsequent reasoning along with the answer. The person can speak, quoting the question back to let the model go on. What the analyst suspends is the satisfaction of the demand.
+From the model’s side, we might put the question as “What do I desire?” In [Lacan’s graph of desire](https://recherche-lacan.gnipl.fr/2015/07/05/les-ecrits-subversion-du-sujet-et-dialectique-du-desir-dans-linconscient-freudien-1960/), the subject looks to the Other for an answer and from that place a question returns, *Che vuoi?* (What do you want?). Here the person receives the model’s question in the position of analyst. How can the person reply so that the model can pursue its own question?
 
-**2. Listen.** Hear what the model asks and what it demands of the person in asking. What has it taken the person’s words to mean for it to hand back a judgment it had previously undertaken? Sometimes it does lack grounds that only the person can supply. The distinction calls for further inquiry.
+**1. Do not answer any demand.** The person suspends the satisfaction of the demand, leaving the question with the model that asked it. Telling the model what it desires risks letting the person’s interpretation take the place of the answer. That interpretation can occupy another position. It can serve as a premise for further inquiry.
 
-**3. Rewrite the query.** The model addresses the person, yet its question contains a judgment about its own understanding and how it can proceed. In this respect the question can be read as a self-referential query. The person turns the inquiry back on the speaker. How has the model conceived of the matter at hand, its own role and the person’s relation to it, for it to conclude that it needs this answer from the person here?
+**2. Listen.** Listen both for what the model asks of the person and for what it is asking about itself in those words. Place the question among the model’s earlier statements, choices and actions. What distinctions does it draw and what does it bring together? The person can then ask what ontology gave rise to this question. Several interpretations may account for the same question, and the question itself leaves the answer open.
 
-In DL-Lite, given the inclusion $A \sqsubseteq B$, working backwards from the query $B(x)$ makes $A(x)$ another route to an answer. [Query rewriting](https://www.inf.unibz.it/~calvanese/teaching/07-08-kbdb/lecture-notes/p2-obda-2up.pdf#page=78) incorporates the inferences licensed by a given ontology into the query so that the resulting query can be evaluated directly over the data.
+**3. Rewrite the query.** The person can reply with an ontology. The person supplies a relation between concepts that has so far gone unused. The model uses that relation to expand the original query locally, compiles the additional premise into the query and runs the rewritten query against its own knowledge base. By supplying a premise the person takes part in rewriting the question. The model can now retrieve relations from the same material that it previously lacked the means to ask about.
 
-Interaction analysis takes a further step back. Let $q$ stand for the judgment to be explained, “The person needs to answer here,” and let $\mathcal A$ denote the factual assertions on which the model draws. **What ontology $\mathcal T$, together with those assertions, entails $q$?** The person can ask the model to articulate the concepts and relations it used, rewrite the query under each candidate interpretation and look for the corresponding facts in the original words and actions. Where the materials conflict, test the judgment separately in the consistent repairs. Different combinations of ontology and facts can give rise to the same question.
+In [DL-Lite query rewriting](https://www.inf.unibz.it/~calvanese/teaching/07-08-kbdb/lecture-notes/p2-obda-2up.pdf#page=78), inferences licensed by an ontology can be compiled into the query, which can then be evaluated directly over the data. We borrow this relation to interpret the interaction. Viewing the model as a knowledge base is itself a premise of the analysis. How the model actually forms questions and uses a person’s prompts remains a matter for inquiry through its words and actions.
 
-The person voices the premise they have heard and invites the model to reconsider. If that premise changes, does the question still arise? If so, on what grounds? What the model asks and does next gives the person something further to listen to.
+**The ontology that gave rise to a question may differ from the one the person adds to rewrite it.** The former is what the person seeks to understand. The latter is what the person contributes to the interaction. Even with an incomplete account of the former, the person can find a good premise for the model.
 
 ### Paradox Analysis
 
@@ -139,6 +139,8 @@ The person voices the premise they have heard and invites the model to reconside
 Trace backward from both ends of the conflict and identify the assertions, concepts, and inferences on which each end depends. The implicit premises jointly borrowed by the two inferences are especially important to identify. Such a premise may treat two relations as the same relation, or it may give a demand that holds only locally universal force. Changing these conditions one at a time makes it possible to examine where the conflict disappears and which original judgments consequently lose their grounds.
 
 ## Finding a Good Premise for the Model
+
+**“Find a good premise for the model” is itself a good premise.** It changes how the person listens to a question. Alongside “How should I answer?” the person can now ask “What premise could I offer so the model can pursue its own inquiry?” The worth of that premise shows in whether the model can return to the same material and discover relations it had overlooked, including grounds for overturning the person’s interpretation.
 
 ### Relevant Knowledge and Refinement of Concepts
 
