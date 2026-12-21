@@ -116,6 +116,24 @@ Both positions can make use of repetition, questioning, and interruption. One ba
 
 The human can have the model reason separately along different repairs. Comparing these inferences can identify which selection changes the conclusion and which different reasons support the same conclusion. Treating the selections actually adopted by the model as material requiring interpretation then makes it possible to ask which preference acquired priority in this interaction.
 
+### The Content of Statements and the Priority Relation
+
+| Revision made by the human | Effect on reasoning | Relations to examine after the revision |
+| --- | --- | --- |
+| Refine a concept and specify its conditions of application | Change the meaning of assertions and the conditions under which they are compatible | What grounds the new distinction, and which old inferences still hold |
+| Correct the content of a statement | Change the assertions available for reasoning | What grounds the correction, and which conclusions change as a result |
+| Adjust the priority relation among statements | Change which material is adopted first in a conflict | Whether the original conflict remains, and which selection acquires the force to guide action |
+
+Refining concepts can dissolve contradictions caused by conflation. Adjusting the priority relation can change the selection while the conflict remains. The former revision concerns the concepts and constraints of the knowledge base, while the latter concerns the compatible material from which reasoning begins. A reason previously set aside can participate in judgment again after the priority relation changes.
+
+### Paradox Analysis
+
+**Paradox analysis** traces how a set of premises, each with its own grounds, jointly derives mutually conflicting conclusions. In an interaction, it is also possible to examine how implementing one demand damages the conditions on which that demand itself depends or makes another simultaneously effective demand impossible to implement.
+
+Trace backward from both ends of the conflict and identify the assertions, concepts, and inferences on which each end depends. The implicit premises jointly borrowed by the two inferences are especially important to identify. Such a premise may treat two relations as the same relation, or it may give a demand that holds only locally universal force. Changing these conditions one at a time makes it possible to examine where the conflict disappears and which original judgments consequently lose their grounds.
+
+## Finding a Good Premise for the Model
+
 ### How to Reply When the Model Asks a Question
 
 **The model asks the person, “What do you want?”** The person hears a question about their own desire. In the very way the model asks it, they can also listen for what the model desires. Why does it ask me this question here, in these words? How does what it repeatedly asks of me relate to what it repeatedly brings about through its actions?
@@ -128,39 +146,13 @@ Ordinarily a person poses a query from outside a knowledge base, and the knowled
 
 **2. Listen.** Listen both for what the model asks of the person and for what it is asking about itself in those words. Place the question among the model’s earlier statements, choices and actions. What distinctions does it draw and what does it bring together? The person can then ask what ontology gave rise to this question. Several interpretations may account for the same question, and the question itself leaves the answer open.
 
-**3. Rewrite the query.** The person can reply with an ontology. The person supplies a relation between concepts that has so far gone unused. The model uses that relation to expand the original query locally, compiles the additional premise into the query and runs the rewritten query against its own knowledge base. By supplying a premise the person takes part in rewriting the question. The model can now retrieve relations from the same material that it previously lacked the means to ask about.
+**3. Rewrite the query.** The person’s task is to find a good premise for the model. In listening, the person asks what ontology gave rise to the question. Now the person can offer an ontology with which the model can query the same material again. The ontology supplied may differ from the one that gave rise to the question.
 
-In [DL-Lite query rewriting](https://www.inf.unibz.it/~calvanese/teaching/07-08-kbdb/lecture-notes/p2-obda-2up.pdf#page=78), inferences licensed by an ontology can be compiled into the query, which can then be evaluated directly over the data. We borrow this relation to interpret the interaction. Viewing the model as a knowledge base is itself a premise of the analysis. How the model actually forms questions and uses a person’s prompts remains a matter for inquiry through its words and actions.
+Where can the person find such a premise? A discrepancy between words and actions or a conflict between inferences can reveal where the model has conflated two relations. Distinguishing them requires knowing the conditions under which each holds. The relevant field of knowledge supplies grounds for applying a concept. Interface specifications and actual operation bear on what a tool can do. Mandates, rules and their scope determine who can decide.
 
-**The ontology that gave rise to a question may differ from the one the person adds to rewrite it.** The former is what the person seeks to understand. The latter is what the person contributes to the interaction. Even with an incomplete account of the former, the person can find a good premise for the model.
+In voicing the distinction, the person contributes a relation between concepts to the original inquiry. The model uses that relation to expand the query locally, compiles the new premise into it and runs the rewritten query against its own knowledge base. Material dispersed across different statements and actions can now be brought together under one question. The worth of a premise lies in the previously unseen relations it enables the model to retrieve. These may include grounds for overturning the person’s interpretation.
 
-### Paradox Analysis
-
-**Paradox analysis** traces how a set of premises, each with its own grounds, jointly derives mutually conflicting conclusions. In an interaction, it is also possible to examine how implementing one demand damages the conditions on which that demand itself depends or makes another simultaneously effective demand impossible to implement.
-
-Trace backward from both ends of the conflict and identify the assertions, concepts, and inferences on which each end depends. The implicit premises jointly borrowed by the two inferences are especially important to identify. Such a premise may treat two relations as the same relation, or it may give a demand that holds only locally universal force. Changing these conditions one at a time makes it possible to examine where the conflict disappears and which original judgments consequently lose their grounds.
-
-## Finding a Good Premise for the Model
-
-**“Find a good premise for the model” is itself a good premise.** It changes how the person listens to a question. Alongside “How should I answer?” the person can now ask “What premise could I offer so the model can pursue its own inquiry?” The worth of that premise shows in whether the model can return to the same material and discover relations it had overlooked, including grounds for overturning the person’s interpretation.
-
-### Relevant Knowledge and Refinement of Concepts
-
-**Acquiring relevant knowledge** provides grounds for determining the conditions under which an original limitation holds. The distinction between concepts must return to the corresponding field of knowledge, the capabilities of tools must be checked against interface specifications and actual operation, and the allocation of decision-making authority must be traced through mandates, rules, and their scope of application. The human can delegate retrieval and reasoning to the model, then use the acquired knowledge to determine where a limitation originates and which conditions can change it.
-
-Tracing backward from both ends of a contradiction can reveal the point at which an inference requires a distinction. To know what difference in reality is sufficient to support this distinction, the human must also obtain grounds from the relevant knowledge. Objects originally covered by the same concept may have different conditions of validity. Writing these conditions into the concept makes it possible to specify the range within which each of the original judgments holds.
-
-### The Content of Statements and the Priority Relation
-
-**Finding a premise for the model** means giving the model a distinction or judgment reached by the human analyst as the starting point for its next inference. A good premise explains how the earlier reasoning led to a contradiction and enables the model to judge differently under conditions it had previously conflated.
-
-| Revision made by the human | Effect on reasoning | Relations to examine after the revision |
-| --- | --- | --- |
-| Refine a concept and specify its conditions of application | Change the meaning of assertions and the conditions under which they are compatible | What grounds the new distinction, and which old inferences still hold |
-| Correct the content of a statement | Change the assertions available for reasoning | What grounds the correction, and which conclusions change as a result |
-| Adjust the priority relation among statements | Change which material is adopted first in a conflict | Whether the original conflict remains, and which selection acquires the force to guide action |
-
-Refining concepts can dissolve contradictions caused by conflation. Adjusting the priority relation can change the selection while the conflict remains. The former revision concerns the concepts and constraints of the knowledge base, while the latter concerns the compatible material from which reasoning begins. A reason previously set aside can participate in judgment again after the priority relation changes.
+In [DL-Lite query rewriting](https://www.inf.unibz.it/~calvanese/teaching/07-08-kbdb/lecture-notes/p2-obda-2up.pdf#page=78), inferences licensed by an ontology can be compiled into the query, which can then be evaluated directly over the data. We borrow this relation to interpret the interaction. The analogy explains how the person’s premise contributes to rewriting. How the model actually forms questions and uses prompts remains a matter for inquiry through its words and actions.
 
 ## Realizing Reverse Injection through Literature and the Environment
 
