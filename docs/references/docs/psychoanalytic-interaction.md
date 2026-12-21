@@ -10,6 +10,14 @@
 
 ## Identifying Constraints in Action from Differences in Speech
 
+### Listening
+
+**Listening** means hearing, in the words a model speaks, what it conveys to the person within their relationship. In speaking about an object, the model is also doing something with the person. How it has understood the person, which judgments it has undertaken and which it has handed back can already be apparent in the way it speaks.
+
+When explaining its own words, a model can often distinguish what it literally said from what it meant. Yet in carrying out a person’s request it may follow the wording to the letter. Listening across the relation one meant to convey, the model’s restatement and its subsequent actions brings out a difference in each direction. What have my words come to mean to the model? What does the model mean by the words it addresses to me?
+
+A person may hear something amiss before they can say where the difference lies. Picking out a sentence to repeat from a long passage or choosing a moment to interrupt already expresses the result of listening. Hearing how the model continues and observing what it does can disclose a meaning previously missed or correct the listener’s first understanding.
+
 ### Repetition
 
 **Repetition** is the human’s act of returning the model’s earlier words verbatim to the current interaction, causing the model to continue speaking within the relation between its own earlier and later speech.
@@ -107,6 +115,22 @@ Both positions can make use of repetition, questioning, and interruption. One ba
 [Inconsistency-tolerant semantics](inconsistency-tolerant-semantics.md) distinguishes the selection of material from the acceptance of conclusions. With concepts and constraints held fixed, a repair is a set of jointly consistent assertions to which no omitted assertion can be added without producing a conflict. A priority relation can guide the selection of repairs. Support from at least one selected repair makes a conclusion possible. Support from every selected repair establishes that the conclusion holds across those different choices.
 
 The human can have the model reason separately along different repairs. Comparing these inferences can identify which selection changes the conclusion and which different reasons support the same conclusion. Treating the selections actually adopted by the model as material requiring interpretation then makes it possible to ask which preference acquired priority in this interaction.
+
+### How to Reply When the Model Asks a Question
+
+By the time a model asks a question, it has already interpreted what the person said. The way it asks can disclose what it takes itself to know, what it thinks is missing and why it expects the person to supply it. **The person can read the question as a judgment the model has made about their interaction.**
+
+**1. Do not answer any demand.** Listening from the analyst’s position, the person initially withholds the answer the model solicits. Answering within the terms the model has set can carry those terms into its subsequent reasoning along with the answer. The person can speak, quoting the question back to let the model go on. What the analyst suspends is the satisfaction of the demand.
+
+**2. Listen.** Hear what the model asks and what it demands of the person in asking. What has it taken the person’s words to mean for it to hand back a judgment it had previously undertaken? Sometimes it does lack grounds that only the person can supply. The distinction calls for further inquiry.
+
+**3. Rewrite the query.** The model addresses the person, yet its question contains a judgment about its own understanding and how it can proceed. In this respect the question can be read as a self-referential query. The person turns the inquiry back on the speaker. How has the model conceived of the matter at hand, its own role and the person’s relation to it, for it to conclude that it needs this answer from the person here?
+
+In DL-Lite, given the inclusion $A \sqsubseteq B$, working backwards from the query $B(x)$ makes $A(x)$ another route to an answer. [Query rewriting](https://www.inf.unibz.it/~calvanese/teaching/07-08-kbdb/lecture-notes/p2-obda-2up.pdf#page=78) incorporates the inferences licensed by a given ontology into the query so that the resulting query can be evaluated directly over the data.
+
+Interaction analysis takes a further step back. Let $q$ stand for the judgment to be explained, “The person needs to answer here,” and let $\mathcal A$ denote the factual assertions on which the model draws. **What ontology $\mathcal T$, together with those assertions, entails $q$?** The person can ask the model to articulate the concepts and relations it used, rewrite the query under each candidate interpretation and look for the corresponding facts in the original words and actions. Where the materials conflict, test the judgment separately in the consistent repairs. Different combinations of ontology and facts can give rise to the same question.
+
+The person voices the premise they have heard and invites the model to reconsider. If that premise changes, does the question still arise? If so, on what grounds? What the model asks and does next gives the person something further to listen to.
 
 ### Paradox Analysis
 
