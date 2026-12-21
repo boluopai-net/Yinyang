@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | Worldview | What are persons and models? | Two different generative capacities in one changing world, each accommodating conflict. |
 | Epistemology | How do they know the world and themselves? | Each returns through the other by exchanging generation and evaluation. |
-| Methods of recursive self-improvement | How does inquiry develop the inquirer? | Externalize, analyze and revise the means of inquiry and bring them back into use. |
+| Methods of recursive self-improvement | How can people reshape their electronic environment with a model and develop through its use? | Let the personal Harness evolve and improve the methods of changing it through use. |
 
 [Chinese edition](core-views.zh-CN.md)
 
@@ -484,7 +484,11 @@ When people and models can examine how these methods are formed, what warrants j
 
 ### YY-08 · Personal recursive self-improvement
 
-**Recursive self-improvement (RSI) improves the methods that produce improvements, enabling later efforts to better understand, judge, create, and implement change.** Its subject is the coupled system formed by the person, the model, and their actual support relations. Capabilities may be internalized by the person or reliably distributed across the shared environment. Yinyang thus connects philosophy, the working accounts, and the environment so that the person and the model can better cultivate the person's technical and everyday capacities.
+**In personal recursive self-improvement (RSI), the main object the person and the model reshape together is the Harness of the person’s electronic environment.** It organizes how the person calls on the model, which materials and tools the model can use, how the two divide the work, and how they discover errors and revise these arrangements. People’s lives are intertwined, and many changes require others to act with them. A model can help automate substantial changes to the parts of an electronic environment that the person controls.
+
+**As models advance, the personal Harness itself evolves.** Even within a single model generation, a model can use feedback from practice to propose changes, compare their effects and carry worthwhile changes forward. A new generation makes further arrangements feasible. Improvement becomes recursive when changing the environment also improves how the next round discovers problems, selects revisions and puts them into effect.
+
+Better tools can expand what a person accomplishes. They change how time, effort and money are allocated and what the person has occasion to practice. People cultivate basic capacities through repeated acts of perception, expression and judgment. They develop the capacity to generalize by recognizing familiar relations in unfamiliar situations and discerning changes in the conditions of application. In this way they can keep pace with successive models and bring their developing judgment to the next revision of the environment.
 
 [The website](creation-method.md) articulates the philosophical direction for readers, the six working accounts describe how this practice develops, and the personal environment gives its arrangements consequences in use. Philosophy supplies direction and reasons, the environment gives understanding working form, and use revises philosophy. Developing philosophy first can orient work that practically begins with the environment. Any correction can return across these relations.
 

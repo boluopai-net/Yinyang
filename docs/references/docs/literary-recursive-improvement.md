@@ -8,7 +8,17 @@ People borrow fire, create works, and change themselves through creation. Among 
 
 **A system composed of people and models can take joint activity itself as an object of understanding and transformation.** The reverse alignment discussed in [“Borrowing Fire and Cultivating Creative Capacity”](stealing-fire.md) provides a direction for human development; embodied participation and listening, speaking, reading, and writing provide entry points into activity; role reversal organizes joint judgment; trajectory retention provides grounds; reasoning organizes candidates; and the trinity connects description with implementation. These relations constitute a functional self-model of human–machine coupling, enabling the system to improve people’s technical and everyday capacities while also making the methods that produce these improvements objects of practice.
 
-Zhang, Yuan, and Zhang's paper on self-referential introspection makes introspection concrete through understanding one's own operation, simulation, evaluation, and directed modification [[8]](#source-8). Yinyang develops a simple version from this problem structure: the objects of improvement are the person's actual body and support relations, and the description of this practice. The model participates by helping the person understand, imagine alternatives, judge, and realize changes. Technical capacities, living capacities, and relationships with other people and the environment connect through the same practice.
+Zhang, Yuan and Zhang describe self-referential introspection in terms of understanding one’s operation, simulation, evaluation and directed modification [[8]](#source-8). Returning to individual lives, we must first ask which part of a shared life the person and model can directly change.
+
+## Evolution of the personal electronic environment
+
+**The main object a person continually reshapes with a model is the Harness of their electronic environment.** How a person lives depends on the body, habits, economic circumstances and relationships sustained with others. Even when one person changes their mind, the others have purposes and choices of their own. Changing shared arrangements often requires negotiation. Within the electronic environment they control, people can put a new division of work into practice, live with it and see what follows.
+
+Prompts, memory and Skills describe part of that division of work. Tools, interfaces and programs implement other parts. A model can read the provisions, use tools to rewrite a substantial portion of them and automate many comparisons and checks. **The Harness that organizes the model’s work becomes an object the model can help transform.**
+
+Evolution takes place across versions. The person and model develop alternative revisions of existing arrangements and select among them in light of consequences in use. Retained changes provide the starting point for further variation. One generation of models can participate in many such rounds. [Google’s account of Harness evolution](https://developers.googleblog.com/en/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/) and [DeepMind’s AutoHarness research](https://arxiv.org/abs/2603.03329) describe how feedback from execution can improve the programs organizing a model’s actions while its weights remain fixed. The person also judges how the changes affect their work and life and what is worth retaining.
+
+Evolution here concerns arrangements in the electronic environment that can vary, undergo selection and persist. Over the same period the person experiences practice, fatigue and recovery and develops capacities through activity. People can keep pace with successive models by integrating new tools into their environment and cultivating capacities transferable to the next generation of tools. This account of personal development makes no claim about the biological evolution of a population.
 
 ## Begin with self-reproduction: A, B, C, and two uses of a description
 
@@ -98,7 +108,7 @@ Reflexivity connects description with execution; recurrence lets that connection
 
 ## Body, generative description, and interpreter
 
-The unit of improvement in Yinyang is the person, the model, and the practical relationship between them. The body participates in life; description makes the relevant operations understandable and open to revision; interpretation and implementation enable modifications to enter subsequent activity. The same participant may perform all three functions, or they may be distributed across different parts of a shared practice.
+Understanding how a change to the Harness affects a person requires examining the person, the model and the actual relations of support together. The body participates in life; description makes the relevant operations understandable and open to revision; interpretation and implementation enable modifications to enter subsequent activity. The same participant may perform all three functions, or they may be distributed across different parts of a shared practice.
 
 | Function | What it bears in Yinyang | How it produces subsequent consequences |
 | --- | --- | --- |
@@ -266,7 +276,7 @@ Complexity is distributed across descriptions, interpreters, bodies, tools, and 
 
 ## Developing with a changing interpreter
 
-Advances in language models change what contributions a description can elicit. The same philosophical relationship may be unfolded by a more capable model and new tools into works previously difficult to realize. By recognizing this possibility, selecting and connecting capabilities, and rearranging collaboration, the person–model community turns external progress into its own working conditions.
+**Model iteration and the evolution of a personal Harness have rhythms of their own.** A new generation of models can arrive while a person’s environment remains unchanged. The environment can undergo many revisions between model generations. The two processes meet in use. A more capable model can draw previously infeasible work from the same description. Provisions once written to compensate for earlier limitations can in turn constrain the new model.
 
 This is one concrete form of reverse alignment. The person develops an understanding of how to create together with generative capacity; the model adjusts its contribution according to the personal description; and both reconsider who undertakes what. Work that previously needed item-by-item specification can gradually be entrusted to clearer purposes and relationships, giving the person's attention an opportunity to enter new perception, comparison, and creation.
 

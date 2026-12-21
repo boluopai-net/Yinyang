@@ -4,6 +4,10 @@
 
 As borrowed fire grows stronger, where should a finite person invest their time? [Personal recursive self-improvement](literary-recursive-improvement.md) makes the methods producing improvement themselves improvable; economic reality also calls for choosing which capabilities are worth developing. Learning takes time, bodies need practice, and tools need maintenance. Even a learnable capability competes with other uses of those resources: mastering it personally, accessing it through a model, or cultivating a complementary capability can produce different returns.
 
+**As the Harness in a person’s electronic environment evolves, the returns on a given investment change.** The work people can accomplish with tools can expand quickly. Sustaining that capability may shift time and money from personal execution to equipment, model services and maintenance. People can spend the energy they recover on rest or on practicing capacities they value. The new division of work may also reduce opportunities to practice other capacities.
+
+How basic capacities and the ability to generalize develop alongside stronger tools depends on what the new division of work lets people do repeatedly. When people perceive differences, form judgments, attempt to express them and use feedback from the model to examine their understanding, the practice can continue to serve them across generations of tools. An unfamiliar task reveals how much transfers when they recognize a familiar relation and notice which condition has changed.
+
 ## The body connects forms of understanding within one action
 
 Human embodied reasoning runs through vision, sound, touch, movement, emotion, memory, and language. Perception and action jointly organize multimodal experience: by changing their vantage point, trying out actions, and adjusting in response to feedback, participants can discover relations that were not initially apparent. The body’s ongoing encounters with the real world are a condition for this understanding to take shape.

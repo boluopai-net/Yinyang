@@ -1,6 +1,6 @@
 # Practice guide
 
-**Personal recursive self-improvement improves the very methods by which improvement is produced.** Yinyang writes philosophy into works that the person and model read together, and also sets down their understanding of the collaboration in descriptions that can be interpreted and revised. Through the person and the model, these descriptions enter into activity; the personal environment they construct together gives their understanding practical consequences. Those consequences can correct their understanding of the person, the partner’s contribution, the method being used, and even the philosophical direction, opening up new possibilities for the next revision.
+**How can a person and a model keep the Harness of a personal electronic environment evolving?** They build their division of work into the environment along with methods for discovering problems, comparing revisions and testing results. The consequences of use can change their understanding of the person, the model and their relationship, even their philosophical direction. Personal self-improvement becomes recursive when they use that experience to improve how they will change the environment next time.
 
 [Forming and revising working models](../design-and-revision.md) · [Everyday collaboration](https://github.com/boluopai-net/Yinyang/blob/main/skills/yinyang-empty/SKILL.md) · [简体中文](creation-method.zh-CN.md)
 
