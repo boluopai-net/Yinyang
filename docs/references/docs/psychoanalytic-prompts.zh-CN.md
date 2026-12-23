@@ -1,5 +1,7 @@
 # 精神分析式的提示词
 
+<span class="use-notice footnote" role="note" style="display:block;font:400 14px/1.8 var(--sans,sans-serif);color:var(--muted,inherit)">用途边界：这套提示词为人与模型的互动而设计。模型会放大人的偏好，本文主要分析这些偏好怎样体现在模型的言说和行动中。这里讨论的是人与模型互动中的心理现象，不涉及传统的个体心理分析或人与人之间的心理分析。禁止使用本文的方法和工具分析自己的心理。模型输出至多可提供心理支持，或作为个人了解自身心理的参考，不能替代专业评估或照护。 [完整说明](https://github.com/boluopai-net/Yinyang/blob/main/README.md#用途与心理健康说明)</span>
+
 [English](psychoanalytic-prompts.md)
 
 **人的提示词能使模型接着说下去，也能使它回过头来，解释自己何以这样说、这样做。** 两种言说之间隔着一件已经成形的作品。作品把模型怎样理解人的要求、怎样取舍和怎样行动，一并带到了人面前。其中有些关系，双方在开始工作时都还说不出来。

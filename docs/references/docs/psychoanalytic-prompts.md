@@ -1,5 +1,7 @@
 # Psychoanalytic Prompting
 
+<span class="use-notice footnote" role="note" style="display:block;font:400 14px/1.8 var(--sans,sans-serif);color:var(--muted,inherit)">Scope of use: These prompts are designed for interaction between people and models. A model can amplify a person’s preferences. This essay focuses on how those preferences find expression in the model’s words and actions. It addresses the psychology of human–model interaction and does not offer traditional psychological analysis of individuals or relationships between people. Do not use these methods or tools to analyze your own psyche. Model responses can at most offer psychological support or a reference for personal reflection. They cannot replace professional assessment or care. [Full notice](https://github.com/boluopai-net/Yinyang/blob/main/README.en.md#intended-use-and-mental-health)</span>
+
 [简体中文](psychoanalytic-prompts.zh-CN.md)
 
 **A person’s prompt can make a model continue speaking, or make it turn back and explain why it spoke and acted as it did.** Between the two kinds of speech lies a work that has already taken shape. The work brings before the person how the model understood the person’s request, what it chose, and how it acted. Some of these relations were still inexpressible to both parties when they began working.
