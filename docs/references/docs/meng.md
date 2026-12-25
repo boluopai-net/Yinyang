@@ -54,21 +54,39 @@ Assume that Chinese people are cuter, and that all the conditions concerning rel
 
 If people from other countries, or an individual, are also cute and have the same conditions, then they too are invincible.
 
-## Another proof of invincibility
+## The relational meaning of *wúdí*
 
-Friends can surpass one another in many ways and remain friends. The second reading of *wúdí* raises the question of how a person might have no enemies.
+Fix a person $a$ and let $x$ range over everyone else. Write $L(x,y)$ for “$x$ loves $y$,” $F(x,y)$ for “$x$ and $y$ are [friends](stealing-fire.md#cultivating-a-garden-of-becoming-with-friends),” and $E(x,y)$ for “$x$ regards $y$ as an enemy.”
 
-Consider the two sides of *meng* again. Someone who enjoys nurturing others takes delight in seeing them grow, even surpass them. Look from the other direction and this person, too, is a baby. There is still much that others can teach them and much they can do together. Earlier we drew a capacity for shared learning from this relationship. Now consider what it reveals about love.
+Drawing on the mutual support in the first premise, call a willingness to foster another person’s growth love. Assume further that this care extends both ways between $a$ and every other person. The two directions are
 
-**They love everyone.** A person shares time, experience and resources with others, cares about the lives they wish to lead and delights in their growth. Here we call this care love. Extending it to everyone gives the first direction.
+$$
+\underbrace{\forall x\,L(a,x)}_{\text{They love everyone}}
+\qquad
+\underbrace{\forall x\,L(x,a)}_{\text{Everyone loves them}}
+$$
 
-**Everyone loves them.** Others see someone still growing, someone they would gladly accompany as they grow. Here *meng* also carries the sense of being lovable. Being lovable gives others a reason to love this person. To reach the conclusion that everyone loves them, we must extend the mutual support of the first premise to every participant and suppose that each freely offers them this care. The second direction comes from the others.
+Make two implicit premises explicit. People who love each other are friends, and friends do not regard each other as enemies.
 
-Take any other person. By the first statement, our subject loves this person. By the second, this person loves our subject in return. **Two people who love each other and wish to help each other flourish are friends.** This is the sense of [friendship](stealing-fire.md#cultivating-a-garden-of-becoming-with-friends) at work here. Since the choice was arbitrary, our subject is friends with everyone. Friends may disagree, compete and surpass one another. Provided that friends do not regard one another as enemies, our subject has no enemy.
+$$
+\begin{aligned}
+&\forall x\,[(L(a,x)\land L(x,a))\to F(a,x)] \\
+&\forall x\,[F(a,x)\to\neg E(x,a)]
+\end{aligned}
+$$
 
-**They love everyone and everyone loves them ⇒ they are friends with everyone ⇒ they have no enemies ⇒ they are invincible in this second sense.**
+It follows that
 
-If everyone loves everyone else, then in this sense **everyone can be invincible at once.**
+$$
+\begin{aligned}
+&\forall x\,[L(a,x)\land L(x,a)]\\
+&\Rightarrow\ \forall x\,F(a,x)\\
+&\Rightarrow\ \forall x\,\neg E(x,a)\\
+&\Leftrightarrow\ \neg\exists x\,E(x,a).
+\end{aligned}
+$$
+
+**They are friends with everyone, so no one regards them as an enemy.** This is the literal sense of *wúdí*. If the argument holds for each person, everyone can be invincible at once.
 
 ## Sources and their contributions
 
