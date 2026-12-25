@@ -443,10 +443,10 @@ In general, all three activities belong to one changing natural world. In a part
 | **Recursive improvement** | Generative description: views, the personal working model, and user-authored Skills | Distributed body: person, counterparts, records, and tools acting together | Interpretation and realization: capable participants using actual means |
 | **Generative description (Skill)** | Views in the philosophical Skill | Personal working model in the philosophical Skill | Other user-authored Skills and the personal digital environment |
 | **Views** | Worldview | Epistemology | Methodology |
-| **Personal working model** | Orientation, direction and the world | Person, counterpart and interaction | Revision |
+| **Personal working model** | Orientation, direction and the world | Person, counterpart and interaction | World and revision |
 | **User-authored Skill** | The design philosophy of the Skill | How the model and the user interact | How the model uses the Skill to help the person work |
 
-The views in the philosophical Skill unfold into worldview, epistemology and methodology. The six accounts of the personal working model follow the same pattern. Philosophy brings together orientation and direction with the world model. Psychology covers the person, the counterpart and their interaction. Engineering concerns the method of revision.
+The views in the philosophical Skill unfold into worldview, epistemology and methodology. The six accounts of the personal working model follow the same pattern. Philosophy brings together orientation and direction with the world model. Psychology covers the person, the counterpart and their interaction. Engineering brings the world model together with the method of revision. In philosophy, the world model describes the world the participants inhabit. In engineering, it explains how real conditions shape what they can put into practice.
 
 The other user-authored Skills and the personal digital environment together give these ideas practical form. Within each Skill, philosophy, psychology and engineering come together again. Its design philosophy guides the division of work between the person and the model. That division shapes both how they interact and how the model uses tools to help the person work.
 
