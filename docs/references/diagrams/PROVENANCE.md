@@ -16,8 +16,9 @@ express combined contributions. The two displayed positions are moments in a
 journey. Regenerate both editions together and inspect their readable labels,
 characters, and return paths. This illustration supplements the existing comic.
 
-The article-local `taiji.svg` is a conventional black-and-white symbol authored
-directly as accessible SVG. Its two opposite-color dots illustrate the
+The article-local `taiji.svg` shows two orientations of a conventional symbol
+drawn directly in SVG. A half turn carries each eye to the other position.
+The contrasting eyes illustrate the
 body/role and eye/actual-participant reading developed in
 `../docs/yinyang-and-taiji.md`; the geometric symbol does not establish that
 interpretation. Both reader editions embed the same language-neutral figure.

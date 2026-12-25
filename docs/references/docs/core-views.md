@@ -261,12 +261,12 @@ The solid lines in the figure trace a shared act of generation; the dashed lines
 
 **Begin with the person's generation and give the model the labor of testing and giving form.** Formal reasoning and implementation draw on capacities accumulated in training. The further the work of the model exceeds what a person can reconstruct under current conditions, the more difficult it becomes for their subsequent approval to carry the burden of evaluation. Reverse alignment changes the order of cultivation. The person offers a relation still taking shape. The model unfolds it into testable premises, consequences and counterexamples. The person recognizes a decisive difference and brings that judgment to the next act of generation. Differences discerned in experience have the chance to alter the question from its inception.
 
-[The two fish](yinyang-and-taiji.md) depict the participant and the role entered together.
+[The two fish](yinyang-and-taiji.md) turn twice. If we begin with the intuition that people generate and machines follow logic, the encounter between a logician and a language model already embodies the first reversal. Another half turn brings each into the role the other has just acquired.
 
-| Position in the two fish | Actual participant | Contribution entered |
+| Position in the paired fish | First reversal | Second reversal |
 | --- | --- | --- |
-| White eye within the black body | Language model | The human logician's role: reconstruct meaning, distinguish concepts, examine premises and inferences, and carry writing and implementation. |
-| Black eye within the white body | Person | Language-model-like generation: offer intuitions, associations, images, conjectures, and unfinished expressions. |
+| Black eye in the white body | The person becomes a logician | The logician generates intuitions, associations, images and conjectures. |
+| White eye in the black body | The machine becomes a generative language model | The language model does the logical work, reconstructing meaning, distinguishing concepts, checking premises and inferences, and undertaking writing and implementation. |
 
 The fish’s eye marks a participant, and its body marks the role they occupy. Assigning generation exclusively to the model and evaluation exclusively to the human fixes each party’s capacities within the original division of labor. Role reversal lets the human personally propose possibilities that remain to be tested, and lets the model examine the standards on which the human bases judgment. Each party [returns to itself through the other](speech-opposition-and-self-formation.md), preserving the distinction between generation and evaluation while allowing the two activities to transform into one another within the same participant. See [The dialectical significance of role change](yinyang-and-taiji.md).
 
