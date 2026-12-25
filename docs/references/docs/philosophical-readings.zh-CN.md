@@ -28,7 +28,7 @@
 仍有解释分歧。阴阳把火一元论用于计算本体，以火表达生成与转化，并通过对象、
 事件、状态与关系构造过程表征。[世界、过程与表达](world-and-expression.zh-CN.md#物理基础与计算抽象)
 将这项理解接到自然主义、共同的物理实现与计算表征；B30 并未确立现代物理理论。
-[次协调逻辑](https://plato.stanford.edu/entries/logic-paraconsistent/)
+[弗协调逻辑](https://plato.stanford.edu/entries/logic-paraconsistent/)
 解释非爆炸推论及其与真矛盾论的区别：容纳不一致信息不必承认矛盾为真。
 
 ## 怀特海：过程、关系与抽象的限度
