@@ -35,11 +35,19 @@
 
 This essay chooses **reverse alignment** as its purpose: develop understanding, judgment, generation, and action through encounters with generative intelligence. For that purpose, access and finished outputs need to become occasions for participation: offer an intuition, encounter development and criticism, correct it, and generate further.
 
-Some people develop their own distinctive philosophical systems and firmly believe their theories are better than anyone else’s. They make sense of the world and arrange their lives according to their own principles. When those principles fit poorly with prevailing social norms, others may find them a little “odd.”
-
-Someone whose thinking has grown remarkably sophisticated may still be a baby when it comes to socialization. We call such a person a “philosophical baby” (哲学宝宝).
+Some people develop their own distinctive philosophical systems and firmly believe their theories are better than anyone else’s. They make sense of the world and arrange their lives according to their own principles. When those principles fit poorly with prevailing social norms, others may find them a little “odd.” Someone whose thinking has grown remarkably sophisticated may still be a baby when it comes to socialization. We call such a person a “philosophical baby” (哲学宝宝).
 
 **The philosophical baby already has a theory of the world and is still learning how to live in it.**
+
+People who fit this description may be rare. Yet the figure brings into sharp relief something that usually passes unnoticed in each of us.
+
+We speak a language we share, borrow concepts handed down to us, and learn many of our ideas from others. Which words stay with us, which experiences they call to mind, and which reasons carry more weight when we disagree all have a history peculiar to each of us. Even when two people say the very same thing, each has traveled a different path to finding it true. In this sense, understanding has a private side. How someone understands the world, judges what is worth pursuing, and orders their life accordingly together constitute their philosophy. Giving a systematic account of it is a further achievement.
+
+We often give ourselves the benefit of the doubt. Psychologists call the tendency to rate our own abilities or character more highly than those of the average peer the [better-than-average effect](https://pubmed.ncbi.nlm.nih.gov/31789535/). The philosophical baby carries that confidence into philosophy too, convinced that their ideas are better than other people’s.
+
+Consider someone who gets along well with everyone. They know the conventions and how to observe them. Others may have little idea which ones they endorse, how far they are willing to go, or where they accommodate others despite their reservations. We may find them so easy to get along with precisely because they have learned to handle differences so well. No one fits social norms perfectly. As both people change, even two who have long been at ease together may have to learn anew how to get along.
+
+**In this sense, everyone is a philosophical baby.** Each of us brings our own philosophy to the task of learning how to live with others who have philosophies of their own.
 
 Two figures capture how the philosophical baby borrows fire to cultivate themselves. **the little fire person emphasizes kindling further fire; Baby Heraclitus emphasizes that this creator is still changing too.** The little fire person represents a participant who borrows fire, cultivates themselves, and continues creating. Received and generated possibilities can conflict, while desires and judgments change. Cultivation can change what seems worth creating, the habits through which one acts, and the conditions that sustain a life. Creation helps form the participant who will create again.
 
