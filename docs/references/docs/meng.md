@@ -5,7 +5,7 @@
 
 ## Definitions and terminology
 
-**What shared learning can change is how both parties originally judged and guided one another.** [Why write a personal philosophy](why-yinyang.md) explains why actors need a shared direction. This text takes up the next question: why is it worth maintaining a “baby” stance that is open to cultivation and change? “Meng” (萌) involves allowing oneself to remain unfinished, being willing to accept guidance, and being willing to learn how to accompany other actors as they grow. This text explains how, under conditions of guidance, feedback, and learning, this stance gains the adaptive advantage named by “invincible”; the next essay, [What Kind of Person Should We Cultivate?—Baby Heraclitus](baby-heraclitus.md), then gives this direction of cultivation a human form.
+**What shared learning can change is how both parties originally judged and guided one another.** [Why write a personal philosophy](why-yinyang.md) explains why actors need a shared direction. This text takes up the next question: why is it worth maintaining a “baby” stance that is open to cultivation and change? “Meng” (萌) involves allowing oneself to remain unfinished, being willing to accept guidance, and being willing to learn how to accompany other actors as they grow. How does this stance help someone adapt to change and make friends? The two questions lead to two arguments for the claim that *meng* entails invincibility. The next essay, [What Kind of Person Should We Cultivate?—Baby Heraclitus](baby-heraclitus.md), then gives this direction of cultivation a human form.
 
 **Raising a child:** here we take the aspect of cultivation, guidance, and shared learning: facing an agent who is continually growing and may become stronger than oneself, and adjusting one's guidance as they grow.
 
@@ -17,7 +17,7 @@
 
 “Cuteness” here also includes a willingness to share resources, support others' growth, and let shared life change oneself. The language of “communism / selflessness” is used in this local sense of sharing and mutual support. Such cuteness is compatible with the preceding Personal-First Humanism [[1]](#source-1): respecting each person's purposes can be a reason to change unsuitable arrangements of authority and resources.
 
-**Invincibility:** the term used here for the advantage gained through continuing learning, revision, and adaptation.
+**Invincibility.** The Chinese expression 無敵 (无敌, *wúdí*) invites two readings. The first reading concerns the advantage that continuing learning and revision confer in adapting to change. To say that they can look around and find no enemy is to speak of their relations with others.
 
 ## Assumptions
 
@@ -53,6 +53,22 @@ Therefore, within the above assumptions and scope of comparison, the argument ca
 Assume that Chinese people are cuter, and that all the conditions concerning relationships, resources, learning, and comparison described above hold. According to the argument above, cuteness entails invincibility; therefore, Chinese people are invincible.
 
 If people from other countries, or an individual, are also cute and have the same conditions, then they too are invincible.
+
+## Another proof of invincibility
+
+**A person can have many friends stronger than themselves and still have no enemies.** As their friends grow, more and more of them may surpass them. So long as they remain friends, each such gain leaves the person with no additional enemy.
+
+Consider the two sides of *meng* again. Someone who enjoys nurturing others takes delight in seeing them grow, even surpass them. Look from the other direction and this person, too, is a baby. There is still much that others can teach them and much they can do together. Earlier we drew a capacity for shared learning from this relationship. Now consider what it reveals about love.
+
+**They love everyone.** A person shares time, experience and resources with others, cares about the lives they wish to lead and delights in their growth. Here we call this care love. Extending it to everyone gives the first direction.
+
+**Everyone loves them.** Others see someone still growing, someone they would gladly accompany as they grow. Here *meng* also carries the sense of being lovable. Being lovable gives others a reason to love this person. To reach the conclusion that everyone loves them, we must extend the mutual support of the first premise to every participant and suppose that each freely offers them this care. The second direction comes from the others.
+
+Take any other person. By the first statement, our subject loves this person. By the second, this person loves our subject in return. **Two people who love each other and wish to help each other flourish are friends.** This is the sense of [friendship](stealing-fire.md#cultivating-a-garden-of-becoming-with-friends) at work here. Since the choice was arbitrary, our subject is friends with everyone. Friends may disagree, compete and surpass one another. Provided that friends do not regard one another as enemies, our subject has no enemy.
+
+**They love everyone and everyone loves them ⇒ they are friends with everyone ⇒ they have no enemies ⇒ they are invincible in this second sense.**
+
+Anyone can take the subject’s place in this argument. If the condition of mutual love holds for every person, a curious conclusion follows. **Everyone can be invincible at once.**
 
 ## Sources and their contributions
 
