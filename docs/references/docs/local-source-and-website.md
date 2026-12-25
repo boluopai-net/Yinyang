@@ -148,9 +148,10 @@ For a person, these activities can converge in a concrete practice: write their 
 | **Lacan’s three registers** | Real | Imaginary | Symbolic |
 | **Christian imagery** | Father | Son | Holy Spirit |
 | **Recursive improvement** | Generative description: views, the personal working model, and user-authored Skills | Distributed embodiment: the person acting with counterparts, records, and tools | Interpretation and realization: capable participants using actual means |
-| **Generative description (Skill)** | Views in the philosophical Skill | Personal working model in the philosophical Skill | User-authored Skills |
+| **Generative description (Skill)** | Views in the philosophical Skill | Personal working model in the philosophical Skill | Other user-authored Skills and the personal digital environment |
 | **Views** | Worldview | Epistemology | Methodology |
 | **Personal working model** | Orientation, direction and the world | Person, counterpart and interaction | Revision |
+| **User-authored Skill** | The design philosophy of the Skill | How the model and the user interact | How the model uses the Skill to help the person work |
 
 **How should this table be read?** Row headings name the perspectives. Column headings name philosophy, psychology and engineering. Read across to see how the three contributions work together and down to follow one contribution through its different forms. People and models can move among all three positions.
 
@@ -165,6 +166,7 @@ For a person, these activities can converge in a concrete practice: write their 
 9. **Generative description (Skill).** The views give grounds for judgment. The personal working model explains to whom and under what circumstances those grounds matter. User-authored Skills describe the resulting practices so the model can apply and revise them in the person’s digital environment.
 10. **Views.** The views in the preceding row unfold into the three parts of the Core Views. Worldview describes the world people and models share. Epistemology asks how each comes to know itself through the other. Methodology considers how they can improve that inquiry.
 11. **Personal working model.** Orientation and direction explain the aims and reasons for joint activity. The world model describes the conditions both participants face. The models of the person and the counterpart describe how each participates. The interaction model explains how each contribution changes what the other does. The revision method describes how both participants revise these accounts in light of new experience and actual consequences.
+12. **User-authored Skill.** The design philosophy explains why a Skill organizes work as it does. That design shapes when the model seeks the user’s judgment and how it returns results so the user can change what happens next. Guided by the Skill, the model uses tools and materials in the personal digital environment to put their judgments into practice.
 
 **Philosophy—focusing on worldview and ontology** first asks what kind of world people face, and how things exist, persist, and change. In a broad sense, a worldview includes an understanding of modes of existence; ontology further articulates the commitments involved. Physics and mathematics can also enter here: the status of physical reality, how mathematical objects exist, and how mathematical descriptions concern reality can all become philosophical questions. The author’s naïve naturalism and process ontology provide the answers adopted here for now; the preceding [six connected dimensions and practice](personal-first-humanism.md#six-connected-dimensions) retains the full set of relationships among truth, knowledge, value, and method.
 
