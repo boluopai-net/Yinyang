@@ -6,7 +6,9 @@
 
 A finite life spent pursuing an ever-expanding Sun can be consumed by the pursuit. Model companies, researchers, and the wider collective continue developing capability and making capabilities available; a person can borrow it without repeating the whole acquisition. If they choose to cultivate understanding, judgment, generation, and action, the next step is to bring that fire into practice: offer an intuition, let the model develop it, encounter criticism and correction, and generate further. [Borrowing fire and cultivating creative capacity](stealing-fire.md) develops this argument.
 
-After borrowing fire, cultivating oneself with it means bringing available generativity into one's own continuing generation: taking what one reads into understanding, expressing an intuition, changing a judgment through criticism, attempts, and feedback, and proposing new possibilities. The person already understands and acts; this cultivation gives their existing participation new capacities and a distinctive form. We express this developing participant through a character:
+A philosophical baby tells a model what they think and asks it to follow the argument through. As they read, they discover that their own reasoning seems to lead to a conclusion they cannot accept. Which step did the model supply? Which had they taken for granted all along without ever putting it into words?
+
+They can also live by their philosophy. How others respond and how they themselves feel may change their understanding of the original question. They use the borrowed fire both to develop their philosophy and to cultivate the person who formulates it and lives by it. We call this philosophical baby, continually in the making, Baby Heraclitus.
 
 **User ≈ embodied language model ≈ Baby Heraclitus.**
 

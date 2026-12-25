@@ -5,7 +5,11 @@
 
 ## Definitions and terminology
 
-**What shared learning can change is how both parties originally judged and guided one another.** [Why write a personal philosophy](why-yinyang.md) explains why actors need a shared direction. This text takes up the next question: why is it worth maintaining a “baby” stance that is open to cultivation and change? “Meng” (萌) involves allowing oneself to remain unfinished, being willing to accept guidance, and being willing to learn how to accompany other actors as they grow. How does this stance help someone adapt to change and make friends? The two questions lead to two arguments for the claim that *meng* entails invincibility. The next essay, [What Kind of Person Should We Cultivate?—Baby Heraclitus](baby-heraclitus.md), then gives this direction of cultivation a human form.
+**Shared learning can change how both parties judge and guide one another.** [Why write a personal philosophy](why-yinyang.md) explains why people need a shared direction. Why, then, is it worth staying *meng* (萌) as a philosophical baby?
+
+A philosophical baby can draw on their own philosophy to explain why others fail to understand them. But what grounds do they have for thinking they already understand others? By hearing someone out and allowing the answer to change an earlier judgment, they give that person a chance to guide them.
+
+To stay *meng* is to allow oneself to remain unfinished, to welcome guidance and to learn how to accompany others as they grow. How does this stance help someone adapt to change and make friends? The two questions lead to two arguments for the claim that *meng* entails invincibility. The next essay, [What Kind of Person Should We Cultivate?—Baby Heraclitus](baby-heraclitus.md), then gives this direction of cultivation a human form.
 
 **Raising a child:** here we take the aspect of cultivation, guidance, and shared learning: facing an agent who is continually growing and may become stronger than oneself, and adjusting one's guidance as they grow.
 
