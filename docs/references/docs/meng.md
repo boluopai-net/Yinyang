@@ -17,7 +17,7 @@
 
 “Cuteness” here also includes a willingness to share resources, support others' growth, and let shared life change oneself. The language of “communism / selflessness” is used in this local sense of sharing and mutual support. Such cuteness is compatible with the preceding Personal-First Humanism [[1]](#source-1): respecting each person's purposes can be a reason to change unsuitable arrangements of authority and resources.
 
-**Invincibility.** The Chinese expression 無敵 (无敌, *wúdí*) invites two readings. The first reading concerns the advantage that continuing learning and revision confer in adapting to change. To say that they can look around and find no enemy is to speak of their relations with others.
+**Invincibility.** The Chinese word 无敌 (*wúdí*) has two readings here. In the first, advantages in reasoning and adaptation accumulate over time, and a person develops strong abilities in both. In the second, a person has no enemies.
 
 ## Assumptions
 
@@ -56,7 +56,7 @@ If people from other countries, or an individual, are also cute and have the sam
 
 ## Another proof of invincibility
 
-**A person can have many friends stronger than themselves and still have no enemies.** As their friends grow, more and more of them may surpass them. So long as they remain friends, each such gain leaves the person with no additional enemy.
+Friends can surpass one another in many ways and remain friends. The second reading of *wúdí* raises the question of how a person might have no enemies.
 
 Consider the two sides of *meng* again. Someone who enjoys nurturing others takes delight in seeing them grow, even surpass them. Look from the other direction and this person, too, is a baby. There is still much that others can teach them and much they can do together. Earlier we drew a capacity for shared learning from this relationship. Now consider what it reveals about love.
 
@@ -68,7 +68,7 @@ Take any other person. By the first statement, our subject loves this person. By
 
 **They love everyone and everyone loves them ⇒ they are friends with everyone ⇒ they have no enemies ⇒ they are invincible in this second sense.**
 
-Anyone can take the subject’s place in this argument. If the condition of mutual love holds for every person, a curious conclusion follows. **Everyone can be invincible at once.**
+If everyone loves everyone else, then in this sense **everyone can be invincible at once.**
 
 ## Sources and their contributions
 
