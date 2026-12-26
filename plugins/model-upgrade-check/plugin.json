@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "model-upgrade-check",
-  "version": "1.0.7",
+  "version": "1.0.8",
   "description": "<用户自制> 模型升级检查：按实际用途核对模型、推理档位与消费者。 Reconcile available models, purpose-specific selections, and actual consumers.",
   "author": {
     "name": "boluopai",

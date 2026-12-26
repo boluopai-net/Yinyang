@@ -6,6 +6,18 @@ user-invocable: false
 
 # browser-relay
 
+## Philosophy
+
+Choose the browser route that fits the task's controls and session requirements.
+Preserve the order of dependent actions and use parallel pages for independent work.
+
+## Psychology
+
+Use the intended session and exact task page. Verify the result there and
+close the page you created when the task finishes.
+
+## Engineering
+
 Prefer [Ego Lite](https://github.com/citrolabs/ego-lite) for routine browser
 work on a supported host. Its `ego-browser` API supports structured page
 controls, screenshots and input, and direct CDP. Batch related actions and,
@@ -15,9 +27,6 @@ TaskSpace. Keep dependent steps on a page in order.
 When Chrome is required, use the [Web Access](https://github.com/eze-is/web-access)
 CDP proxy with the intended, authorized session. Use page structure for identifiable controls and visual
 interaction for steps that depend on what is visible.
-
-Use the intended session and exact task page. Verify the result there and
-close the page you created when the task finishes.
 
 For the tool relationships and examples, see the [introduction](README.md) or
 the [Chinese introduction](README.zh-CN.md).

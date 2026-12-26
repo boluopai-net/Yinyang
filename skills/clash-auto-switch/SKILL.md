@@ -6,9 +6,18 @@ user-invocable: false
 
 # clash-auto-switch
 
-Deliberate node/mode choice and bounded DNS-cache recovery have different authority. Before a model-initiated Clash change, read [Network's authorization boundary](../network/SKILL.md). A network incident can authorize repair; an unrelated download failure does not authorize mode/DNS/TUN changes. Scripts do not grant permission.
+## Philosophy
 
-## Recipient and actual implementation
+Deliberate node/mode choice and bounded DNS-cache recovery have different authority.
+Mode transitions preserve a recovery path for the coupled proxy, DNS, and TUN state.
+
+## Psychology
+
+Before a model-initiated Clash change, read [Network's authorization boundary](../network/SKILL.md). A network incident can authorize repair; an unrelated download failure does not authorize mode/DNS/TUN changes. Scripts do not grant permission.
+
+## Engineering
+
+### Recipient and actual implementation
 
 Download this entire package plus [Network](../network/README.md). Python 3.12+, macOS system utilities and Clash Verge Rev/Mihomo are required; controller bridge/relay also needs recipient-installed socat. No subscription, global Script/Merge policy, account, embedded controller credential or personal default selector is included.
 
@@ -18,13 +27,13 @@ Controller discovery prefers a validated Unix socket belonging to the configured
 
 Node failure first tries the same region, then declared fallback regions/exclusions and group constraints. Preserve the original TUN-aware probes, bounded concurrency, region health and cross-subscription candidate method. Use explicit --once for one cycle and --dry-run for inspection. Watching nodes is a separate authorized operation, not an installation default. Direct-group enforcement is optional and uses only recipient-declared direct_groups. Mode changes require coherent recovery, not a node scan's opportunistic TUN toggle.
 
-## Mode and DNS transaction
+### Mode and DNS transaction
 
 mode tun|system|sys|status retains the original coupled transition: persisted Verge preferences, primary physical-service proxies/DNS, active controller TUN and guard intent. For TUN, verify configured fake-IP/utun route and resolver before changing only the service backing the physical default route. Snapshot its exact prior DNS, not a guessed DHCP setting. For system mode, restore that snapshot before disabling TUN and remove it only after convergence. Missing recovery for managed DNS fails closed.
 
 Capture immediate DNS/proxies, original recovery snapshot, Verge preferences, guard intent and controller state before transition. Failure restores captured state in dependency order; incomplete recovery retains its checkpoint. Preserve subscription/profile identity and selectors. Never rewrite subscription payloads or global Script/Merge to perform a mode transition. Mutating node/mode entrypoints require a real configured shared mutex; Network includes the compatible executable.
 
-## Guard and privileged service
+### Guard and privileged service
 
 guard check|run|status|self-test [--json] preserves the original DNS-only reflex. It observes effective generated DNS, controller TUN/auto-route/gVisor/hijack, actual fake-IP route and configured HTTPS transport. Invalid fake IP is dns_stalled; a valid fake IP routed outside utun is a non-mutating tun_down fault. Any HTTP response establishes transport, not authenticated application usability.
 
@@ -36,11 +45,11 @@ Set desired_mode to the recipient's actual intended mode; existing mode-state ov
 
 Copying this method does not install Clash, socat, administrator authority, a root-owned modern Python runtime or a shared publication owner. Missing dependencies are real bootstrap boundaries. Do not weaken privileged ownership checks to make installation pass. [Chezmoi](../chezmoi/README.md) can persist resources through the recipient's verified owner.
 
-## Evidence and completion
+### Evidence and completion
 
 Use help/check-config, self-test and disposable controller/DNS fixtures for candidate validation. Self-test mocks DNS resets and local controller/HTTP responses; it is not live recovery evidence. setup preview does not prove service registration. Live acceptance requires installed command, launchctl/runtime state where relevant, exact service DNS/proxy restoration, active core route/TUN and an affected request, with preservation/recovery checks appropriate to the change.
 
-### Configuration
+#### Configuration
 
 ```json
 {

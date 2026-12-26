@@ -5,6 +5,8 @@ description: "<用户自制> 个人环境设计：统筹提示词、Skill、MCP�
 
 # personal-environment-design
 
+## Philosophy
+
 Make the environment a coherent place for the person and model to work together.
 Its visible surfaces should support understanding and action; its instructions,
 tools, connections, and services should supply the needed capabilities with
@@ -18,6 +20,21 @@ automation, and local or cloud services. Ordinary use of an already configured
 tool does not require another environment-design exercise. Keep the scope at
 the requested change and its necessary dependencies; a small configuration
 change does not authorize a whole-environment rebuild.
+
+Let a consequential mismatch also improve the method that produced the change.
+An overlooked return point may call for a better account of the activity; an
+unusable candidate may change how alternatives are generated; a successful
+operation that misses the purpose may change acceptance. Carry the supported
+correction to its existing method owner and use it in later work. Preserve the
+expectation, observed result, and reason in the task or project's existing
+records when they help that return. Judge improvement of the method through
+subsequent work, with model, tool, and participation changes kept visible.
+
+The [design basis](references/design-basis.md) explains the reusable distinctions
+and scope of this public adaptation. It is supporting rationale rather than a
+second operating procedure.
+
+## Psychology
 
 The person and model both generate, judge, and revise. The model carries the
 discovery, integration, implementation, and maintenance it can resolve; the
@@ -34,7 +51,21 @@ making the expected difference available for comparison with actual use.
 Choose the representation for the uncertainty it resolves and work through the
 real path early, so its results can guide the next change.
 
-## Understand the connected environment
+Show the user the resulting capability, meaningful choices, verification, and
+any remaining required difference.
+
+The overall task owner retains integration and completion while specialists
+carry their contributions. A specialist handoff is progress when more work is
+needed for the user's outcome. A requested exploration may finish with grounded
+options; an implementation request continues through delivery and readback.
+
+## Engineering
+
+This package provides methods, not installed integrations or access. Do not
+assume the author's desktop, browser profile, credential store, companion Skills,
+private history, or service stack exists in the recipient's environment.
+
+### Understand the connected environment
 
 Start with what the person or model needs to accomplish and what the current
 environment already provides. Trace the relevant path from instruction or user
@@ -63,7 +94,7 @@ owners. Decide from current evidence rather than treating installed state as the
 desired design. A short explanation and coherent patch can be sufficient; this
 entrypoint adds no separate Plan, approval gate, registry, or scheduler.
 
-## Compose the needed capabilities
+### Compose the needed capabilities
 
 Read only the resources and specialists relevant to the actual change. Discover
 what is actually available before selecting a companion method or tool; the
@@ -86,7 +117,7 @@ account, host, project, and consumer. Preserve deliberate disabled components
 and host-specific differences. Installing one component does not authorize
 enabling unrelated capabilities or copying private material to another service.
 
-## Realize and verify the whole affected path
+### Realize and verify the whole affected path
 
 Carry the change through the relevant specialists and publication owners to
 actual use. For an instruction change, check discovery and readable content;
@@ -99,27 +130,4 @@ package installation, or healthy process alone does not prove the intended resul
 After replacement works, retire displaced registrations, startup entries,
 bridges, or configuration that no current consumer needs. Preserve useful data,
 sessions, and recovery evidence under their actual owners. Keep maintenance
-knowledge with the affected project; show the user the resulting capability,
-meaningful choices, verification, and any remaining required difference.
-
-Let a consequential mismatch also improve the method that produced the change.
-An overlooked return point may call for a better account of the activity; an
-unusable candidate may change how alternatives are generated; a successful
-operation that misses the purpose may change acceptance. Carry the supported
-correction to its existing method owner and use it in later work. Preserve the
-expectation, observed result, and reason in the task or project's existing
-records when they help that return. Judge improvement of the method through
-subsequent work, with model, tool, and participation changes kept visible.
-
-The overall task owner retains integration and completion while specialists
-carry their contributions. A specialist handoff is progress when more work is
-needed for the user's outcome. A requested exploration may finish with grounded
-options; an implementation request continues through delivery and readback.
-
-This package provides methods, not installed integrations or access. Do not
-assume the author's desktop, browser profile, credential store, companion Skills,
-private history, or service stack exists in the recipient's environment.
-
-The [design basis](references/design-basis.md) explains the reusable distinctions
-and scope of this public adaptation. It is supporting rationale rather than a
-second operating procedure.
+knowledge with the affected project.

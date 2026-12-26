@@ -6,6 +6,8 @@ user-invocable: false
 
 # agent-orchestration-master
 
+## Philosophy
+
 A team should enlarge a task's field of attention while keeping its result
 accountable. Think of an ensemble: distinct voices can develop, answer, and
 correct one another because they share a work and can hear where each
@@ -19,7 +21,15 @@ model strength and shared access do not by themselves establish authority.
 Choose delegation for the distinct contribution it makes possible, preserving
 the current host's delegation permissions and the task's ownership boundaries.
 
-## Select the work and carrier
+## Psychology
+
+Keep the user's purpose and current decisions attributable across handoffs.
+When contributors surface a material disagreement, bring its consequence back
+to the task owner so the user can judge any choice that depends on it.
+
+## Engineering
+
+### Select the work and carrier
 
 Resolve the current project and read its instructions. Inspect only the
 affected host-native agent, configuration, Skill, and publication sources.
@@ -45,7 +55,7 @@ Select supported model and effort fields for each delegated contribution;
 model choice changes neither write scope nor review authority. Keep model
 menus and changing context-window limits out of role prose.
 
-## Roles and handoffs
+### Roles and handoffs
 
 Use the host's existing typed roles where their responsibilities fit:
 
@@ -78,7 +88,7 @@ conflict and its consequence to the task owner instead of silently revising
 purpose or scope. Refresh a package when its relevant evidence changes;
 unrelated history growth does not invalidate it.
 
-## Dependencies and safe parallelism
+### Dependencies and safe parallelism
 
 Represent work dependencies in the current task's existing context or plan.
 Start useful lanes when their actual dependencies are satisfied. Read-only
@@ -99,7 +109,7 @@ A selected existing Web discussion can supply evidence to local work. Use
 turns and drafts with source attribution. Local implementation, verification
 at the actual entrypoint, and required independent review keep their owners.
 
-## Independent review and integration
+### Independent review and integration
 
 Select independent review for concrete semantic risk, interacting changes,
 recovery cost or an owning contract. Review a stable complete scope; do not
@@ -122,7 +132,7 @@ continues through the owning source/publication path and real consumer readback.
 No model review or successful merge substitutes for that evidence. Preserve
 actual permission, authentication and human-only boundaries.
 
-## Native carrier acceptance
+### Native carrier acceptance
 
 Host roles and configuration must parse under their current native owner;
 projectors must retain the supported roles and retire removed runtime entries.

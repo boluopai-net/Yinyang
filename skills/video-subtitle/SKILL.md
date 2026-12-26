@@ -5,6 +5,8 @@ description: "<用户自制> 视频字幕：提取 YouTube 与 Bilibili 的字�
 
 # video-subtitle
 
+## Philosophy
+
 Keep the answer in contact with the voice it claims to understand. Evidence
 belongs to one video, one returned track and the portion actually retrieved and
 read. A fetched artifact establishes acquisition; only read content grounds the
@@ -12,13 +14,27 @@ answer. Use this package when the task materially depends on spoken content and
 reliable usable authoritative text is not already present. Metadata, comments,
 danmaku and another summary cannot silently replace it.
 
+### Provenance
+
+The package uses a standalone wrapper around
+[yt-dlp](https://github.com/yt-dlp/yt-dlp), installed separately under its own
+license. Video and subtitle rights remain with their owners.
+
+## Psychology
+
+The answer cites video, track kind/language and useful timestamps, and states
+material caption/part/read limits. Report the failing operation and what usable
+evidence was actually obtained.
+
+## Engineering
+
 This Skill owns triggering, exact-track choice, video/part scope, chunk reading
 and evidence grounding. The enclosing learning/course or analysis owner decides
 the question, relevance and learning judgment. The host owns tool access and
 personal authentication. Python and yt-dlp are the execution dependencies in
 the [dependency and owner table](README.md).
 
-## Concrete portable route
+### Concrete portable route
 
 Use Python 3.10+ and `yt-dlp` on PATH; follow [setup and examples](README.md).
 Use the bundled wrapper for public subtitle tracks from this package directory:
@@ -47,7 +63,7 @@ output directories unique; the helper refuses artifact overwrites. Its metadata
 is provenance, never the transcript body. Read the returned actual file and
 compare the read hash with fetch metadata before attributing its content.
 
-## Scope and reading
+### Scope and reading
 
 Use explicit Bilibili `/video/` URLs and `?p=N` for a requested part; resolve short
 links visibly before invocation. The wrapper conservatively reports the requested
@@ -71,11 +87,10 @@ scope. If a read fails, state the last confirmed range and answer only from it.
 A complete file read is whole-track coverage, not proof of all spoken content:
 captions may omit speech, and Bilibili multipart scope remains unknown.
 
-## Failure and completion
+### Failure and completion
 
 No available track, extractor/network errors, access restrictions and incomplete
-readback are different boundaries. Report the failing operation and what usable
-evidence was actually obtained. Update `yt-dlp` or diagnose current official
+readback are different boundaries. Update `yt-dlp` or diagnose current official
 tool behavior for a concrete extractor failure; do not evade restrictions or
 claim subtitles do not exist merely because one route failed. This wrapper
 does not handle login, CAPTCHA, geo restrictions or private videos. Any other
@@ -86,12 +101,5 @@ personal-authentication boundaries remain with their owners.
 
 Completion requires the same URL/video/scope across list and fetch, one exact
 listed code/kind, a nonempty downloaded artifact with provenance, matching read
-hash, and actual cue text read for the claimed range. The answer cites video,
-track kind/language and useful timestamps, and states material caption/part/read
-limits. Tool installation, a listing, a path or metadata alone is not completion.
-
-## Provenance
-
-The package uses a standalone wrapper around
-[yt-dlp](https://github.com/yt-dlp/yt-dlp), installed separately under its own
-license. Video and subtitle rights remain with their owners.
+hash, and actual cue text read for the claimed range. Tool installation, a
+listing, a path or metadata alone is not completion.

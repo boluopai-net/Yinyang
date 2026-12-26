@@ -6,11 +6,13 @@ user-invocable: false
 
 # prompt-audit-orchestration
 
+## Philosophy
+
 Audit how the instructions work for their actual consumers. Trace whether the
 model can understand the purpose, reach relevant evidence, act through the
 right owners, and deliver a result the user can assess.
 
-## Purpose and layer boundary
+### Purpose and layer boundary
 
 This Skill is the method for an on-demand Learning-domain,
 Workflow-domain, Hosted-domain, Saved Task-domain, or joint audit. A task
@@ -19,12 +21,10 @@ adapters finishes and publishes that
 meta-layer work without starting an audit. A later fresh ordinary host task
 loads the published Skill to execute the audit.
 
-Select adapters from the request: an explicit single-domain request selects
-that adapter; a multi-domain or general audit selects every applicable adapter.
-The current adapters are [Learning](references/learning-task-adapter.md),
-[Workflow](references/workflow-task-adapter.md),
-[Hosted](references/web-skill-task-adapter.md), and
-[Saved Task](references/local-task-adapter.md).
+The adapters own distinct audit purposes rather than partitioning files by
+storage.
+
+## Psychology
 
 The root carries the user conversation and completion judgment. It can
 coordinate selected domains directly with bounded contributors or delegate a
@@ -33,8 +33,67 @@ compatible domains. Preserve roles the user explicitly assigns and follow the
 host's delegation policy. Give each selected domain a coordinator and maintain
 its coverage and write boundaries.
 
-The adapters own distinct audit purposes rather than partitioning files by
-storage. Learning owns connected learning-flow judgment and repair of dedicated
+When coordination is delegated, the root sends attributable user input to
+affected coordinators and relays human-owned questions and answers. Each
+coordinator owns evidence, operations, and publication within its scope.
+
+The root compares the complete ordered user input with the observed domain
+outcomes. Integrate shared coverage, name remaining gaps and return unclear
+claims to the responsible coordinator or target owner.
+
+The domain coordinator carries attributable user direction,
+including focus, extent, and audit-only or repair intent. Use the ordinary task
+and agent histories as the run record. When the user includes this Skill or an
+adapter in repair scope, route that bounded change through its owner within
+the active audit.
+
+### Human judgment relay
+
+The attributable user input, coordinator-resolved objective and causal scope,
+intended result, and stopping boundary are normally sufficient for the run.
+Coordinators, supervisors, and children resolve technical uncertainty, evidence gaps,
+implementation choices, and inter-agent disagreement through current evidence,
+owners, and follow-up rather than asking the user to perform discovery or
+routine adjudication.
+
+A child returns a possible human-owned choice to its domain coordinator rather
+than contacting the user or the root directly. The domain coordinator elevates
+it only after the available evidence and owner routes are exhausted and
+materially different valid outcomes still depend on the user's preference,
+authority, risk choice, or intended purpose. Its request identifies the
+requesting domain and affected work, asks one plain-language question, explains
+why only the user can decide, gives the supported default judgment, states every
+real option and its materially different consequence, and says whether no
+response blocks only that work or the overall result.
+
+In joint mode the supervisor sends that complete request to the root through
+the current host's native agent channel and pauses only the dependent work. The
+root presents the request in the main user conversation without reclassifying,
+rewriting, merging, or answering it. Unaffected supervisors and lanes continue
+while a choice is pending. After the user answers, the root returns the
+attributable answer and the question and scope supplied by the requesting
+supervisor without expanding or reinterpreting them. Each supervisor applies
+the answer only to that scope and confirms the resulting disposition in its
+handoff.
+
+In single-domain mode the root follows the same human-only threshold and
+conversation contract directly, without an intra-agent relay. If the user does
+not answer, the dependent work remains an explicit blocker; completed
+independent work may still be reported, but the run does not claim completion
+for the unresolved required scope.
+
+## Engineering
+
+### Select domains and derive scope
+
+Select adapters from the request: an explicit single-domain request selects
+that adapter; a multi-domain or general audit selects every applicable adapter.
+The current adapters are [Learning](references/learning-task-adapter.md),
+[Workflow](references/workflow-task-adapter.md),
+[Hosted](references/web-skill-task-adapter.md), and
+[Saved Task](references/local-task-adapter.md).
+
+Learning owns connected learning-flow judgment and repair of dedicated
 learning-purpose surfaces, including Hosted teaching Skills and the learning Hosted
 Project Instructions, Course controls, and Course-connected local workspace
 instructions. Workflow owns the general local non-learning workflow: local
@@ -86,27 +145,13 @@ otherwise apply the relevant adapter's repair disposition. Hosted Scheduled Task
 retains its Project-owned boundary below; it is distinct from the Saved Task
 domain.
 
-When coordination is delegated, the root sends attributable user input to
-affected coordinators and relays human-owned questions and answers. Each
-coordinator owns evidence, operations, and publication within its scope.
-
-The root compares the complete ordered user input with the observed domain
-outcomes. Integrate shared coverage, name remaining gaps and return unclear
-claims to the responsible coordinator or target owner.
-
-The domain coordinator carries attributable user direction,
-including focus, extent, and audit-only or repair intent. Use the ordinary task
-and agent histories as the run record. When the user includes this Skill or an
-adapter in repair scope, route that bounded change through its owner within
-the active audit.
-
 Derive sufficient causal scope from the user's complete direction and current
 evidence, including unmentioned material dependencies within explicit scope and
 authority limits. Use `prompt-and-skill-lifecycle` for the semantic audit.
 Judge requirements and workarounds against current purpose, interfaces, and
 consumer behavior.
 
-## Run topology and method
+### Run topology and method
 
 Within the selected topology, bind the independently derived objective, causal
 target scope and extent, intended result, stopping boundary, and relevant
@@ -179,42 +224,7 @@ owner; overlapping domain scope never creates a second writer or publisher.
 They return the consequence needed by each selected purpose. An unresolved
 technical conflict that does not require a human choice remains explicit in
 their results; it is not elevated to the root for adjudication. A genuinely
-human-owned conflict follows the relay contract below.
-
-### Human judgment relay
-
-The attributable user input, coordinator-resolved objective and causal scope,
-intended result, and stopping boundary are normally sufficient for the run.
-Coordinators, supervisors, and children resolve technical uncertainty, evidence gaps,
-implementation choices, and inter-agent disagreement through current evidence,
-owners, and follow-up rather than asking the user to perform discovery or
-routine adjudication.
-
-A child returns a possible human-owned choice to its domain coordinator rather
-than contacting the user or the root directly. The domain coordinator elevates
-it only after the available evidence and owner routes are exhausted and
-materially different valid outcomes still depend on the user's preference,
-authority, risk choice, or intended purpose. Its request identifies the
-requesting domain and affected work, asks one plain-language question, explains
-why only the user can decide, gives the supported default judgment, states every
-real option and its materially different consequence, and says whether no
-response blocks only that work or the overall result.
-
-In joint mode the supervisor sends that complete request to the root through
-the current host's native agent channel and pauses only the dependent work. The
-root presents the request in the main user conversation without reclassifying,
-rewriting, merging, or answering it. Unaffected supervisors and lanes continue
-while a choice is pending. After the user answers, the root returns the
-attributable answer and the question and scope supplied by the requesting
-supervisor without expanding or reinterpreting them. Each supervisor applies
-the answer only to that scope and confirms the resulting disposition in its
-handoff.
-
-In single-domain mode the root follows the same human-only threshold and
-conversation contract directly, without an intra-agent relay. If the user does
-not answer, the dependent work remains an explicit blocker; completed
-independent work may still be reported, but the run does not claim completion
-for the unresolved required scope.
+human-owned conflict follows the [human judgment relay](#human-judgment-relay).
 
 The current domain coordinator loads `prompt-and-skill-lifecycle` and
 `agent-orchestration-master`. Select the lifecycle package's authoring and
@@ -224,7 +234,7 @@ publication, and runtime-owner rules without transferring this Skill's domain
 coordination or repair route to the root. Select `research`, a host diagnostic
 method, or a controlled Browser only when its evidence is material and the
 current interface supports it, and keep the selected operation with the agent
-that owns the work. Use the human-judgment route above for a consequential
+that owns the work. Use the [human judgment relay](#human-judgment-relay) for a consequential
 user-owned choice that the evidence and owner routes leave unresolved. A
 Learning audit may use `local-teacher` or `web-teacher` when
 available to interpret a teaching method. These are conditional Skills, not
@@ -235,7 +245,7 @@ disposition and exact publication owner. A pre-existing operational incident
 remains evidence-only unless separately scoped for repair. The root, domain
 supervisors, and children do not create a separate user-source record.
 
-## Evidence and write disposition
+### Evidence and write disposition
 
 Read access covers current evidence material to the resolved causal scope.
 For a finding or proposed source repair, trace the affected behavior to its
@@ -304,7 +314,7 @@ A target's directory, prose form, technical editability, or presence in a native
 UI does not confer semantic authority. Exact target binding prevents
 misdirected writes; it does not outsource discovery to the human.
 
-## Repair, Plan, and behavioral result
+### Repair, Plan, and behavioral result
 
 An audit-only run reports supported findings and dispositions without creating
 a repair draft or mutating a target. For a role-owned repair authorized under
@@ -370,7 +380,7 @@ repair it.
 A role change requires re-evaluation only of a sibling claim that depended on
 the changed surface.
 
-## Exclusions
+### Exclusions
 
 This is an on-demand ordinary-Task route, not a scheduler, automation, cloud
 bridge, persistent conversation, or broad formal-system audit. Current

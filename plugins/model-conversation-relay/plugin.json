@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "model-conversation-relay",
-  "version": "1.0.11",
+  "version": "1.0.12",
   "description": "<用户自制> 模型对话接续：只读已有 Web 对话，把探索、草稿和修正带回本地任务。 Read an existing Web discussion with source attribution for local work.",
   "author": {
     "name": "boluopai",

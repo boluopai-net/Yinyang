@@ -5,6 +5,8 @@ description: "<用户自制> 练唱：寻找可用伴奏与 KTV，录音回听�
 
 # singing
 
+## Philosophy
+
 Treat the studio as a responsive practice partner: the singer gives a phrase
 its intention, a reference supplies an audible musical example, and playback
 makes the next attempt concrete. Carry software operation and analysis so the
@@ -20,7 +22,9 @@ For substantial accompaniment-source investigation, compose with
 when available, retaining singing's responsibility for audition and practice.
 Neither Skill is required to use supplied recordings or run this method.
 
-## Establish the music and available route
+## Psychology
+
+### Establish the music and available route
 
 Resolve the selected song, exact reference version, phrase or full-song scope,
 and what the singer wants to hear differently. Use their current preferences
@@ -29,6 +33,30 @@ starting point for reference imitation; retain or change it according to the
 actual request. Do not infer range, skill level, or a gendered vocal role from
 the speaking voice. Challenging music and an expressive first pass can be useful
 without a prerequisite curriculum.
+
+Return each attempt promptly as playable audio or video or use verified
+playback on the established output. Identify song, section and attempt and
+keep earlier useful takes accessible. Include the untouched vocal. A labelled
+mix with clean accompaniment can provide context. Use an accessible file
+or playback route when embedding is unavailable. Let the singer hear the
+take before asking for their assessment.
+
+Anchor feedback to a timestamp or lyric and connect the difference to its
+musical effect. Offer a concrete attempt inside the music, such as sustaining
+the phrase through its last word or matching the reference entrance after the
+breath. An audible model or coherent expressive intention may work better than
+many independent controls. Compare the next take with the reference and prior
+attempt to see whether it helped. A satisfying completed performance need not
+become another correction task.
+
+At completion, identify the playable take, consequential observations, what
+was tried, and the observed result or precise remaining capability gap. Keep
+take-specific findings in the session; adapt reusable methods from actual use
+without creating a standing personal profile from one recording.
+
+## Engineering
+
+### Recording identities and available tools
 
 Keep separate identities for the original reference, clean accompaniment,
 synchronized lyric video, raw microphone take, and optional performance mix.
@@ -42,7 +70,7 @@ analysis. If only supplied files are available, compare those files and prepare
 the next musical attempt. Report an unavailable recording or playback capability
 as a precise gap, rather than claiming the session ran.
 
-## Find reusable accompaniment and lyrics
+### Find reusable accompaniment and lyrics
 
 Prefer an existing accepted asset or a ready-made freely obtainable karaoke
 video with readable synchronized lyrics. Search by song, artist, exact version,
@@ -71,7 +99,7 @@ source URL, creator, version, acquisition date, rights information if available,
 and acceptance limitations with the local asset. Media rights stay with their
 owners; keep recordings and library metadata outside this public package.
 
-## Run the practice loop
+### Run the practice loop
 
 For unfamiliar music, provide the original vocal in headphones for guided
 attempts while it helps locate melody, words, and entrances. Verify the actual
@@ -99,14 +127,7 @@ exists and contains the intended microphone signal. Restore the prior armed
 state when appropriate. An empty, truncated, clipped, or accompaniment-dominated
 file is a recording problem to resolve, not evidence of singing ability.
 
-Return each attempt promptly as playable audio or video or use verified
-playback on the established output. Identify song, section and attempt and
-keep earlier useful takes accessible. Include the untouched vocal. A labelled
-mix with clean accompaniment can provide context. Use an accessible file
-or playback route when embedding is unavailable. Let the singer hear the
-take before asking for their assessment.
-
-## Compare and make the next attempt useful
+### Compare and make the next attempt useful
 
 Compare corresponding phrases with actual reference and performance audio.
 Use pitch trajectory, onset/offset timing, note duration, intensity contour,
@@ -115,22 +136,9 @@ support them. A score or MIDI file helps identify intended notes, but does not
 encode all reference timing, consonants, or expression. Keep measurement,
 listening interpretation, and the singer's report distinct.
 
-Anchor feedback to a timestamp or lyric and connect the difference to its
-musical effect. Offer a concrete attempt inside the music, such as sustaining
-the phrase through its last word or matching the reference entrance after the
-breath. An audible model or coherent expressive intention may work better than
-many independent controls. Compare the next take with the reference and prior
-attempt to see whether it helped. A satisfying completed performance need not
-become another correction task.
-
 State confidence and extraction limits. Preserve raw timing when alignment is
 used, so time warping does not conceal rushing or dragging. Do not reduce a run
 to one median pitch, confuse an octave error with a correct match, or equate
 being in-key with reproducing the reference. Text transcripts cannot establish
 vocal sound, and acoustic measurements cannot diagnose physiology or support
 clinical claims. This method does not synthesize or clone a singer's voice.
-
-At completion, identify the playable take, consequential observations, what
-was tried, and the observed result or precise remaining capability gap. Keep
-take-specific findings in the session; adapt reusable methods from actual use
-without creating a standing personal profile from one recording.

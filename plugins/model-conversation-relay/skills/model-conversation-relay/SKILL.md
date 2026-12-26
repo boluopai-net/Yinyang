@@ -6,13 +6,24 @@ user-invocable: true
 
 # model-conversation-relay
 
+## Philosophy
+
 Bring a selected, existing ChatGPT Web discussion into the current local task.
 Preserve who contributed what and where it came from. The local task owner
 interprets the material with current user input and local evidence and owns
 decisions, execution, and completion. The relay operates in one direction,
 from Web to local, with read-only operations.
 
-## Read and attribute the relevant discussion
+## Psychology
+
+When the user refers to an existing Web design, recover the rationale,
+alternatives, corrections, and latest accessible draft. Explain which parts
+still apply locally and which questions remain open. Continue the user's local
+task with those findings.
+
+## Engineering
+
+### Read and attribute the relevant discussion
 
 1. Start from an exact conversation supplied as a link or ID or identified in
    an attributable task reference. Verify the conversation at the destination
@@ -32,7 +43,7 @@ from Web to local, with read-only operations.
    local files, configuration, or behavior at their actual owners. Retain an
    exact revision or digest when it materially identifies an artifact.
 
-## Use the current host's read capability
+### Use the current host's read capability
 
 Prefer a native conversation reader when it can address the verified ID and
 return the relevant turns and artifacts. Follow pagination or linked outputs
@@ -46,8 +57,3 @@ generating, identify which portion is visible and mark its status as pending.
 Use private task continuity for any retained transcript excerpts or artifacts.
 Keep live conversation and account bindings and private material in the
 recipient's authorized environment.
-
-For example, when the user refers to an existing Web design, recover the
-rationale, alternatives, corrections, and latest accessible draft. Explain
-which parts still apply locally and which questions remain open. Continue
-the user's local task with those findings.

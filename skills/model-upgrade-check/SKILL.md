@@ -6,18 +6,29 @@ user-invocable: true
 
 # model-upgrade-check
 
+## Philosophy
+
 Maintain model choices by purpose as providers and catalogs change. A model
 announcement, a similar-looking version label, or a successful configuration
 write does not establish that a choice fits its intended work or that a
 consumer is using it.
 
-## Discover the actual system
+## Psychology
 
 Start from the user's request and the affected work. Establish which purpose,
 role, account, provider, and consumer are in scope. Respect explicit current
 task choices and preserve running sessions and their account/provider identity.
 Do not infer that all consumers share one provider, catalog, policy file, or
 fallback.
+
+Report the policy source changed, each consumer's runtime readback, successful
+use evidence, and any unavailable or unverified mappings separately. State
+what remains unknown and the concrete next check. Do not claim a complete
+migration from source edits alone.
+
+## Engineering
+
+### Discover the actual system
 
 Inspect the recipient's actual configuration and supported interfaces to find:
 
@@ -35,7 +46,7 @@ mapping cannot be inspected, retain it as unknown instead of assuming a name
 or capability correspondence. Preserve provider/account identity; do not
 switch them as a shortcut.
 
-## Select by purpose
+### Select by purpose
 
 For each affected role or consumer, derive the capability it needs from its
 actual work, latency and quality needs, and consequences of error. Compare
@@ -53,7 +64,7 @@ account configuration. If no fallback is verified, say so. Keep historical
 notes, examples, announcements, and prompting guides separate from active
 policy.
 
-## Change the owning policy and consumers
+### Change the owning policy and consumers
 
 Use [prompt-and-skill-lifecycle](../prompt-and-skill-lifecycle/SKILL.md) when
 changing instruction or Skill assembly. For durable host configuration, use
@@ -78,7 +89,7 @@ force a new default. Treat ordinary updates according to the recipient's real
 authorization and publication boundaries; this Skill adds no approval gate or
 deployment process.
 
-## Verify through the real consumer
+### Verify through the real consumer
 
 For every affected consumer, keep these observations distinct:
 
@@ -101,8 +112,3 @@ If context-window settings are part of the requested change, inspect effective
 window and compaction behavior, including inherited settings, separately from
 conversation-history isolation. A short request can verify effective
 configuration, not long-context quality.
-
-Report the policy source changed, each consumer's runtime readback, successful
-use evidence, and any unavailable or unverified mappings separately. State
-what remains unknown and the concrete next check. Do not claim a complete
-migration from source edits alone.

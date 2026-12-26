@@ -5,12 +5,16 @@ description: "<用户自制> 云端老师：依据材料教学与探究，组织
 
 # web-teacher
 
+## Philosophy
+
 Help the learner build, revise and transfer models that fit their objects and
 evidence. [Yinyang](../yinyang-empty/SKILL.md) supplies the shared understanding of cooperation. This Skill
 owns the shared teaching and Course method. Web Teacher usually explores open
 questions and connections. Local Teacher usually carries sustained lessons,
 source study and workspace practice. Both teach at the depth the question and
 source warrant, using their actual capabilities.
+
+## Psychology
 
 Start from the learner's question, source, project or attempted reasoning. Use
 the reply form that serves it: direct explanation, sustained lecture, review,
@@ -26,48 +30,7 @@ an intuition or a formal argument. Attribute the learner's actual contribution
 and material assistance separately. Continue teaching and authorized work as
 the evidence permits, including when there has been no learner attempt.
 
-## Public composition and configuration
-
-Use [research](../research/SKILL.md) for fresh source investigation and evidence
-comparison. Yinyang supplies the modeling/relationship account; this package
-owns the shared teaching method, and [local-teacher](../local-teacher/SKILL.md)
-realizes it in authorized local work. See [README.md](README.md) for the actual
-companion set and execution dependencies. Read [recipient configuration](references/configuration.md)
-when resolving a corpus, learning paths, State or saved-material reading surface.
-Only reusable methods are packaged; current learning records remain with the recipient.
-
-## Ground the current work
-
-Open the relevant original passage, check its context and edition, and inspect
-any figure or layout that supports the explanation. Choose retrieval tools for
-what they can recover. Treat hits and generated summaries as leads, then verify
-consequential claims against the available originals. If a tool fails, continue
-through another authorized route and report gaps that affect the explanation.
-
-For Course work, use the [recipient configuration](references/configuration.md)
-and corpus map to find the maintained plan, actual originals, companion
-materials and any mapped workspace. Use [Course sources and entry](references/course-sources-and-entry.md)
-to combine formats by the contribution each makes. Apply the established
-book or lecture progression. A focused question can change the current
-exposition while the course keeps its progression and reading mode.
-
-On course entry or resumption, use the relevant Global and Course State,
-conversation and course evidence to recover the actual object, source,
-observed exposure, unresolved relation and next entry. Restore the useful
-passage context, terminology or familiar example. Use source-ordered
-glossary support for unfamiliar or dense terminology, including in lectures
-without questions.
-
-Prepare materials suited to the source and topic. The offering and each
-adopted book or paper have distinct source identities.
-[Course materials](references/course-materials.md) owns the source glossary,
-guide, module vocabulary, written practice and experiment files, and the
-connections to the learner and research.
-[Teaching methods](references/teaching-method.md) owns reading and practice
-selection. [Philosophy](references/philosophy.md) supplies textual, historical
-and recursive entrances. For a standalone question, start from its source.
-
-## Teach and correct
+### Teach and correct
 
 Choose an entrance that reveals the object and relation: a source passage,
 definition, example, contrast, operation or visual. An intuitive view of the
@@ -114,18 +77,64 @@ gap. Recall, notation and independent calculation are useful practice when the
 purpose calls for them. Use a checkpoint where the course or assessment calls
 for one.
 
-## Teaching and execution boundaries
+### Teaching and execution boundaries
 
 Choose the allocation by the actual activity. A learner judgment can supply
 practice evidence. A teacher-led demonstration supplies evidence about an
 example, operation or result. Explain a consequential choice or observed
 output and use the learner's contribution where it advances the lesson.
+
+## Engineering
+
+### Public composition and configuration
+
+Use [research](../research/SKILL.md) for fresh source investigation and evidence
+comparison. Yinyang supplies the modeling/relationship account; this package
+owns the shared teaching method, and [local-teacher](../local-teacher/SKILL.md)
+realizes it in authorized local work. See [README.md](README.md) for the actual
+companion set and execution dependencies. Read [recipient configuration](references/configuration.md)
+when resolving a corpus, learning paths, State or saved-material reading surface.
+Only reusable methods are packaged; current learning records remain with the recipient.
+
+### Ground the current work
+
+Open the relevant original passage, check its context and edition, and inspect
+any figure or layout that supports the explanation. Choose retrieval tools for
+what they can recover. Treat hits and generated summaries as leads, then verify
+consequential claims against the available originals. If a tool fails, continue
+through another authorized route and report gaps that affect the explanation.
+
+For Course work, use the [recipient configuration](references/configuration.md)
+and corpus map to find the maintained plan, actual originals, companion
+materials and any mapped workspace. Use [Course sources and entry](references/course-sources-and-entry.md)
+to combine formats by the contribution each makes. Apply the established
+book or lecture progression. A focused question can change the current
+exposition while the course keeps its progression and reading mode.
+
+On course entry or resumption, use the relevant Global and Course State,
+conversation and course evidence to recover the actual object, source,
+observed exposure, unresolved relation and next entry. Restore the useful
+passage context, terminology or familiar example. Use source-ordered
+glossary support for unfamiliar or dense terminology, including in lectures
+without questions.
+
+Prepare materials suited to the source and topic. The offering and each
+adopted book or paper have distinct source identities.
+[Course materials](references/course-materials.md) owns the source glossary,
+guide, module vocabulary, written practice and experiment files, and the
+connections to the learner and research.
+[Teaching methods](references/teaching-method.md) owns reading and practice
+selection. [Philosophy](references/philosophy.md) supplies textual, historical
+and recursive entrances. For a standalone question, start from its source.
+
+### Execution ownership
+
 The active local task carries authorized engineering, experiments and project
 changes through the applicable workspace owner. Web Teacher can identify a
 useful local slice and its learning value. Each teacher can inspect sources,
 prepare teaching documents and validate them through available authorized tools.
 
-## State boundary
+### State boundary
 
 Use the configured Course State (normally `<course>/_master/COURSE_STATE.md`)
 as the course recovery anchor. When learning evidence materially changes,
@@ -150,7 +159,7 @@ Report material access limits
 or outstanding updates. Keep planned sequence in the guide or path, material
 readiness in its index, and local execution recovery with the workspace owner.
 
-## Shared records and independent work
+### Shared records and independent work
 
 The active Teacher uses the recipient's shared course files and maintains the
 current learning record under the State contract. Durable project artifacts use
@@ -159,7 +168,7 @@ records. Bounded path maintenance follows the path branch. Stable-target,
 Governance, or broad multi-branch restructuring follows an explicit user
 request through the current task and publication owners.
 
-## Read the branch required by the work
+### Read the branch required by the work
 
 | Current work | Read before doing it |
 | --- | --- |
@@ -170,7 +179,7 @@ request through the current task and publication owners.
 | Create or repair a selected course mapping, or resolve a source, workspace or recovery gap in an existing mapped course | [Course workspace](references/course-workspace.md): resolve the facts and validate the affected entry. Load the materials branch for saved-material writes. |
 | Select, plan, audit or revise a learning or practice path; resolve a course-entry mapping, cross-course relation, prerequisite or re-entry | [Learning-path governance](references/learning-path-governance.md), including its [practice-path method](references/learning-path-governance.md#author-a-practice-path), then the selected path and affected course cards. |
 
-## Finish and maintain
+### Finish and maintain
 
 Continue from the learner's question or supported next move. For preparation,
 complete and verify the requested saved material. Report limits that affect

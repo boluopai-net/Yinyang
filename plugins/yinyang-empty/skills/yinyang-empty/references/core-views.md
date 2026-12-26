@@ -441,11 +441,14 @@ In general, all three activities belong to one changing natural world. In a part
 | **Lacan’s three registers** | Real | Imaginary | Symbolic |
 | **Christian imagery** | Father | Son | Holy Spirit |
 | **Recursive improvement** | Generative description: views, the personal working model, and user-authored Skills | Distributed body: person, counterparts, records, and tools acting together | Interpretation and realization: capable participants using actual means |
-| **Generative description (Skill)** | Views in the philosophical Skill | Personal working model in the philosophical Skill | User-authored Skills |
+| **Generative description (Skill)** | Views in the philosophical Skill | Personal working model in the philosophical Skill | Other user-authored Skills and the personal digital environment |
 | **Views** | Worldview | Epistemology | Methodology |
-| **Personal working model** | Orientation, direction and the world | Person, counterpart and interaction | Revision |
+| **Personal working model** | Orientation and direction | Person model, counterpart model and interaction model | World model and revision |
+| **User-authored Skill** | The design philosophy of the Skill | How the model and the user interact | How the model uses the Skill to help the person work |
 
-In the generative description, philosophy, psychology and engineering take the form of views, a personal working model and user-authored Skills, respectively. The views unfold into worldview, epistemology and methodology. The six accounts of the personal working model follow the same pattern. Philosophy brings together orientation and direction with the world model. Psychology covers the person, the counterpart and their interaction. Engineering concerns the method of revision.
+The views in the philosophical Skill unfold into worldview, epistemology and methodology. The six accounts of the personal working model follow the same pattern. Philosophy concerns orientation and direction. Psychology brings together the person model, the counterpart model and the interaction model. Engineering connects the world model with the method of revision.
+
+The other user-authored Skills and the personal digital environment together give these ideas practical form. Within each Skill, philosophy, psychology and engineering come together again. Its design philosophy guides the division of work between the person and the model. That division shapes both how they interact and how the model uses tools to help the person work.
 
 **The theory of truth connects the three entries in the first row, where the distinctions are philosophical.** Ontology identifies what a judgment concerns and how it exists. Epistemology examines the experience and reasons by which a person forms and revises that judgment. Methodology guides representation and testing. The question of truth relates all three to a single issue. Does the relation hold as the judgment says it does?
 

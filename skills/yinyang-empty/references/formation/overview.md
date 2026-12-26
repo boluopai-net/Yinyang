@@ -22,7 +22,7 @@ world](https://boluopai.net/repositories/prometheus/source/skills/yinyang/refere
 | [World Model](world.md) | What do both participants encounter and change together, how does the world respond, and how does the personal environment help the person face the world they share? |
 | [Revision method](revision.md) | How do new grounds or actual consequences change the understanding, arrangement, or method of revision? |
 
-From the perspective of the [Trinity](../core-views.md#yy-07), the accounts of orientation and the world emphasize philosophy; the person, counterpart, and interaction models emphasize psychology; and the revision method emphasizes engineering. Together, the six accounts form a personal working model, which connects to other parts of the generative description through the views adopted, the actual division of labor, and user-authored Skills.
+From the perspective of the [Trinity](../core-views.md#yy-07), orientation and direction emphasize philosophy. The person model, counterpart model and interaction model emphasize psychology. The world model and the revision method emphasize engineering. Together, the six accounts form a personal working model, which connects to other parts of the generative description through the views adopted, the actual division of labor, and user-authored Skills.
 
 <a id="begin-with-a-real-activity"></a>
 

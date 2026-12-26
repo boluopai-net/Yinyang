@@ -5,6 +5,8 @@ description: "<用户自制> 论文检索：筛选中英文论文与学术书籍
 
 # paper-retrieval
 
+## Philosophy
+
 A useful collection connects a question to work worth reading and to the actual
 text behind its citation. Relevance, bibliographic coverage, access, and file
 identity are different claims. Keep each visible so the reader can trust the
@@ -16,14 +18,9 @@ investigation and conflicting-source assessment; this Skill owns scholarly
 identity, acquisition and text verification. See [setup and dependencies](README.md) and the
 [sources and verification guide](references/sources-and-verification.md).
 
-For controlled or authenticated pages, use the selected browser tool's own
-instructions to operate on the exact authorized page, verify the result, and
-clean up. For route selection, see [browser-relay](../browser-relay/SKILL.md).
-For evidenced network faults, use [network](../network/SKILL.md) with the
-recipient’s configured diagnosis capabilities; a retrieval failure does not itself
-authorize proxy, DNS or routing changes.
+## Psychology
 
-## Establish the collection
+### Establish the collection
 
 Resolve question, authors, languages, date range, selected versus exhaustive
 scope, requested editions/versions, and destination from the task. Inspect an
@@ -32,6 +29,26 @@ by abstract and, where available, argument, conclusion and references. Explain
 their contribution; prestige and citation counts alone do not establish quality.
 Mark abstract-only relevance judgments as provisional.
 
+Notify the user when the actual next action requires their participation, rather than
+asking them to repair technical failures. At the handoff, identify every still
+required incomplete work directly in the conversation: title, author, year or
+edition, missing scope, supported stable link and copyable verified DOI/ISBN or
+other source-labelled identifier. Distinguish partial/unverified files, obtained
+alternate versions, and optional upgrades. A count or manifest link cannot
+replace that per-item explanation. Acquired text and remaining gaps are separate
+results; inaccessible scholarship is not absent scholarship.
+
+## Engineering
+
+For controlled or authenticated pages, use the selected browser tool's own
+instructions to operate on the exact authorized page, verify the result, and
+clean up. For route selection, see [browser-relay](../browser-relay/SKILL.md).
+For evidenced network faults, use [network](../network/SKILL.md) with the
+recipient’s configured diagnosis capabilities; a retrieval failure does not itself
+authorize proxy, DNS or routing changes.
+
+### Bibliographic identity
+
 For an author bibliography, verify identity through official CV/faculty pages,
 coauthors, field, title and affiliation history. Names and transliterations alone
 are insufficient. Keep current institutional grouping distinct from affiliation
@@ -39,7 +56,7 @@ printed on an older work. Separate verified bibliographic coverage from obtained
 texts. For books resolve author/editor, language/translation, publisher, edition
 and ISBN; for chapters identify the containing book as well.
 
-## Discover and reconcile
+### Discover and reconcile
 
 Search exact titles and meaningful variants, official author pages, publishers,
 DOI records and disciplinary/university repositories. Scholar's versions view,
@@ -55,7 +72,7 @@ the source citation and explain supported corrections. Article, chapter, book an
 review-container identifiers are not interchangeable. Record search sources and
 remaining coverage rather than claiming exhaustive absence from a single index.
 
-## Acquire available text
+### Acquire available text
 
 Use a labelled direct public file or the repository/publisher's official download
 control. For a public HTTPS PDF, a concrete CLI route is:
@@ -83,7 +100,7 @@ Do not export cookies, derive entitlement from a logged-in page, evade site
 restrictions, or use private adapters. Preserve existing personal authentication,
 consent, payment and outbound-contact boundaries. A technical failure alone is not proof of denied entitlement.
 
-## Verify before adoption
+### Verify before adoption
 
 Run the bundled inspector for PDF signature, parseability, page count, SHA-256,
 and first/last-page text. These checks deliberately report identity/completeness
@@ -109,7 +126,7 @@ limits. Store neither signed download URLs nor session secrets. Deduplicate by
 identifier, edition/version and bytes; retain materially different versions.
 Respect the destination's link/rename conventions when reorganizing.
 
-## Resolve and report gaps
+### Resolve and report gaps
 
 For every selected work without the requested verified text, record the actual
 condition: unresolved identity, unconfirmed version, unsearched source coverage,
@@ -121,12 +138,4 @@ format route when evidence supports it. Stop an item only at an evidenced
 external boundary or the user's stopping scope, with a concrete resume condition.
 
 Keep observed dates, attempted route/result, remaining coverage, next action,
-and whether personal participation is useful in the owning manifest. Notify the
-user when the actual next action requires their participation, rather than
-asking them to repair technical failures. At the handoff, identify every still
-required incomplete work directly in the conversation: title, author, year or
-edition, missing scope, supported stable link and copyable verified DOI/ISBN or
-other source-labelled identifier. Distinguish partial/unverified files, obtained
-alternate versions, and optional upgrades. A count or manifest link cannot
-replace that per-item explanation. Acquired text and remaining gaps are separate
-results; inaccessible scholarship is not absent scholarship.
+and whether personal participation is useful in the owning manifest.

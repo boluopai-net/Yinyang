@@ -5,12 +5,12 @@ description: "<用户自制> 购物与比价：搜索国内电商与闲鱼商品
 
 # shopping
 
+## Philosophy
+
 Bring offers onto a common scale before helping the user choose. A price is
 attached to a particular item, seller, moment, and set of conditions; detached
 from those relations, the smallest number can describe the wrong purchase.
 
-Develop the use case and tradeoffs from the user's request, current context,
-and actual use; the user need not first produce a complete preference model.
 Aggregators discover candidates and
 reported deals; direct platforms identify their own listings; manufacturers
 can establish specifications; checkout establishes this user's payable price.
@@ -19,15 +19,12 @@ seller claims and parsed tool fields still need assessment. Matching variants,
 condition, warranty, coupons, and dates makes comparison possible without
 turning discovery into a promise of an exhaustive market minimum.
 
-Use the four sources below through their available cloud or local tools to
-produce comparable, source-backed candidates. Inspect callable schemas and
-returned fields, retain direct links and material buying conditions, and explain
-the tradeoff supporting a recommendation. Lookup informs the user's purchase;
-buying, paying, or contacting a seller retains its separate instruction and
-transaction boundary. Installation alone does not establish authentication or
-successful search/detail access.
+## Psychology
 
-## Fit the purchase to lived use
+Develop the use case and tradeoffs from the user's request, current context,
+and actual use; the user need not first produce a complete preference model.
+
+### Fit the purchase to lived use
 
 [Yinyang](../yinyang-empty/SKILL.md) owns situated understanding and its uncertainty
 when the recipient uses that companion. Use the recipient's supplied context,
@@ -60,7 +57,17 @@ Keep each recommendation close to its supporting evidence and unresolved fit
 questions; the user should not have to infer from the model's tone whether a
 price, compatibility claim, or comfort claim was actually verified.
 
-## Host entrypoints and setup
+## Engineering
+
+Use the four sources below through their available cloud or local tools to
+produce comparable, source-backed candidates. Inspect callable schemas and
+returned fields, retain direct links and material buying conditions, and explain
+the tradeoff supporting a recommendation. Lookup informs the user's purchase;
+buying, paying, or contacting a seller retains its separate instruction and
+transaction boundary. Installation alone does not establish authentication or
+successful search/detail access.
+
+### Host entrypoints and setup
 
 Install this complete Skill through the recipient host's normal Skill discovery.
 It is a method package, not a cloud service or a bundled shopping server. Inspect
@@ -98,7 +105,7 @@ state the concrete gap, use suitable available search/browser evidence or anothe
 source, and continue supported work. A named repository is not proof of a
 callable tool, working login, or useful search/detail response.
 
-## Choose the source for the question
+### Choose the source for the question
 
 | Source | Useful for | Available upstream entrypoints and identity |
 | --- | --- | --- |
@@ -124,7 +131,7 @@ owns evidence gathering and source assessment; Shopping owns purchase fit and
 comparable offers. A fitting available research method can serve that contribution
 when the companion is not installed.
 
-## Compare like with like
+### Compare like with like
 
 Match exact model, variant, capacity, bundle, condition and store before ranking
 prices. Keep listing price, coupon price, reported historical paid price,
@@ -149,7 +156,7 @@ access works. On an explicit platform challenge, stop repeated requests to that
 endpoint; use an available alternative or report the remaining boundary.
 A later bounded retry can reassess a transient failure.
 
-## Account and access boundaries
+### Account and access boundaries
 
 Haina uses the recipient's own key and service permissions. Direct platforms and
 Xianyu use their actual accepted account sessions. Cached cookie files and an
@@ -174,7 +181,7 @@ packages also expose write or messaging tools; their presence does not authorize
 buying, paying, contacting sellers, posting, or deleting listings. Those actions
 require their own user instruction and applicable transaction boundaries.
 
-## Refresh support at the actual entrypoint
+### Refresh support at the actual entrypoint
 
 Record the source, observation time, installed version when material, useful
 fields, and access limitations for the present task. Keep successful search,

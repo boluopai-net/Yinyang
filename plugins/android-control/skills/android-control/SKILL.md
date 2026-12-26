@@ -5,24 +5,33 @@ description: "<用户自制> 安卓控制：操作真实安卓手机，管理应
 
 # android-control
 
+## Philosophy
+
 Extend the user's reach to the phone while keeping the phone's own state in
 view. The host is a hand and a window: it can act at a distance, but a successful
 gesture on the host matters only when the intended phone responds.
 
-The user supplies the task and its authorization; the model connects that
-purpose to one identified physical device and the relevant app or files. ADB
-transport aliases identify connections, not necessarily different phones.
+ADB transport aliases identify connections, not necessarily different phones.
 App hierarchies expose controls, while overlays and transitions can change what
 a gesture reaches. Login and permission decisions retain their actual owners.
 These relations make device identity, fresh observation, and phone-side
 readback part of the operation rather than optional diagnostics.
+
+## Psychology
+
+The user supplies the task and its authorization; the model connects that
+purpose to one identified physical device and the relevant app or files.
+Resolve device ambiguity with the user when task context cannot identify the
+phone. Preserve the user's control of personal verification and permission decisions.
+
+## Engineering
 
 Complete the requested task through the current connection. Reuse established
 access and authorization, select ADB, app-native interfaces, or UI automation
 for the operation, and verify its effect on the identified phone. A terminal
 command is not automatically a better interface.
 
-## Connect and inspect
+### Connect and inspect
 
 Bind the connection to the device before binding a gesture to a control:
 
@@ -61,7 +70,7 @@ also requires uiautomator2. `uv` is optional. Commands accept `--timeout` (defau
 Never treat masked output as safe for publication: identifiers, ordinary labels,
 and unrecognized secrets can remain.
 
-## Operate and verify
+### Operate and verify
 
 - Keep the identified phone awake throughout sustained UI work, including
   reading and reasoning between gestures. Before the first UI operation, record
@@ -97,7 +106,7 @@ and unrecognized secrets can remain.
   endpoints can change. Recover available access before handing work back.
   Distinguish an unreachable ADB endpoint from failure of Shizuku or the app.
 
-## Keep useful work reusable
+### Keep useful work reusable
 
 Use the bundled inspection helper before writing another XML dump/parser.
 Prototype new operations in task-local scratch space. When an operation is
