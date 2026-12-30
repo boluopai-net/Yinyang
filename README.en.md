@@ -50,7 +50,7 @@ The parts concerning psychoanalysis in Yinyang’s Core Views, main text, and ap
 
 **Restrictions on use.** Yinyang must not be used for psychological self-help work, self-diagnosis, mental-health assessment, or treatment, and has not undergone systematic empirical evaluation for these purposes. Apart from the materials, tools, and instructions for use described above, this project provides no psychological services or support. For professional assessment or care, please seek help from a qualified professional. Project text and model output are not a substitute for professional services.
 
-**User responsibility.** If, while conducting personal RSI, a user violates the restrictions on use above by using psychological tools provided in this repository, the user is solely responsible for any real-world consequences arising from their own psychological condition and that misuse. Mandatory rights and liabilities that cannot lawfully be excluded remain unaffected.
+**User responsibility.** If, while conducting personal RSI, a user violates the restrictions on use above by using psychological tools provided in this repository, the user is solely responsible for any real-world consequences arising from their own psychological condition and that misuse.
 <!-- repository-only:end -->
 
 ## Skills in the collection
