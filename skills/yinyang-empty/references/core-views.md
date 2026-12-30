@@ -1,6 +1,6 @@
 # Yinyang: core views
 
-<span class="use-notice" style="font-size:14px">YY-01 and YY-04 call for logic and philosophy. Unless familiar with psychoanalysis, avoid YY-06, YY-07 or other psychoanalytic material. Self-analysis illustrates the author’s philosophy only. Never apply it to yourself.</span>
+<span class="use-notice" style="font-size:14px">YY-01 and YY-04 call for logic and philosophy. Unless familiar with psychoanalysis, avoid YY-06, YY-07 or other psychoanalytic material. Self-analysis illustrates the author’s philosophy only.</span>
 
 **How do people know themselves, and how do they change the way they know the world?** People can make their own acts of knowing into objects. The difficulty is that they must still use the very outlook under examination to view themselves. The participation of language models creates new conditions for this reflection. People entrust their experiences, knowledge, and wishes to another; on that basis, the other makes judgments that people themselves had not made. As people judge the other, they also have an opportunity to discern what grounds their own judgments.
 
