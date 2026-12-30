@@ -92,7 +92,7 @@
 | 来源 | 与文章的关系 |
 | --- | --- |
 | A. M. Turing（1936），[On Computable Numbers, with an Application to the Entscheidungsproblem](https://www.cs.virginia.edu/~robins/Turing_Paper_1936.pdf)，尤其第 6 节 | 通用机器为[从个人哲学到工作模型](metaphor-and-self-revision.zh-CN.md)中的解释器类比提供形式参照。 |
-| Thomas R. Gruber（1993），[A Translation Approach to Portable Ontology Specifications](https://tomgruber.org/writing/ontolingua-kaj-1993.pdf)，第 1–2 节 | 知识表示中的对象、关系与共享概念化。可对照[借火与创造能力的培养](stealing-fire.zh-CN.md)发展的工程本体阅读；后者进一步提出自己的解释。 |
+| Thomas R. Gruber（1993），[A Translation Approach to Portable Ontology Specifications](https://tomgruber.org/writing/ontolingua-kaj-1993.pdf)，第 1–2 节 | 知识表示中的对象、关系与共享概念化。可对照[借火与创造能力的培养](borrowing-fire.zh-CN.md)发展的工程本体阅读；后者进一步提出自己的解释。 |
 | Donald E. Knuth，[Literate Programming](https://www-cs-faculty.stanford.edu/~knuth/lp.html) | 把解释与程序代码组织在一起的既有实践。比较它的技术用途与本文集更广义的文学自然语言编程。 |
 
 Knuth 的文学式编程从人理解程序的次序组织源文，将程序片段及其相互关系保留在富于解释的叙述里，再经处理产生可供编译的程序和可供阅读的文档。[用文学式编程写出个人哲学](literary-programming.zh-CN.md)沿描述与实现的关系进一步追问，自然语言写成的哲学怎样借模型参与软件与环境的构造，实际运行的后果又怎样返回原来的描述。这项延伸所依据的，是模型和实现环境在现实中能够承担的解释及核验工作。

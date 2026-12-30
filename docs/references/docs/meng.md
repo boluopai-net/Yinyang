@@ -60,7 +60,7 @@ If people from other countries, or an individual, are also cute and have the sam
 
 ## The relational meaning of *wúdí*
 
-Fix a person $a$ and let $x$ range over everyone else. Write $L(x,y)$ for “$x$ loves $y$,” $F(x,y)$ for “$x$ and $y$ are [friends](stealing-fire.md#cultivating-a-garden-of-becoming-with-friends),” and $E(x,y)$ for “$x$ regards $y$ as an enemy.”
+Fix a person $a$ and let $x$ range over everyone else. Write $L(x,y)$ for “$x$ loves $y$,” $F(x,y)$ for “$x$ and $y$ are [friends](borrowing-fire.md#cultivating-a-garden-of-becoming-with-friends),” and $E(x,y)$ for “$x$ regards $y$ as an enemy.”
 
 Drawing on the mutual support in the first premise, call a willingness to foster another person’s growth love. Assume further that this care extends both ways between $a$ and every other person. The two directions are
 

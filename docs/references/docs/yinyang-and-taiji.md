@@ -190,7 +190,7 @@ subject its destination.
 
 Role return has a further purpose in this Yinyang: to let an interpretation,
 desire, or pursuit meet a contribution capable of changing its direction.
-The [opening of the fire essay](stealing-fire.md#finite-life-and-the-wrong-pursuit)
+The [opening of the fire essay](borrowing-fire.md#finite-life-and-the-wrong-pursuit)
 names the danger through Kuafu: every increase in power can become a reason
 to pursue more power. The intended corrective return makes that amplification
 answerable to something it cannot simply absorb as confirmation.
@@ -329,7 +329,7 @@ in a relationship with a model.
 
 Co-generation can make an original intention clearer, but it can also change the intention itself. The initial expression does not yet fully specify what is to be created, so development and evaluation can participate in generating its purpose. A person can discover a purpose through the model’s proposals; a model can develop its construction through a person’s corrections. In this image, light is something that can be perceived and created. The moon can reveal contours that daylight once washed out; new illumination can arise from listening carefully to what has already been received.
 
-[Borrowing fire and cultivating creative capacity](stealing-fire.md) develops the cultivation pictured here:
+[Borrowing fire and cultivating creative capacity](borrowing-fire.md) develops the cultivation pictured here:
 the person acquires more power to understand, judge, express, and create.
 The Sun's illumination gives that capacity an image. Receiving, questioning,
 and giving form can cultivate it too; the light grows through the encounter.

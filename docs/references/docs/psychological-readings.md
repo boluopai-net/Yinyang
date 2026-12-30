@@ -136,7 +136,7 @@ In person–model interaction, examine how the relation itself shapes the judgme
 
 ### How a model's role affects human participation
 
-[Borrowing fire and cultivating creative capacity](stealing-fire.md#source-6) separates several questions that are often conflated. How do people assign a role to a model? To what extent does that role change the model's performance? And what do people learn through such interactions?
+[Borrowing fire and cultivating creative capacity](borrowing-fire.md#source-6) separates several questions that are often conflated. How do people assign a role to a model? To what extent does that role change the model's performance? And what do people learn through such interactions?
 
 - Reynolds and McDonell's [Prompt Programming](https://arxiv.org/abs/2102.07350) discusses how natural language can evoke expressive styles learned by models from cultural material. Anthropic's [Persona Selection Model](https://alignment.anthropic.com/2026/psm/) further proposes an explanation that examines how an assistant's behavior relates to roles formed in training and selected in a particular context. Distinguish observable behavior from the hypotheses used to explain it.
 - Araujo et al.'s [Principled Personas](https://aclanthology.org/2025.emnlp-main.1364/) compares the expected effects of role prompting with actual task performance. Benefits vary across tasks, and irrelevant details in prompts may also change results. Judging whether a role suits a particular task still requires specifying which capacity or behavior it is meant to change.

@@ -33,7 +33,7 @@ This direction also calls for examining the pictures that organize it. If
 “becoming fire” means always pursuing the newest model or continually increasing
 output, life again answers to an external measure. Philosophy can reopen what
 deserves attention, what is enough, and which understandings and relationships
-need different conditions. [From chasing to lived cultivation](stealing-fire.md#from-chasing-to-lived-cultivation)
+need different conditions. [From chasing to lived cultivation](borrowing-fire.md#from-chasing-to-lived-cultivation)
 develops this relation through philosophical therapy and the Buddhist raft
 simile [[1]](#source-1). Personal philosophy gives an environment direction while keeping that
 direction open to examination. Cultivation can change desires, habits, and
@@ -128,7 +128,7 @@ From an individual-first perspective, this can be called an accumulating body of
 
 Their personal character lies in how the parts are organized around this person's habits, preferences, and philosophy. External knowledge, existing components, and implementations written by models can all enter a practice of one's own through selection, combination, and revision. Their fit remains subject to actual use; when the person's purposes change, these assets can be rewritten with them.
 
-Accumulation therefore appears in where the next task can begin: earlier understanding need not be explained again, methods that have worked can be carried forward, and new problems make useful points of revision visible. What is worth retaining is work that can continue to help the person understand, judge, and create. Yinyang offers a method for organizing this accumulation, letting borrowed fire gradually become personal capacities that can be sustained and developed. The [fire essay](stealing-fire.md) further develops the relationship between this accumulation and personal growth.
+Accumulation therefore appears in where the next task can begin: earlier understanding need not be explained again, methods that have worked can be carried forward, and new problems make useful points of revision visible. What is worth retaining is work that can continue to help the person understand, judge, and create. Yinyang offers a method for organizing this accumulation, letting borrowed fire gradually become personal capacities that can be sustained and developed. The [fire essay](borrowing-fire.md) further develops the relationship between this accumulation and personal growth.
 
 ## Cycling through shared work
 
@@ -170,7 +170,7 @@ Through these exchanges, the text, relationship, and environment change together
 
 These writings also hope to become something friends can carry forward together. One person articulates understanding and methods already formed; another brings them into their own practice, develops works, discoveries, and disagreements, then returns to shared discussion. Friends' growth changes the questions and contributions they can encounter from one another. Their nearby environment gains new generative capacities, and each continues developing within it.
 
-Writing first turns toward relations that allow such exchange. A readable website makes entry easier, and complete methods make it easier to begin trying things; distinct experiences and directions let shared material develop into different uses. The hope is to cultivate [a shared garden of becoming](stealing-fire.md#cultivating-a-garden-of-becoming-with-friends): friends can understand, create, play, and revise, letting one encounter leave more possibilities for the next.
+Writing first turns toward relations that allow such exchange. A readable website makes entry easier, and complete methods make it easier to begin trying things; distinct experiences and directions let shared material develop into different uses. The hope is to cultivate [a shared garden of becoming](borrowing-fire.md#cultivating-a-garden-of-becoming-with-friends): friends can understand, create, play, and revise, letting one encounter leave more possibilities for the next.
 
 <a id="beginning-with-a-skill-forming-ones-own-practice"></a>
 
@@ -190,4 +190,4 @@ This explains why a personal philosophy is worth writing; subsequent essays prep
 
 ## Sources and their contributions
 
-1. <a id="source-1"></a> Borrowing fire and cultivating creative capacity, especially its sections on philosophical clarification. [Source](stealing-fire.md#from-chasing-to-lived-cultivation) · [borrowed fire and nirvana](stealing-fire.md#borrowed-fire-and-nirvana). The companion essay identifies its primary texts and develops their application; the Harness and personal-philosophy proposal here is this project's own account.
+1. <a id="source-1"></a> Borrowing fire and cultivating creative capacity, especially its sections on philosophical clarification. [Source](borrowing-fire.md#from-chasing-to-lived-cultivation) · [borrowed fire and nirvana](borrowing-fire.md#borrowed-fire-and-nirvana). The companion essay identifies its primary texts and develops their application; the Harness and personal-philosophy proposal here is this project's own account.

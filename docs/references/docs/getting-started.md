@@ -441,7 +441,7 @@ Through these loops, working preferences, environment, works, GitHub repositorie
 
 ## 8. Borrowing Fire in learning, work, and life
 
-The conclusions of [Borrowing Fire](stealing-fire.md) can take three connected forms: use existing generative capabilities to support understanding, turn ideas into usable works, and let the daily environment carry them. The aim is to combine human and model strengths. Human embodied experience, interest, perception, and situated judgment complement the model's retrieval, comparison, explicit reasoning, editing, and execution. Both participants can adjust their contributions to the work. Listening, speaking, reading, and writing run throughout: you listen, look, draw, express, critique, and try; the model receives these contributions, organizes materials, and completes the next work.
+The conclusions of [Borrowing Fire](borrowing-fire.md) can take three connected forms: use existing generative capabilities to support understanding, turn ideas into usable works, and let the daily environment carry them. The aim is to combine human and model strengths. Human embodied experience, interest, perception, and situated judgment complement the model's retrieval, comparison, explicit reasoning, editing, and execution. Both participants can adjust their contributions to the work. Listening, speaking, reading, and writing run throughout: you listen, look, draw, express, critique, and try; the model receives these contributions, organizes materials, and completes the next work.
 
 **This guide recommends prioritizing additional practice in images and drawing, sound and speech, bodily perception, and situated judgment, while delegating reliable text expansion, transcription, recording, and organization to models.** [Personal recursive improvement in economic reality](economic-personal-rsi.md) grounds this choice in opportunity cost and complementarity: compare what finite time can develop, and make capabilities the model already supplies reliably into usable support. [Embodied participation and the division of work](https://boluopai.net/repositories/prometheus/source/skills/yinyang/references/docs/core-views.html#yy-05) connects this choice to actual participation.
 
@@ -502,7 +502,7 @@ carries connection details while you participate through purpose, use, and
 feedback. Synchrony with the model keeps understanding and revision continuable;
 asynchrony with the world allows time between connections. Concrete
 responsibilities, bodily needs, and actual consequences still determine what
-needs timely response. [Borrowing fire and cultivating creative capacity](stealing-fire.md#a-way-of-living-choose-the-rhythm-of-the-fire)
+needs timely response. [Borrowing fire and cultivating creative capacity](borrowing-fire.md#a-way-of-living-choose-the-rhythm-of-the-fire)
 develops the relation between forward evolution and historical compatibility.
 
 Entrust collection, software maintenance, and reminders that can wait to verified background tasks, returning results at suitable times. Arrange people and matters needing immediate response according to their actual relationships. Asynchronous work lets different parts of life keep their rhythms and reduces attention continually pulled by unrelated progress.

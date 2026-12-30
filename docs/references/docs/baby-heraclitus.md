@@ -4,7 +4,7 @@
 
 ## What kind of person do we want to cultivate?
 
-A finite life spent pursuing an ever-expanding Sun can be consumed by the pursuit. Model companies, researchers, and the wider collective continue developing capability and making capabilities available; a person can borrow it without repeating the whole acquisition. If they choose to cultivate understanding, judgment, generation, and action, the next step is to bring that fire into practice: offer an intuition, let the model develop it, encounter criticism and correction, and generate further. [Borrowing fire and cultivating creative capacity](stealing-fire.md) develops this argument.
+A finite life spent pursuing an ever-expanding Sun can be consumed by the pursuit. Model companies, researchers, and the wider collective continue developing capability and making capabilities available; a person can borrow it without repeating the whole acquisition. If they choose to cultivate understanding, judgment, generation, and action, the next step is to bring that fire into practice: offer an intuition, let the model develop it, encounter criticism and correction, and generate further. [Borrowing fire and cultivating creative capacity](borrowing-fire.md) develops this argument.
 
 A philosophical baby tells a model what they think and asks it to follow the argument through. As they read, they discover that their own reasoning seems to lead to a conclusion they cannot accept. Which step did the model supply? Which had they taken for granted all along without ever putting it into words?
 
@@ -26,9 +26,9 @@ This character can also reconsider what deserves creation. If the little fire
 person becomes an ideal of continually increasing power and output, borrowing
 has merely moved pursuit inside oneself. Cultivation can appear in changed
 desire, more discerning judgment, sustainable habits, and different relations
-with people nearby. [From chasing to lived cultivation](stealing-fire.md#from-chasing-to-lived-cultivation)
+with people nearby. [From chasing to lived cultivation](borrowing-fire.md#from-chasing-to-lived-cultivation)
 draws on Wittgenstein's clarification of pictures to reconsider the demands
-governing cultivation. Its section on [borrowed fire and nirvana](stealing-fire.md#borrowed-fire-and-nirvana)
+governing cultivation. Its section on [borrowed fire and nirvana](borrowing-fire.md#borrowed-fire-and-nirvana)
 brings Buddhist liberation into this question.
 
 The little fire person borrows the fire of knowledge and creative capability
@@ -58,7 +58,7 @@ Comparing realism and anti-realism can lead us to reconsider what we take to exi
 
 ### Oracles, metaphor and paraconsistent reasoning
 
-In [fragment B93](https://plato.stanford.edu/entries/heraclitus/), Heraclitus describes the lord of the Delphic oracle as giving signs, leaving us the work of interpretation. A language model may speak with perfect clarity and still leave a person unable to tell from the answer itself whether it is true. The model can produce an argument the person cannot yet reconstruct. It can also offer reasons for opposing judgments. This is the [oracle-like relation](stealing-fire.md#an-oracle-like-relation-and-systems-that-improve) discussed earlier.
+In [fragment B93](https://plato.stanford.edu/entries/heraclitus/), Heraclitus describes the lord of the Delphic oracle as giving signs, leaving us the work of interpretation. A language model may speak with perfect clarity and still leave a person unable to tell from the answer itself whether it is true. The model can produce an argument the person cannot yet reconstruct. It can also offer reasons for opposing judgments. This is the [oracle-like relation](borrowing-fire.md#an-oracle-like-relation-and-systems-that-improve) discussed earlier.
 
 Comparing what a model generates to an oracle is itself an act of metaphor. Through the bow and the lyre, Heraclitus shows how opposing forces sustain a whole. Baby Heraclitus likewise often uses [metaphor](literary-programming.md#how-analogy-unfolds-a-metaphor) to discover relationships. He carries a relation he can discern in one domain into another and asks how far it holds there. The oracle brings his own interpretive responsibility into view. To judge the truth of the answer, he still has to investigate what the model is talking about.
 

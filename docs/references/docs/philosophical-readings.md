@@ -37,7 +37,7 @@ The former further proposes that past activity can participate in present
 activity through new representations and interpretations. This collection
 argues separately for this relation between records and knowing.
 
-The [stealing-fire essay](stealing-fire.md) draws on this lineage to understand
+The [borrowing-fire essay](borrowing-fire.md) draws on this lineage to understand
 persistence and change, organizing activity histories as event streams. It does not attribute a modern computational ontology or formal
 calculus to Heraclitus. Whether the historical Heraclitus was a fire monist
 remains disputed. Yinyang uses fire monism within computational ontology to
@@ -191,7 +191,7 @@ locate the same remarks in a translation.
 | [§115](https://www.wittgensteinproject.org/w/index.php/Philosophische_Untersuchungen#115) | How a picture embedded in language can hold thought captive. Ask what a description makes seem inevitable and which alternatives it hides. |
 | [§133](https://www.wittgensteinproject.org/w/index.php/Philosophische_Untersuchungen#133) | Why philosophical work admits different methods compared to therapies, and how clarification can make it possible to stop. Ask what has changed when the original problem loses its grip. |
 
-[The fire essay](stealing-fire.md#from-chasing-to-lived-cultivation) applies this
+[The fire essay](borrowing-fire.md#from-chasing-to-lived-cultivation) applies this
 route to pictures of obligatory frontier pursuit and returns their demands to
 surrounding life. That application belongs to this collection.
 [Personal understanding](metaphor-and-self-revision.md#personal-models-and-philosophical-clarification)
@@ -212,7 +212,7 @@ the noble eightfold path. Both links give Ṭhānissaro Bhikkhu's translations.
 
 Ask what is burning and what ceases. How might developing a capability and
 loosening grasping support one another, and why are they not equivalent?
-[Borrowed fire and nirvana](stealing-fire.md#borrowed-fire-and-nirvana) connects
+[Borrowed fire and nirvana](borrowing-fire.md#borrowed-fire-and-nirvana) connects
 knowledge and creative capability with examining desire, habit, and self-image.
 Buddhist liberation thus participates in reflection on cultivation's purpose;
 the contrast between these two meanings of fire is this work's construction.
@@ -295,7 +295,7 @@ these developments draw can be read in the corresponding chapters of the guide.
 Prometheus is a mythic figure; Hesiod and Plato supply different texts through
 which this collection encounters him. Hesiod's [*Theogony*, lines 507–616](https://www.theoi.com/Text/HesiodTheogony.html)
 gives fire theft and its carrier a narrative form. [*Shan Hai Jing*, Haiwai Beijing](https://zh.wikisource.org/zh-hans/山海經/海外北經)
-supplies Kuafu's pursuit. [Borrowing fire and cultivating creative capacity](stealing-fire.md) compares pursuing
+supplies Kuafu's pursuit. [Borrowing fire and cultivating creative capacity](borrowing-fire.md) compares pursuing
 overwhelming power with bringing usable capacities into a finite life.
 
 Plato's [*Protagoras*, 320c–322d](https://classics.mit.edu/Plato/protagoras.html)
@@ -323,7 +323,7 @@ connections can an established personal practice arrangement produce new capacit
 
 Bruner's [*Life as Narrative*](https://ewasteschools.pbworks.com/f/Bruner_J_LifeAsNarrative.pdf)
 and Foucault's [*Technologies of the Self*](https://foucault.info/documents/foucault.technologiesOfSelf.en/)
-inform [Borrowing fire and cultivating creative capacity](stealing-fire.md)'s connection between self-expression,
+inform [Borrowing fire and cultivating creative capacity](borrowing-fire.md)'s connection between self-expression,
 continuing practice, and change. Narrative can organize later understanding;
 writing and relations with others can participate in self-transformation.
 The model-supported extension belongs to this collection.
@@ -471,7 +471,7 @@ psychological question investigates how a particular arrangement operates.
 This distinction also matters for the cultivation of capacities. A reliable external support may participate in what someone can ordinarily understand and do. Where the person seeks to form a particular judgment through their own practice, the arrangement needs occasions for that judgment and its correction. For the present division of work, examine how a relation first understood through expression, objection, and trial becomes perceptible in a fresh situation. The [account of cognitive labor](cognitive-complexity.md#what-the-person-develops-and-what-the-model-carries) develops this practical question from the comparison with the following works.
 
 Clark and Chalmers's [*The Extended Mind*](https://www.consc.net/papers/extended.html)
-informs [Borrowing fire and cultivating creative capacity](stealing-fire.md)'s account of active environmental
+informs [Borrowing fire and cultivating creative capacity](borrowing-fire.md)'s account of active environmental
 supports. [From personal philosophy to working models](metaphor-and-self-revision.md) connects
 that question with Hollan, Hutchins, and Kirsh's distributed-cognition
 research: understanding can develop across people, models, records, and tools.
@@ -480,7 +480,7 @@ Varela, Evan Thompson, and Eleanor Rosch's [The Embodied Mind (1991)](https://mi
 
 Joshua Knobe and Shaun Nichols's [An Experimental Philosophy Manifesto (2008)](https://campuspress.yale.edu/joshuaknobe/files/2016/02/manifesto-1qhrtmk.pdf) introduces an empirical research orientation; the linked author-hosted file is a proof. [Embodied experimental philosophy](embodied-experimental-philosophy.md) distinguishes this tradition from personal philosophical experimentation through making, participation, and reflection.
 
-Gordana Dodig-Crnkovic's [Information, Computation, Cognition (2013)](https://arxiv.org/abs/1311.0413) is another natural-philosophical resource already used in [Borrowing fire and cultivating creative capacity](stealing-fire.md): informational structure, computational dynamics, and agency across levels. It neighbors embodied, extended, and distributed cognition without being the same theory or establishing that human experience is a digital algorithm.
+Gordana Dodig-Crnkovic's [Information, Computation, Cognition (2013)](https://arxiv.org/abs/1311.0413) is another natural-philosophical resource already used in [Borrowing fire and cultivating creative capacity](borrowing-fire.md): informational structure, computational dynamics, and agency across levels. It neighbors embodied, extended, and distributed cognition without being the same theory or establishing that human experience is a digital algorithm.
 
 For psychological processes, empirical assessment, belief, and interaction, continue to [psychological readings](psychological-readings.md). Their theories and evidence investigate how knowing actually happens; philosophy continues to ask about explanation, grounds for knowledge, and the scope of mind.
 

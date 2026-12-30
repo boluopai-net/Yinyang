@@ -36,7 +36,7 @@ and the resulting capacity can remain distributed across the relationship.
 ## Natural world and computational abstraction
 
 Yin-yang understands shared reality through naïve naturalism and explains the generation, persistence, and change of things through process ontology. Moving matter, embodied life, mental activity, and social relations all take place in the same natural world. How they are connected to one another must be understood from the corresponding levels. **Fire monism**, in turn, provides computational ontology with a language for describing generative change, using Heraclitus’s fire and its transformations to organize representations of formation, persistence, and change. Fire can represent a person who is in flux and changing; what it refers to is a person with a body in reality.
-[From Ever-Living Fire to Streams of Interacting Events](stealing-fire.md#from-living-fire-to-interacting-event-streams) elaborates this choice and its origins.
+[From Ever-Living Fire to Streams of Interacting Events](borrowing-fire.md#from-living-fire-to-interacting-event-streams) elaborates this choice and its origins.
 
 An object can therefore remain intelligible through change. A work continues
 through revisions; a person continues through encounters without keeping every
