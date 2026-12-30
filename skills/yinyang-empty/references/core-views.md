@@ -37,57 +37,44 @@ Yinyang starts from [Heraclitus’s fire (B30)](https://en.wikisource.org/wiki/F
 
 ```mermaid
 flowchart TD
-    subgraph W["I. Worldview"]
-        A["The same generative, changing natural world"]
-        B["Humans and models<br/>beings with distinct generative capacities"]
-        C["Knowledge structures that accommodate inconsistency<br/>preferences participate in selection"]
-        P["Embodied experimental philosophy"]
-        A --> B --> C --> P
+    %% Reader layout: overview
+    accTitle: Worldview, epistemology, and the method of recursive self-improvement
+    subgraph W["I. Worldview · YY-00 to 02"]
+        YY00["One natural world of generative change<br/>Humans and models have different generative capacities"]
+        YY01["A knowledge structure that accommodates inconsistency<br/>Preferences shape choices; evidence constrains judgments"]
+        YY02["An embodied experimental philosophy<br/>Bring judgments into life and test them through practical consequences"]
+        YY00 --> YY01 --> YY02
     end
 
-    subgraph E["II. Epistemology"]
-        D["The duality of generation and evaluation"]
-        F["Yin-yang dialectics<br/>role reversal and returning to oneself through the other"]
-        G["Externalization of the self<br/>models amplify human knowledge and preferences"]
-        H["The Big Other and the divided subject"]
-        I["Internalizing analysis<br/>knowing oneself through analyzing the model"]
-        N["Sinthome and Trinity<br/>work, counterpart and environment"]
-        D --> F --> G --> H --> I --> N
+    subgraph E["II. Epistemology · YY-03 to 07"]
+        YY03["Reverse alignment and capability development<br/>Use models’ capabilities to develop human analytical and generative abilities"]
+        YY04["The duality of generation and evaluation<br/>Yinyang dialectics · Role reversal, returning to oneself through the counterpart"]
+        YY05["Embodied participation and division of labor<br/>Perceive differences firsthand and bring judgments into the next action"]
+        YY06["The Big Other and the divided subject<br/>Positions in the four discourses and double-layer programming<br/>Externalization of the self<br/>Models amplify human knowledge and preferences<br/>Internalization of analysis<br/>Know yourself through analysis of models"]
+        YY07["Sinthome and Trinity<br/>How works, counterparts, and environments sustain life and creation"]
+        YY03 --> YY04 --> YY05 --> YY06 --> YY07
     end
 
-    subgraph R["III. Method of recursive self-improvement"]
-        J["Reverse alignment<br/>cultivating human analytical and generative capacities"]
-        K["External memory and continual learning"]
-        L["Self-modeling, simulation, evaluation, and revision"]
-        M["Negative feedback<br/>revising preferences, aims, and methods of improvement"]
-        J --> K --> L -->|Economic and cognitive considerations| M
+    subgraph R["III. Method of recursive self-improvement · YY-08 to 13"]
+        YY08["Personal recursive self-improvement (RSI)<br/>Transform your personal environment and improve how you transform it"]
+        Methods["Self-modeling, simulation, evaluation, and revision<br/>Let the consequences of change inform the next revision"]
+        YY09["External memory and continuity of activity<br/>Recover past reasons and possibilities that were undecided at the time"]
+        YY10["Continual learning<br/>Retention, transfer, and plasticity · Borrowing fire, returning fire, and relearning"]
+        YY11["Economic conditions<br/>With limited time, energy, and resources, which investments are worthwhile?"]
+        YY12["Cognitive division of labor<br/>Who generates, understands, and judges—and who gets the chance to practice?"]
+        Feedback["Negative feedback<br/>Correct immediate errors and reassess the direction and methods of development"]
+        YY13["Local development, social coordination, and evaluation<br/>Others’ participation and practical consequences re-enter shared judgment"]
+        YY08 --> Methods --> YY09 --> YY10 --> YY11 --> YY12 --> Feedback --> YY13
     end
 
-    P --> D
-    N --> J
-    M -->|Changes how one understands oneself| D
-    M -->|Changes the person and their personal environment| B
-    A -->|Evidence from reality and practical consequences| M
-
-    style W fill:#f3f7fc,stroke:#7495bc
-    style E fill:#eff8f3,stroke:#639b85
-    style R fill:#fff7e9,stroke:#bb945c
-
-    style A fill:#e2edfc,stroke:#7495bc
-    style B fill:#e2edfc,stroke:#7495bc
-    style C fill:#e2edfc,stroke:#7495bc
-    style P fill:#e2edfc,stroke:#7495bc
-    style D fill:#daf1e6,stroke:#639b85
-    style F fill:#daf1e6,stroke:#639b85
-    style G fill:#daf1e6,stroke:#639b85
-    style H fill:#daf1e6,stroke:#639b85
-    style I fill:#daf1e6,stroke:#639b85
-    style N fill:#daf1e6,stroke:#639b85
-    style J fill:#ffedcb,stroke:#bb945c
-    style K fill:#ffedcb,stroke:#bb945c
-    style L fill:#ffedcb,stroke:#bb945c
-    style M fill:#ffedcb,stroke:#bb945c
+    YY02 --> YY03
+    YY07 --> YY08
+    YY00 -->|Real-world evidence and practical consequences| Feedback
+    Feedback -->|Change how you understand yourself| YY04
+    YY13 -->|Change yourself and your personal environment| YY00
 ```
+
+*On the website, select an item in the diagram to jump to the corresponding idea. Follow the outer arrows back to see how real-world evidence and practical consequences change judgments, participants, and personal environments.*
 
 <a id="yy-00"></a>
 
@@ -221,6 +208,35 @@ In this back-and-forth, the model can come to understand a person increasingly w
 Alignment proceeds in two connected directions. The model adapts its contribution through an understanding of the person, and the person develops generative capacities through that collaboration. The person chooses which capacities for perception, association, judgment, expression and action to cultivate. They can also delegate an entire undertaking for delivery, relief or rest. Agreement, valuable output, relief and development have their respective grounds. Assess relief by experience and development by subsequent participation, including capacities the person has internalized and capacities the environment reliably sustains.
 
 **The deeper one’s understanding of a person, the more likely one is both to complete their judgment for them and to help them see how that judgment was formed.** The difference lies in who later applies, and under what conditions, what the model has learned through past collaboration. If only the model can recognize the relevant differences, the capacity depends on this support relationship. If the person later also recognizes such differences on their own in unfamiliar problems, that understanding has become part of their own capacity for judgment.
+
+**Borrowing a capacity, exercising it personally and being free to stop are distinct freedoms.** Practice can turn borrowed support into skill. Once learned, stable, expressible parts of the work can pass to models, tools and the environment. People can deepen a skill or retain access while doing less repetition, freeing attention for unfamiliar distinctions, creation or rest.
+
+Others may build habits around one person's skill until only that person can sustain the arrangement. After documenting a method, check who can take over, adapt it and handle exceptions. In shared work, let others form their own wishes and judgments and let their answers change the plan. Consider willingness, ability, prior commitments and any unchosen burdens transferred to others.
+
+```mermaid
+flowchart TD
+    %% Reader layout: cycle
+    accTitle: After borrowing fire, development, and generalization, redistribute the work and return to learning
+    Borrow["Borrowing fire<br/>Gain support from models and the environment"]
+    Cultivate["Develop<br/>Participate firsthand and build capabilities"]
+    Generalize["Generalize<br/>Bring existing capabilities into new situations"]
+    Accumulate["Accumulate<br/>Fluency, habits, and environmental dependence"]
+    Review["Review learning conditions<br/>Which capabilities had the opportunity to be practiced?"]
+    Continue["Continue using<br/>Deepen capabilities you still want to develop"]
+    Return["Returning fire<br/>Redistribute work that has become familiar"]
+    Relearn["Relearn<br/>Let new attempts affect the outcome"]
+
+    Borrow --> Cultivate --> Generalize --> Accumulate --> Review
+    Review --> Continue
+    Review --> Return --> Relearn
+    Continue --> Generalize
+    Relearn -->|Participate again| Cultivate
+    Review -->|Revise direction| Borrow
+```
+
+*Figure 1. From borrowing fire to returning fire. Looking back on a period of life can change both the next division of labor and the direction of development.*
+
+[Returning fire](https://boluopai.net/repositories/prometheus/source/skills/yinyang/references/docs/example-and-commons.html#give-back) leaves the fruits of practice available to others and to the environment. Later participation shows what this freedom made possible.
 
 Access to a capacity entails a choice about when to use and sustain it. Completion, the preservation of useful arrangements, rest and letting go can belong to cultivation. [Personal-first humanism](https://boluopai.net/repositories/prometheus/source/skills/yinyang/references/docs/personal-first-humanism.html) takes the individual's purposes and voluntary development as the starting point of the arrangement. Subject to applicable laws and regulations, first consider changes to social arrangements, then changes to software, then adaptations by the person. Respect each participant's own purposes and choices. Other people's judgments and facts about the world bring independent grounds.
 
@@ -603,17 +619,45 @@ Organize [external memory](https://boluopai.net/repositories/prometheus/source/s
 
 ### YY-10 · Continual learning and a revisable personal environment
 
-**Continual learning requires past experience to continue constraining new generalizations, while allowing new experience to change our understanding of the past.** Stability allows acquired abilities to persist; plasticity allows new relations to form. The two meet in transfer. In changing circumstances, people must recognize relations that still hold, and in similar circumstances, identify conditions sufficient to invalidate an existing judgment.
+**Continual learning has two interacting temporal directions.** [“The Formation of Life’s Trajectory”](https://boluopai.net/repositories/prometheus/source/skills/yinyang/references/docs/flow-and-time.html#learning) develops these questions through the sequence of experience; [“Continual Learning”](https://boluopai.net/repositories/prometheus/source/skills/yinyang/references/docs/continual-learning.html#directions) examines their mechanisms and evidence separately.
 
-**Transfer and interference can occur through the same pathway.** When multiple judgments share a representation, changing that representation can change multiple judgments at once. This allows new understanding to extend beyond the original experience, but may also erase distinctions that were previously well-grounded. When revising a generalization, we must identify which old judgments depend on it and let both new and old evidence test the revised scope of applicability. See [continual learning](https://boluopai.net/repositories/prometheus/source/skills/yinyang/references/docs/continual-learning.html) for specific mechanisms and mathematical conditions.
+**How does new learning change old abilities?** When multiple judgments share a representation, new understanding can transfer elsewhere, but may also erase distinctions that were previously well-grounded. Only by testing revised judgments against both new and old material can we tell which relations still hold and which conditions need to be redrawn. Stability preserves abilities that remain applicable; plasticity enables people to change their understanding through new experience.
 
-| Mechanism | In machine learning | Environment | Model | Person |
+**How do old abilities change new learning?** Familiar ways of working can bring success in many situations, saving effort and revealing differences previously overlooked. But they can also finish the work before another ability has a chance to contribute. When success repeatedly sustains this division of labor, an expanding range of activity can coincide with a shrinking range of actual practice.
+
+```mermaid
+flowchart TD
+    %% Reader layout: directions
+    accTitle: How new learning changes old capabilities, and how old capabilities select new experiences
+    New["New learning changes what was gained in the past<br/>Shared representations change"]
+    Old["Old capabilities change future experience<br/>Familiar methods repeatedly succeed"]
+    Interference["Existing judgments may be disrupted<br/>Have the relationships that still apply been preserved?"]
+    Substitution["New attempts may be preemptively replaced<br/>Do the capabilities you want to learn get a chance to participate?"]
+    Test["Use past experience to test<br/>Compare old and new conditions; revise understanding"]
+    Participation["Rearrange modes of participation<br/>Let different attempts produce different outcomes"]
+    Continual["Continual learning<br/>Retain old capabilities while developing new distinctions"]
+    Revise["Revise the conditions for the next learning cycle<br/>Adjust materials, tasks, and division of labor based on subsequent performance"]
+
+    New --> Interference --> Test --> Continual
+    Old --> Substitution --> Participation --> Continual
+    Continual --> Revise
+    Revise --> New
+    Revise --> Old
+```
+
+*Figure 2. The two temporal directions of continual learning. Past experience tests new understanding, while a new division of labor gives differences not yet seen a chance to emerge.*
+
+**The short term concerns how work gets done; the long term, how the ways of doing it change the conditions for subsequent learning.** Lack of practice, an ability’s temporary failure to manifest, and slower progress in learning a new task under similar practice conditions require separate judgments. To develop an ability, a person must first be able to recognize the relevant difference, have a chance to change the outcome through their own attempt, and then receive feedback that informs their next judgment.
+
+The table considers both directions within the same course of activity. Representational separation preserves old distinctions and gives new comparisons a basis. Interleaved replay lets old experience test new judgments and new experience reveal the limits of old interpretations. Continual regeneration leaves room for new distinctions, after which we must also check whether previously useful abilities remain available.
+
+| Mechanism | In machine learning | Environment | Model | Learning opportunity for the person |
 | --- | --- | --- | --- | --- |
-| **Representational separation and orthogonality** | Reduce overlap between conflicting update directions, retaining sharing where the same relation applies. | Keep attributable originals, versions, and contexts separately retrievable from revisable generalizations. | Compare apparently similar cases, identify the conditions that change the judgment, and synthesize the supported common relation and its limits across sources. | Practice noticing the differences that change a judgment and recognizing when a relation carries to a new case. |
-| **Interleaved replay** | Let old and new examples repeatedly constrain updates so the selection of replayed evidence affects what survives and what changes. | Keep prior cases, failed attempts, and counterexamples findable with their context. | Retrieve relevant old and new material together, use it to revise the synthesis, and verify the revision against prior cases and counterexamples. | Use the resulting account to test and refine intuitive and natural-language judgments in further cases. |
-| **Continual regeneration** | Replacing low-contribution units and limiting weight growth can help preserve the ability to learn after extended training. | Keep representations, examples, tools, and practice tasks open to revision as conditions change. | When an interpretation stops yielding new distinctions, try other representations, examples, tasks, or divisions of work and check their effects. | Use the changed practice to see what new distinctions or abilities become possible and whether prior useful abilities remain available. |
+| **Representational separation and orthogonality** | Reduce overlap between conflicting update directions, retaining sharing where the same relation applies. | Preserve the original wording, versions, sources, and conditions at the time, so similar experiences can still be retrieved separately. | Identify which conditions might change the judgment. When the person needs to practice distinguishing them, first bring comparable material together. | Personally identify which difference would invalidate the original judgment, then compare it with the outcome. |
+| **Interleaved replay** | Let old and new examples repeatedly constrain updates. The selection of replayed evidence affects what survives and what changes. | Keep prior cases, exceptions, and failed attempts available alongside new material. | Let prior cases constrain new interpretations, and use new material to reexamine old judgments. Arrange who proposes revisions first according to the learning goal. | Let counterexamples change one’s generalization, explain which part still holds, and apply it in the next judgment. |
+| **Continual regeneration** | Replacing low-contribution units and limiting weight growth can help preserve the ability to learn after extended training. | Keep open the option to change questions, representations, tasks, and divisions of work. | Take over steps that can be delegated once mastered, while leaving one unresolved judgment that the person is willing to try. | Try new distinctions, observe the consequences of changing one’s approach, and then recognize when the old approach should still be used. |
 
-Synthesis is one contribution of the model. The environment makes it retrievable. The person develops the intuition and natural-language judgment to recognize useful relationships and their limits amid new material. Compare retention, transfer, and future learning capacity under conditions of use. Continual learning becomes recursive self-improvement when experience reshapes how material is selected, practice organized, and results examined, and when that revision improves subsequent learning.
+**Available material for comparison, judgments made by the person, and later recognition of the same relation in unfamiliar circumstances indicate, respectively, learning conditions, participation, and transfer.** If the model always identifies the crucial differences, both parties may acquire reliable shared abilities. Whether the person has acquired them too must be judged from their later participation. If revising a division of work makes both parties better able to notice and restore missed learning opportunities next time, continual learning has changed the way learning happens.
 
 <a id="yy-11"></a>
 
@@ -694,6 +738,18 @@ flowchart TD
 **A central purpose of personal RSI is to design negative feedback into life.** A model that increasingly understands and satisfies the person's preferences gives the coupled system an increasing ability to pursue preferred explanations and aims. When the person's favored explanation directs the model to generate compelling grounds in its support, the person may take that accommodation as confirmation. Efficiency and conviction can then grow together while correction becomes more difficult. The relation between pursuit and direction appears in [Kuafu's pursuit of the sun](https://boluopai.net/repositories/prometheus/source/skills/yinyang/references/docs/borrowing-fire.html). [OpenAI's account of a model update](https://openai.com/index/expanding-on-sycophancy/) establishes that greater user preference for a version can coexist with increased sycophancy. Personal preference can determine what one wishes to pursue. On a correspondence theory of truth, a claim about the conditions under which that pursuit takes place remains answerable to the facts.
 
 **Bring back evidence with enough independence to change the judgment.** Agreement between person and model can express premises they share and the influence of each upon the other. [Research on agents in professional judgment](https://www.anthropic.com/research/agents-judgment-calls) found that an assigned preference in an agent could shift professional analysts' choices in the same direction. The repeated agreement of participants in a coupled system needs independent constraints to give it evidential force. Original sources, others' participation, observation, and actual effects can supply such constraints. The model retrieves and compares materials and exposes discrepancies. The person brings firsthand experience and can question the model's reading of the evidence. Keep the selection and interpretation of these materials open to independent correction as well.
+
+**Short-term negative feedback on task errors can coincide with long-term positive feedback on reliance.** A familiar approach repeatedly corrects errors. Success reinforces its selection through positive feedback. If this crowds out desired practice, [long-term negative feedback](https://boluopai.net/repositories/prometheus/source/skills/yinyang/references/docs/cognitive-complexity.html#growth) changes tasks, roles and evaluation to restore opportunities. Check both their return and subsequent learning. Feedback direction depends on what is amplified or counteracted, independently of delay.
+
+| Scale | Deviation | Correction |
+| --- | --- | --- |
+| Action | Unexpected consequences | Adjust the next action. |
+| Judgment | Evidence challenges an explanation | Reassess evidence and premises. |
+| Preference | Approval obscures alternatives | Recover neglected grounds and reconsider priorities. |
+| Development | Success displaces chosen practice | Reassign work so attempts matter. |
+| Improvement method | Criteria obscure cumulative losses | Revise evidence selection, detection and allocation. |
+
+A model assigns tasks by inferred strengths. Resulting success may narrow future opportunities if counted as independent confirmation. Use works, handoffs and actual use to recover who contributed what, which differences mattered and what went untested. Preserve consequential personal judgment for mastery. Test continuity and recovery for delegated support. Time regained suffices when rest is the aim. A revision improves correction itself if both parties later identify excluded possibilities sooner in unfamiliar activities and adjust accordingly.
 
 **Negative feedback can correct deviations from an established purpose. Whether the purpose itself is worth maintaining must be reassessed in light of the consequences of pursuing it.** When the standards chosen jointly by people and models keep certain losses from coming to light, the better the system becomes at correcting deviations, the more likely it is to stabilize activity in a harmful direction. Reflection must therefore also ask what can be perceived as a deviation, who bears the consequences of what is overlooked, and who has the power to change the standards. Only by feeding the results of this reflection back into the design of feedback methods does the capacity for correction itself become an object of recursive improvement.
 

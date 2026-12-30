@@ -7,7 +7,7 @@ and follow the linked essays when a fuller argument would help. Selected ideas
 can guide the configuration of a fitting personal environment. The [use statement](https://github.com/boluopai-net/Yinyang/blob/main/README.en.md#intended-use-and-mental-health)
 keeps this distinct from psychological self-help work. Writing your own philosophy
 or articles is a further choice of interest, developed in
-[An example and a commons](docs/example-and-commons.md). Reading, selective use,
+[Returning fire](docs/example-and-commons.md). Reading, selective use,
 and full adoption are available choices, not compulsory stages.
 
 [Forming and revising working models](design-and-revision.md) connects the six
@@ -130,7 +130,7 @@ they do not all call for more data or stronger confidence.
 
 [Personal recursive self-improvement in economic reality](docs/economic-personal-rsi.md) then considers finite learning investment and comparative advantage: cultivate embodied, multimodal, situated judgment, use model capabilities as tools, and revise work allocation with economic and social conditions.
 
-[The Division of Cognitive Labor and Negative Feedback in Personal Recursive Self-Improvement](docs/cognitive-complexity.md) develops the next allocation question: which relations to understand and practise, which to retrieve, and which to let the model carry. [Embodied experimental philosophy](docs/embodied-experimental-philosophy.md) examines how people test these judgments in practice and reconsider their own aims. [From adoption and combination to creating your own work](docs/example-and-commons.md) then considers how these works and methods can become resources for others.
+[The Division of Cognitive Labor and Negative Feedback in Personal Recursive Self-Improvement](docs/cognitive-complexity.md) develops the next allocation question: which relations to understand and practise, which to retrieve, and which to let the model carry. [Embodied experimental philosophy](docs/embodied-experimental-philosophy.md) examines how people test these judgments in practice and reconsider their own aims. [Returning fire](docs/example-and-commons.md) then considers how these works and methods can become resources for others.
 
 The collection also includes [Why write a personal philosophy](docs/why-yinyang.md),
 the [Argument for Cuteness](docs/meng.md), and

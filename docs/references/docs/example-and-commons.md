@@ -1,4 +1,4 @@
-# From adoption and combination to creating your own work
+# Returning fire
 
 [Skill entrypoint](https://github.com/boluopai-net/Yinyang/blob/main/skills/yinyang-empty/SKILL.md) · [简体中文](example-and-commons.zh-CN.md)
 
@@ -90,11 +90,50 @@ not reproduce the author's way of accommodating and organizing these resources.
 A new work deserves to develop on its own terms, with its sources and changes
 traceable. Creative authorship can find another organization. Personal source material stays with its actual private owner. Publishing that material is a separate action requiring its own authorization, including for withdrawn or unpublished manuscripts.
 
+<a id="give-back"></a>
+
+## From Familiar Work to Shared Work
+
+**People borrow fire from others’ work, then find something in their own familiar work to return to the world.** When a method is first adopted, many relationships can be understood only by following the original. As it is combined with the tools at hand and accumulated experience, work gradually reveals which changes in conditions call for a different approach, which steps can be omitted, and which judgments still require the person’s presence. Those most familiar with the work have the opportunity to write this part, absent from the original.
+
+When these distinctions are written into an article, made into a tool, or organized into a method that others can try and revise, skilled work takes the form of a work of its own. The fire a person first borrowed passes through their life, carrying new experience back into the world. This return is called **Returning fire**.
+
+A work can first return to its creator’s own environment. When recurring tasks can be reliably carried forward, some of the effort the creator once had to expend each time can be redirected to unfamiliar matters. If every use still requires the creator to explain it from scratch, and any change can only be handled by them, the work has not yet truly left their hands.
+
+A work can also return to the community that once provided its creator with materials, methods, and help. The creator tells the original authors about limitations discovered in practice and leaves results they have the right to share, ways to improve the work, and conditions for its use for those who come later. Others can use these to avoid retracing part of a path already traveled, or start from a difficulty that remains unresolved. A correction, an independently completed work, or an account of where a method fails can all be ways of giving back to the community.
+
+```mermaid
+flowchart TD
+    %% Reader layout: cycle
+    accTitle: After borrowing fire, development, and generalization, redistribute the work and return to learning
+    Borrow["Borrowing fire<br/>Gain support from models and the environment"]
+    Cultivate["Develop<br/>Participate firsthand and build capabilities"]
+    Generalize["Generalize<br/>Bring existing capabilities into new situations"]
+    Accumulate["Accumulate<br/>Fluency, habits, and environmental dependence"]
+    Review["Review learning conditions<br/>Which capabilities had the opportunity to be practiced?"]
+    Continue["Continue using<br/>Deepen capabilities you still want to develop"]
+    Return["Returning fire<br/>Redistribute work that has become familiar"]
+    Relearn["Relearn<br/>Let new attempts affect the outcome"]
+
+    Borrow --> Cultivate --> Generalize --> Accumulate --> Review
+    Review --> Continue
+    Review --> Return --> Relearn
+    Continue --> Generalize
+    Relearn -->|Participate again| Cultivate
+    Review -->|Revise direction| Borrow
+```
+
+*Figure 1. Skilled work takes the form of a creative work. In personal settings, it frees up time for new learning; in the community, it gives others a new starting point.*
+
+The two consequences of Returning fire can occur separately. A work that remains in a private environment may already give its creator time to learn again. A widely adopted work may instead leave its creator busy maintaining it and answering questions. So, in addition to asking what others have gained, we must ask who maintains the work, whether users can change it themselves, and whether its creator can step away.
+
+Those who borrow fire eventually become places where others can borrow fire. What later people take, how they combine it, and what they bring back are still determined by their own lives.
+
 ## Independent works in conversation
 
-The independence of personal creation and the possibility of sharing arise from the same relationship: once a work enters another person’s practice, they can take it toward new questions and bring new gains back. This is an author-maintained personal collection. Readers can write philosophy or other kinds of essays in their own publishing spaces,
-then mention, cite, or link to this repository and the works they respond to. Responses, critiques, technical explanations, or creations organized differently
-can meet here without being merged into the author’s collection.
+**A work’s return to the community is what makes the next encounter possible.** Another creator takes up part of it and, in different circumstances, arrives at a result its original author did not anticipate. Once that result comes back, the original author may see the conditions they had taken for granted and understand anew work that had become familiar.
+
+This collection is maintained by the author. Readers can write in their own publishing spaces and mention, cite, or link to the works they respond to. Independently maintained creations can encounter one another through critique, technical explanations, and subsequent use.
 
 Use an [Issue](https://github.com/boluopai-net/Yinyang/issues)
 to ask a question, discuss a correction or suggestion, or share a relevant work.
@@ -131,7 +170,7 @@ accounts and conditions of use. [The trinity of philosophy, psychology, and engi
 develops why these different forms belong together and how a language model
 can help maintain the relations among them.
 
-The opening asked how borrowed fire becomes a capacity to keep generating fire. Concrete practice can now continue answering: which understandings and actions have become available, which works support the next creation, and which relationships let the person and their friends grow? New works become further living material for another shared exploration. Carry your questions onward, encounter more ideas, works, and lives, and make something of your own.
+The opening asked how borrowed fire becomes a capacity to keep generating fire. By this point, a familiar task can live on in a work, becoming a starting point for someone else to act. Friends bring back their own new questions and discoveries, and the person who was already familiar with the task now has something to learn from others. **Fire passes between works, and those who have created can become beginners again.**
 
 ## Grounds of the invitation and terms of reuse
 

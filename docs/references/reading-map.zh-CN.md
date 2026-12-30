@@ -6,7 +6,7 @@
 挑选有关部分，考察其理由与适用条件，需要时再沿链接深入文章。选定的思想可以用于
 配置适合自己的个人环境；[用途说明](https://github.com/boluopai-net/Yinyang/blob/main/README.md#用途与心理健康说明)
 区分这些工作与心理自助。是否写自己的哲学或文章，由兴趣决定，
-[例子与知识共有地](docs/example-and-commons.zh-CN.md)展开这条创作路径。
+[还火](docs/example-and-commons.zh-CN.md)展开这条创作路径。
 阅读、选择性使用与完整采用，是可以选择的用途，不是必须依次完成的阶段。
 
 [工作模型的形成与修订](design-and-revision.zh-CN.md)展开解释证据、建立个人模型、伙伴模型与交互模型的
@@ -112,7 +112,7 @@
 
 [经济现实中的个人递归自改进](docs/economic-personal-rsi.zh-CN.md)接着讨论有限学习投入与比较优势：培养具身、多模态和现实情境判断，把模型能力接成工具，并随经济社会条件变化修订分工。
 
-[个人递归自改进中的认知分工与负反馈](docs/cognitive-complexity.zh-CN.md)进一步追问分配：哪些关系值得理解并练习，哪些需要时检索，哪些交给模型承担。[具身的实验哲学](docs/embodied-experimental-philosophy.zh-CN.md)考察人在实践中怎样检验这些判断，并重新审视自己的目的。[从采用、组合到自己的创作](docs/example-and-commons.zh-CN.md)接着讨论这些作品与方法怎样成为他人的资源。
+[个人递归自改进中的认知分工与负反馈](docs/cognitive-complexity.zh-CN.md)进一步追问分配：哪些关系值得理解并练习，哪些需要时检索，哪些交给模型承担。[具身的实验哲学](docs/embodied-experimental-philosophy.zh-CN.md)考察人在实践中怎样检验这些判断，并重新审视自己的目的。[还火](docs/example-and-commons.zh-CN.md)接着讨论这些作品与方法怎样成为他人的资源。
 
 文集也收录[为什么要写个人哲学](docs/why-yinyang.zh-CN.md)、
 [萌的论证：开放、学习与适应](docs/meng.zh-CN.md)与
