@@ -1,6 +1,8 @@
 # 精神分析式的提示词
 
-<span class="use-notice footnote" role="note" style="display:block;font:400 14px/1.8 var(--sans,sans-serif);color:var(--muted,inherit)">用途边界：这套提示词为人与模型的互动而设计。模型会放大人的偏好，本文主要分析这些偏好怎样体现在模型的言说和行动中。这里讨论的是人与模型互动中的心理现象，不涉及传统的个体心理分析或人与人之间的心理分析。禁止使用本文的方法和工具分析自己的心理。模型输出至多可提供心理支持，或作为个人了解自身心理的参考，不能替代专业评估或照护。 [完整说明](https://github.com/boluopai-net/Yinyang/blob/main/README.md#用途与心理健康说明)</span>
+<span class="use-notice footnote" role="note" style="display:block;font:400 14px/1.8 var(--sans,sans-serif);color:var(--muted,inherit)">用途边界　这里分析的是模型的言说和行动，尤其是模型怎样放大人的偏好。人在追问模型为何这样回答时，也可能认出自己反复向模型提出的要求。作者把精神分析的概念与人机交互技术结合起来，形成了一种有别于传统精神分析和一般人机交互技术的混合方法。难处在于，读者既要辨析模型推论的前提，又要理解精神分析中说话者所处的位置。</span>
+
+<span class="use-notice footnote" role="note" style="display:block;font:400 14px/1.8 var(--sans,sans-serif);color:var(--muted,inherit)">文中涉及自我分析的论述体现了作者的哲学观点，仅供参考。本文不提供对个人或人与人之间关系的传统心理分析。禁止使用本文的方法和工具分析自己的心理。模型的回答至多可提供心理支持，或作为个人理解自身经验的参考，不能替代专业评估或照护。 [完整说明](https://github.com/boluopai-net/Yinyang/blob/main/README.md#用途与心理健康说明)</span>
 
 [English](psychoanalytic-prompts.md)
 

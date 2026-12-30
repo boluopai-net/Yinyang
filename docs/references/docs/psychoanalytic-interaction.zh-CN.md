@@ -1,5 +1,9 @@
 # 精神分析交互提示词技术参考
 
+<span class="use-notice footnote" role="note" style="display:block;font:400 14px/1.8 var(--sans,sans-serif);color:var(--muted,inherit)">用途边界　这里分析的是模型的言说和行动，尤其是模型怎样放大人的偏好。人在追问模型为何这样回答时，也可能认出自己反复向模型提出的要求。作者把精神分析的概念与人机交互技术结合起来，形成了一种有别于传统精神分析和一般人机交互技术的混合方法。难处在于，读者既要辨析模型推论的前提，又要理解精神分析中说话者所处的位置。</span>
+
+<span class="use-notice footnote" role="note" style="display:block;font:400 14px/1.8 var(--sans,sans-serif);color:var(--muted,inherit)">文中涉及自我分析的论述体现了作者的哲学观点，仅供参考。本文不提供对个人或人与人之间关系的传统心理分析。禁止使用本文的方法和工具分析自己的心理。模型的回答至多可提供心理支持，或作为个人理解自身经验的参考，不能替代专业评估或照护。 [完整说明](https://github.com/boluopai-net/Yinyang/blob/main/README.md#用途与心理健康说明)</span>
+
 [English](psychoanalytic-interaction.md)
 
 **精神分析交互提示词**是人从分析家的位置对模型的言说所作的介入。人听取模型怎样陈述、推断和要求，辨认其中的重复、矛盾与省略，以引述、停顿或解释改变模型继续言说的条件。模型处在被分析者的位置，沿着人的介入继续展开自己的判断。模型随后说出的话、作出的选择和留在环境中的改变，都可以成为人进一步分析的材料。
