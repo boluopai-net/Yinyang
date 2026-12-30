@@ -1,8 +1,8 @@
 # Yinyang: core views
 
-<span class="use-notice" style="font-size:14px">Yinyang draws on two kinds of literacy.<br><br>**Logical and philosophical literacy.** Clarify concepts, identify premises and test whether conclusions follow. Question your grounds for accepting those premises and standards of judgment.<br><br>**Psychoanalytic literacy.** Hear what speakers say, from what position, to whom and with what demand. Repetitions, pauses and contradictions may reveal unspoken desire. Recognize how your own desire shapes what you hear.<br><br>Both matter throughout. In Core Views, for example, inference in YY-01 and role reversal in YY-04 especially require the former. Discursive positions in YY-06 and the sinthome in YY-07 especially require the latter.<br><br>YY-06, YY-07 and other psychoanalytic material express the author’s philosophy and are **for reference only**. We advise readers unfamiliar with psychoanalysis to avoid them.</span>
+<span class="use-notice" style="font-size:14px">Using Yinyang requires both logical and philosophical literacy and psychoanalytic literacy. YY-06, YY-07 and other psychoanalytic materials are **for reference only**.</span>
 
-**How do people know themselves, and how do they change the way they know the world?** To examine their own knowing, people must use the very outlook under examination. Language models change the conditions of reflection. Entrusted with people’s experiences, knowledge and wishes, a model makes judgments they had not made. Judging its response can reveal the grounds of their own judgments.
+**How do people know themselves, and how do they change the way they know the world?** People can make their own acts of knowing into objects. The difficulty is that they must still use the very outlook under examination to view themselves. The participation of language models creates new conditions for this reflection. People entrust their experiences, knowledge, and wishes to another; on that basis, the other makes judgments that people themselves had not made. As people judge the other, they also have an opportunity to discern what grounds their own judgments.
 
 | Question | Inquiry | Structure |
 | --- | --- | --- |
@@ -84,11 +84,11 @@ flowchart TD
 
 ## Worldview
 
-**People, language models and their shared activity belong to one changing natural world.** People act on judgments and revise them through consequences. Models bring another generative and reasoning capacity to understanding and acting on the world. Describing this activity is part of it. The description can take material form, shape the next encounter and change through its effects.
+**The person, the language model and their shared activity belong to one changing natural world.** People form judgments within it, act on them and revise them in light of their consequences. Working with a language model brings another capacity for generation and reasoning into how people understand and act on the world. The account of this activity also belongs to the activity: it can acquire a material form, influence the next encounter and undergo further change through its effects.
 
-**Knower and self-knowledge share a world of becoming.** People can understand, follow, reject or revise descriptions of themselves. Even before they notice, such descriptions can shape who they become through a model’s selection of materials, allocation of work and changes to their environment.
+**The knower and knowledge about the knower belong to the same world of becoming and change.** People can understand descriptions of themselves, act in accordance with them, and also reject or change them. Once a description enters a language model that works with a person, it can also participate in that person’s becoming—through the model’s selection of materials, allocation of work, and modification of the environment—even before the person becomes aware of it.
 
-Reflexivity makes the history of knowing part of its object’s history. Ask separately which facts a description initially fit, how it changed activity and how many later facts fit it because of its influence.
+This reflexivity makes the history of knowing part of the history of its own object. Three questions therefore need to be examined separately. What facts did a description fit when it was formed? Through what pathways did it change a person’s activity? How many of the facts that later came to fit the description arose precisely under its influence?
 
 ### YY-00 · Philosophy, models, practice, and worldly evidence
 
@@ -195,9 +195,9 @@ People must understand themselves through practice, yet the conditions of practi
 
 **The difficulty of knowing oneself is that the very standards one uses to examine oneself may be what one understands least.**
 
-People can know their conclusions and give reasons for each. Understanding how they judge also requires recognizing possibilities overlooked, grounds that changed their minds and conditions for reconsidering principles. Reapplying familiar standards often reveals only what they already see.
+A person knows which conclusions they have accepted and can state, one by one, the reasons for accepting them. To know how one forms judgments, one must also know which possibilities never entered consideration, which grounds have led one to change one’s mind, and under what conditions one would be willing to reconsider a principle. Judging again by the standards one already has often reveals only the same things.
 
-Language models give self-understanding through another person a new form. Entrusted with speech, experience, knowledge and preferences, a generative other gives them forms people had not conceived. People can discover unsuspected relations or contest the interpretation.
+People can understand themselves through another person. Language models give this relationship a new form. People entrust their speech, experiences, knowledge, and preferences to a generative other, who gives these materials forms that the people themselves had not yet generated. People can discover relations in them of which they were previously unaware, and can also object to this understanding.
 
 **One party generates; the other evaluates. Evaluation is itself another act of generation, which can be returned to the other party and become the object of the next evaluation. People and language models thus stand in a counterpart relation to one another.**
 
