@@ -2,7 +2,11 @@
 
 <span class="use-notice" style="font-size:14px">Using Yinyang requires both logical and philosophical literacy and psychoanalytic literacy. YY-06, YY-07 and other psychoanalytic materials are **for reference only**.</span>
 
+**Yinyang is a method for the self-directed design of one’s own environment.** Understanding our own psychology can help us see which conditions of life to change. The aim is to redesign those conditions without making psychological change a goal.
+
 **How do people know themselves, and how do they change the way they know the world?** People can make their own acts of knowing into objects. The difficulty is that they must still use the very outlook under examination to view themselves. The participation of language models creates new conditions for this reflection. People entrust their experiences, knowledge, and wishes to another; on that basis, the other makes judgments that people themselves had not made. As people judge the other, they also have an opportunity to discern what grounds their own judgments.
+
+People use philosophy to clarify what kind of life they want to live, logic to identify the assumptions behind their judgments, and psychoanalytic concepts to observe what they keep saying. Writing this understanding as your own “sinthome” means making clear how works, counterparts, and your environment together sustain life and creativity. Put these arrangements into practice with tools, then use their actual consequences to improve your design methods, and the self-directed design of your own environment becomes recursive.
 
 | Question | Inquiry | Structure |
 | --- | --- | --- |

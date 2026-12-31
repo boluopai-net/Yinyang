@@ -2,18 +2,18 @@
 
 ![A guide to writing philosophical prompts. Philosophical questions: worldview, epistemology, methodology. Personal philosophical understanding: philosophical position, ways of knowing, practical methods. Forms in the prompt: personal views, working models, methods of recursive self-improvement.](assets/yinyang-cover.en.png)
 
-How can you put your own views, working models and methods of personal recursive self-improvement (RSI) into a language model’s global prompt? Yinyang offers one example of how to write such a prompt. The repository also includes **21 individually installable Skills** for research, learning, environment design and device use.
+**Yinyang is a method for the self-directed design of one’s own environment.** You and a language model design your own working and living environment, then improve your approach to design through use. The repository provides **21 Skills you can install as needed**.
 
 <!-- reading-cover:start -->
-## Choosing how to read and use the collection
+## Design Your Own Environment
 
-How do you understand the world, come to know things and put your understanding into practice? You can express your answers in a prompt through personal views, working models and methods of recursive self-improvement. The [Core views](docs/references/docs/core-views.md) offer one example.
+How do you want to live? Which things are you willing to do yourself, and which would you rather hand over to a model? These choices determine how your environment should be designed. [*Core Views*](docs/references/docs/core-views.md) uses philosophical inquiry to ask why you make these choices, and logic to examine whether several reasons can hold together and which conclusions remain valid when the trade-offs change.
 
-Follow a view that interests you into the essays. Compare the author’s reasons with your own experience and other accounts. Decide which views to adopt, which to rewrite and which to leave open.
+Psychoanalysis offers us a way to listen to ourselves. By looking at the requests you repeatedly make of a model alongside the arrangements it makes in response, preferences you had not previously expressed may come to light. With this understanding, you can write your own [“sinthome”](docs/references/docs/writing-a-sinthome.md), setting out how works, counterparts, and your environment can sustain a life and creative practice you want to continue.
 
-Here, **personal philosophy means articles that express personal views**. Existing articles can be used directly. Developing scattered thoughts into new essays is a matter of interest in writing. Exploring and adopting views can be worthwhile in its own right.
+Subject to applicable laws and regulations, first consider whether you can adjust the division of labor and agreements with the people involved. Next consider changes to software. Only then consider how you might adapt. **You decide what to change in your life and work, and design those changes with the model.**
 
-For everyday collaboration, ask the model to draw on your experience to write [six working models](docs/references/formation/overview.md) describing your aims, the division of work and the conditions you face. Put that understanding into the global prompt and see how it changes the model’s responses and your environment. A correction that improves how you discover and solve later problems is one instance of personal RSI. See the [Practice guide](docs/references/docs/creation-method.md).
+Here, personal philosophy means writing that expresses personal views. You can start directly from existing writing and experience, work with a model to write [six working models](docs/references/formation/overview.md), put your chosen approaches into a global prompt and Skills, and then implement them with [tools](docs/references/docs/getting-started.md). If a change also improves how you and the model identify problems, choose approaches, and evaluate results in the future, it constitutes [personal recursive self-improvement (RSI)](docs/references/docs/creation-method.md).
 
 <!-- reading-cover:end -->
 
@@ -42,7 +42,7 @@ The book brings philosophy, psychology, and engineering to bear on the same acti
 <!-- repository-only:start -->
 ## Intended use and mental health
 
-**The role of self-analysis in personal recursive self-improvement (RSI).** When analyzing a model’s words and actions, people may also recognize the requests they repeatedly make of the model and the preferences that shape their judgments. This can lead them to reconsider their goals, adjust how they divide work with the model, and improve how they identify and correct deviations next time. In this sense, psychological self-analysis is part of personal RSI. Understanding oneself can help tailor collaboration, instructions, and tools, and configure a personal environment that works for oneself. Yinyang’s philosophy does not provide a method for revising psychological material.
+**Self-observation and environmental design.** You can draw on psychoanalytic concepts to observe what you say and write, and how these expressions become practical arrangements through a model. The aim is to revise those arrangements and how you design them. Your psychology need not change. Yinyang’s philosophy does not provide a method for revising psychological material.
 
 **Psychological materials and psychoanalytic discussions.** The regular psychological materials provided in the repository consist mainly of resources such as psychological scales, [books and literature](docs/references/docs/psychological-readings.md), and instructions for using them. A separate [psychological support page](docs/references/docs/psychological-support.md) explains how to use a model to organize personal material, choose scales, verify scoring, understand statistical results, and find practical help. The scope and evidence for each resource and tool should be checked against its original source and instructions for use.
 
