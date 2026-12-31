@@ -2,11 +2,11 @@
 
 <span class="use-notice" style="font-size:14px">Using Yinyang requires both logical and philosophical literacy and psychoanalytic literacy. YY-06, YY-07 and other psychoanalytic materials are **for reference only**.</span>
 
-**Yinyang is a method for the self-directed design of one’s own environment.** Understanding our own psychology can help us see which conditions of life to change. The aim is to redesign those conditions without making psychological change a goal.
+**Yinyang helps people design their own environments.** Self-knowledge informs that design. Psychological change is not its aim.
 
-**How do people know themselves, and how do they change the way they know the world?** People can make their own acts of knowing into objects. The difficulty is that they must still use the very outlook under examination to view themselves. The participation of language models creates new conditions for this reflection. People entrust their experiences, knowledge, and wishes to another; on that basis, the other makes judgments that people themselves had not made. As people judge the other, they also have an opportunity to discern what grounds their own judgments.
+**How can we examine and change the outlook through which we see ourselves and the world?** Models draw unfamiliar conclusions from our experiences and wishes. Evaluating them can reveal our own grounds for judgment.
 
-People use philosophy to clarify what kind of life they want to live, logic to identify the assumptions behind their judgments, and psychoanalytic concepts to observe what they keep saying. Writing this understanding as your own “sinthome” means making clear how works, counterparts, and your environment together sustain life and creativity. Put these arrangements into practice with tools, then use their actual consequences to improve your design methods, and the self-directed design of your own environment becomes recursive.
+Philosophy examines our ends, logic our premises, and psychoanalysis our recurring demands. Writing a sinthome describes how works, counterparts and environments sustain life and creation. Tools realize these arrangements. Improvement becomes recursive when the results reshape how we design.
 
 | Question | Inquiry | Structure |
 | --- | --- | --- |
